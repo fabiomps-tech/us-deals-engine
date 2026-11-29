@@ -204,10 +204,10 @@ PEXELS_QUERIES = {
 
 def pexels_background(category, seed):
     """Baixa (com cache) um vídeo vertical do Pexels para a categoria; cai para foto se não houver vídeo.
-    Retorna (caminho, 'video'|'photo') ou (None, None) sem PEXELS_API_KEY ou em erro."""
+    Retorna (caminho, 'video'|'photo', crédito) ou (None, None, None) sem PEXELS_API_KEY ou em erro."""
     key = os.getenv("PEXELS_API_KEY")
     if not key:
-        return None, None
+        return None, None, None
     import requests
     query = PEXELS_QUERIES.get(category or "Other", PEXELS_QUERIES["Other"])
     BG_DIR.mkdir(parents=True, exist_ok=True)
@@ -226,7 +226,7 @@ def pexels_background(category, seed):
                 path = BG_DIR / f"v{v['id']}.mp4"
                 if not path.exists():
                     path.write_bytes(requests.get(f["link"], timeout=120).content)
-                return path, "video"
+                return path, "video", f"Background video by {v.get('user', {}).get('name', 'a Pexels creator')} on Pexels ({v.get('url', 'https://www.pexels.com')})"
         r = requests.get("https://api.pexels.com/v1/search", headers=h, timeout=30,
                          params={"query": query, "orientation": "portrait", "per_page": 15})
         r.raise_for_status()
@@ -236,10 +236,10 @@ def pexels_background(category, seed):
             path = BG_DIR / f"p{ph['id']}.jpg"
             if not path.exists():
                 path.write_bytes(requests.get(ph["src"]["portrait"], timeout=60).content)
-            return path, "photo"
+            return path, "photo", f"Background photo by {ph.get('photographer', 'a Pexels creator')} on Pexels ({ph.get('url', 'https://www.pexels.com')})"
     except Exception as e:
         print(f"[render] Pexels indisponível ({str(e)[:80]}); usando fundo sólido")
-    return None, None
+    return None, None, None
 
 
 # ---------------------------------------------------------------- camadas do Short (RGBA sobre o fundo)
@@ -312,8 +312,7 @@ def render_short(item, dest):
     if not narration:
         raise ValueError("roteiro vazio")
     ff = ffmpeg_exe()
-    bg_path, bg_kind = pexels_background(item.get("category"), sum(map(ord, item["asin"])))
-    item["bg_credit"] = bool(bg_path)
+    bg_path, bg_kind, item["bg_credit"] = pexels_background(item.get("category"), sum(map(ord, item["asin"])))
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         mp3 = tmp / "voice.mp3"
@@ -431,7 +430,7 @@ def render(limit=3):
             "short": str(mp4.relative_to(BASE_DIR)), "pin": str(png.relative_to(BASE_DIR)),
             "seconds": round(secs, 1), "publish_at_us_iso": it["publish_at_us_iso"],
             "youtube_title": f"{it['title']} #shorts #ad"[:100],
-            "youtube_description": youtube_description(it) + ("\nBackground footage: Pexels (illustrative)." if it.get("bg_credit") else ""),
+            "youtube_description": youtube_description(it) + (f"\n{it['bg_credit']} (illustrative)." if it.get("bg_credit") else ""),
             "pinterest_title": it["pinterest_title"][:100], "pinterest_desc": it["pinterest_desc"],
             "link": f"{SITE_URL}/", "uploaded_youtube": manifest.get(it["asin"], {}).get("uploaded_youtube", False),
             "uploaded_pinterest": manifest.get(it["asin"], {}).get("uploaded_pinterest", False),
