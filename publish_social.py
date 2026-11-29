@@ -1,0 +1,184 @@
+"""Publica automaticamente os itens renderizados (output/manifest.json) no YouTube e no Pinterest.
+
+YouTube  : YouTube Data API v3 (upload resumível), agendado com publishAt.
+           Env: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
+Pinterest: API v5 (Pin de imagem), renovando o access token via refresh token.
+           Env: PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN
+           Opcional: PINTEREST_BOARD_ID (senão usa o board "Amazon Finds - Daily Deals")
+
+Plataforma sem credenciais é pulada. Itens publicados vão para data/published.json e data/social_log.json.
+"""
+import base64
+import json
+import os
+from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
+
+import requests
+
+from config import BASE_DIR, US_TZ
+from publisher import next_peak_slot
+
+OUT = BASE_DIR / "output"
+MANIFEST = OUT / "manifest.json"
+PUBLISHED = BASE_DIR / "data" / "published.json"
+LOG = BASE_DIR / "data" / "social_log.json"
+BOARD_NAME = "Amazon Finds - Daily Deals"
+TIMEOUT = 60
+
+
+def _load(path, default):
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else default
+
+
+def _save(path, data):
+    path.parent.mkdir(exist_ok=True)
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+# ------------------------------------------------------------------ YouTube
+def youtube_token():
+    cid, sec, rt = (os.getenv(k) for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"))
+    if not (cid and sec and rt):
+        return None
+    r = requests.post("https://oauth2.googleapis.com/token", timeout=TIMEOUT, data={
+        "client_id": cid, "client_secret": sec, "refresh_token": rt, "grant_type": "refresh_token"})
+    r.raise_for_status()
+    return r.json()["access_token"]
+
+
+def youtube_upload(token, video_path, title, description, publish_at_utc):
+    meta = {
+        "snippet": {"title": title[:100], "description": description[:4900], "categoryId": "26",
+                    "tags": ["amazon finds", "deals", "shorts"], "defaultLanguage": "en"},
+        "status": {"privacyStatus": "private", "publishAt": publish_at_utc,
+                   "selfDeclaredMadeForKids": False, "containsSyntheticMedia": False},
+    }
+    size = video_path.stat().st_size
+    init = requests.post(
+        "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
+        headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json; charset=UTF-8",
+                 "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(size)},
+        data=json.dumps(meta), timeout=TIMEOUT)
+    init.raise_for_status()
+    with open(video_path, "rb") as f:
+        up = requests.put(init.headers["Location"], data=f, timeout=600,
+                          headers={"Authorization": f"Bearer {token}", "Content-Type": "video/mp4"})
+    up.raise_for_status()
+    return up.json()["id"]
+
+
+# ------------------------------------------------------------------ Pinterest
+def pinterest_token():
+    app, sec, rt = (os.getenv(k) for k in ("PINTEREST_APP_ID", "PINTEREST_APP_SECRET", "PINTEREST_REFRESH_TOKEN"))
+    if not (app and sec and rt):
+        return None
+    basic = base64.b64encode(f"{app}:{sec}".encode()).decode()
+    r = requests.post("https://api.pinterest.com/v5/oauth/token", timeout=TIMEOUT,
+                      headers={"Authorization": f"Basic {basic}"},
+                      data={"grant_type": "refresh_token", "refresh_token": rt})
+    r.raise_for_status()
+    return r.json()["access_token"]
+
+
+def pinterest_board(token):
+    if os.getenv("PINTEREST_BOARD_ID"):
+        return os.environ["PINTEREST_BOARD_ID"]
+    h = {"Authorization": f"Bearer {token}"}
+    bookmark = None
+    while True:
+        r = requests.get("https://api.pinterest.com/v5/boards", headers=h, timeout=TIMEOUT,
+                         params={"page_size": 100, **({"bookmark": bookmark} if bookmark else {})})
+        r.raise_for_status()
+        data = r.json()
+        for b in data.get("items", []):
+            if b.get("name") == BOARD_NAME:
+                return b["id"]
+        bookmark = data.get("bookmark")
+        if not bookmark:
+            break
+    r = requests.post("https://api.pinterest.com/v5/boards", headers=h, timeout=TIMEOUT,
+                      json={"name": BOARD_NAME, "privacy": "PUBLIC"})
+    r.raise_for_status()
+    return r.json()["id"]
+
+
+def pinterest_pin(token, board_id, png_path, title, description, link):
+    r = requests.post("https://api.pinterest.com/v5/pins", timeout=TIMEOUT,
+                      headers={"Authorization": f"Bearer {token}"},
+                      json={"board_id": board_id, "title": title[:100], "description": description[:500],
+                            "link": link, "alt_text": title[:500],
+                            "media_source": {"source_type": "image_base64", "content_type": "image/png",
+                                             "data": base64.b64encode(png_path.read_bytes()).decode()}})
+    r.raise_for_status()
+    return r.json()["id"]
+
+
+# ------------------------------------------------------------------ orquestração
+def publish_slot(iso_hint, used):
+    """Horário de publicação no futuro (>= 30 min), num horário nobre dos EUA ainda não usado."""
+    tz = ZoneInfo(US_TZ)
+    floor = datetime.now(tz) + timedelta(minutes=30)
+    t = datetime.fromisoformat(iso_hint).astimezone(tz) if iso_hint else floor
+    if t < floor:
+        t = next_peak_slot(floor)
+    while t.isoformat() in used:
+        t = next_peak_slot(t)
+    used.add(t.isoformat())
+    return t
+
+
+def publish(limit=3):
+    manifest = _load(MANIFEST, {})
+    published = set(_load(PUBLISHED, []))
+    log = _load(LOG, {})
+    todo = [(a, m) for a, m in manifest.items() if a not in published][:limit]
+    if not todo:
+        print("[social] nada novo para publicar")
+        return 0
+
+    try:
+        yt = youtube_token()
+    except requests.HTTPError as e:
+        print(f"[social] YouTube: falha no token ({e.response.status_code}) — pulando")
+        yt = None
+    try:
+        pt = pinterest_token()
+        board = pinterest_board(pt) if pt else None
+    except requests.HTTPError as e:
+        print(f"[social] Pinterest: falha no token/board ({e.response.status_code}) — pulando")
+        pt = board = None
+    if not yt and not pt:
+        print("[social] sem credenciais de YouTube/Pinterest; nada publicado")
+        return 0
+
+    used = {v.get("youtube_publish_at") for v in log.values() if v.get("youtube_publish_at")}
+    done = 0
+    for asin, m in todo:
+        entry = log.get(asin, {})
+        try:
+            if yt and not entry.get("youtube_id"):
+                when = publish_slot(m.get("publish_at_us_iso"), used)
+                utc = when.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+                entry["youtube_id"] = youtube_upload(yt, BASE_DIR / m["short"], m["youtube_title"],
+                                                     m["youtube_description"], utc)
+                entry["youtube_publish_at"] = when.isoformat()
+                print(f"[social] {asin}: YouTube {entry['youtube_id']} agendado {when:%Y-%m-%d %H:%M} ET")
+            if pt and not entry.get("pin_id"):
+                entry["pin_id"] = pinterest_pin(pt, board, BASE_DIR / m["pin"], m["pinterest_title"],
+                                                m["pinterest_desc"], m["link"])
+                print(f"[social] {asin}: Pin {entry['pin_id']}")
+        except requests.HTTPError as e:
+            print(f"[social] {asin}: erro {e.response.status_code} {e.response.text[:200]}")
+        log[asin] = entry
+        if (not yt or entry.get("youtube_id")) and (not pt or entry.get("pin_id")):
+            published.add(asin)
+            done += 1
+    _save(LOG, log)
+    _save(PUBLISHED, sorted(published))
+    print(f"[social] {done} itens publicados")
+    return done
+
+
+if __name__ == "__main__":
+    publish()

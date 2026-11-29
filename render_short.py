@@ -195,10 +195,10 @@ def caption_chunks(words, text, total, per=3):
 # ---------------------------------------------------------------- fundo (Pexels)
 BG_DIR = OUT_DIR / "bg"
 PEXELS_QUERIES = {
-    "Tech": "technology desk setup", "Home": "cozy living room", "Kitchen": "modern kitchen cooking",
-    "Health & Beauty": "skincare bathroom", "Outdoors": "hiking nature trail", "Toys & Games": "colorful playroom",
-    "Fashion": "clothing boutique", "Tools": "workshop tools", "Automotive": "car interior driving",
-    "Pets": "dog at home", "Office": "home office", "Other": "shopping bags city",
+    "Tech": "minimal desk setup interior", "Home": "empty living room interior", "Kitchen": "empty modern kitchen interior",
+    "Health & Beauty": "bathroom interior minimal", "Outdoors": "forest trail landscape", "Toys & Games": "colorful toys closeup",
+    "Fashion": "clothing rack boutique interior", "Tools": "workbench tools closeup", "Automotive": "highway driving landscape",
+    "Pets": "dog sleeping home", "Office": "home office interior empty", "Other": "abstract bokeh lights",
 }
 
 

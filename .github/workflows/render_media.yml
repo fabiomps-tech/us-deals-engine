@@ -1,6 +1,8 @@
 name: Render Shorts and Pins
 
 on:
+  schedule:
+    - cron: "40 12 * * *"   # diário 12:40 UTC (09:40 BRT)
   workflow_dispatch:
     inputs:
       limit:
@@ -35,10 +37,26 @@ jobs:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: python -u main.py --render --limit "${{ github.event.inputs.limit || '3' }}"
-      - name: Push output to media branch
+      - name: Publish via APIs (YouTube / Pinterest)
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          PINTEREST_APP_ID: ${{ secrets.PINTEREST_APP_ID }}
+          PINTEREST_APP_SECRET: ${{ secrets.PINTEREST_APP_SECRET }}
+          PINTEREST_REFRESH_TOKEN: ${{ secrets.PINTEREST_REFRESH_TOKEN }}
+        run: python -u main.py --social --limit "${{ github.event.inputs.limit || '3' }}"
+      - name: Commit publish log to main
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/published.json data/social_log.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -qm "chore: social publish log [skip ci]"
+            git pull -q --rebase origin main && git push -q origin HEAD:main
+          fi
+      - name: Push output to media branch
+        run: |
           mkdir -p /tmp/out && cp -r output/. /tmp/out/
           git checkout -q --orphan media-tmp
           git rm -rq --cached . && git clean -fdq -e output
