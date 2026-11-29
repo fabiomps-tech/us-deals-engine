@@ -18,7 +18,7 @@ QUEUE_FILE = QUEUE_DIR / "shorts_queue.json"
 
 AMAZON_TAG = os.getenv("AMAZON_TAG") or "provisorio-20"
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
-GEMINI_MODEL = os.getenv("GEMINI_MODEL") or "gemini-3.8-flash"
+GEMINI_MODEL = os.getenv("GEMINI_MODEL") or "gemini-3.5-flash-lite"
 SITE_URL = (os.getenv("SITE_URL") or "https://fabiomps-tech.github.io/us-deals-engine").rstrip("/")
 BRAND_NAME = os.getenv("BRAND_NAME", "Daily Smart Finds US")
 
