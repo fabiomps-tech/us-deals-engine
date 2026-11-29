@@ -6,6 +6,7 @@
 """
 import asyncio
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -191,23 +192,87 @@ def caption_chunks(words, text, total, per=3):
     return [(i * step, (i + 1) * step, g) for i, g in enumerate(groups)]
 
 
-# ---------------------------------------------------------------- frames do Short
-def short_base(item):
-    img = Image.new("RGB", (W, H), BG)
+# ---------------------------------------------------------------- fundo (Pexels)
+BG_DIR = OUT_DIR / "bg"
+PEXELS_QUERIES = {
+    "Tech": "technology desk setup", "Home": "cozy living room", "Kitchen": "modern kitchen cooking",
+    "Health & Beauty": "skincare bathroom", "Outdoors": "hiking nature trail", "Toys & Games": "colorful playroom",
+    "Fashion": "clothing boutique", "Tools": "workshop tools", "Automotive": "car interior driving",
+    "Pets": "dog at home", "Office": "home office", "Other": "shopping bags city",
+}
+
+
+def pexels_background(category, seed):
+    """Baixa (com cache) um vídeo vertical do Pexels para a categoria; cai para foto se não houver vídeo.
+    Retorna (caminho, 'video'|'photo') ou (None, None) sem PEXELS_API_KEY ou em erro."""
+    key = os.getenv("PEXELS_API_KEY")
+    if not key:
+        return None, None
+    import requests
+    query = PEXELS_QUERIES.get(category or "Other", PEXELS_QUERIES["Other"])
+    BG_DIR.mkdir(parents=True, exist_ok=True)
+    h = {"Authorization": key}
+    try:
+        r = requests.get("https://api.pexels.com/videos/search", headers=h, timeout=30,
+                         params={"query": query, "orientation": "portrait", "size": "medium", "per_page": 15})
+        r.raise_for_status()
+        vids = [v for v in r.json().get("videos", []) if 8 <= v.get("duration", 0) <= 60]
+        if vids:
+            v = vids[seed % len(vids)]
+            files = [f for f in v["video_files"] if f.get("height") and f.get("width")
+                     and f["height"] > f["width"] and 1280 <= f["height"] <= 2160 and f.get("file_type") == "video/mp4"]
+            if files:
+                f = min(files, key=lambda x: abs(x["height"] - 1920))
+                path = BG_DIR / f"v{v['id']}.mp4"
+                if not path.exists():
+                    path.write_bytes(requests.get(f["link"], timeout=120).content)
+                return path, "video"
+        r = requests.get("https://api.pexels.com/v1/search", headers=h, timeout=30,
+                         params={"query": query, "orientation": "portrait", "per_page": 15})
+        r.raise_for_status()
+        photos = r.json().get("photos", [])
+        if photos:
+            ph = photos[seed % len(photos)]
+            path = BG_DIR / f"p{ph['id']}.jpg"
+            if not path.exists():
+                path.write_bytes(requests.get(ph["src"]["portrait"], timeout=60).content)
+            return path, "photo"
+    except Exception as e:
+        print(f"[render] Pexels indisponível ({str(e)[:80]}); usando fundo sólido")
+    return None, None
+
+
+# ---------------------------------------------------------------- camadas do Short (RGBA sobre o fundo)
+SHADE = (0, 0, 0, 165)
+
+
+def short_base(item, with_bg):
+    img = Image.new("RGBA", (W, H), (0, 0, 0, 0) if with_bg else BG + (255,))
     d = ImageDraw.Draw(img)
-    logo_badge(d, 140, 150, 60)
-    d.text((225, 118), BRAND_NAME, font=font(46), fill=WHITE)
-    d.text((227, 172), "#ad · Amazon affiliate", font=font(30, False), fill=GREY)
+    d.rectangle([0, 0, W, 240], fill=(0, 0, 0, 140))
+    logo_badge(d, 140, 120, 60)
+    d.text((225, 88), BRAND_NAME, font=font(46), fill=WHITE)
+    d.text((227, 142), "#ad · Amazon affiliate", font=font(30, False), fill=(220, 226, 235))
+    f_title = font(64)
+    lines = wrap_lines(d, item["title"], f_title, W - 180)[:4]
+    lh = int(f_title.size * 1.18)
+    top = 300
     if item["category"]:
         cat = item["category"].upper()
         f = font(34)
         tw = d.textlength(cat, font=f)
-        d.rounded_rectangle([W / 2 - tw / 2 - 30, 300, W / 2 + tw / 2 + 30, 370], radius=35, fill=PANEL)
-        d.text((W / 2, 314), cat, font=f, fill=AMBER, anchor="ma")
-    draw_block(d, item["title"], font(64), 420, W - 140, WHITE, W / 2, max_lines=4)
-    d.rounded_rectangle([60, 1640, W - 60, 1800], radius=40, fill=PANEL)
+        d.rounded_rectangle([W / 2 - tw / 2 - 30, top, W / 2 + tw / 2 + 30, top + 70], radius=35, fill=(15, 23, 42, 220))
+        d.text((W / 2, top + 14), cat, font=f, fill=AMBER, anchor="ma")
+        top += 110
+    d.rounded_rectangle([50, top - 25, W - 50, top + len(lines) * lh + 20], radius=36, fill=SHADE)
+    for i, ln in enumerate(lines):
+        d.text((W / 2, top + i * lh), ln, font=f_title, fill=WHITE, anchor="ma")
+    d.rounded_rectangle([60, 1640, W - 60, 1800], radius=40, fill=(15, 23, 42, 230))
     d.text((W / 2, 1668), "Check today's price at", font=font(36, False), fill=GREY, anchor="ma")
     d.text((W / 2, 1720), SITE_SHORT, font=font(38), fill=AMBER, anchor="ma")
+    if with_bg:
+        d.text((W - 30, 1855), "Illustrative background · Pexels", font=font(24, False),
+               fill=(255, 255, 255, 170), anchor="ra")
     return img
 
 
@@ -221,7 +286,7 @@ def caption_frame(base, text):
     pad = 36
     box_w = max(d.textlength(ln, font=f) for ln in lines) + pad * 2
     d.rounded_rectangle([W / 2 - box_w / 2, y0 - pad, W / 2 + box_w / 2, y0 + len(lines) * lh + pad - 18],
-                        radius=30, fill=(0, 0, 0))
+                        radius=30, fill=(0, 0, 0, 235))
     for i, ln in enumerate(lines):
         d.text((W / 2, y0 + i * lh), ln, font=f, fill=AMBER if i == 0 else WHITE, anchor="ma",
                stroke_width=4, stroke_fill=(0, 0, 0))
@@ -229,7 +294,7 @@ def caption_frame(base, text):
 
 
 def cta_frame():
-    img = Image.new("RGB", (W, H), BG)
+    img = Image.new("RGBA", (W, H), BG + (255,))
     d = ImageDraw.Draw(img)
     logo_badge(d, W // 2, 620, 170)
     d.text((W / 2, 860), BRAND_NAME, font=font(76), fill=WHITE, anchor="ma")
@@ -247,13 +312,15 @@ def render_short(item, dest):
     if not narration:
         raise ValueError("roteiro vazio")
     ff = ffmpeg_exe()
+    bg_path, bg_kind = pexels_background(item.get("category"), sum(map(ord, item["asin"])))
+    item["bg_credit"] = bool(bg_path)
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         mp3 = tmp / "voice.mp3"
         words = synthesize(narration, mp3)
         voice_len = media_duration(mp3)
         chunks = caption_chunks(words, narration, voice_len)
-        base = short_base(item)
+        base = short_base(item, bool(bg_path))
         listing = []
         t = 0.0
         for i, (start, end, text) in enumerate(chunks):
@@ -277,11 +344,26 @@ def render_short(item, dest):
         concat.write_text("\n".join(lines), encoding="utf-8")
         total = t + CTA_SECONDS
         dest.parent.mkdir(parents=True, exist_ok=True)
-        cmd = [ff, "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(concat),
-               "-i", str(mp3), "-filter_complex",
-               "[0:v]fps=30,tpad=stop_mode=clone:stop_duration=4[v];[1:a]apad[a]", "-map", "[v]", "-map", "[a]",
-               "-t", f"{total:.2f}", "-r", "30", "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p",
-               "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(dest)]
+        overlay = ["-f", "concat", "-safe", "0", "-i", str(concat)]
+        common = ["-t", f"{total:.2f}", "-r", "30", "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p",
+                  "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(dest)]
+        if bg_path:
+            if bg_kind == "video":
+                bg_in = ["-stream_loop", "-1", "-i", str(bg_path)]
+                bg_f = f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps=30"
+            else:
+                bg_in = ["-loop", "1", "-framerate", "30", "-i", str(bg_path)]
+                bg_f = (f"[0:v]scale={int(W * 1.15)}:{int(H * 1.15)}:force_original_aspect_ratio=increase,"
+                        f"crop={W}:{H}:x='(in_w-{W})*t/{total:.2f}':y='(in_h-{H})/2',fps=30")
+            graph = (f"{bg_f},eq=brightness=-0.12:saturation=0.9,setsar=1[bg];"
+                     f"[1:v]format=rgba,fps=30,tpad=stop_mode=clone:stop_duration=4[ov];"
+                     f"[bg][ov]overlay=0:0:format=auto,format=yuv420p[v];[2:a]apad[a]")
+            cmd = [ff, "-y", "-loglevel", "error", *bg_in, *overlay, "-i", str(mp3),
+                   "-filter_complex", graph, "-map", "[v]", "-map", "[a]", *common]
+        else:
+            cmd = [ff, "-y", "-loglevel", "error", *overlay, "-i", str(mp3), "-filter_complex",
+                   "[0:v]fps=30,tpad=stop_mode=clone:stop_duration=4,format=yuv420p[v];[1:a]apad[a]",
+                   "-map", "[v]", "-map", "[a]", *common]
         subprocess.run(cmd, check=True)
     return total
 
@@ -348,7 +430,8 @@ def render(limit=3):
         manifest[it["asin"]] = {
             "short": str(mp4.relative_to(BASE_DIR)), "pin": str(png.relative_to(BASE_DIR)),
             "seconds": round(secs, 1), "publish_at_us_iso": it["publish_at_us_iso"],
-            "youtube_title": f"{it['title']} #shorts #ad"[:100], "youtube_description": youtube_description(it),
+            "youtube_title": f"{it['title']} #shorts #ad"[:100],
+            "youtube_description": youtube_description(it) + ("\nBackground footage: Pexels (illustrative)." if it.get("bg_credit") else ""),
             "pinterest_title": it["pinterest_title"][:100], "pinterest_desc": it["pinterest_desc"],
             "link": f"{SITE_URL}/", "uploaded_youtube": manifest.get(it["asin"], {}).get("uploaded_youtube", False),
             "uploaded_pinterest": manifest.get(it["asin"], {}).get("uploaded_pinterest", False),

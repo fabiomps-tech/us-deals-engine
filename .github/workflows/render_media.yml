@@ -31,6 +31,8 @@ jobs:
             git checkout origin/media -- output 2>/dev/null || true
           fi
       - name: Render
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
         run: python -u main.py --render --limit "${{ github.event.inputs.limit || '3' }}"
       - name: Push output to media branch
         run: |
