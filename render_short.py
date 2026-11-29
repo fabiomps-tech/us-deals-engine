@@ -1,0 +1,362 @@
+"""Gera YouTube Shorts (1080x1920 MP4) e Pins (1000x1500 PNG) a partir de queue/shorts_queue.json.
+
+- Narração: edge-tts (voz en-US-AndrewNeural), legendas grandes centralizadas sincronizadas por palavra.
+- Sem imagens raspadas da Amazon e sem preço fixo em dólar.
+- Saída: output/shorts/{asin}.mp4, output/pins/{asin}.png e output/manifest.json (metadados para upload).
+"""
+import asyncio
+import json
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+from PIL import Image, ImageDraw, ImageFont
+
+from config import BASE_DIR, BRAND_NAME, QUEUE_FILE, SITE_URL
+
+VOICE = "en-US-AndrewNeural"
+OUT_DIR = BASE_DIR / "output"
+SHORTS_DIR = OUT_DIR / "shorts"
+PINS_DIR = OUT_DIR / "pins"
+MANIFEST = OUT_DIR / "manifest.json"
+
+W, H = 1080, 1920
+PIN_W, PIN_H = 1000, 1500
+BG = (15, 23, 42)
+PANEL = (30, 41, 59)
+AMBER = (251, 191, 36)
+WHITE = (248, 250, 252)
+GREY = (148, 163, 184)
+CTA_SECONDS = 2.8
+SITE_SHORT = SITE_URL.replace("https://", "").replace("http://", "")
+PRICE_RE = re.compile(r"(?:US)?\$\s?\d[\d,]*(?:\.\d{1,2})?|\b\d[\d,]*(?:\.\d{1,2})?\s?(?:dollars|bucks|USD)\b", re.I)
+
+
+# ---------------------------------------------------------------- utilidades
+def font(size, bold=True):
+    names = (["arialbd.ttf", "Arial Bold.ttf", "DejaVuSans-Bold.ttf", "LiberationSans-Bold.ttf"] if bold
+             else ["arial.ttf", "Arial.ttf", "DejaVuSans.ttf", "LiberationSans-Regular.ttf"])
+    dirs = [Path("C:/Windows/Fonts"), Path("/usr/share/fonts"), Path("/Library/Fonts"), Path("/System/Library/Fonts")]
+    for n in names:
+        try:
+            return ImageFont.truetype(n, size)
+        except OSError:
+            pass
+        for d in dirs:
+            hits = list(d.rglob(n)) if d.exists() else []
+            if hits:
+                return ImageFont.truetype(str(hits[0]), size)
+    return ImageFont.load_default(size=size)
+
+
+def ffmpeg_exe():
+    exe = shutil.which("ffmpeg")
+    if exe:
+        return exe
+    try:
+        import imageio_ffmpeg
+        return imageio_ffmpeg.get_ffmpeg_exe()
+    except ImportError:
+        sys.exit("ffmpeg não encontrado: instale ffmpeg ou `pip install imageio-ffmpeg`")
+
+
+def media_duration(path):
+    r = subprocess.run([ffmpeg_exe(), "-i", str(path)], capture_output=True, text=True)
+    m = re.search(r"Duration: (\d+):(\d+):(\d+\.\d+)", r.stderr)
+    if not m:
+        raise RuntimeError(f"não foi possível ler a duração de {path}")
+    h, mnt, s = m.groups()
+    return int(h) * 3600 + int(mnt) * 60 + float(s)
+
+
+def wrap_lines(draw, text, fnt, max_w):
+    words, lines, cur = text.split(), [], ""
+    for w in words:
+        test = f"{cur} {w}".strip()
+        if draw.textlength(test, font=fnt) <= max_w:
+            cur = test
+        else:
+            if cur:
+                lines.append(cur)
+            cur = w
+    if cur:
+        lines.append(cur)
+    return lines
+
+
+def draw_block(draw, text, fnt, y, max_w, fill, cx, line_gap=1.18, max_lines=None):
+    lines = wrap_lines(draw, text, fnt, max_w)
+    if max_lines and len(lines) > max_lines:
+        lines = lines[:max_lines]
+        lines[-1] = lines[-1].rstrip(".,;: ") + "…"
+    lh = int(fnt.size * line_gap)
+    for i, ln in enumerate(lines):
+        draw.text((cx, y + i * lh), ln, font=fnt, fill=fill, anchor="ma")
+    return y + len(lines) * lh
+
+
+def logo_badge(draw, cx, cy, r):
+    draw.ellipse([cx - r, cy - r, cx + r, cy + r], fill=AMBER)
+    w, h = r * 1.1, r * 0.75
+    x0, y0 = cx - w / 2, cy - h / 2
+    draw.polygon([(x0 + h * 0.35, y0), (x0 + w, y0), (x0 + w, y0 + h), (x0 + h * 0.35, y0 + h), (x0, cy)], fill=BG)
+    draw.ellipse([x0 + h * 0.25, cy - r * 0.07, x0 + h * 0.25 + r * 0.14, cy + r * 0.07], fill=AMBER)
+    draw.line([(cx - r * 0.08, cy + r * 0.02), (cx + r * 0.08, cy + r * 0.17), (cx + r * 0.38, cy - r * 0.18)],
+              fill=AMBER, width=max(3, int(r * 0.1)), joint="curve")
+
+
+def clean_narration(text):
+    text = PRICE_RE.sub("today's price", text or "")
+    text = re.sub(r"#\w+", "", text)                      # hashtags não são lidas
+    text = re.sub(r"\b(link in bio|link below)\b", "the link on our channel", text, flags=re.I)
+    return re.sub(r"\s{2,}", " ", text).strip()
+
+
+# ---------------------------------------------------------------- dados da fila
+def queue_items():
+    if not QUEUE_FILE.exists():
+        sys.exit(f"{QUEUE_FILE} não existe; rode --publish antes")
+    data = json.loads(QUEUE_FILE.read_text(encoding="utf-8"))
+    out = []
+    for it in data:
+        yt = it.get("youtube_short", {})
+        pin = it.get("pinterest", {})
+        out.append({
+            "asin": it["asin"],
+            "publish_at_us_iso": it.get("publish_at_us_iso") or it.get("scheduled_us_iso"),
+            "title": (yt.get("title") or it.get("youtube_title") or "").replace(" #shorts #ad", "").strip(),
+            "script": yt.get("script") or it.get("short_script") or "",
+            "category": it.get("category") or "",
+            "bullets": it.get("bullets") or [],
+            "pinterest_title": pin.get("title") or it.get("pinterest_title") or "",
+            "pinterest_desc": pin.get("description") or it.get("pinterest_desc") or "",
+        })
+    return out
+
+
+def enrich_from_db(items):
+    """Categoria e bullets vêm do banco (a fila não os guarda)."""
+    try:
+        import database as db
+        by_asin = {d["asin"]: d for d in db.ready_deals(limit=5000)}
+    except Exception:
+        return items
+    for it in items:
+        d = by_asin.get(it["asin"])
+        if d:
+            it["category"] = it["category"] or d.get("category") or ""
+            it["bullets"] = it["bullets"] or d.get("bullets") or []
+            it["title"] = d.get("en_title") or it["title"]
+    return items
+
+
+# ---------------------------------------------------------------- TTS
+async def _tts(text, mp3_path):
+    import edge_tts
+    try:
+        comm = edge_tts.Communicate(text, VOICE, boundary="WordBoundary")
+    except TypeError:                                     # versões antigas não têm `boundary`
+        comm = edge_tts.Communicate(text, VOICE)
+    words = []
+    with open(mp3_path, "wb") as f:
+        async for chunk in comm.stream():
+            if chunk["type"] == "audio":
+                f.write(chunk["data"])
+            elif chunk["type"] == "WordBoundary":
+                words.append((chunk["offset"] / 1e7, chunk["duration"] / 1e7, chunk["text"]))
+    return words
+
+
+def synthesize(text, mp3_path):
+    return asyncio.run(_tts(text, mp3_path))
+
+
+def caption_chunks(words, text, total, per=3):
+    """Agrupa palavras em legendas de ~3 palavras. Sem marcas de tempo, distribui pelo tempo total."""
+    if words:
+        chunks = []
+        for i in range(0, len(words), per):
+            grp = words[i:i + per]
+            start = grp[0][0]
+            end = words[i + per][0] if i + per < len(words) else total
+            chunks.append((start, max(end, start + 0.2), " ".join(w[2] for w in grp)))
+        return chunks
+    toks = text.split()
+    groups = [" ".join(toks[i:i + per]) for i in range(0, len(toks), per)] or [text]
+    step = total / len(groups)
+    return [(i * step, (i + 1) * step, g) for i, g in enumerate(groups)]
+
+
+# ---------------------------------------------------------------- frames do Short
+def short_base(item):
+    img = Image.new("RGB", (W, H), BG)
+    d = ImageDraw.Draw(img)
+    logo_badge(d, 140, 150, 60)
+    d.text((225, 118), BRAND_NAME, font=font(46), fill=WHITE)
+    d.text((227, 172), "#ad · Amazon affiliate", font=font(30, False), fill=GREY)
+    if item["category"]:
+        cat = item["category"].upper()
+        f = font(34)
+        tw = d.textlength(cat, font=f)
+        d.rounded_rectangle([W / 2 - tw / 2 - 30, 300, W / 2 + tw / 2 + 30, 370], radius=35, fill=PANEL)
+        d.text((W / 2, 314), cat, font=f, fill=AMBER, anchor="ma")
+    draw_block(d, item["title"], font(64), 420, W - 140, WHITE, W / 2, max_lines=4)
+    d.rounded_rectangle([60, 1640, W - 60, 1800], radius=40, fill=PANEL)
+    d.text((W / 2, 1668), "Check today's price at", font=font(36, False), fill=GREY, anchor="ma")
+    d.text((W / 2, 1720), SITE_SHORT, font=font(38), fill=AMBER, anchor="ma")
+    return img
+
+
+def caption_frame(base, text):
+    img = base.copy()
+    d = ImageDraw.Draw(img)
+    f = font(96)
+    lines = wrap_lines(d, text.upper(), f, W - 160)
+    lh = int(f.size * 1.15)
+    y0 = 1150 - (len(lines) * lh) // 2
+    pad = 36
+    box_w = max(d.textlength(ln, font=f) for ln in lines) + pad * 2
+    d.rounded_rectangle([W / 2 - box_w / 2, y0 - pad, W / 2 + box_w / 2, y0 + len(lines) * lh + pad - 18],
+                        radius=30, fill=(0, 0, 0))
+    for i, ln in enumerate(lines):
+        d.text((W / 2, y0 + i * lh), ln, font=f, fill=AMBER if i == 0 else WHITE, anchor="ma",
+               stroke_width=4, stroke_fill=(0, 0, 0))
+    return img
+
+
+def cta_frame():
+    img = Image.new("RGB", (W, H), BG)
+    d = ImageDraw.Draw(img)
+    logo_badge(d, W // 2, 620, 170)
+    d.text((W / 2, 860), BRAND_NAME, font=font(76), fill=WHITE, anchor="ma")
+    d.text((W / 2, 980), "More useful Amazon finds daily", font=font(46, False), fill=GREY, anchor="ma")
+    d.rounded_rectangle([90, 1120, W - 90, 1300], radius=50, fill=AMBER)
+    d.text((W / 2, 1150), "See today's deals", font=font(54), fill=BG, anchor="ma")
+    d.text((W / 2, 1222), SITE_SHORT, font=font(36), fill=BG, anchor="ma")
+    d.text((W / 2, 1420), "#ad · As an Amazon Associate I earn", font=font(34, False), fill=GREY, anchor="ma")
+    d.text((W / 2, 1468), "from qualifying purchases.", font=font(34, False), fill=GREY, anchor="ma")
+    return img
+
+
+def render_short(item, dest):
+    narration = clean_narration(item["script"])
+    if not narration:
+        raise ValueError("roteiro vazio")
+    ff = ffmpeg_exe()
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp = Path(tmp)
+        mp3 = tmp / "voice.mp3"
+        words = synthesize(narration, mp3)
+        voice_len = media_duration(mp3)
+        chunks = caption_chunks(words, narration, voice_len)
+        base = short_base(item)
+        listing = []
+        t = 0.0
+        for i, (start, end, text) in enumerate(chunks):
+            if start > t + 0.05:                           # pausa antes da fala: frame sem legenda
+                p = tmp / f"gap{i:03d}.png"
+                base.save(p)
+                listing.append((p, start - t))
+                t = start
+            p = tmp / f"cap{i:03d}.png"
+            caption_frame(base, text).save(p)
+            listing.append((p, end - t))
+            t = end
+        cta = tmp / "cta.png"
+        cta_frame().save(cta)
+        listing.append((cta, CTA_SECONDS))
+        concat = tmp / "frames.txt"
+        lines = []
+        for p, dur in listing:
+            lines += [f"file '{p.as_posix()}'", f"duration {max(dur, 0.04):.3f}"]
+        lines.append(f"file '{listing[-1][0].as_posix()}'")
+        concat.write_text("\n".join(lines), encoding="utf-8")
+        total = t + CTA_SECONDS
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        cmd = [ff, "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(concat),
+               "-i", str(mp3), "-filter_complex",
+               "[0:v]fps=30,tpad=stop_mode=clone:stop_duration=4[v];[1:a]apad[a]", "-map", "[v]", "-map", "[a]",
+               "-t", f"{total:.2f}", "-r", "30", "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p",
+               "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(dest)]
+        subprocess.run(cmd, check=True)
+    return total
+
+
+# ---------------------------------------------------------------- Pin
+def render_pin(item, dest):
+    img = Image.new("RGB", (PIN_W, PIN_H), BG)
+    d = ImageDraw.Draw(img)
+    cx = PIN_W / 2
+    logo_badge(d, 110, 110, 50)
+    d.text((180, 84), BRAND_NAME, font=font(40), fill=WHITE)
+    if item["category"]:
+        cat = item["category"].upper()
+        f = font(30)
+        tw = d.textlength(cat, font=f)
+        d.rounded_rectangle([cx - tw / 2 - 26, 230, cx + tw / 2 + 26, 292], radius=31, fill=PANEL)
+        d.text((cx, 243), cat, font=f, fill=AMBER, anchor="ma")
+    y = draw_block(d, item["pinterest_title"] or item["title"], font(64), 340, PIN_W - 120, WHITE, cx,
+                   max_lines=4)
+    y += 50
+    fb = font(36, False)
+    for b in item["bullets"][:3]:
+        lines = wrap_lines(d, b, fb, PIN_W - 200)[:3]
+        d.ellipse([90, y + 12, 112, y + 34], fill=AMBER)
+        for ln in lines:
+            d.text((135, y), ln, font=fb, fill=WHITE)
+            y += int(fb.size * 1.3)
+        y += 26
+    d.rectangle([0, PIN_H - 190, PIN_W, PIN_H], fill=AMBER)
+    d.text((cx, PIN_H - 160), "Check today's price at", font=font(34, False), fill=BG, anchor="ma")
+    d.text((cx, PIN_H - 112), SITE_SHORT, font=font(36), fill=BG, anchor="ma")
+    d.text((cx, PIN_H - 58), "#ad · Amazon affiliate link", font=font(28, False), fill=BG, anchor="ma")
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    img.save(dest, optimize=True)
+
+
+# ---------------------------------------------------------------- orquestração
+def youtube_description(item):
+    return (f"{clean_narration(item['script'])}\n\n"
+            f"See today's deals: {SITE_URL}/\n\n"
+            "#ad #AmazonFinds #shorts\n"
+            "As an Amazon Associate I earn from qualifying purchases. Prices and availability change; "
+            "check the current price on Amazon.")
+
+
+def render(limit=3):
+    items = enrich_from_db(queue_items())
+    manifest = json.loads(MANIFEST.read_text(encoding="utf-8")) if MANIFEST.exists() else {}
+    todo = [it for it in items if not (SHORTS_DIR / f"{it['asin']}.mp4").exists()
+            or not (PINS_DIR / f"{it['asin']}.png").exists()][:limit]
+    done = 0
+    for it in todo:
+        mp4 = SHORTS_DIR / f"{it['asin']}.mp4"
+        png = PINS_DIR / f"{it['asin']}.png"
+        try:
+            if not png.exists():
+                render_pin(it, png)
+            secs = render_short(it, mp4) if not mp4.exists() else media_duration(mp4)
+        except Exception as e:
+            print(f"[render] {it['asin']}: erro {str(e)[:200]}")
+            continue
+        manifest[it["asin"]] = {
+            "short": str(mp4.relative_to(BASE_DIR)), "pin": str(png.relative_to(BASE_DIR)),
+            "seconds": round(secs, 1), "publish_at_us_iso": it["publish_at_us_iso"],
+            "youtube_title": f"{it['title']} #shorts #ad"[:100], "youtube_description": youtube_description(it),
+            "pinterest_title": it["pinterest_title"][:100], "pinterest_desc": it["pinterest_desc"],
+            "link": f"{SITE_URL}/", "uploaded_youtube": manifest.get(it["asin"], {}).get("uploaded_youtube", False),
+            "uploaded_pinterest": manifest.get(it["asin"], {}).get("uploaded_pinterest", False),
+        }
+        done += 1
+        print(f"[render] {it['asin']}: {mp4.name} ({secs:.1f}s) + {png.name}")
+    OUT_DIR.mkdir(exist_ok=True)
+    MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"[render] {done} itens gerados em {OUT_DIR}")
+    return done
+
+
+if __name__ == "__main__":
+    render(int(sys.argv[1]) if len(sys.argv) > 1 else 3)

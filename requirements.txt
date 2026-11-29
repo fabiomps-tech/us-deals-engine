@@ -3,3 +3,6 @@ requests
 python-dotenv
 google-genai
 tzdata
+edge-tts
+Pillow
+imageio-ffmpeg
