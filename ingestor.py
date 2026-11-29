@@ -58,8 +58,9 @@ def candidate_urls(entry):
 
 def find_asin(entry):
     urls = candidate_urls(entry)
-    for u in urls:  # 1) link Amazon direto
-        if is_amazon(u):
+    for u in urls:  # 1) link Amazon direto ou página de produto do CamelCamelCamel
+        host = (urlparse(u).hostname or "").lower()
+        if is_amazon(u) or host.endswith("camelcamelcamel.com"):
             asin = extract_asin(u)
             if asin:
                 return asin
