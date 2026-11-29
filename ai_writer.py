@@ -56,7 +56,7 @@ def client():
     if _client is None:
         if not GEMINI_API_KEY:
             raise RuntimeError("GEMINI_API_KEY ausente no .env")
-        _client = genai.Client(api_key=GEMINI_API_KEY, http_options=types.HttpOptions(timeout=180_000))
+        _client = genai.Client(api_key=GEMINI_API_KEY, http_options=types.HttpOptions(timeout=90_000))
     return _client
 
 
@@ -90,23 +90,57 @@ def sanitize(d):
     return d
 
 
+_models = None
+
+
+def candidate_models():
+    """Modelo configurado primeiro; depois outros modelos Flash disponíveis para a chave."""
+    global _models
+    if _models is None:
+        _models = [GEMINI_MODEL]
+        try:
+            for m in client().models.list():
+                name = (m.name or "").removeprefix("models/")
+                actions = getattr(m, "supported_actions", None) or []
+                if "flash" in name and "generateContent" in actions and not any(
+                        k in name for k in ("image", "tts", "audio", "live", "embedding")) and name not in _models:
+                    _models.append(name)
+        except Exception as e:
+            print(f"[enrich] não foi possível listar modelos: {str(e)[:120]}")
+        print(f"[enrich] modelos candidatos: {_models[:6]}")
+    return _models[:6]
+
+
 def write(title, summary):
-    resp = client().models.generate_content(
-        model=GEMINI_MODEL,
-        contents=PROMPT.format(title=title, summary=summary or "(none)", cats=", ".join(CATEGORIES)),
-        config=types.GenerateContentConfig(
-            response_mime_type="application/json",
-            response_schema=SCHEMA,
-            temperature=0.7,
-        ),
-    )
-    return sanitize(json.loads(resp.text))
+    last = None
+    for model in candidate_models():
+        try:
+            resp = client().models.generate_content(
+                model=model,
+                contents=PROMPT.format(title=title, summary=summary or "(none)", cats=", ".join(CATEGORIES)),
+                config=types.GenerateContentConfig(
+                    response_mime_type="application/json",
+                    response_schema=SCHEMA,
+                    temperature=0.7,
+                ),
+            )
+            return sanitize(json.loads(resp.text))
+        except (json.JSONDecodeError, KeyError, TypeError):
+            raise
+        except Exception as e:
+            last = e
+            msg = str(e)
+            if any(k in msg for k in ("503", "504", "UNAVAILABLE", "DEADLINE", "404", "NOT_FOUND", "429", "RESOURCE_EXHAUSTED")):
+                print(f"[enrich] {model} indisponível ({msg[:60]}), tentando próximo modelo")
+                continue
+            raise
+    raise last
 
 
 def _is_fatal(err):
     """Erros que não melhoram tentando o próximo item (chave, modelo, cota)."""
     msg = str(err)
-    return any(k in msg for k in ("401", "403", "404", "429", "RESOURCE_EXHAUSTED", "PERMISSION_DENIED", "NOT_FOUND"))
+    return any(k in msg for k in ("401", "403", "PERMISSION_DENIED", "API_KEY_INVALID"))
 
 
 def enrich(limit=MAX_ENRICH_PER_RUN):
