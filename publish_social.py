@@ -14,6 +14,12 @@ import os
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
+
+def _env(k):
+    """Credential from env with any stray whitespace (copy/paste artifacts) removed."""
+    v = os.getenv(k)
+    return "".join(v.split()) if v else v
+
 import requests
 
 from config import BASE_DIR, US_TZ
@@ -38,7 +44,7 @@ def _save(path, data):
 
 # ------------------------------------------------------------------ YouTube
 def youtube_token():
-    cid, sec, rt = (os.getenv(k) for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"))
+    cid, sec, rt = (_env(k) for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"))
     if not (cid and sec and rt):
         return None
     r = requests.post("https://oauth2.googleapis.com/token", timeout=TIMEOUT, data={
@@ -70,7 +76,7 @@ def youtube_upload(token, video_path, title, description, publish_at_utc):
 
 # ------------------------------------------------------------------ Pinterest
 def pinterest_token():
-    app, sec, rt = (os.getenv(k) for k in ("PINTEREST_APP_ID", "PINTEREST_APP_SECRET", "PINTEREST_REFRESH_TOKEN"))
+    app, sec, rt = (_env(k) for k in ("PINTEREST_APP_ID", "PINTEREST_APP_SECRET", "PINTEREST_REFRESH_TOKEN"))
     if not (app and sec and rt):
         return None
     basic = base64.b64encode(f"{app}:{sec}".encode()).decode()
@@ -83,7 +89,7 @@ def pinterest_token():
 
 def pinterest_board(token):
     if os.getenv("PINTEREST_BOARD_ID"):
-        return os.environ["PINTEREST_BOARD_ID"]
+        return _env("PINTEREST_BOARD_ID")
     h = {"Authorization": f"Bearer {token}"}
     bookmark = None
     while True:
