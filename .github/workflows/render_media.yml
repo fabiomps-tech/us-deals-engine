@@ -1,0 +1,45 @@
+name: Render Shorts and Pins
+
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Quantos itens renderizar"
+        default: "3"
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+      - run: pip install -r requirements.txt
+      - name: Restore previous renders
+        run: |
+          if git ls-remote --exit-code origin media >/dev/null; then
+            git fetch -q origin media
+            git checkout origin/media -- output 2>/dev/null || true
+          fi
+      - name: Render
+        run: python -u main.py --render --limit "${{ github.event.inputs.limit || '3' }}"
+      - name: Push output to media branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p /tmp/out && cp -r output/. /tmp/out/
+          git checkout -q --orphan media-tmp
+          git rm -rq --cached . && git clean -fdq -e output
+          rm -rf output && mkdir output && cp -r /tmp/out/. output/
+          git add -f output
+          git commit -qm "media: render $(date -u +%FT%TZ) [skip ci]"
+          git push -qf origin media-tmp:media
