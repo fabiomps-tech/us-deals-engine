@@ -22,6 +22,7 @@ OUT_DIR = BASE_DIR / "output"
 SHORTS_DIR = OUT_DIR / "shorts"
 PINS_DIR = OUT_DIR / "pins"
 MANIFEST = OUT_DIR / "manifest.json"
+PUBLISHED = BASE_DIR / "data" / "published.json"   # ASINs já postados (YouTube/Pinterest): nunca renderizar de novo
 
 W, H = 1080, 1920
 PIN_W, PIN_H = 1000, 1500
@@ -329,6 +330,8 @@ def youtube_description(item):
 def render(limit=3):
     items = enrich_from_db(queue_items())
     manifest = json.loads(MANIFEST.read_text(encoding="utf-8")) if MANIFEST.exists() else {}
+    published = set(json.loads(PUBLISHED.read_text(encoding="utf-8"))) if PUBLISHED.exists() else set()
+    items = [it for it in items if it["asin"] not in published]
     todo = [it for it in items if not (SHORTS_DIR / f"{it['asin']}.mp4").exists()
             or not (PINS_DIR / f"{it['asin']}.png").exists()][:limit]
     done = 0
