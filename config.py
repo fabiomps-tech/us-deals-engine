@@ -16,7 +16,7 @@ for _d in (DATA_DIR, QUEUE_DIR, SITE_DIR):
 DB_PATH = DATA_DIR / "deals.db"
 QUEUE_FILE = QUEUE_DIR / "shorts_queue.json"
 
-AMAZON_TAG = os.getenv("AMAZON_TAG") or "provisorio-20"
+AMAZON_TAG = os.getenv("AMAZON_TAG") or "dailysmar0dac-20"
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
 GEMINI_MODEL = os.getenv("GEMINI_MODEL") or "gemini-3.5-flash-lite"
 SITE_URL = (os.getenv("SITE_URL") or "https://fabiomps-tech.github.io/us-deals-engine").rstrip("/")

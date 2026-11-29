@@ -79,22 +79,26 @@ def mark_error(asin):
         c.execute("UPDATE deals SET status='error', updated_at=? WHERE asin=?", (_now(), asin))
 
 
+def _with_current_tag(r):
+    """Sempre monta o link com a tag atual (troca de tag não exige reprocessar o banco)."""
+    from config import AMAZON_TAG
+    r["affiliate_url"] = f"https://www.amazon.com/dp/{r['asin']}?tag={AMAZON_TAG}"
+    r["bullets"] = json.loads(r.get("bullets_json") or "[]")
+    return r
+
+
 def ready_deals(limit=200):
     with connect() as c:
         rows = [dict(r) for r in c.execute(
             "SELECT * FROM deals WHERE status='ready' ORDER BY created_at DESC LIMIT ?", (limit,))]
-    for r in rows:
-        r["bullets"] = json.loads(r.get("bullets_json") or "[]")
-    return rows
+    return [_with_current_tag(r) for r in rows]
 
 
 def unqueued_ready():
     with connect() as c:
         rows = [dict(r) for r in c.execute(
             "SELECT * FROM deals WHERE status='ready' AND queued_short=0 ORDER BY created_at ASC")]
-    for r in rows:
-        r["bullets"] = json.loads(r.get("bullets_json") or "[]")
-    return rows
+    return [_with_current_tag(r) for r in rows]
 
 
 def mark_queued(asin, scheduled_us_iso):
