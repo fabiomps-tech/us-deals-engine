@@ -111,7 +111,7 @@ def logo_badge(draw, cx, cy, r):
 def clean_narration(text):
     text = PRICE_RE.sub("today's price", text or "")
     text = re.sub(r"#\w+", "", text)                      # hashtags não são lidas
-    text = re.sub(r"\b(link in bio|link below)\b", "the link on our channel", text, flags=re.I)
+    text = re.sub(r"\blink in (?:bio|description)\b", "link below", text, flags=re.I)
     return re.sub(r"\s{2,}", " ", text).strip()
 
 
