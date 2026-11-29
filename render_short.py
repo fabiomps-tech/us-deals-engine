@@ -242,6 +242,50 @@ def pexels_background(category, seed):
     return None, None, None
 
 
+def pixabay_background(category, seed):
+    """Fundo via Pixabay (licença livre, sem atribuição obrigatória). Env: PIXABAY_API_KEY."""
+    key = os.getenv("PIXABAY_API_KEY")
+    if not key:
+        return None, None, None
+    import requests
+    query = PEXELS_QUERIES.get(category or "Other", PEXELS_QUERIES["Other"])
+    BG_DIR.mkdir(parents=True, exist_ok=True)
+    try:
+        r = requests.get("https://pixabay.com/api/videos/", timeout=30,
+                         params={"key": key, "q": query, "per_page": 20, "safesearch": "true"})
+        r.raise_for_status()
+        hits = [h for h in r.json().get("hits", []) if 8 <= h.get("duration", 0) <= 60]
+        if hits:
+            v = hits[seed % len(hits)]
+            vf = v["videos"].get("large") if v["videos"].get("large", {}).get("url") else v["videos"]["medium"]
+            path = BG_DIR / f"x{v['id']}.mp4"
+            if not path.exists():
+                path.write_bytes(requests.get(vf["url"], timeout=120).content)
+            return path, "video", f"Background video by {v.get('user', 'a Pixabay creator')} on Pixabay"
+        r = requests.get("https://pixabay.com/api/", timeout=30,
+                         params={"key": key, "q": query, "orientation": "vertical", "image_type": "photo",
+                                 "per_page": 20, "safesearch": "true"})
+        r.raise_for_status()
+        hits = r.json().get("hits", [])
+        if hits:
+            ph = hits[seed % len(hits)]
+            path = BG_DIR / f"y{ph['id']}.jpg"
+            if not path.exists():
+                path.write_bytes(requests.get(ph["largeImageURL"], timeout=60).content)
+            return path, "photo", f"Background photo by {ph.get('user', 'a Pixabay creator')} on Pixabay"
+    except Exception as e:
+        print(f"[render] Pixabay indisponível ({str(e)[:80]}); usando fundo sólido")
+    return None, None, None
+
+
+def stock_background(category, seed):
+    for fn in (pexels_background, pixabay_background):
+        res = fn(category, seed)
+        if res[0]:
+            return res
+    return None, None, None
+
+
 # ---------------------------------------------------------------- camadas do Short (RGBA sobre o fundo)
 SHADE = (0, 0, 0, 165)
 
@@ -271,7 +315,7 @@ def short_base(item, with_bg):
     d.text((W / 2, 1668), "Check today's price at", font=font(36, False), fill=GREY, anchor="ma")
     d.text((W / 2, 1720), SITE_SHORT, font=font(38), fill=AMBER, anchor="ma")
     if with_bg:
-        d.text((W - 30, 1855), "Illustrative background · Pexels", font=font(24, False),
+        d.text((W - 30, 1855), "Illustrative background", font=font(24, False),
                fill=(255, 255, 255, 170), anchor="ra")
     return img
 
@@ -312,7 +356,7 @@ def render_short(item, dest):
     if not narration:
         raise ValueError("roteiro vazio")
     ff = ffmpeg_exe()
-    bg_path, bg_kind, item["bg_credit"] = pexels_background(item.get("category"), sum(map(ord, item["asin"])))
+    bg_path, bg_kind, item["bg_credit"] = stock_background(item.get("category"), sum(map(ord, item["asin"])))
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         mp3 = tmp / "voice.mp3"
