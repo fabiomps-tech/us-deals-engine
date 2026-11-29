@@ -56,7 +56,7 @@ def client():
     if _client is None:
         if not GEMINI_API_KEY:
             raise RuntimeError("GEMINI_API_KEY ausente no .env")
-        _client = genai.Client(api_key=GEMINI_API_KEY, http_options=types.HttpOptions(timeout=60_000))
+        _client = genai.Client(api_key=GEMINI_API_KEY, http_options=types.HttpOptions(timeout=180_000))
     return _client
 
 
@@ -103,19 +103,31 @@ def write(title, summary):
     return sanitize(json.loads(resp.text))
 
 
+def _is_fatal(err):
+    """Erros que não melhoram tentando o próximo item (chave, modelo, cota)."""
+    msg = str(err)
+    return any(k in msg for k in ("401", "403", "404", "429", "RESOURCE_EXHAUSTED", "PERMISSION_DENIED", "NOT_FOUND"))
+
+
 def enrich(limit=MAX_ENRICH_PER_RUN):
     db.init_db()
     done = 0
     for deal in db.pending_enrichment(limit):
-        try:
-            db.save_enrichment(deal["asin"], write(deal["raw_title"], deal["raw_summary"]))
-            done += 1
-        except (json.JSONDecodeError, KeyError, TypeError) as e:
-            print(f"[enrich] {deal['asin']}: JSON inválido ({e})")
-            db.mark_error(deal["asin"])
-        except Exception as e:  # erro de API/cota: tenta de novo na próxima execução
-            print(f"[enrich] {deal['asin']}: {e}")
-            break
+        for attempt in range(2):
+            try:
+                db.save_enrichment(deal["asin"], write(deal["raw_title"], deal["raw_summary"]))
+                done += 1
+                break
+            except (json.JSONDecodeError, KeyError, TypeError) as e:
+                print(f"[enrich] {deal['asin']}: JSON inválido ({e})")
+                db.mark_error(deal["asin"])
+                break
+            except Exception as e:
+                print(f"[enrich] {deal['asin']} tentativa {attempt + 1}: {str(e)[:200]}")
+                if _is_fatal(e):
+                    print(f"[enrich] {done} deals enriquecidos (interrompido)")
+                    return done
+                time.sleep(5)
         time.sleep(1)
     print(f"[enrich] {done} deals enriquecidos")
     return done

@@ -42,4 +42,4 @@ RSS_FEEDS = {
 HTTP_HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; us-deals-engine/1.0)"}
 HTTP_TIMEOUT = 15
 MAX_ITEMS_PER_FEED = 40
-MAX_ENRICH_PER_RUN = 20
+MAX_ENRICH_PER_RUN = 12
