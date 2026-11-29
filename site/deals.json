@@ -1,7 +1,151 @@
 {
-  "updated_et": "2026-11-29T13:04-05:00",
+  "updated_et": "2026-11-29T14:00-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
+    {
+      "asin": "B0D14WP9TB",
+      "en_title": "Govee 100-Foot Permanent Outdoor Lights 2",
+      "category": "Outdoors",
+      "bullets": [
+        "Features 100 feet of permanent outdoor lighting coverage",
+        "Equipped with 72 vibrant RGBIC LED lights",
+        "Designed for reliable year-round outdoor use"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0D14WP9TB?tag=provisorio-20",
+      "created_at": "2026-11-29T18:59:43+00:00"
+    },
+    {
+      "asin": "B07HNR3P4W",
+      "en_title": "Safavieh Pure Pineapple Throw Pillow, Red/Yellow",
+      "category": "Home",
+      "bullets": [
+        "Vibrant red and yellow pineapple design",
+        "Adds a pop of color to any space",
+        "Comfortable decorative throw pillow"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B07HNR3P4W?tag=provisorio-20",
+      "created_at": "2026-11-29T18:59:08+00:00"
+    },
+    {
+      "asin": "B08QM4MHXH",
+      "en_title": "Idea Nuova Nintendo Super Mario Storage Bin",
+      "category": "Toys & Games",
+      "bullets": [
+        "Features a fun Super Mario design",
+        "Equipped with a top carry handle",
+        "Large size for convenient storage"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B08QM4MHXH?tag=provisorio-20",
+      "created_at": "2026-11-29T18:59:08+00:00"
+    },
+    {
+      "asin": "1590567552",
+      "en_title": "Farm Sanctuary: The Story of a Movement",
+      "category": "Other",
+      "bullets": [
+        "Learn the inspiring story of the movement",
+        "Discover the history of Farm Sanctuary",
+        "Engaging read for animal lovers"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1590567552?tag=provisorio-20",
+      "created_at": "2026-11-29T18:59:08+00:00"
+    },
+    {
+      "asin": "B0HFR35TWJ",
+      "en_title": "MAKE CHANGES Folding Table 30 Inches, Pink",
+      "category": "Home",
+      "bullets": [
+        "No assembly required out of the box",
+        "Convenient 30-inch folding design",
+        "Chic and vibrant pink color"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0HFR35TWJ?tag=provisorio-20",
+      "created_at": "2026-11-29T18:59:08+00:00"
+    },
+    {
+      "asin": "1638583501",
+      "en_title": "Mushoku Tensei: Jobless Reincarnation (Light Novel) Vol. 18",
+      "category": "Other",
+      "bullets": [
+        "Volume 18 of the light novel series",
+        "Popular Mushoku Tensei storyline",
+        "Available now on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1638583501?tag=provisorio-20",
+      "created_at": "2026-11-29T18:59:08+00:00"
+    },
+    {
+      "asin": "1632367890",
+      "en_title": "Fire Force 16",
+      "category": "Other",
+      "bullets": [
+        "Volume 16 of the Fire Force manga series",
+        "Engaging action and storyline",
+        "Available now on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1632367890?tag=provisorio-20",
+      "created_at": "2026-11-29T18:59:08+00:00"
+    },
+    {
+      "asin": "1638586934",
+      "en_title": "My Androgynous Boyfriend Vol. 5",
+      "category": "Other",
+      "bullets": [
+        "Volume 5 of the popular manga series",
+        "Engaging and heartfelt story",
+        "Available now on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1638586934?tag=provisorio-20",
+      "created_at": "2026-11-29T18:59:08+00:00"
+    },
+    {
+      "asin": "1640702148",
+      "en_title": "My Utmost for His Highest: A 9...",
+      "category": "Other",
+      "bullets": [
+        "Classic daily devotional",
+        "Authored by Oswald Chambers",
+        "Popular daily reading book"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1640702148?tag=provisorio-20",
+      "created_at": "2026-11-29T18:59:08+00:00"
+    },
+    {
+      "asin": "B0F1869FT2",
+      "en_title": "Enesco Disney Traditions Figurine, 5.12 Inch",
+      "category": "Home",
+      "bullets": [
+        "Features a lovely multicolor design",
+        "Measures 5.12 inches in height",
+        "Crafted by Enesco Disney Traditions"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0F1869FT2?tag=provisorio-20",
+      "created_at": "2026-11-29T18:59:08+00:00"
+    },
+    {
+      "asin": "172829388X",
+      "en_title": "Mood Tracker Undated Planner with Weekly Calendar and Stickers",
+      "category": "Office",
+      "bullets": [
+        "Includes helpful stickers for organization",
+        "Undated planner for flexible scheduling",
+        "Features a built-in mood tracker"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/172829388X?tag=provisorio-20",
+      "created_at": "2026-11-29T18:59:08+00:00"
+    },
+    {
+      "asin": "B08M8FNV1B",
+      "en_title": "A Bulldog & A Baby",
+      "category": "Other",
+      "bullets": [
+        "Charming book titled A Bulldog & A Baby",
+        "Great addition to your reading collection",
+        "Available now on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B08M8FNV1B?tag=provisorio-20",
+      "created_at": "2026-11-29T18:59:08+00:00"
+    },
     {
       "asin": "B0877D13ST",
       "en_title": "PÜR 4-in-1 Tinted Moisturizer, Buff",
