@@ -53,7 +53,7 @@ jobs:
           git add data/published.json data/social_log.json 2>/dev/null || true
           if ! git diff --cached --quiet; then
             git commit -qm "chore: social publish log [skip ci]"
-            git pull -q --rebase origin main && git push -q origin HEAD:main
+            git pull -q --rebase --autostash origin main && git push -q origin HEAD:main
           fi
       - name: Push output to media branch
         run: |

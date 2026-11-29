@@ -49,6 +49,13 @@ def youtube_token():
         return None
     r = requests.post("https://oauth2.googleapis.com/token", timeout=TIMEOUT, data={
         "client_id": cid, "client_secret": sec, "refresh_token": rt, "grant_type": "refresh_token"})
+    if r.status_code != 200:
+        try:
+            err = r.json()
+            detail = f"{err.get('error')}: {err.get('error_description', '')}"
+        except ValueError:
+            detail = r.text[:200]
+        print(f"[social] YouTube token error -> {detail} | id_len={len(cid)} secret_len={len(sec)} refresh_len={len(rt)}")
     r.raise_for_status()
     return r.json()["access_token"]
 
