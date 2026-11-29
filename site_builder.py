@@ -43,6 +43,7 @@ TEMPLATE = """<!DOCTYPE html>
   <div class="max-w-6xl mx-auto space-y-2">
     <p><strong>Affiliate disclosure (#ad):</strong> __DISCLOSURE__</p>
     <p>Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates.</p>
+    <p><a class="underline" href="privacy.html">Privacy Policy</a> · <a class="underline" href="terms.html">Terms of Service</a></p>
     <p>© __YEAR__ __BRAND__</p>
   </div>
 </footer>
@@ -81,6 +82,34 @@ q.addEventListener('input', render); cat.addEventListener('change', render); ren
 """
 
 
+LEGAL_PAGE = """<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>{title} – {brand}</title>
+<script src="https://cdn.tailwindcss.com"></script></head>
+<body class="bg-slate-950 text-slate-200"><main class="max-w-3xl mx-auto px-5 py-12 space-y-4 leading-relaxed">
+<a href="./" class="text-amber-300">← {brand}</a><h1 class="text-3xl font-bold text-white">{title}</h1>
+<p class="text-slate-400 text-sm">Last updated: {date}</p>{body}</main></body></html>"""
+
+PRIVACY = """<p>{brand} is a deals website. We do not ask for, collect or store personal information from visitors.
+We do not use our own cookies or analytics.</p>
+<p>When you click a product link you go to Amazon.com, which may set its own cookies to attribute purchases to our
+Amazon Associates account. Amazon's own privacy notice applies on Amazon.</p>
+<p>Our automation tools access our own YouTube channel and Pinterest account only to publish our own content
+(videos and pins). They do not access data of any other user.</p>
+<p>Contact: fabiomps@gmail.com</p>"""
+
+TERMS = """<p>Content on {brand} is provided for information only. Prices and availability change frequently;
+always check the current price and details on Amazon before buying.</p>
+<p>As an Amazon Associate we earn from qualifying purchases. Links to Amazon are affiliate links (#ad).</p>
+<p>Background images and videos used in our short videos are illustrative stock media and do not show the products.</p>
+<p>Contact: fabiomps@gmail.com</p>"""
+
+
+def build_legal(now):
+    for name, title, body in (("privacy.html", "Privacy Policy", PRIVACY), ("terms.html", "Terms of Service", TERMS)):
+        (SITE_DIR / name).write_text(LEGAL_PAGE.format(title=title, brand=escape(BRAND_NAME), date=now.strftime("%B %d, %Y"),
+                                                       body=body.format(brand=escape(BRAND_NAME))), encoding="utf-8")
+
+
 def build():
     db.init_db()
     deals = [{k: d.get(k) for k in PUBLIC_FIELDS} for d in db.ready_deals()]
@@ -96,6 +125,7 @@ def build():
             .replace("__YEAR__", str(now.year))
             .replace("__DATA__", data))
     (SITE_DIR / "index.html").write_text(page, encoding="utf-8")
+    build_legal(now)
     print(f"[build] site gerado com {len(deals)} deals")
     return len(deals)
 
