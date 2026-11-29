@@ -1,6 +1,7 @@
 """Ingestão de RSS → deals da Amazon EUA com URL de afiliado limpa."""
 import html
 import re
+import time
 from urllib.parse import urlparse
 
 import feedparser
@@ -30,16 +31,27 @@ def clean_affiliate_url(asin):
     return f"https://www.amazon.com/dp/{asin}?tag={AMAZON_TAG}"
 
 
+RESOLVE_TIMEOUT = 6          # s por requisição
+RESOLVE_BUDGET_S = 120       # orçamento total de resolução por execução
+_resolve_spent = 0.0
+
+
 def resolve(url):
-    """Segue redirects (sem baixar corpo) e retorna a URL final."""
+    """Segue redirects (sem baixar corpo) e retorna a URL final, dentro de um orçamento de tempo."""
+    global _resolve_spent
+    if _resolve_spent >= RESOLVE_BUDGET_S:
+        return url
+    t0 = time.monotonic()
     try:
-        r = requests.head(url, allow_redirects=True, timeout=HTTP_TIMEOUT, headers=HTTP_HEADERS)
+        r = requests.head(url, allow_redirects=True, timeout=RESOLVE_TIMEOUT, headers=HTTP_HEADERS)
         if r.status_code >= 400 or r.url == url:
-            r = requests.get(url, allow_redirects=True, timeout=HTTP_TIMEOUT, headers=HTTP_HEADERS, stream=True)
+            r = requests.get(url, allow_redirects=True, timeout=RESOLVE_TIMEOUT, headers=HTTP_HEADERS, stream=True)
             r.close()
         return r.url
     except requests.RequestException:
         return url
+    finally:
+        _resolve_spent += time.monotonic() - t0
 
 
 def candidate_urls(entry):
@@ -64,7 +76,7 @@ def find_asin(entry):
             asin = extract_asin(u)
             if asin:
                 return asin
-    for u in urls[:3]:  # 2) resolve redirects de agregadores/encurtadores (limitado)
+    for u in urls[:2]:  # 2) resolve redirects de agregadores/encurtadores (limitado)
         host = (urlparse(u).hostname or "").lower()
         if any(host.endswith(h) for h in REDIRECT_HOSTS):
             final = resolve(u)
