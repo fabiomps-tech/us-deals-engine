@@ -32,7 +32,6 @@ jobs:
       - name: Run pipeline
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          AMAZON_TAG: ${{ secrets.AMAZON_TAG }}
           SITE_URL: ${{ secrets.SITE_URL }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
         run: python -u main.py --fetch --enrich --build --publish
