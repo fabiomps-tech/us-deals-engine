@@ -1,0 +1,44 @@
+"""Configuração central do us-deals-engine."""
+import os
+from pathlib import Path
+
+from dotenv import load_dotenv
+
+BASE_DIR = Path(__file__).resolve().parent
+load_dotenv(BASE_DIR / ".env")
+
+DATA_DIR = BASE_DIR / "data"
+QUEUE_DIR = BASE_DIR / "queue"
+SITE_DIR = BASE_DIR / "site"
+for _d in (DATA_DIR, QUEUE_DIR, SITE_DIR):
+    _d.mkdir(exist_ok=True)
+
+DB_PATH = DATA_DIR / "deals.db"
+QUEUE_FILE = QUEUE_DIR / "shorts_queue.json"
+
+AMAZON_TAG = os.getenv("AMAZON_TAG", "provisorio-20")
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+SITE_URL = os.getenv("SITE_URL", "https://fabiomps-tech.github.io/us-deals-engine").rstrip("/")
+BRAND_NAME = os.getenv("BRAND_NAME", "Daily Smart Finds US")
+
+US_TZ = "America/New_York"
+PEAK_HOURS_US = [10, 14, 18, 21]
+
+# Aviso obrigatório (Amazon Associates Operating Agreement + FTC 16 CFR Part 255)
+AFFILIATE_DISCLOSURE = (
+    "As an Amazon Associate I earn from qualifying purchases. "
+    "This site contains affiliate links (#ad): if you buy through them, we may earn a commission "
+    "at no extra cost to you. Prices and availability are accurate as of the time indicated and "
+    "are subject to change; check the current price on Amazon before purchasing."
+)
+
+RSS_FEEDS = {
+    "slickdeals_frontpage": "https://slickdeals.net/newsearch.php?mode=frontpage&searcharea=deals&searchin=first&rss=1",
+    "camelcamelcamel_top_drops": "https://camelcamelcamel.com/top_drops/feed",
+}
+
+HTTP_HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; us-deals-engine/1.0)"}
+HTTP_TIMEOUT = 15
+MAX_ITEMS_PER_FEED = 40
+MAX_ENRICH_PER_RUN = 20

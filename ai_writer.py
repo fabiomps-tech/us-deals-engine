@@ -1,0 +1,125 @@
+"""Geração de copy em inglês americano via Gemini (saída JSON estrita)."""
+import json
+import re
+import time
+
+from google import genai
+from google.genai import types
+
+import database as db
+from config import GEMINI_API_KEY, GEMINI_MODEL, MAX_ENRICH_PER_RUN
+
+CATEGORIES = ["Tech", "Home", "Kitchen", "Health & Beauty", "Outdoors", "Toys & Games",
+              "Fashion", "Tools", "Automotive", "Pets", "Office", "Other"]
+PRICE_RE = re.compile(r"(?:US)?\$\s?\d[\d,]*(?:\.\d{1,2})?|\b\d[\d,]*(?:\.\d{1,2})?\s?(?:dollars|bucks|USD)\b", re.I)
+
+SCHEMA = {
+    "type": "object",
+    "properties": {
+        "en_title": {"type": "string"},
+        "category": {"type": "string", "enum": CATEGORIES},
+        "bullets": {"type": "array", "items": {"type": "string"}, "minItems": 3, "maxItems": 3},
+        "short_script": {"type": "string"},
+        "pin_title": {"type": "string"},
+        "pin_desc": {"type": "string"},
+        "social_post": {"type": "string"},
+    },
+    "required": ["en_title", "category", "bullets", "short_script", "pin_title", "pin_desc", "social_post"],
+}
+
+PROMPT = """You are a US deals copywriter. Write natural, conversational American English. Be accurate:
+only use facts present in the input; never invent specs, ratings or discounts.
+
+INPUT
+Raw title: {title}
+Raw summary: {summary}
+
+OUTPUT (JSON only):
+- en_title: clean product title, max 70 characters.
+- category: one of {cats}.
+- bullets: exactly 3 short benefit bullets.
+- short_script: 18-second YouTube Shorts voiceover: a hook (first 2s), one key benefit, then a CTA like
+  "Link in bio to check today's price #ad".
+- pin_title: Pinterest title, max 100 characters.
+- pin_desc: Pinterest description, 150-400 characters, ending with "#ad".
+- social_post: max 240 characters, must include "#AmazonFinds #ad".
+
+MANDATORY RULE: NEVER include a fixed dollar price or amount (e.g. "$19.99", "20 dollars") in short_script
+or pin_desc. Prices change; say "check today's price" instead. Do not claim "lowest price ever".
+"""
+
+_client = None
+
+
+def client():
+    global _client
+    if _client is None:
+        if not GEMINI_API_KEY:
+            raise RuntimeError("GEMINI_API_KEY ausente no .env")
+        _client = genai.Client(api_key=GEMINI_API_KEY)
+    return _client
+
+
+def _strip_prices(text):
+    return re.sub(r"\s{2,}", " ", PRICE_RE.sub("today's price", text)).strip()
+
+
+def _ensure_tags(text, tags, limit=None):
+    for t in tags:
+        if t.lower() not in text.lower():
+            text = f"{text} {t}"
+    if limit and len(text) > limit:
+        suffix = " " + " ".join(tags)
+        body = text
+        for t in tags:
+            body = re.sub(re.escape(t), "", body, flags=re.I)
+        text = body.strip()[: limit - len(suffix) - 1].rstrip() + "…" + suffix
+    return text
+
+
+def sanitize(d):
+    d["en_title"] = d["en_title"].strip()[:70]
+    d["category"] = d["category"] if d["category"] in CATEGORIES else "Other"
+    d["bullets"] = [b.strip() for b in d["bullets"]][:3]
+    while len(d["bullets"]) < 3:
+        d["bullets"].append("Check current price and reviews on Amazon")
+    d["short_script"] = _ensure_tags(_strip_prices(d["short_script"]), ["#ad"])
+    d["pin_desc"] = _ensure_tags(_strip_prices(d["pin_desc"]), ["#ad"], 500)
+    d["pin_title"] = d["pin_title"].strip()[:100]
+    d["social_post"] = _ensure_tags(d["social_post"].strip(), ["#AmazonFinds", "#ad"], 240)
+    return d
+
+
+def write(title, summary):
+    resp = client().models.generate_content(
+        model=GEMINI_MODEL,
+        contents=PROMPT.format(title=title, summary=summary or "(none)", cats=", ".join(CATEGORIES)),
+        config=types.GenerateContentConfig(
+            response_mime_type="application/json",
+            response_schema=SCHEMA,
+            temperature=0.7,
+        ),
+    )
+    return sanitize(json.loads(resp.text))
+
+
+def enrich(limit=MAX_ENRICH_PER_RUN):
+    db.init_db()
+    done = 0
+    for deal in db.pending_enrichment(limit):
+        try:
+            db.save_enrichment(deal["asin"], write(deal["raw_title"], deal["raw_summary"]))
+            done += 1
+        except (json.JSONDecodeError, KeyError, TypeError) as e:
+            print(f"[enrich] {deal['asin']}: JSON inválido ({e})")
+            db.mark_error(deal["asin"])
+        except Exception as e:  # erro de API/cota: tenta de novo na próxima execução
+            print(f"[enrich] {deal['asin']}: {e}")
+            break
+        time.sleep(1)
+    print(f"[enrich] {done} deals enriquecidos")
+    return done
+
+
+if __name__ == "__main__":
+    enrich()

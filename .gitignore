@@ -1,0 +1,5 @@
+.venv/
+.env
+account_profile.json
+__pycache__/
+logs/
