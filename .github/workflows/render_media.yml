@@ -2,7 +2,8 @@ name: Render Shorts and Pins
 
 on:
   schedule:
-    - cron: "40 12 * * *"   # diário 12:40 UTC (09:40 BRT)
+    - cron: "37 12 * * *"   # diário 12:37 UTC (09:37 BRT)
+    - cron: "23 15 * * *"   # reserva 15:23 UTC: se o das 12:37 não rodar (o publish não repete o que já saiu no dia)
   workflow_dispatch:
     inputs:
       limit:
@@ -31,6 +32,7 @@ jobs:
           if git ls-remote --exit-code origin media >/dev/null; then
             git fetch -q origin media
             git checkout origin/media -- output 2>/dev/null || true
+            git reset -q -- output 2>/dev/null || true   # não deixar output/ preparado para commit na main
           fi
       - name: Render
         env:
@@ -50,7 +52,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/published.json data/social_log.json data/youtube_paused.json 2>/dev/null || true
+          for f in data/published.json data/social_log.json data/youtube_paused.json; do
+            if [ -e "$f" ] || git ls-files --error-unmatch "$f" >/dev/null 2>&1; then git add -A -- "$f"; fi
+          done
           if ! git diff --cached --quiet; then
             git commit -qm "chore: social publish log [skip ci]"
             git pull -q --rebase --autostash origin main && git push -q origin HEAD:main

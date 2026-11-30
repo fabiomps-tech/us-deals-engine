@@ -1,0 +1,26 @@
+name: Daily report
+
+on:
+  schedule:
+    - cron: "47 2 * * *"   # 23:47 BRT (02:47 UTC), depois do último Short do dia
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+  issues: write
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - name: Relatório
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python -u daily_report.py

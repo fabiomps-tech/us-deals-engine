@@ -150,6 +150,12 @@ def publish(limit=3):
     manifest = _load(MANIFEST, {})
     published = set(_load(PUBLISHED, []))
     log = _load(LOG, {})
+    today = datetime.now(timezone.utc).date().isoformat()
+    done_today = sum(1 for v in log.values() if (v.get("uploaded_at") or "").startswith(today))
+    if done_today >= limit:
+        print(f"[social] já foram enviados {done_today} itens hoje (limite {limit}); nada a fazer")
+        return 0
+    limit -= done_today
     todo = [(a, m) for a, m in manifest.items() if a not in published][:limit]
     if not todo:
         print("[social] nada novo para publicar")
@@ -192,6 +198,7 @@ def publish(limit=3):
                 else:
                     entry["youtube_id"] = vid
                     entry["youtube_publish_at"] = when.isoformat()
+                    entry["uploaded_at"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
                     print(f"[social] {asin}: YouTube {vid} agendado {when:%Y-%m-%d %H:%M} ET")
             if pt and not entry.get("pin_id"):
                 entry["pin_id"] = pinterest_pin(pt, board, BASE_DIR / m["pin"], m["pinterest_title"],

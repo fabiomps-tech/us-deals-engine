@@ -2,7 +2,7 @@ name: Update deals and deploy Pages
 
 on:
   schedule:
-    - cron: "0 */4 * * *"
+    - cron: "17 */3 * * *"
   workflow_dispatch:
   push:
     branches: [main]
