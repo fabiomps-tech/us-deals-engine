@@ -50,7 +50,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/published.json data/social_log.json 2>/dev/null || true
+          git add data/published.json data/social_log.json data/youtube_paused.json 2>/dev/null || true
           if ! git diff --cached --quiet; then
             git commit -qm "chore: social publish log [skip ci]"
             git pull -q --rebase --autostash origin main && git push -q origin HEAD:main

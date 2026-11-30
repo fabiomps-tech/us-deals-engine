@@ -78,7 +78,8 @@ def youtube_upload(token, video_path, title, description, publish_at_utc):
         up = requests.put(init.headers["Location"], data=f, timeout=600,
                           headers={"Authorization": f"Bearer {token}", "Content-Type": "video/mp4"})
     up.raise_for_status()
-    return up.json()["id"]
+    body = up.json()
+    return body["id"], body.get("snippet", {}).get("channelId")
 
 
 # ------------------------------------------------------------------ Pinterest
@@ -141,6 +142,10 @@ def publish_slot(iso_hint, used):
     return t
 
 
+YT_CHANNEL_ID = os.getenv("YT_CHANNEL_ID") or "UCamH3qMKFNCUXxwM1uYH7JQ"  # Daily Smart Finds US
+YT_PAUSE = BASE_DIR / "data" / "youtube_paused.json"
+
+
 def publish(limit=3):
     manifest = _load(MANIFEST, {})
     published = set(_load(PUBLISHED, []))
@@ -161,6 +166,9 @@ def publish(limit=3):
     except requests.HTTPError as e:
         print(f"[social] Pinterest: falha no token/board ({e.response.status_code}) — pulando")
         pt = board = None
+    if yt and YT_PAUSE.exists():
+        print(f"[social] YouTube pausado ({YT_PAUSE.name}): {YT_PAUSE.read_text(encoding='utf-8')[:200]}")
+        yt = None
     if not yt and not pt:
         print("[social] sem credenciais de YouTube/Pinterest; nada publicado")
         return 0
@@ -173,10 +181,18 @@ def publish(limit=3):
             if yt and not entry.get("youtube_id"):
                 when = publish_slot(m.get("publish_at_us_iso"), used)
                 utc = when.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-                entry["youtube_id"] = youtube_upload(yt, BASE_DIR / m["short"], m["youtube_title"],
-                                                     m["youtube_description"], utc)
-                entry["youtube_publish_at"] = when.isoformat()
-                print(f"[social] {asin}: YouTube {entry['youtube_id']} agendado {when:%Y-%m-%d %H:%M} ET")
+                vid, channel = youtube_upload(yt, BASE_DIR / m["short"], m["youtube_title"],
+                                              m["youtube_description"], utc)
+                if channel and channel != YT_CHANNEL_ID:
+                    msg = (f"token enviou para o canal {channel}, esperado {YT_CHANNEL_ID}; "
+                           f"vídeo {vid} (privado) deve ser apagado. Gere um novo YT_REFRESH_TOKEN escolhendo o canal certo.")
+                    print(f"[social] ERRO canal errado: {msg}")
+                    _save(YT_PAUSE, {"reason": msg, "wrong_videos": [vid]})
+                    yt = None
+                else:
+                    entry["youtube_id"] = vid
+                    entry["youtube_publish_at"] = when.isoformat()
+                    print(f"[social] {asin}: YouTube {vid} agendado {when:%Y-%m-%d %H:%M} ET")
             if pt and not entry.get("pin_id"):
                 entry["pin_id"] = pinterest_pin(pt, board, BASE_DIR / m["pin"], m["pinterest_title"],
                                                 m["pinterest_desc"], m["link"])
