@@ -7,7 +7,35 @@ from zoneinfo import ZoneInfo
 import database as db
 from config import AFFILIATE_DISCLOSURE, BRAND_NAME, SITE_DIR, SITE_URL, US_TZ
 
-PUBLIC_FIELDS = ("asin", "en_title", "category", "bullets", "affiliate_url", "created_at")
+PUBLIC_FIELDS = ("asin", "en_title", "category", "bullets", "affiliate_url", "created_at", "badge", "is_new", "featured")
+
+import re
+from datetime import timedelta, timezone
+
+_DROP_RE = re.compile(r"down\s+([\d.]+)%", re.I)
+
+
+def _rank(d, now_utc):
+    """Pontua a oferta (sem expor preço): destaque de Slickdeals, tamanho da queda e novidade."""
+    m = _DROP_RE.search(d.get("raw_title") or "")
+    drop = float(m.group(1)) if m else 0.0
+    hot = (d.get("source") or "").startswith("slickdeals")
+    try:
+        age_h = (now_utc - datetime.fromisoformat(d["created_at"])).total_seconds() / 3600
+    except (KeyError, TypeError, ValueError):
+        age_h = 999
+    d["is_new"] = age_h <= 24
+    if hot:
+        d["badge"] = "Hot deal"
+    elif drop >= 20:
+        d["badge"] = "Big price drop"
+    elif drop >= 10:
+        d["badge"] = "Price drop"
+    else:
+        d["badge"] = None
+    weak_cat = (d.get("category") or "Other") == "Other"
+    d["_score"] = (40 if hot else 0) + drop + (8 if d["is_new"] else 0) - (6 if weak_cat else 0)
+    return d
 
 TEMPLATE = """<!DOCTYPE html>
 <html lang="en" class="bg-slate-950">
@@ -36,6 +64,14 @@ TEMPLATE = """<!DOCTYPE html>
   <p id="count" class="text-slate-500 text-sm mt-3"></p>
 </header>
 <main class="max-w-6xl mx-auto px-4 pb-16">
+  <section id="top" class="mb-10">
+    <div class="flex items-end justify-between gap-3 mb-4">
+      <h2 class="text-2xl sm:text-3xl font-extrabold">🔥 Today's top deals</h2>
+      <span class="text-xs text-slate-500">Ranked by recent price drops · check the live price on Amazon</span>
+    </div>
+    <div id="featured" class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3"></div>
+  </section>
+  <h2 class="text-xl font-bold mb-4 text-slate-300">All deals</h2>
   <div id="grid" class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3"></div>
   <p id="empty" class="hidden text-center text-slate-500 py-16">No deals match your search.</p>
 </main>
@@ -57,13 +93,30 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 [...new Set(deals.map(d => d.category).filter(Boolean))].sort().forEach(c => {
   const o = document.createElement('option'); o.value = c; o.textContent = c; cat.appendChild(o);
 });
-function card(d) {
-  return `<article class="flex flex-col rounded-2xl bg-slate-900 border border-slate-800 p-5 hover:border-amber-400/60 transition">
-    <span class="self-start text-xs uppercase tracking-wide bg-slate-800 text-amber-300 rounded-full px-3 py-1">${esc(d.category)}</span>
-    <h2 class="mt-3 text-lg font-semibold leading-snug">${esc(d.en_title)}</h2>
+const ICONS = {'Home':'🏠','Kitchen':'🍳','Tech':'💻','Electronics':'🔌','Toys & Games':'🧸','Office':'🖇️',
+  'Health & Beauty':'💄','Pets':'🐾','Outdoors':'⛺','Fashion':'👟','Tools':'🛠️','Automotive':'🚗','Sports':'🏀','Baby':'🍼','Other':'🛍️'};
+const featuredEl = document.getElementById('featured'), topSec = document.getElementById('top');
+function badge(d) {
+  const parts = [];
+  if (d.badge) parts.push(`<span class="text-xs font-bold uppercase tracking-wide rounded-full px-3 py-1 ${d.badge==='Hot deal' ? 'bg-red-500 text-white' : 'bg-emerald-400 text-slate-950'}">${d.badge==='Hot deal'?'🔥 ':'⬇ '}${esc(d.badge)}</span>`);
+  if (d.is_new) parts.push(`<span class="text-xs font-bold uppercase rounded-full px-3 py-1 bg-sky-400 text-slate-950">New</span>`);
+  return parts.join(' ');
+}
+function card(d, big) {
+  const icon = ICONS[d.category] || '🛍️';
+  return `<article class="relative flex flex-col rounded-2xl p-5 transition ${big
+      ? 'bg-gradient-to-br from-amber-400/20 via-slate-900 to-slate-900 border-2 border-amber-400 shadow-lg shadow-amber-500/20 hover:-translate-y-1'
+      : 'bg-slate-900 border border-slate-800 hover:border-amber-400/60'}">
+    <div class="flex items-start justify-between gap-2">
+      <div class="flex flex-wrap gap-2 items-center">
+        <span class="text-xs uppercase tracking-wide bg-slate-800 text-amber-300 rounded-full px-3 py-1">${esc(d.category)}</span>${badge(d)}
+      </div>
+      <span class="${big ? 'text-5xl' : 'text-3xl'} leading-none" aria-hidden="true">${icon}</span>
+    </div>
+    <h2 class="mt-3 ${big ? 'text-xl font-extrabold' : 'text-lg font-semibold'} leading-snug">${esc(d.en_title)}</h2>
     <ul class="mt-3 space-y-1 text-sm text-slate-300 list-disc list-inside flex-1">${(d.bullets||[]).map(b => `<li>${esc(b)}</li>`).join('')}</ul>
     <a href="${esc(d.affiliate_url)}" target="_blank" rel="nofollow sponsored noopener"
-       class="mt-5 inline-block text-center rounded-xl bg-amber-400 text-slate-950 font-bold px-4 py-3 hover:bg-amber-300">Check Current Price on Amazon →</a>
+       class="mt-5 inline-block text-center rounded-xl bg-amber-400 text-slate-950 font-bold px-4 py-3 hover:bg-amber-300 ${big ? 'text-lg py-4' : ''}">${big ? 'See the deal on Amazon →' : 'Check Current Price on Amazon →'}</a>
     <span class="mt-2 text-[11px] text-slate-500 text-center">#ad · paid link</span>
   </article>`;
 }
@@ -71,7 +124,11 @@ function render() {
   const term = q.value.trim().toLowerCase(), c = cat.value;
   const list = deals.filter(d => (!c || d.category === c) &&
     (!term || (d.en_title + ' ' + (d.bullets||[]).join(' ') + ' ' + d.category).toLowerCase().includes(term)));
-  grid.innerHTML = list.map(card).join('');
+  const filtering = term || c;
+  const feat = filtering ? [] : list.filter(d => d.featured);
+  topSec.classList.toggle('hidden', feat.length === 0);
+  featuredEl.innerHTML = feat.map(d => card(d, true)).join('');
+  grid.innerHTML = list.filter(d => !feat.includes(d)).map(d => card(d, false)).join('');
   count.textContent = `${list.length} deal${list.length === 1 ? '' : 's'}`;
   empty.classList.toggle('hidden', list.length > 0);
 }
@@ -112,8 +169,12 @@ def build_legal(now):
 
 def build():
     db.init_db()
-    deals = [{k: d.get(k) for k in PUBLIC_FIELDS} for d in db.ready_deals()]
     now = datetime.now(ZoneInfo(US_TZ))
+    now_utc = datetime.now(timezone.utc)
+    ranked = sorted((_rank(d, now_utc) for d in db.ready_deals()), key=lambda d: d["_score"], reverse=True)
+    for i, d in enumerate(ranked):
+        d["featured"] = i < 6 and bool(d["badge"])
+    deals = [{k: d.get(k) for k in PUBLIC_FIELDS} for d in ranked]
     (SITE_DIR / "deals.json").write_text(
         json.dumps({"updated_et": now.isoformat(timespec="minutes"), "disclosure": AFFILIATE_DISCLOSURE,
                     "deals": deals}, ensure_ascii=False, indent=2), encoding="utf-8")
