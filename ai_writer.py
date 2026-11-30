@@ -23,8 +23,10 @@ SCHEMA = {
         "pin_title": {"type": "string"},
         "pin_desc": {"type": "string"},
         "social_post": {"type": "string"},
+        "stock_query": {"type": "string"},
     },
-    "required": ["en_title", "category", "bullets", "short_script", "pin_title", "pin_desc", "social_post"],
+    "required": ["en_title", "category", "bullets", "short_script", "pin_title", "pin_desc", "social_post",
+                 "stock_query"],
 }
 
 PROMPT = """You are a US deals copywriter. Write natural, conversational American English. Be accurate:
@@ -43,6 +45,9 @@ OUTPUT (JSON only):
 - pin_title: Pinterest title, max 100 characters.
 - pin_desc: Pinterest description, 150-400 characters, ending with "#ad".
 - social_post: max 240 characters, must include "#AmazonFinds #ad".
+- stock_query: 2-4 generic English words to search free stock footage that shows this TYPE of product or the
+  scene where it is used (e.g. "car fuel cap", "dog eating food", "kids building blocks"). No brand names,
+  no model numbers, no people's names.
 
 MANDATORY RULE: NEVER include a fixed dollar price or amount (e.g. "$19.99", "20 dollars") in short_script
 or pin_desc. Prices change; say "check today's price" instead. Do not claim "lowest price ever".

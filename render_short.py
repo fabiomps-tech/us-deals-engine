@@ -152,6 +152,7 @@ def enrich_from_db(items):
             it["category"] = it["category"] or d.get("category") or ""
             it["bullets"] = it["bullets"] or d.get("bullets") or []
             it["title"] = d.get("en_title") or it["title"]
+            it["stock_query"] = d.get("stock_query") or ""
     return items
 
 
@@ -202,16 +203,43 @@ PEXELS_QUERIES = {
 }
 
 
-def pexels_background(category, seed):
+_STOP = {"with", "and", "for", "the", "of", "in", "on", "to", "a", "an", "set", "pack", "count", "inch", "oz",
+         "large", "small", "medium", "black", "white", "new", "edition", "vol", "volume", "by", "from"}
+
+
+def product_query(item):
+    """Busca de fundo específica do produto: a do Gemini (stock_query) ou, sem ela, as últimas palavras
+    relevantes do título (onde costuma ficar o tipo de produto: '... Locking Gas Cap')."""
+    q = (item.get("stock_query") or "").strip()
+    if q:
+        return q
+    words = [w for w in re.findall(r"[A-Za-z]+", item.get("title") or "")
+             if len(w) > 2 and w.lower() not in _STOP]
+    return " ".join(words[-3:]).lower()
+
+
+def _queries(category, product_q):
+    cat_q = PEXELS_QUERIES.get(category or "Other", PEXELS_QUERIES["Other"])
+    return [q for q in dict.fromkeys([product_q, cat_q]) if q]
+
+
+def pexels_background(category, seed, product_q=""):
     """Baixa (com cache) um vídeo vertical do Pexels para a categoria; cai para foto se não houver vídeo.
     Retorna (caminho, 'video'|'photo', crédito) ou (None, None, None) sem PEXELS_API_KEY ou em erro."""
     key = os.getenv("PEXELS_API_KEY")
     if not key:
         return None, None, None
     import requests
-    query = PEXELS_QUERIES.get(category or "Other", PEXELS_QUERIES["Other"])
     BG_DIR.mkdir(parents=True, exist_ok=True)
     h = {"Authorization": key}
+    for query in _queries(category, product_q):
+        res = _pexels_query(requests, h, query, seed)
+        if res[0]:
+            return res
+    return None, None, None
+
+
+def _pexels_query(requests, h, query, seed):
     try:
         r = requests.get("https://api.pexels.com/videos/search", headers=h, timeout=30,
                          params={"query": query, "orientation": "portrait", "size": "medium", "per_page": 15})
@@ -242,14 +270,22 @@ def pexels_background(category, seed):
     return None, None, None
 
 
-def pixabay_background(category, seed):
+def pixabay_background(category, seed, product_q=""):
     """Fundo via Pixabay (licença livre, sem atribuição obrigatória). Env: PIXABAY_API_KEY."""
     key = os.getenv("PIXABAY_API_KEY")
     if not key:
         return None, None, None
     import requests
-    query = PEXELS_QUERIES.get(category or "Other", PEXELS_QUERIES["Other"])
     BG_DIR.mkdir(parents=True, exist_ok=True)
+    for query in _queries(category, product_q):
+        res = _pixabay_query(requests, key, query, seed)
+        if res[0]:
+            print(f"[render] fundo Pixabay para '{query}'")
+            return res
+    return None, None, None
+
+
+def _pixabay_query(requests, key, query, seed):
     try:
         r = requests.get("https://pixabay.com/api/videos/", timeout=30,
                          params={"key": key, "q": query, "per_page": 20, "safesearch": "true"})
@@ -278,9 +314,9 @@ def pixabay_background(category, seed):
     return None, None, None
 
 
-def stock_background(category, seed):
+def stock_background(category, seed, product_q=""):
     for fn in (pexels_background, pixabay_background):
-        res = fn(category, seed)
+        res = fn(category, seed, product_q)
         if res[0]:
             return res
     return None, None, None
@@ -356,7 +392,8 @@ def render_short(item, dest):
     if not narration:
         raise ValueError("roteiro vazio")
     ff = ffmpeg_exe()
-    bg_path, bg_kind, item["bg_credit"] = stock_background(item.get("category"), sum(map(ord, item["asin"])))
+    bg_path, bg_kind, item["bg_credit"] = stock_background(
+        item.get("category"), sum(map(ord, item["asin"])), product_query(item))
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         mp3 = tmp / "voice.mp3"

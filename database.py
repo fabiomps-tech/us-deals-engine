@@ -44,6 +44,9 @@ def connect():
 def init_db():
     with connect() as c:
         c.executescript(SCHEMA)
+        cols = {r[1] for r in c.execute("PRAGMA table_info(deals)")}
+        if "stock_query" not in cols:
+            c.execute("ALTER TABLE deals ADD COLUMN stock_query TEXT")
 
 
 def insert_raw(asin, source, raw_title, raw_summary, source_link, affiliate_url):
@@ -68,9 +71,10 @@ def save_enrichment(asin, data):
     with connect() as c:
         c.execute(
             """UPDATE deals SET en_title=?, category=?, bullets_json=?, short_script=?, pin_title=?,
-               pin_desc=?, social_post=?, status='ready', updated_at=? WHERE asin=?""",
+               pin_desc=?, social_post=?, stock_query=?, status='ready', updated_at=? WHERE asin=?""",
             (data["en_title"], data["category"], json.dumps(data["bullets"], ensure_ascii=False),
-             data["short_script"], data["pin_title"], data["pin_desc"], data["social_post"], _now(), asin),
+             data["short_script"], data["pin_title"], data["pin_desc"], data["social_post"],
+             data.get("stock_query"), _now(), asin),
         )
 
 
