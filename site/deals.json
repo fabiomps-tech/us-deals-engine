@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-01T07:02-05:00",
+  "updated_et": "2026-12-01T10:03-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
     {
@@ -28,6 +28,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B004SO5SD8?tag=dailysmar0dac-20",
       "created_at": "2026-12-01T12:01:41+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0G7LGQ8Y7",
+      "en_title": "Glitch Ditch 88 [Blu-ray]",
+      "category": "Tech",
+      "bullets": [
+        "Format: Blu-ray",
+        "Great addition to your movie collection",
+        "Currently heavily discounted"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0G7LGQ8Y7?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T15:01:48+00:00",
       "badge": "Big price drop",
       "is_new": true,
       "featured": true
@@ -78,21 +93,6 @@
       "featured": true
     },
     {
-      "asin": "B07MCCVZYC",
-      "en_title": "Premier Protein 30g High Protein Shake, Vanilla, 12 Pack",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Packed with 30g of high-quality protein per shake",
-        "Convenient 12-pack for on-the-go nutrition",
-        "Smooth and delicious vanilla flavor"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B07MCCVZYC?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T14:59:50+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": true
-    },
-    {
       "asin": "B004GEB83E",
       "en_title": "The Judy Moody Collection Book 1",
       "category": "Toys & Games",
@@ -104,6 +104,21 @@
       "affiliate_url": "https://www.amazon.com/dp/B004GEB83E?tag=dailysmar0dac-20",
       "created_at": "2026-12-01T12:01:41+00:00",
       "badge": "Big price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0H5JSPD7R",
+      "en_title": "COOFANDY Men's Slim Fit Turtleneck Sweater",
+      "category": "Fashion",
+      "bullets": [
+        "Slim fit casual dress knitted design",
+        "Lightweight and thermal classic wear",
+        "Long sleeve textured turtleneck style"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0H5JSPD7R?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T15:02:45+00:00",
+      "badge": "Hot deal",
       "is_new": true,
       "featured": false
     },
@@ -150,6 +165,21 @@
       "created_at": "2026-12-01T08:36:21+00:00",
       "badge": "Hot deal",
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B07MCCVZYC",
+      "en_title": "Premier Protein 30g High Protein Shake, Vanilla, 12 Pack",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Packed with 30g of high-quality protein per shake",
+        "Convenient 12-pack for on-the-go nutrition",
+        "Smooth and delicious vanilla flavor"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B07MCCVZYC?tag=dailysmar0dac-20",
+      "created_at": "2026-11-30T14:59:50+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -228,6 +258,21 @@
       "featured": false
     },
     {
+      "asin": "B099FK3WQB",
+      "en_title": "Tramontina OnyxPro Hard Anodized Small Sauce Pan with Lid",
+      "category": "Kitchen",
+      "bullets": [
+        "Durable hard anodized construction",
+        "Includes a matching lid",
+        "Compact small sauce pan size"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B099FK3WQB?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T15:01:48+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "0231140274",
       "en_title": "Domestic Violence: Intersections in Social Work Knowledge Series",
       "category": "Office",
@@ -273,31 +318,31 @@
       "featured": false
     },
     {
-      "asin": "B0CJT7X1S9",
-      "en_title": "Root Candles 2-Count Unscented 9-Inch Beeswax",
+      "asin": "B0G5WMJ1CX",
+      "en_title": "OSTBA 1500W 6 Element Infrared Cabinet Heater with Remote",
       "category": "Home",
       "bullets": [
-        "Crafted from quality beeswax",
-        "Convenient 2-count 9-inch pack",
-        "Clean-burning and unscented design"
+        "Powerful 1500W heating capacity",
+        "Equipped with 6 infrared elements",
+        "Includes convenient remote control"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CJT7X1S9?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T14:59:50+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B0G5WMJ1CX?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T15:01:48+00:00",
       "badge": "Big price drop",
       "is_new": true,
       "featured": false
     },
     {
-      "asin": "B0CLMC9PMC",
-      "en_title": "Amerock Black Bronze Furniture Drawer Pull",
-      "category": "Home",
+      "asin": "B0FQMCJSPQ",
+      "en_title": "Aurora Adorable Palm Pals Dot Birthday Gift - Blue 5 Inches",
+      "category": "Toys & Games",
       "bullets": [
-        "Features a stylish black bronze finish",
-        "Designed for furniture and drawers",
-        "Quality hardware from Amerock"
+        "Measures a compact 5 inches in size",
+        "Fun blue color perfect for birthdays",
+        "Part of the popular Palm Pals collection"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CLMC9PMC?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T14:59:50+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B0FQMCJSPQ?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T15:01:48+00:00",
       "badge": "Big price drop",
       "is_new": true,
       "featured": false
@@ -363,6 +408,21 @@
       "featured": false
     },
     {
+      "asin": "B0FS6C8385",
+      "en_title": "NUNU LAB Shoe Storage Cabinet for Entryway",
+      "category": "Home",
+      "bullets": [
+        "Keeps your entryway and hallway organized",
+        "Sleek black finish fits modern living rooms",
+        "Durable design for everyday shoe storage"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0FS6C8385?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T15:01:48+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B006L1K8KY",
       "en_title": "Sunex 1/2-Inch Drive 35-mm Deep Impact Socket",
       "category": "Tools",
@@ -375,6 +435,21 @@
       "created_at": "2026-12-01T12:01:41+00:00",
       "badge": "Price drop",
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0CJT7X1S9",
+      "en_title": "Root Candles 2-Count Unscented 9-Inch Beeswax",
+      "category": "Home",
+      "bullets": [
+        "Crafted from quality beeswax",
+        "Convenient 2-count 9-inch pack",
+        "Clean-burning and unscented design"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CJT7X1S9?tag=dailysmar0dac-20",
+      "created_at": "2026-11-30T14:59:50+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -408,21 +483,6 @@
       "featured": false
     },
     {
-      "asin": "B0CK562MYF",
-      "en_title": "Neutrogena Oil-Free Eye Makeup Remover & Cleanser, 2 Pack",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Gentle eye makeup remover and cleanser",
-        "Comes in a convenient 2-pack",
-        "Oil-free formula"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CK562MYF?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T14:59:50+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B07L9RW1F9",
       "en_title": "Bernat Alize Blanket-EZ Yarn, Powder Pink",
       "category": "Home",
@@ -438,18 +498,18 @@
       "featured": false
     },
     {
-      "asin": "B0CLHCBJWZ",
-      "en_title": "Xprite 4FT CB Radio Antenna for Polaris RZR Can-Am Jeep",
-      "category": "Automotive",
+      "asin": "B0CLMC9PMC",
+      "en_title": "Amerock Black Bronze Furniture Drawer Pull",
+      "category": "Home",
       "bullets": [
-        "Designed for Polaris RZR, Can-Am, Buggy, and Jeep vehicles",
-        "4-foot CB radio antenna for reliable communication",
-        "Currently marked down 15% off the original price"
+        "Features a stylish black bronze finish",
+        "Designed for furniture and drawers",
+        "Quality hardware from Amerock"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CLHCBJWZ?tag=dailysmar0dac-20",
+      "affiliate_url": "https://www.amazon.com/dp/B0CLMC9PMC?tag=dailysmar0dac-20",
       "created_at": "2026-11-30T14:59:50+00:00",
-      "badge": "Price drop",
-      "is_new": true,
+      "badge": "Big price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -463,36 +523,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0FBSC7LKD?tag=dailysmar0dac-20",
       "created_at": "2026-12-01T08:36:14+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B01GRZCUIQ",
-      "en_title": "Safavieh Montauk Collection Area Rug, 6' x 9', Blue / Multi",
-      "category": "Home",
-      "bullets": [
-        "Measures 6 feet by 9 feet",
-        "Beautiful blue and multi color design",
-        "Part of the Safavieh Montauk Collection"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B01GRZCUIQ?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T14:59:50+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0CKZ38N9K",
-      "en_title": "Majestic Cut-Less Dyneema Gloves",
-      "category": "Tools",
-      "bullets": [
-        "High-performance cut-resistant material",
-        "Ideal for industrial and manufacturing work",
-        "Designed for reliable hand protection"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CKZ38N9K?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T14:59:50+00:00",
       "badge": "Price drop",
       "is_new": true,
       "featured": false
@@ -525,6 +555,21 @@
       "created_at": "2026-11-29T17:54:45+00:00",
       "badge": "Big price drop",
       "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0G7KK49P2",
+      "en_title": "VEVOR 42 FT Baseball Batting Cage Net",
+      "category": "Outdoors",
+      "bullets": [
+        "Generous 42-foot length for complete practice sessions",
+        "Suitable for both baseball and softball training",
+        "Reliable net design for backyard or field use"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0G7KK49P2?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T15:01:48+00:00",
+      "badge": "Price drop",
+      "is_new": true,
       "featured": false
     },
     {
@@ -573,21 +618,6 @@
       "featured": false
     },
     {
-      "asin": "B01GRZEDU4",
-      "en_title": "Safavieh Montauk Collection Round Area Rug, 6 Feet",
-      "category": "Home",
-      "bullets": [
-        "Measures 6 feet in diameter for versatile placement",
-        "Stylish round area rug from the Montauk Collection",
-        "Classic design to complement your living space"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B01GRZEDU4?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T14:59:50+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B07KPZWBQL",
       "en_title": "GUM Proxabrush Go-Betweens Interdental Brushes, 10 Count (6 Pack)",
       "category": "Health & Beauty",
@@ -603,17 +633,32 @@
       "featured": false
     },
     {
-      "asin": "B0CKM7C4G3",
-      "en_title": "adidas Men's Short Sleeve Soccer Jersey",
-      "category": "Fashion",
+      "asin": "B0FS7JC8FH",
+      "en_title": "YITAMOTOR 6 Inch Running Boards Nerf Bar Rails",
+      "category": "Automotive",
       "bullets": [
-        "Short sleeve design for casual wear",
-        "Power Red and Orlando City SC colors",
-        "Available in size Large"
+        "Durable 6-inch running boards for your vehicle",
+        "Stylish black finish to upgrade your ride",
+        "Provides secure and reliable stepping support"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CKM7C4G3?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T14:59:50+00:00",
-      "badge": null,
+      "affiliate_url": "https://www.amazon.com/dp/B0FS7JC8FH?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T15:01:48+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0G6F23WDL",
+      "en_title": "Marsail Split King Adjustable Bed Base",
+      "category": "Home",
+      "bullets": [
+        "Features built-in LED lighting",
+        "Quick 3-minute easy setup",
+        "Split king adjustable design"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0G6F23WDL?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T15:01:48+00:00",
+      "badge": "Price drop",
       "is_new": true,
       "featured": false
     },
@@ -648,18 +693,18 @@
       "featured": false
     },
     {
-      "asin": "B0CGGQ1B47",
-      "en_title": "Dorman 425-209 Steering Coupling for Select Dodge and Plymouth Models",
-      "category": "Automotive",
+      "asin": "B0CK562MYF",
+      "en_title": "Neutrogena Oil-Free Eye Makeup Remover & Cleanser, 2 Pack",
+      "category": "Health & Beauty",
       "bullets": [
-        "Direct replacement for a proper fit",
-        "Engineered for reliable steering performance",
-        "Compatible with specific Dodge and Plymouth vehicles"
+        "Gentle eye makeup remover and cleanser",
+        "Comes in a convenient 2-pack",
+        "Oil-free formula"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CGGQ1B47?tag=dailysmar0dac-20",
+      "affiliate_url": "https://www.amazon.com/dp/B0CK562MYF?tag=dailysmar0dac-20",
       "created_at": "2026-11-30T14:59:50+00:00",
-      "badge": null,
-      "is_new": true,
+      "badge": "Price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -693,21 +738,6 @@
       "featured": false
     },
     {
-      "asin": "B07MC5BYLF",
-      "en_title": "Samsill 1 Inch 3 Ring Binder Portfolio",
-      "category": "Office",
-      "bullets": [
-        "Versatile 1-inch 3-ring binder design",
-        "Functions as a portfolio, organizer, and planner",
-        "Great for keeping your notes and journal together"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B07MC5BYLF?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T14:59:50+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B01KORO72U",
       "en_title": "merka United States Map Placemat with Non-Slip Backing",
       "category": "Home",
@@ -718,6 +748,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B01KORO72U?tag=dailysmar0dac-20",
       "created_at": "2026-11-30T09:10:16+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0CLHCBJWZ",
+      "en_title": "Xprite 4FT CB Radio Antenna for Polaris RZR Can-Am Jeep",
+      "category": "Automotive",
+      "bullets": [
+        "Designed for Polaris RZR, Can-Am, Buggy, and Jeep vehicles",
+        "4-foot CB radio antenna for reliable communication",
+        "Currently marked down 15% off the original price"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CLHCBJWZ?tag=dailysmar0dac-20",
+      "created_at": "2026-11-30T14:59:50+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
@@ -768,6 +813,36 @@
       "featured": false
     },
     {
+      "asin": "B0FQW47T32",
+      "en_title": "DWVO Solid Wood Cat Wall Shelves and Perches",
+      "category": "Pets",
+      "bullets": [
+        "Crafted from solid wood for durability",
+        "Provides engaging perches and shelving for cats",
+        "Helps create a vertical playground for your pet"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0FQW47T32?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T15:01:48+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B01GRZCUIQ",
+      "en_title": "Safavieh Montauk Collection Area Rug, 6' x 9', Blue / Multi",
+      "category": "Home",
+      "bullets": [
+        "Measures 6 feet by 9 feet",
+        "Beautiful blue and multi color design",
+        "Part of the Safavieh Montauk Collection"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B01GRZCUIQ?tag=dailysmar0dac-20",
+      "created_at": "2026-11-30T14:59:50+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B0845RCGR6",
       "en_title": "ADJ Products Entour Chill",
       "category": "Tech",
@@ -778,6 +853,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0845RCGR6?tag=dailysmar0dac-20",
       "created_at": "2026-11-29T17:54:45+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0CKZ38N9K",
+      "en_title": "Majestic Cut-Less Dyneema Gloves",
+      "category": "Tools",
+      "bullets": [
+        "High-performance cut-resistant material",
+        "Ideal for industrial and manufacturing work",
+        "Designed for reliable hand protection"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CKZ38N9K?tag=dailysmar0dac-20",
+      "created_at": "2026-11-30T14:59:50+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
@@ -828,6 +918,21 @@
       "featured": false
     },
     {
+      "asin": "B0FQW29N2F",
+      "en_title": "PlayShifu Orboot Core Interactive STEM Globe",
+      "category": "Toys & Games",
+      "bullets": [
+        "Interactive STEM science and geography learning toy",
+        "Engaging educational experience for kids",
+        "Fun way to explore the world"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0FQW29N2F?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T15:01:48+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B01HGDQJ62",
       "en_title": "ECLIPSE Blackout Curtains 42x95 Light Purple",
       "category": "Home",
@@ -840,6 +945,21 @@
       "created_at": "2026-11-29T18:03:29+00:00",
       "badge": "Price drop",
       "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0G6ZHKMCD",
+      "en_title": "Delletir Wall Mounted Sliding Kitchen & Bathroom Organizer",
+      "category": "Kitchen",
+      "bullets": [
+        "Wall mounted design saves valuable space",
+        "Sliding mechanism for easy access to stored items",
+        "Suitable for both kitchen and bathroom organization"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0G6ZHKMCD?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T15:01:48+00:00",
+      "badge": null,
+      "is_new": true,
       "featured": false
     },
     {
@@ -903,21 +1023,6 @@
       "featured": false
     },
     {
-      "asin": "B0CHL9DLB9",
-      "en_title": "Sophomore",
-      "category": "Other",
-      "bullets": [
-        "Useful everyday item",
-        "Great addition to your routine",
-        "Check today's price on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CHL9DLB9?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T14:59:50+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B016E3X77Y",
       "en_title": "Holloway Men's Navy Medium Apparel",
       "category": "Fashion",
@@ -945,6 +1050,21 @@
       "created_at": "2026-12-01T08:36:14+00:00",
       "badge": null,
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B01GRZEDU4",
+      "en_title": "Safavieh Montauk Collection Round Area Rug, 6 Feet",
+      "category": "Home",
+      "bullets": [
+        "Measures 6 feet in diameter for versatile placement",
+        "Stylish round area rug from the Montauk Collection",
+        "Classic design to complement your living space"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B01GRZEDU4?tag=dailysmar0dac-20",
+      "created_at": "2026-11-30T14:59:50+00:00",
+      "badge": "Price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -993,6 +1113,21 @@
       "featured": false
     },
     {
+      "asin": "B0CKM7C4G3",
+      "en_title": "adidas Men's Short Sleeve Soccer Jersey",
+      "category": "Fashion",
+      "bullets": [
+        "Short sleeve design for casual wear",
+        "Power Red and Orlando City SC colors",
+        "Available in size Large"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CKM7C4G3?tag=dailysmar0dac-20",
+      "created_at": "2026-11-30T14:59:50+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B098TS48C6",
       "en_title": "Safavieh Outdoor Collection Table",
       "category": "Outdoors",
@@ -1023,6 +1158,21 @@
       "featured": false
     },
     {
+      "asin": "B0CGGQ1B47",
+      "en_title": "Dorman 425-209 Steering Coupling for Select Dodge and Plymouth Models",
+      "category": "Automotive",
+      "bullets": [
+        "Direct replacement for a proper fit",
+        "Engineered for reliable steering performance",
+        "Compatible with specific Dodge and Plymouth vehicles"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CGGQ1B47?tag=dailysmar0dac-20",
+      "created_at": "2026-11-30T14:59:50+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "0063325438",
       "en_title": "Grandpere's Ghost Swamp",
       "category": "Toys & Games",
@@ -1033,6 +1183,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/0063325438?tag=dailysmar0dac-20",
       "created_at": "2026-11-30T01:50:59+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B07MC5BYLF",
+      "en_title": "Samsill 1 Inch 3 Ring Binder Portfolio",
+      "category": "Office",
+      "bullets": [
+        "Versatile 1-inch 3-ring binder design",
+        "Functions as a portfolio, organizer, and planner",
+        "Great for keeping your notes and journal together"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B07MC5BYLF?tag=dailysmar0dac-20",
+      "created_at": "2026-11-30T14:59:50+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -1304,6 +1469,21 @@
       "affiliate_url": "https://www.amazon.com/dp/1590567552?tag=dailysmar0dac-20",
       "created_at": "2026-11-29T18:59:08+00:00",
       "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0CHL9DLB9",
+      "en_title": "Sophomore",
+      "category": "Other",
+      "bullets": [
+        "Useful everyday item",
+        "Great addition to your routine",
+        "Check today's price on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CHL9DLB9?tag=dailysmar0dac-20",
+      "created_at": "2026-11-30T14:59:50+00:00",
+      "badge": null,
       "is_new": false,
       "featured": false
     },
