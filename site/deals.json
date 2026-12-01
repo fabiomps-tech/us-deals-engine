@@ -1,7 +1,52 @@
 {
-  "updated_et": "2026-12-01T03:37-05:00",
+  "updated_et": "2026-12-01T07:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
+    {
+      "asin": "B004GEAR90",
+      "en_title": "The Tenderfoot Bride",
+      "category": "Other",
+      "bullets": [
+        "Engaging historical romance story",
+        "Perfect for e-reader devices",
+        "Great addition to your digital library"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B004GEAR90?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T12:01:41+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B004SO5SD8",
+      "en_title": "Invisible Monsters: A Novel",
+      "category": "Other",
+      "bullets": [
+        "Compelling novel by a bestselling author",
+        "Massive price drop available right now",
+        "Add this gripping read to your bookshelf"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B004SO5SD8?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T12:01:41+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B004J4XGMC",
+      "en_title": "Signing Their Rights Away: The United States Constitution",
+      "category": "Other",
+      "bullets": [
+        "Explore the United States Constitution",
+        "Discover historical details and facts",
+        "Great addition to any reading collection"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B004J4XGMC?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T12:01:41+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": true
+    },
     {
       "asin": "B01DN0GVN8",
       "en_title": "Scaling Force: Dynamic Decision-Making Under Threat of Violence",
@@ -13,6 +58,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B01DN0GVN8?tag=dailysmar0dac-20",
       "created_at": "2026-11-30T09:10:16+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": true
+    },
+    {
+      "asin": "B006T3ITSC",
+      "en_title": "The Pyramids: The Mystery, Cult...nce of Egypt's Great Monuments",
+      "category": "Other",
+      "bullets": [
+        "Explore the mystery of Egypt's great monuments",
+        "Discover the cultural significance of the pyramids",
+        "Deep dive into ancient history and architecture"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B006T3ITSC?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T12:01:41+00:00",
       "badge": "Big price drop",
       "is_new": true,
       "featured": true
@@ -33,6 +93,51 @@
       "featured": true
     },
     {
+      "asin": "B004GEB83E",
+      "en_title": "The Judy Moody Collection Book 1",
+      "category": "Toys & Games",
+      "bullets": [
+        "Engaging book for young readers",
+        "First book in the Judy Moody series",
+        "Great gift idea for kids"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B004GEB83E?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T12:01:41+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0CJ4KF5J7",
+      "en_title": "Unicorn Overlord for PlayStation 5",
+      "category": "Toys & Games",
+      "bullets": [
+        "Experience Unicorn Overlord on PlayStation 5",
+        "Immerse yourself in tactical RPG gameplay",
+        "Add this title to your PS5 game collection"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CJ4KF5J7?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T12:02:23+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0C67VTX88",
+      "en_title": "CRAFTSMAN V20 RP Cordless Leaf Blower Kit",
+      "category": "Tools",
+      "bullets": [
+        "Up to 110 MPH power for efficient cleanup",
+        "Brushless motor for high performance",
+        "Lightweight handheld design with 5.0Ah battery"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0C67VTX88?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T12:02:02+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B08KRDN585",
       "en_title": "Baby Shark 6 Bin Toy Storage Organizer",
       "category": "Toys & Games",
@@ -45,22 +150,7 @@
       "created_at": "2026-12-01T08:36:21+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
-    },
-    {
-      "asin": "B0DJRZ3X6B",
-      "en_title": "Funko Pop! Movies: North by Northwest Model Figure",
-      "category": "Toys & Games",
-      "bullets": [
-        "Collectible model figure",
-        "Inspired by classic cinema",
-        "Great addition for collectors"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0DJRZ3X6B?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T09:10:16+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B09VYCGH89",
@@ -75,7 +165,7 @@
       "created_at": "2026-11-30T01:51:44+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "1465477020",
@@ -90,7 +180,7 @@
       "created_at": "2026-11-29T19:03:17+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0D14WP9TB",
@@ -119,6 +209,21 @@
       "affiliate_url": "https://www.amazon.com/dp/B075QRWRYP?tag=dailysmar0dac-20",
       "created_at": "2026-11-29T17:54:49+00:00",
       "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0DJRZ3X6B",
+      "en_title": "Funko Pop! Movies: North by Northwest Model Figure",
+      "category": "Toys & Games",
+      "bullets": [
+        "Collectible model figure",
+        "Inspired by classic cinema",
+        "Great addition for collectors"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0DJRZ3X6B?tag=dailysmar0dac-20",
+      "created_at": "2026-11-30T09:10:16+00:00",
+      "badge": "Big price drop",
       "is_new": false,
       "featured": false
     },
@@ -213,6 +318,21 @@
       "featured": false
     },
     {
+      "asin": "B004SSYARE",
+      "en_title": "Kings County Tools Tap and Die Set",
+      "category": "Tools",
+      "bullets": [
+        "High quality tool set",
+        "Reliable workshop equipment",
+        "Essential for threading tasks"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B004SSYARE?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T12:01:41+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "1465266607",
       "en_title": "Experiments in Environmental Science",
       "category": "Toys & Games",
@@ -240,6 +360,21 @@
       "created_at": "2026-11-29T18:03:29+00:00",
       "badge": "Big price drop",
       "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B006L1K8KY",
+      "en_title": "Sunex 1/2-Inch Drive 35-mm Deep Impact Socket",
+      "category": "Tools",
+      "bullets": [
+        "Features a 1/2-inch drive size",
+        "Designed with a 35-mm deep impact socket",
+        "Great addition to your toolkit"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B006L1K8KY?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T12:01:41+00:00",
+      "badge": "Price drop",
+      "is_new": true,
       "featured": false
     },
     {
@@ -288,31 +423,16 @@
       "featured": false
     },
     {
-      "asin": "B0006MQWW2",
-      "en_title": "Tripp Lite Duplex Singlemode Fiber Patch Cable LC/SC 1M",
-      "category": "Tech",
-      "bullets": [
-        "LC to SC singlemode fiber patch cable",
-        "Convenient 1-meter length for easy setup",
-        "Currently on sale with a price drop"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0006MQWW2?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T09:10:16+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B01KORO72U",
-      "en_title": "merka United States Map Placemat with Non-Slip Backing",
+      "asin": "B07L9RW1F9",
+      "en_title": "Bernat Alize Blanket-EZ Yarn, Powder Pink",
       "category": "Home",
       "bullets": [
-        "Features state capitals for easy learning",
-        "Comes with durable non-slip backing",
-        "Great educational placemat for kids"
+        "Loop yarn designed for finger knitting",
+        "Soft powder pink color",
+        "No needles or hooks required"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B01KORO72U?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T09:10:16+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B07L9RW1F9?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T12:01:41+00:00",
       "badge": "Price drop",
       "is_new": true,
       "featured": false
@@ -348,21 +468,6 @@
       "featured": false
     },
     {
-      "asin": "B0GNWY35PX",
-      "en_title": "Klein Tools Replacement Helmet Fan for Cat. No. 60141",
-      "category": "Tools",
-      "bullets": [
-        "Genuine Klein Tools replacement helmet fan",
-        "Designed specifically for Cat. No. 60141",
-        "Keep cool on the job site with reliable airflow"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0GNWY35PX?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T09:10:16+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B01GRZCUIQ",
       "en_title": "Safavieh Montauk Collection Area Rug, 6' x 9', Blue / Multi",
       "category": "Home",
@@ -388,21 +493,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0CKZ38N9K?tag=dailysmar0dac-20",
       "created_at": "2026-11-30T14:59:50+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B07QGH7F65",
-      "en_title": "SAFAVIEH Madison Collection Area Rug for Living Room Bedroom",
-      "category": "Home",
-      "bullets": [
-        "Ideal for living room and bedroom decor",
-        "Part of the popular Madison Collection",
-        "Currently on sale with a discount"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B07QGH7F65?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T09:10:16+00:00",
       "badge": "Price drop",
       "is_new": true,
       "featured": false
@@ -498,6 +588,21 @@
       "featured": false
     },
     {
+      "asin": "B07KPZWBQL",
+      "en_title": "GUM Proxabrush Go-Betweens Interdental Brushes, 10 Count (6 Pack)",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Six packs containing 10 interdental brushes each",
+        "Designed for effective cleaning between teeth",
+        "Great for reaching tight spaces where floss misses"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B07KPZWBQL?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T12:01:41+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0CKM7C4G3",
       "en_title": "adidas Men's Short Sleeve Soccer Jersey",
       "category": "Fashion",
@@ -509,6 +614,21 @@
       "affiliate_url": "https://www.amazon.com/dp/B0CKM7C4G3?tag=dailysmar0dac-20",
       "created_at": "2026-11-30T14:59:50+00:00",
       "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B006MDQDDM",
+      "en_title": "Acte V",
+      "category": "Other",
+      "bullets": [
+        "Quality product available on Amazon",
+        "Check current availability and deals",
+        "Easy to order online"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B006MDQDDM?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T12:01:41+00:00",
+      "badge": "Price drop",
       "is_new": true,
       "featured": false
     },
@@ -525,36 +645,6 @@
       "created_at": "2026-11-29T18:59:08+00:00",
       "badge": "Price drop",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B098TS48C6",
-      "en_title": "Safavieh Outdoor Collection Table",
-      "category": "Outdoors",
-      "bullets": [
-        "Comes fully assembled",
-        "Part of the Safavieh Outdoor Collection",
-        "Ready to use right out of the box"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B098TS48C6?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T09:10:16+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "1526797151",
-      "en_title": "The Dark Side of Alice in Wonderland",
-      "category": "Other",
-      "bullets": [
-        "Explore a fascinating literary perspective",
-        "Currently marked down on Amazon",
-        "Great addition to your reading list"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1526797151?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T09:10:16+00:00",
-      "badge": "Price drop",
-      "is_new": true,
       "featured": false
     },
     {
@@ -588,6 +678,21 @@
       "featured": false
     },
     {
+      "asin": "B0006MQWW2",
+      "en_title": "Tripp Lite Duplex Singlemode Fiber Patch Cable LC/SC 1M",
+      "category": "Tech",
+      "bullets": [
+        "LC to SC singlemode fiber patch cable",
+        "Convenient 1-meter length for easy setup",
+        "Currently on sale with a price drop"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0006MQWW2?tag=dailysmar0dac-20",
+      "created_at": "2026-11-30T09:10:16+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B07MC5BYLF",
       "en_title": "Samsill 1 Inch 3 Ring Binder Portfolio",
       "category": "Office",
@@ -600,6 +705,21 @@
       "created_at": "2026-11-30T14:59:50+00:00",
       "badge": null,
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B01KORO72U",
+      "en_title": "merka United States Map Placemat with Non-Slip Backing",
+      "category": "Home",
+      "bullets": [
+        "Features state capitals for easy learning",
+        "Comes with durable non-slip backing",
+        "Great educational placemat for kids"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B01KORO72U?tag=dailysmar0dac-20",
+      "created_at": "2026-11-30T09:10:16+00:00",
+      "badge": "Price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -618,18 +738,18 @@
       "featured": false
     },
     {
-      "asin": "B01BY0O8AW",
-      "en_title": "DERALE Fluid Cooler",
-      "category": "Automotive",
+      "asin": "B0GNWY35PX",
+      "en_title": "Klein Tools Replacement Helmet Fan for Cat. No. 60141",
+      "category": "Tools",
       "bullets": [
-        "Reliable fluid cooling solution for your vehicle",
-        "Designed for efficient temperature management",
-        "Essential upgrade for optimal performance"
+        "Genuine Klein Tools replacement helmet fan",
+        "Designed specifically for Cat. No. 60141",
+        "Keep cool on the job site with reliable airflow"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B01BY0O8AW?tag=dailysmar0dac-20",
+      "affiliate_url": "https://www.amazon.com/dp/B0GNWY35PX?tag=dailysmar0dac-20",
       "created_at": "2026-11-30T09:10:16+00:00",
-      "badge": null,
-      "is_new": true,
+      "badge": "Price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -643,21 +763,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0FLDT8ZYV?tag=dailysmar0dac-20",
       "created_at": "2026-12-01T08:36:14+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0DR3MW15X",
-      "en_title": "Crosley Furniture Isla 3-Piece Kitchen Storage Pantry Set, Navy",
-      "category": "Kitchen",
-      "bullets": [
-        "Convenient 3-piece kitchen storage pantry set",
-        "Stylish navy finish to complement your decor",
-        "Helps keep your kitchen organized and clutter-free"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0DR3MW15X?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T09:10:16+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -678,18 +783,18 @@
       "featured": false
     },
     {
-      "asin": "B019NC3KPC",
-      "en_title": "Valeo 715278 HVAC Air Adjustment Motor",
-      "category": "Automotive",
+      "asin": "B07QGH7F65",
+      "en_title": "SAFAVIEH Madison Collection Area Rug for Living Room Bedroom",
+      "category": "Home",
       "bullets": [
-        "Compatible with select Volkswagen and Audi models",
-        "Direct replacement HVAC air adjustment motor",
-        "Currently on deal with a price drop"
+        "Ideal for living room and bedroom decor",
+        "Part of the popular Madison Collection",
+        "Currently on sale with a discount"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B019NC3KPC?tag=dailysmar0dac-20",
+      "affiliate_url": "https://www.amazon.com/dp/B07QGH7F65?tag=dailysmar0dac-20",
       "created_at": "2026-11-30T09:10:16+00:00",
-      "badge": null,
-      "is_new": true,
+      "badge": "Price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -765,21 +870,6 @@
       "created_at": "2026-11-30T01:50:59+00:00",
       "badge": "Price drop",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "1546860010",
-      "en_title": "Unfinished: A Graphic Novel of Marilyn Monroe",
-      "category": "Other",
-      "bullets": [
-        "Engaging graphic novel format",
-        "Explores the life of Marilyn Monroe",
-        "Currently on sale on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1546860010?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T09:10:16+00:00",
-      "badge": "Price drop",
-      "is_new": true,
       "featured": false
     },
     {
@@ -903,6 +993,36 @@
       "featured": false
     },
     {
+      "asin": "B098TS48C6",
+      "en_title": "Safavieh Outdoor Collection Table",
+      "category": "Outdoors",
+      "bullets": [
+        "Comes fully assembled",
+        "Part of the Safavieh Outdoor Collection",
+        "Ready to use right out of the box"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B098TS48C6?tag=dailysmar0dac-20",
+      "created_at": "2026-11-30T09:10:16+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "1526797151",
+      "en_title": "The Dark Side of Alice in Wonderland",
+      "category": "Other",
+      "bullets": [
+        "Explore a fascinating literary perspective",
+        "Currently marked down on Amazon",
+        "Great addition to your reading list"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1526797151?tag=dailysmar0dac-20",
+      "created_at": "2026-11-30T09:10:16+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "0063325438",
       "en_title": "Grandpere's Ghost Swamp",
       "category": "Toys & Games",
@@ -963,6 +1083,21 @@
       "featured": false
     },
     {
+      "asin": "B01BY0O8AW",
+      "en_title": "DERALE Fluid Cooler",
+      "category": "Automotive",
+      "bullets": [
+        "Reliable fluid cooling solution for your vehicle",
+        "Designed for efficient temperature management",
+        "Essential upgrade for optimal performance"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B01BY0O8AW?tag=dailysmar0dac-20",
+      "created_at": "2026-11-30T09:10:16+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "1421593815",
       "en_title": "Yona of the Dawn, Vol. 21",
       "category": "Toys & Games",
@@ -1008,6 +1143,21 @@
       "featured": false
     },
     {
+      "asin": "B0DR3MW15X",
+      "en_title": "Crosley Furniture Isla 3-Piece Kitchen Storage Pantry Set, Navy",
+      "category": "Kitchen",
+      "bullets": [
+        "Convenient 3-piece kitchen storage pantry set",
+        "Stylish navy finish to complement your decor",
+        "Helps keep your kitchen organized and clutter-free"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0DR3MW15X?tag=dailysmar0dac-20",
+      "created_at": "2026-11-30T09:10:16+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B0F8Q9DYDM",
       "en_title": "Anthology of the Noble Biography",
       "category": "Other",
@@ -1035,6 +1185,21 @@
       "created_at": "2026-12-01T08:36:14+00:00",
       "badge": null,
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B019NC3KPC",
+      "en_title": "Valeo 715278 HVAC Air Adjustment Motor",
+      "category": "Automotive",
+      "bullets": [
+        "Compatible with select Volkswagen and Audi models",
+        "Direct replacement HVAC air adjustment motor",
+        "Currently on deal with a price drop"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B019NC3KPC?tag=dailysmar0dac-20",
+      "created_at": "2026-11-30T09:10:16+00:00",
+      "badge": null,
+      "is_new": false,
       "featured": false
     },
     {
@@ -1079,6 +1244,21 @@
       "affiliate_url": "https://www.amazon.com/dp/B08N6WT5ZX?tag=dailysmar0dac-20",
       "created_at": "2026-11-29T17:54:45+00:00",
       "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "1546860010",
+      "en_title": "Unfinished: A Graphic Novel of Marilyn Monroe",
+      "category": "Other",
+      "bullets": [
+        "Engaging graphic novel format",
+        "Explores the life of Marilyn Monroe",
+        "Currently on sale on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1546860010?tag=dailysmar0dac-20",
+      "created_at": "2026-11-30T09:10:16+00:00",
+      "badge": "Price drop",
       "is_new": false,
       "featured": false
     },
