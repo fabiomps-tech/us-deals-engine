@@ -136,6 +136,11 @@ def main():
     print(body)
     if not TOKEN:
         return
+    existing = requests.get(f"{API}/issues", headers=H, timeout=30,
+                            params={"labels": "relatorio", "state": "all", "per_page": 5}).json()
+    if isinstance(existing, list) and any(date_label in (i.get("title") or "") for i in existing):
+        print("Relatório de hoje já existe; nada a fazer")
+        return
     requests.post(f"{API}/labels", headers=H, timeout=30,
                   json={"name": "relatorio", "color": "fbbf24", "description": "Relatório diário automático"})
     # fecha relatórios anteriores e abre o de hoje

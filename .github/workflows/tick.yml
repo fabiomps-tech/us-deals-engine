@@ -1,0 +1,30 @@
+name: Tick (despertador externo)
+
+# Disparado de hora em hora por um serviço externo (cron-job.org) via workflow_dispatch,
+# porque o agendamento "schedule" do GitHub atrasa/pula execuções. Decide o que rodar pela hora UTC.
+# Os workflows também mantêm o próprio "schedule" como reserva; duplicatas são inofensivas
+# (o envio de Shorts tem limite diário e o relatório não repete no mesmo dia).
+
+on:
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Disparar o que estiver na hora
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          H=$(date -u +%H | sed 's/^0//'); H=${H:-0}
+          echo "Hora UTC: $H"
+          run() { echo "-> $1"; gh workflow run "$1" -R "$REPO" ${2:+-f "$2"}; }
+          if [ $((H % 3)) -eq 0 ]; then run update_deals.yml; fi
+          if [ "$H" -eq 12 ] || [ "$H" -eq 15 ]; then run render_media.yml "limit=3"; fi
+          if [ "$H" -eq 2 ]; then run daily_report.yml; fi
