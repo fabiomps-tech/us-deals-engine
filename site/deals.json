@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-02T10:03-05:00",
+  "updated_et": "2026-12-02T13:03-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
     {
@@ -93,6 +93,21 @@
       "featured": true
     },
     {
+      "asin": "B00NC6TQE0",
+      "en_title": "Sinful: A New York City Romance - Complete Series",
+      "category": "Other",
+      "bullets": [
+        "Complete series collection",
+        "Engaging New York City romance",
+        "Digital Kindle edition available"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B00NC6TQE0?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T18:01:43+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B08HVSP44D",
       "en_title": "Creative Teaching Press Finances and Career Resource Center",
       "category": "Office",
@@ -149,6 +164,66 @@
       "affiliate_url": "https://www.amazon.com/dp/B07PBCZNPT?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T09:01:29+00:00",
       "badge": "Big price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0G6DSMFLF",
+      "en_title": "Sonoro Kate 100% Cotton Paisley Quilt Set King Size",
+      "category": "Home",
+      "bullets": [
+        "Made from 100% breathable cotton",
+        "Cozy and lightweight for all-season comfort",
+        "Includes one quilt and two pillow shams"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0G6DSMFLF?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T18:02:16+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0BTCZ2RR9",
+      "en_title": "Camkory Digital Camera FHD 1080P with 32G Card and 16X Zoom",
+      "category": "Tech",
+      "bullets": [
+        "FHD 1080P video resolution",
+        "Includes 32G memory card",
+        "Easy to use for kids with 16X zoom"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0BTCZ2RR9?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T18:02:16+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0HBPLV8XH",
+      "en_title": "Lockin Solar Smart Lock with Fingerprint and Handle",
+      "category": "Home",
+      "bullets": [
+        "Features solar charging capability for reliable power",
+        "Convenient fingerprint recognition for easy entry",
+        "Secure deadbolt design with an attached handle"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0HBPLV8XH?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T18:02:13+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0F83S6328",
+      "en_title": "LEUOA Bug Catcher for Kids with 6X Magnifier",
+      "category": "Toys & Games",
+      "bullets": [
+        "Features a built-in 6X magnifier for detailed bug viewing",
+        "Great STEM educational toy for kids exploration",
+        "Available at a special discount using checkout code"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0F83S6328?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T18:01:45+00:00",
+      "badge": "Hot deal",
       "is_new": true,
       "featured": false
     },
@@ -618,81 +693,6 @@
       "featured": false
     },
     {
-      "asin": "B0FQJK149C",
-      "en_title": "GXCROR Waterproof Leather Palm Winter Touchscreen Gloves",
-      "category": "Fashion",
-      "bullets": [
-        "Waterproof design for winter weather",
-        "Leather palm for a secure grip",
-        "Touchscreen compatible fingertips"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FQJK149C?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T18:02:18+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0C3TGRLLM",
-      "en_title": "DEWALT 20V MAX Cordless Drill Driver Set",
-      "category": "Tools",
-      "bullets": [
-        "Includes 20V MAX 2.0 Ah battery and charger",
-        "Features a 1/2 inch chuck and 2-speed settings",
-        "Great around the house for DIYers"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0C3TGRLLM?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T18:02:18+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0FKRXC5FH",
-      "en_title": "Fruit of the Loom Men's Cotton Stretch Boxer Briefs 6-Pack",
-      "category": "Fashion",
-      "bullets": [
-        "Made with 94% cotton and 6% spandex for stretch",
-        "Available in 9",
-        "Comes in a convenient 6-pack with assorted colors"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FKRXC5FH?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T18:02:06+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B085VM9ZDD",
-      "en_title": "Amazon eero 6 Mesh Wi-Fi 6 Router (1-Pack)",
-      "category": "Tech",
-      "bullets": [
-        "Amazon eero 6 Mesh Wi-Fi 6 Router 1-pack",
-        "Sold and shipped by Amazon with free shipping",
-        "Upgrade your home network with Wi-Fi 6 technology"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B085VM9ZDD?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T18:01:57+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0FWD1MS82",
-      "en_title": "Apple iPad Pro 13-inch M5",
-      "category": "Tech",
-      "bullets": [
-        "Features an Ultra Retina XDR Display",
-        "Equipped with 256GB storage capacity",
-        "Powered by the M5 chip"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FWD1MS82?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T18:01:51+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B07MCCVZYC",
       "en_title": "Premier Protein 30g High Protein Shake, Vanilla, 12 Pack",
       "category": "Health & Beauty",
@@ -723,21 +723,6 @@
       "featured": false
     },
     {
-      "asin": "B0C11YDHB8",
-      "en_title": "The Last Horizon Books 1-4 Kindle Edition by Will Wight",
-      "category": "Other",
-      "bullets": [
-        "Includes books 1 through 4 of The Last Horizon series",
-        "Available as a Free Kindle Edition",
-        "Highly rated fantasy reads by author Will Wight"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0C11YDHB8?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T18:02:21+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B0FKTRDXBB",
       "en_title": "Gabby's Dollhouse Fairylandia Fairy & Pandy Paws Rings 2-Pack",
       "category": "Toys & Games",
@@ -750,6 +735,81 @@
       "created_at": "2026-12-02T06:01:25+00:00",
       "badge": "Big price drop",
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0FQJK149C",
+      "en_title": "GXCROR Waterproof Leather Palm Winter Touchscreen Gloves",
+      "category": "Fashion",
+      "bullets": [
+        "Waterproof design for winter weather",
+        "Leather palm for a secure grip",
+        "Touchscreen compatible fingertips"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0FQJK149C?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T18:02:18+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0C3TGRLLM",
+      "en_title": "DEWALT 20V MAX Cordless Drill Driver Set",
+      "category": "Tools",
+      "bullets": [
+        "Includes 20V MAX 2.0 Ah battery and charger",
+        "Features a 1/2 inch chuck and 2-speed settings",
+        "Great around the house for DIYers"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0C3TGRLLM?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T18:02:18+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0FKRXC5FH",
+      "en_title": "Fruit of the Loom Men's Cotton Stretch Boxer Briefs 6-Pack",
+      "category": "Fashion",
+      "bullets": [
+        "Made with 94% cotton and 6% spandex for stretch",
+        "Available in 9",
+        "Comes in a convenient 6-pack with assorted colors"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0FKRXC5FH?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T18:02:06+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B085VM9ZDD",
+      "en_title": "Amazon eero 6 Mesh Wi-Fi 6 Router (1-Pack)",
+      "category": "Tech",
+      "bullets": [
+        "Amazon eero 6 Mesh Wi-Fi 6 Router 1-pack",
+        "Sold and shipped by Amazon with free shipping",
+        "Upgrade your home network with Wi-Fi 6 technology"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B085VM9ZDD?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T18:01:57+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0FWD1MS82",
+      "en_title": "Apple iPad Pro 13-inch M5",
+      "category": "Tech",
+      "bullets": [
+        "Features an Ultra Retina XDR Display",
+        "Equipped with 256GB storage capacity",
+        "Powered by the M5 chip"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0FWD1MS82?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T18:01:51+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
       "featured": false
     },
     {
@@ -888,21 +948,6 @@
       "featured": false
     },
     {
-      "asin": "B0973RWWTB",
-      "en_title": "Mayan Space Station",
-      "category": "Toys & Games",
-      "bullets": [
-        "Unique Mayan space station theme",
-        "Fun building toy set for kids",
-        "Great addition to your collection"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0973RWWTB?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T18:01:44+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "020575516X",
       "en_title": "Social Work Practice: A Generalist Approach",
       "category": "Office",
@@ -948,33 +993,63 @@
       "featured": false
     },
     {
-      "asin": "B0B3J9Z9KG",
-      "en_title": "Hudson Baby Unisex Baby Plush Sleeveless Elephants 18-24 Months",
-      "category": "Fashion",
+      "asin": "B0B94PP4MW",
+      "en_title": "Arena Unisex Teen Kids Junior Training Fins",
+      "category": "Outdoors",
       "bullets": [
-        "Made with plush fabric for warmth",
-        "Adorable elephant design",
-        "Fits babies 18-24 months"
+        "Designed specifically for kids and teens",
+        "Ideal for swimming and swim training",
+        "Sky blue colorway in size 12.5-13.5 US"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B0B3J9Z9KG?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T18:01:44+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B0B94PP4MW?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T18:01:43+00:00",
       "badge": "Big price drop",
       "is_new": true,
       "featured": false
     },
     {
-      "asin": "B08QM4MHXH",
-      "en_title": "Idea Nuova Nintendo Super Mario Storage Bin",
-      "category": "Toys & Games",
+      "asin": "B0C11YDHB8",
+      "en_title": "The Last Horizon Books 1-4 Kindle Edition by Will Wight",
+      "category": "Other",
       "bullets": [
-        "Features a fun Super Mario design",
-        "Equipped with a top carry handle",
-        "Large size for convenient storage"
+        "Includes books 1 through 4 of The Last Horizon series",
+        "Available as a Free Kindle Edition",
+        "Highly rated fantasy reads by author Will Wight"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B08QM4MHXH?tag=dailysmar0dac-20",
-      "created_at": "2026-11-29T18:59:08+00:00",
-      "badge": "Big price drop",
+      "affiliate_url": "https://www.amazon.com/dp/B0C11YDHB8?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T18:02:21+00:00",
+      "badge": "Hot deal",
       "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0CTKYWV8V",
+      "en_title": "Nike Unisex Big Kids Elite 23",
+      "category": "Fashion",
+      "bullets": [
+        "Designed for boys and girls",
+        "Classic white and black colorway",
+        "Available in small size"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CTKYWV8V?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T18:01:43+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B00JB0A3KW",
+      "en_title": "Conversations",
+      "category": "Other",
+      "bullets": [
+        "Great option for your reading and collection",
+        "Currently marked down on Amazon",
+        "Discover more details online today"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B00JB0A3KW?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T18:01:43+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
       "featured": false
     },
     {
@@ -1023,6 +1098,21 @@
       "featured": false
     },
     {
+      "asin": "B0973RWWTB",
+      "en_title": "Mayan Space Station",
+      "category": "Toys & Games",
+      "bullets": [
+        "Unique Mayan space station theme",
+        "Fun building toy set for kids",
+        "Great addition to your collection"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0973RWWTB?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T18:01:44+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B099FK3WQB",
       "en_title": "Tramontina OnyxPro Hard Anodized Small Sauce Pan with Lid",
       "category": "Kitchen",
@@ -1063,36 +1153,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0H6BBKDC2?tag=dailysmar0dac-20",
       "created_at": "2026-12-01T21:01:40+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0B4BDD61Q",
-      "en_title": "A Voyage Through Time (Live)",
-      "category": "Other",
-      "bullets": [
-        "Live performance recording",
-        "Great addition to your collection",
-        "Check today's discounted price"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0B4BDD61Q?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T18:01:44+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0CCK77W7B",
-      "en_title": "Too Hot",
-      "category": "Other",
-      "bullets": [
-        "Great utility for everyday needs",
-        "Conveniently available on Amazon",
-        "Check today's price to save"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CCK77W7B?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T18:01:44+00:00",
       "badge": "Big price drop",
       "is_new": true,
       "featured": false
@@ -1143,6 +1203,21 @@
       "featured": false
     },
     {
+      "asin": "B0B3J9Z9KG",
+      "en_title": "Hudson Baby Unisex Baby Plush Sleeveless Elephants 18-24 Months",
+      "category": "Fashion",
+      "bullets": [
+        "Made with plush fabric for warmth",
+        "Adorable elephant design",
+        "Fits babies 18-24 months"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0B3J9Z9KG?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T18:01:44+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B0CJT7X1S9",
       "en_title": "Root Candles 2-Count Unscented 9-Inch Beeswax",
       "category": "Home",
@@ -1153,21 +1228,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0CJT7X1S9?tag=dailysmar0dac-20",
       "created_at": "2026-11-30T14:59:50+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0HFR35TWJ",
-      "en_title": "MAKE CHANGES Folding Table 30 Inches, Pink",
-      "category": "Home",
-      "bullets": [
-        "No assembly required out of the box",
-        "Convenient 30-inch folding design",
-        "Chic and vibrant pink color"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0HFR35TWJ?tag=dailysmar0dac-20",
-      "created_at": "2026-11-29T18:59:08+00:00",
       "badge": "Big price drop",
       "is_new": false,
       "featured": false
@@ -1200,6 +1260,21 @@
       "created_at": "2026-12-01T15:01:48+00:00",
       "badge": "Big price drop",
       "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0D73XVRCP",
+      "en_title": "Iwata Digital WS400 Series S2 Clear 1.3 HD Spray Gun",
+      "category": "Tools",
+      "bullets": [
+        "Digital display for precise control",
+        "1.3 HD spray gun performance",
+        "Designed for clear coat applications"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0D73XVRCP?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T18:01:43+00:00",
+      "badge": "Price drop",
+      "is_new": true,
       "featured": false
     },
     {
@@ -1248,6 +1323,21 @@
       "featured": false
     },
     {
+      "asin": "B0BBS57V3T",
+      "en_title": "Under Armour Men's Essential Fleece Joggers",
+      "category": "Fashion",
+      "bullets": [
+        "Comfortable fleece fabric",
+        "Essential style for daily wear",
+        "Classic black color in medium"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0BBS57V3T?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T18:01:43+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B07MTNK128",
       "en_title": "NMC 14\" x 10\" Aluminum Sign",
       "category": "Office",
@@ -1273,6 +1363,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/4088841964?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T00:01:55+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0BGVNGKZV",
+      "en_title": "Under Armour Men's Rival Fleece OD Green/White X-Large",
+      "category": "Fashion",
+      "bullets": [
+        "Made by Under Armour for men",
+        "Size X-Large in OD Green and White",
+        "Classic fleece style for comfort"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0BGVNGKZV?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T18:01:43+00:00",
       "badge": "Price drop",
       "is_new": true,
       "featured": false
@@ -1323,6 +1428,21 @@
       "featured": false
     },
     {
+      "asin": "B0B4BDD61Q",
+      "en_title": "A Voyage Through Time (Live)",
+      "category": "Other",
+      "bullets": [
+        "Live performance recording",
+        "Great addition to your collection",
+        "Check today's discounted price"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0B4BDD61Q?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T18:01:44+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B086VTFB8Z",
       "en_title": "Greendale Home Fashions 20-Inch Pillow, Canvas Aruba",
       "category": "Home",
@@ -1335,6 +1455,21 @@
       "created_at": "2026-12-02T09:01:29+00:00",
       "badge": "Price drop",
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0CCK77W7B",
+      "en_title": "Too Hot",
+      "category": "Other",
+      "bullets": [
+        "Great utility for everyday needs",
+        "Conveniently available on Amazon",
+        "Check today's price to save"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CCK77W7B?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T18:01:44+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -1473,21 +1608,6 @@
       "featured": false
     },
     {
-      "asin": "B0F1869FT2",
-      "en_title": "Enesco Disney Traditions Figurine, 5.12 Inch",
-      "category": "Home",
-      "bullets": [
-        "Features a lovely multicolor design",
-        "Measures 5.12 inches in height",
-        "Crafted by Enesco Disney Traditions"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0F1869FT2?tag=dailysmar0dac-20",
-      "created_at": "2026-11-29T18:59:08+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B006L1K8KY",
       "en_title": "Sunex 1/2-Inch Drive 35-mm Deep Impact Socket",
       "category": "Tools",
@@ -1618,21 +1738,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B09GWDTH37?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T06:01:25+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0BK8N1YG1",
-      "en_title": "Fintie Case for iPad 10th Generation 10.9-inch",
-      "category": "Tech",
-      "bullets": [
-        "Designed specifically for the iPad 10th Generation 10.9-inch",
-        "Reliable protection for your tablet device",
-        "Sleek and functional everyday case design"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0BK8N1YG1?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T18:01:44+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -1833,21 +1938,6 @@
       "featured": false
     },
     {
-      "asin": "B0GYB81BKJ",
-      "en_title": "Storkcraft Malta 6 Drawer Dresser in Driftwood",
-      "category": "Home",
-      "bullets": [
-        "Features six spacious drawers for ample storage",
-        "Comes with pre-installed tracks for easy setup",
-        "Stylish driftwood finish complements any room"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0GYB81BKJ?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T18:01:44+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B0853XZKMN",
       "en_title": "Peepers by PeeperSpecs Dylan Honey Tortoise 53 mm",
       "category": "Fashion",
@@ -1893,18 +1983,18 @@
       "featured": false
     },
     {
-      "asin": "B07HNR3P4W",
-      "en_title": "Safavieh Pure Pineapple Throw Pillow, Red/Yellow",
+      "asin": "B0BJW11J3R",
+      "en_title": "SKL Home Welcome to The Show Hand Towel Set",
       "category": "Home",
       "bullets": [
-        "Vibrant red and yellow pineapple design",
-        "Adds a pop of color to any space",
-        "Comfortable decorative throw pillow"
+        "Decorative hand towel set by SKL Home",
+        "Great addition to your bathroom decor",
+        "Welcome to The Show design"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B07HNR3P4W?tag=dailysmar0dac-20",
-      "created_at": "2026-11-29T18:59:08+00:00",
-      "badge": "Price drop",
-      "is_new": false,
+      "affiliate_url": "https://www.amazon.com/dp/B0BJW11J3R?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T18:01:43+00:00",
+      "badge": null,
+      "is_new": true,
       "featured": false
     },
     {
@@ -2098,21 +2188,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B01GRZEDU4?tag=dailysmar0dac-20",
       "created_at": "2026-11-30T14:59:50+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "172829388X",
-      "en_title": "Mood Tracker Undated Planner with Weekly Calendar and Stickers",
-      "category": "Office",
-      "bullets": [
-        "Includes helpful stickers for organization",
-        "Undated planner for flexible scheduling",
-        "Features a built-in mood tracker"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/172829388X?tag=dailysmar0dac-20",
-      "created_at": "2026-11-29T18:59:08+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
@@ -2373,6 +2448,21 @@
       "featured": false
     },
     {
+      "asin": "B0BK8N1YG1",
+      "en_title": "Fintie Case for iPad 10th Generation 10.9-inch",
+      "category": "Tech",
+      "bullets": [
+        "Designed specifically for the iPad 10th Generation 10.9-inch",
+        "Reliable protection for your tablet device",
+        "Sleek and functional everyday case design"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0BK8N1YG1?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T18:01:44+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "1338891928",
       "en_title": "Happy Birthday! (Peppa Pig)",
       "category": "Toys & Games",
@@ -2583,6 +2673,21 @@
       "featured": false
     },
     {
+      "asin": "B0GYB81BKJ",
+      "en_title": "Storkcraft Malta 6 Drawer Dresser in Driftwood",
+      "category": "Home",
+      "bullets": [
+        "Features six spacious drawers for ample storage",
+        "Comes with pre-installed tracks for easy setup",
+        "Stylish driftwood finish complements any room"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0GYB81BKJ?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T18:01:44+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B00DJYY1R2",
       "en_title": "Beistle Decorative Cornstalks Backdrop",
       "category": "Home",
@@ -2748,21 +2853,6 @@
       "featured": false
     },
     {
-      "asin": "1590567552",
-      "en_title": "Farm Sanctuary: The Story of a Movement",
-      "category": "Other",
-      "bullets": [
-        "Learn the inspiring story of the movement",
-        "Discover the history of Farm Sanctuary",
-        "Engaging read for animal lovers"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1590567552?tag=dailysmar0dac-20",
-      "created_at": "2026-11-29T18:59:08+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0CHL9DLB9",
       "en_title": "Sophomore",
       "category": "Other",
@@ -2773,21 +2863,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0CHL9DLB9?tag=dailysmar0dac-20",
       "created_at": "2026-11-30T14:59:50+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "1760765511",
-      "en_title": "Textiles x Art: How Textiles Are Shaping Contemporary Art",
-      "category": "Home",
-      "bullets": [
-        "Explore how textiles shape contemporary art",
-        "Discover inspiring artistic perspectives",
-        "Currently on sale on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1760765511?tag=dailysmar0dac-20",
-      "created_at": "2026-11-29T18:59:08+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2823,21 +2898,6 @@
       "featured": false
     },
     {
-      "asin": "1640702148",
-      "en_title": "My Utmost for His Highest: A 9...",
-      "category": "Other",
-      "bullets": [
-        "Classic daily devotional",
-        "Authored by Oswald Chambers",
-        "Popular daily reading book"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1640702148?tag=dailysmar0dac-20",
-      "created_at": "2026-11-29T18:59:08+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B08NZ3Y7T2",
       "en_title": "The Toilers of the Sea",
       "category": "Other",
@@ -2863,51 +2923,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/0578319055?tag=dailysmar0dac-20",
       "created_at": "2026-11-30T01:50:59+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "1632367890",
-      "en_title": "Fire Force 16",
-      "category": "Other",
-      "bullets": [
-        "Volume 16 of the Fire Force manga series",
-        "Engaging action and storyline",
-        "Available now on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1632367890?tag=dailysmar0dac-20",
-      "created_at": "2026-11-29T18:59:08+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "1638586934",
-      "en_title": "My Androgynous Boyfriend Vol. 5",
-      "category": "Other",
-      "bullets": [
-        "Volume 5 of the popular manga series",
-        "Engaging and heartfelt story",
-        "Available now on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1638586934?tag=dailysmar0dac-20",
-      "created_at": "2026-11-29T18:59:08+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "1638583501",
-      "en_title": "Mushoku Tensei: Jobless Reincarnation (Light Novel) Vol. 18",
-      "category": "Other",
-      "bullets": [
-        "Volume 18 of the light novel series",
-        "Popular Mushoku Tensei storyline",
-        "Available now on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1638583501?tag=dailysmar0dac-20",
-      "created_at": "2026-11-29T18:59:08+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2983,21 +2998,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/0764368141?tag=dailysmar0dac-20",
       "created_at": "2026-11-30T01:50:59+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B08M8FNV1B",
-      "en_title": "A Bulldog & A Baby",
-      "category": "Other",
-      "bullets": [
-        "Charming book titled A Bulldog & A Baby",
-        "Great addition to your reading collection",
-        "Available now on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B08M8FNV1B?tag=dailysmar0dac-20",
-      "created_at": "2026-11-29T18:59:08+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
