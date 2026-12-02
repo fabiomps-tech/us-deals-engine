@@ -1,37 +1,7 @@
 {
-  "updated_et": "2026-12-02T04:02-05:00",
+  "updated_et": "2026-12-02T07:03-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
-    {
-      "asin": "B004GEAR90",
-      "en_title": "The Tenderfoot Bride",
-      "category": "Other",
-      "bullets": [
-        "Engaging historical romance story",
-        "Perfect for e-reader devices",
-        "Great addition to your digital library"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B004GEAR90?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T12:01:41+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": true
-    },
-    {
-      "asin": "B004SO5SD8",
-      "en_title": "Invisible Monsters: A Novel",
-      "category": "Other",
-      "bullets": [
-        "Compelling novel by a bestselling author",
-        "Massive price drop available right now",
-        "Add this gripping read to your bookshelf"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B004SO5SD8?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T12:01:41+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": true
-    },
     {
       "asin": "B0G7LGQ8Y7",
       "en_title": "Glitch Ditch 88 [Blu-ray]",
@@ -48,18 +18,33 @@
       "featured": true
     },
     {
-      "asin": "B004J4XGMC",
-      "en_title": "Signing Their Rights Away: The United States Constitution",
+      "asin": "B004GEAR90",
+      "en_title": "The Tenderfoot Bride",
       "category": "Other",
       "bullets": [
-        "Explore the United States Constitution",
-        "Discover historical details and facts",
-        "Great addition to any reading collection"
+        "Engaging historical romance story",
+        "Perfect for e-reader devices",
+        "Great addition to your digital library"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B004J4XGMC?tag=dailysmar0dac-20",
+      "affiliate_url": "https://www.amazon.com/dp/B004GEAR90?tag=dailysmar0dac-20",
       "created_at": "2026-12-01T12:01:41+00:00",
       "badge": "Big price drop",
-      "is_new": true,
+      "is_new": false,
+      "featured": true
+    },
+    {
+      "asin": "B004SO5SD8",
+      "en_title": "Invisible Monsters: A Novel",
+      "category": "Other",
+      "bullets": [
+        "Compelling novel by a bestselling author",
+        "Massive price drop available right now",
+        "Add this gripping read to your bookshelf"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B004SO5SD8?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T12:01:41+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
       "featured": true
     },
     {
@@ -78,6 +63,21 @@
       "featured": true
     },
     {
+      "asin": "B004J4XGMC",
+      "en_title": "Signing Their Rights Away: The United States Constitution",
+      "category": "Other",
+      "bullets": [
+        "Explore the United States Constitution",
+        "Discover historical details and facts",
+        "Great addition to any reading collection"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B004J4XGMC?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T12:01:41+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": true
+    },
+    {
       "asin": "B006T3ITSC",
       "en_title": "The Pyramids: The Mystery, Cult...nce of Egypt's Great Monuments",
       "category": "Other",
@@ -89,7 +89,7 @@
       "affiliate_url": "https://www.amazon.com/dp/B006T3ITSC?tag=dailysmar0dac-20",
       "created_at": "2026-12-01T12:01:41+00:00",
       "badge": "Big price drop",
-      "is_new": true,
+      "is_new": false,
       "featured": true
     },
     {
@@ -148,21 +148,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B07PBCZNPT?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T09:01:29+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B004GEB83E",
-      "en_title": "The Judy Moody Collection Book 1",
-      "category": "Toys & Games",
-      "bullets": [
-        "Engaging book for young readers",
-        "First book in the Judy Moody series",
-        "Great gift idea for kids"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B004GEB83E?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T12:01:41+00:00",
       "badge": "Big price drop",
       "is_new": true,
       "featured": false
@@ -618,36 +603,6 @@
       "featured": false
     },
     {
-      "asin": "B0CJ4KF5J7",
-      "en_title": "Unicorn Overlord for PlayStation 5",
-      "category": "Toys & Games",
-      "bullets": [
-        "Experience Unicorn Overlord on PlayStation 5",
-        "Immerse yourself in tactical RPG gameplay",
-        "Add this title to your PS5 game collection"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CJ4KF5J7?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T12:02:23+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0C67VTX88",
-      "en_title": "CRAFTSMAN V20 RP Cordless Leaf Blower Kit",
-      "category": "Tools",
-      "bullets": [
-        "Up to 110 MPH power for efficient cleanup",
-        "Brushless motor for high performance",
-        "Lightweight handheld design with 5.0Ah battery"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0C67VTX88?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T12:02:02+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B07MCCVZYC",
       "en_title": "Premier Protein 30g High Protein Shake, Vanilla, 12 Pack",
       "category": "Health & Beauty",
@@ -658,6 +613,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B07MCCVZYC?tag=dailysmar0dac-20",
       "created_at": "2026-11-30T14:59:50+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B004GEB83E",
+      "en_title": "The Judy Moody Collection Book 1",
+      "category": "Toys & Games",
+      "bullets": [
+        "Engaging book for young readers",
+        "First book in the Judy Moody series",
+        "Great gift idea for kids"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B004GEB83E?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T12:01:41+00:00",
       "badge": "Big price drop",
       "is_new": false,
       "featured": false
@@ -690,6 +660,36 @@
       "created_at": "2026-12-02T06:01:25+00:00",
       "badge": "Big price drop",
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0CJ4KF5J7",
+      "en_title": "Unicorn Overlord for PlayStation 5",
+      "category": "Toys & Games",
+      "bullets": [
+        "Experience Unicorn Overlord on PlayStation 5",
+        "Immerse yourself in tactical RPG gameplay",
+        "Add this title to your PS5 game collection"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CJ4KF5J7?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T12:02:23+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0C67VTX88",
+      "en_title": "CRAFTSMAN V20 RP Cordless Leaf Blower Kit",
+      "category": "Tools",
+      "bullets": [
+        "Up to 110 MPH power for efficient cleanup",
+        "Brushless motor for high performance",
+        "Lightweight handheld design with 5.0Ah battery"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0C67VTX88?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T12:02:02+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
       "featured": false
     },
     {
@@ -748,21 +748,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0D14WP9TB?tag=dailysmar0dac-20",
       "created_at": "2026-11-29T18:59:43+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B075QRWRYP",
-      "en_title": "LEGO Classic Creative Suitcase with Sorting Storage",
-      "category": "Toys & Games",
-      "bullets": [
-        "Includes colorful building bricks and preschool learning toys",
-        "Comes with a convenient sorting storage organizer case",
-        "Designed for kids ages 4 and up"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B075QRWRYP?tag=dailysmar0dac-20",
-      "created_at": "2026-11-29T17:54:49+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false
@@ -933,21 +918,6 @@
       "featured": false
     },
     {
-      "asin": "B000VA9EQ0",
-      "en_title": "ALLWAY WS35 Wall Shield, 2 Pack",
-      "category": "Tools",
-      "bullets": [
-        "Includes a convenient 2 pack of wall shields",
-        "Reliable wall protection for various applications",
-        "Quality hardware solution from ALLWAY"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B000VA9EQ0?tag=dailysmar0dac-20",
-      "created_at": "2026-11-29T18:03:29+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0GSBJNTXM",
       "en_title": "GE Profile Opal Nugget Ice Maker with XL Side Tank",
       "category": "Kitchen",
@@ -1018,21 +988,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0H6BBKDC2?tag=dailysmar0dac-20",
       "created_at": "2026-12-01T21:01:40+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B004SSYARE",
-      "en_title": "Kings County Tools Tap and Die Set",
-      "category": "Tools",
-      "bullets": [
-        "High quality tool set",
-        "Reliable workshop equipment",
-        "Essential for threading tasks"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B004SSYARE?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T12:01:41+00:00",
       "badge": "Big price drop",
       "is_new": true,
       "featured": false
@@ -1143,21 +1098,6 @@
       "featured": false
     },
     {
-      "asin": "B006L1K8KY",
-      "en_title": "Sunex 1/2-Inch Drive 35-mm Deep Impact Socket",
-      "category": "Tools",
-      "bullets": [
-        "Features a 1/2-inch drive size",
-        "Designed with a 35-mm deep impact socket",
-        "Great addition to your toolkit"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B006L1K8KY?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T12:01:41+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B0CJT7X1S9",
       "en_title": "Root Candles 2-Count Unscented 9-Inch Beeswax",
       "category": "Home",
@@ -1200,21 +1140,6 @@
       "created_at": "2026-11-29T18:03:29+00:00",
       "badge": "Big price drop",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B07L9RW1F9",
-      "en_title": "Bernat Alize Blanket-EZ Yarn, Powder Pink",
-      "category": "Home",
-      "bullets": [
-        "Loop yarn designed for finger knitting",
-        "Soft powder pink color",
-        "No needles or hooks required"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B07L9RW1F9?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T12:01:41+00:00",
-      "badge": "Price drop",
-      "is_new": true,
       "featured": false
     },
     {
@@ -1293,6 +1218,21 @@
       "featured": false
     },
     {
+      "asin": "B004SSYARE",
+      "en_title": "Kings County Tools Tap and Die Set",
+      "category": "Tools",
+      "bullets": [
+        "High quality tool set",
+        "Reliable workshop equipment",
+        "Essential for threading tasks"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B004SSYARE?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T12:01:41+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B0G7KK49P2",
       "en_title": "VEVOR 42 FT Baseball Batting Cage Net",
       "category": "Outdoors",
@@ -1350,6 +1290,21 @@
       "created_at": "2026-12-01T08:36:14+00:00",
       "badge": "Price drop",
       "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B004BFFSYS",
+      "en_title": "BAZIC Retractable Sketching Pens 2-Pack 4-Packs",
+      "category": "Office",
+      "bullets": [
+        "Retractable design for convenience",
+        "Great for sketching and writing",
+        "Comes in a convenient multi-pack"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B004BFFSYS?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T12:01:48+00:00",
+      "badge": "Price drop",
+      "is_new": true,
       "featured": false
     },
     {
@@ -1413,21 +1368,6 @@
       "featured": false
     },
     {
-      "asin": "B07KPZWBQL",
-      "en_title": "GUM Proxabrush Go-Betweens Interdental Brushes, 10 Count (6 Pack)",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Six packs containing 10 interdental brushes each",
-        "Designed for effective cleaning between teeth",
-        "Great for reaching tight spaces where floss misses"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B07KPZWBQL?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T12:01:41+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B0FS7JC8FH",
       "en_title": "YITAMOTOR 6 Inch Running Boards Nerf Bar Rails",
       "category": "Automotive",
@@ -1469,21 +1409,6 @@
       "affiliate_url": "https://www.amazon.com/dp/0199682461?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T07:02:36+00:00",
       "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B006MDQDDM",
-      "en_title": "Acte V",
-      "category": "Other",
-      "bullets": [
-        "Quality product available on Amazon",
-        "Check current availability and deals",
-        "Easy to order online"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B006MDQDDM?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T12:01:41+00:00",
-      "badge": "Price drop",
       "is_new": true,
       "featured": false
     },
@@ -1533,6 +1458,21 @@
       "featured": false
     },
     {
+      "asin": "B006L1K8KY",
+      "en_title": "Sunex 1/2-Inch Drive 35-mm Deep Impact Socket",
+      "category": "Tools",
+      "bullets": [
+        "Features a 1/2-inch drive size",
+        "Designed with a 35-mm deep impact socket",
+        "Great addition to your toolkit"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B006L1K8KY?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T12:01:41+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "1963183150",
       "en_title": "How Do You Roll Your R's?: A S...with Confidence (Si Sabo Kids)",
       "category": "Toys & Games",
@@ -1563,16 +1503,16 @@
       "featured": false
     },
     {
-      "asin": "B0GQ5GCC9F",
-      "en_title": "PowerA LucidSound LS500X Wireless Gaming Headset",
-      "category": "Tech",
+      "asin": "B07L9RW1F9",
+      "en_title": "Bernat Alize Blanket-EZ Yarn, Powder Pink",
+      "category": "Home",
       "bullets": [
-        "Compatible with Xbox One and Windows 10/11",
-        "Wireless audio connectivity for gaming",
-        "Now on sale with a discount available"
+        "Loop yarn designed for finger knitting",
+        "Soft powder pink color",
+        "No needles or hooks required"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B0GQ5GCC9F?tag=dailysmar0dac-20",
-      "created_at": "2026-11-29T18:03:29+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B07L9RW1F9?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T12:01:41+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
@@ -1693,21 +1633,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0CLHCBJWZ?tag=dailysmar0dac-20",
       "created_at": "2026-11-30T14:59:50+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B005JVH7TC",
-      "en_title": "RideTech Black Billet Locking Gas Cap",
-      "category": "Automotive",
-      "bullets": [
-        "Durable black billet construction",
-        "Adds a sleek custom look to your vehicle",
-        "Secure locking mechanism for peace of mind"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B005JVH7TC?tag=dailysmar0dac-20",
-      "created_at": "2026-11-29T17:54:45+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
@@ -1863,6 +1788,21 @@
       "featured": false
     },
     {
+      "asin": "3659393835",
+      "en_title": "Fartlek and Interval Training in Field Hockey",
+      "category": "Other",
+      "bullets": [
+        "Useful guide for training",
+        "Focuses on field hockey",
+        "Great resource for athletes"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/3659393835?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T12:01:48+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0GYB81BKJ",
       "en_title": "Storkcraft Malta 6 Drawer Dresser in Driftwood",
       "category": "Home",
@@ -1938,21 +1878,6 @@
       "featured": false
     },
     {
-      "asin": "B01HGDQJ62",
-      "en_title": "ECLIPSE Blackout Curtains 42x95 Light Purple",
-      "category": "Home",
-      "bullets": [
-        "Measures 42 inches by 95 inches",
-        "Stylish light purple color option",
-        "Designed for room darkening"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B01HGDQJ62?tag=dailysmar0dac-20",
-      "created_at": "2026-11-29T18:03:29+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0G6ZHKMCD",
       "en_title": "Delletir Wall Mounted Sliding Kitchen & Bathroom Organizer",
       "category": "Kitchen",
@@ -1998,6 +1923,21 @@
       "featured": false
     },
     {
+      "asin": "B0044SH08Y",
+      "en_title": "School Smart 3-Hole Punched Filler Paper, Blue, 100 Sheets",
+      "category": "Office",
+      "bullets": [
+        "Convenient 3-hole punched design",
+        "Standard 8 x 11 inches size",
+        "Contains 100 sheets per pack"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0044SH08Y?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T12:01:48+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "6078614452",
       "en_title": "La canción del lobo (Spanish Edition)",
       "category": "Other",
@@ -2013,6 +1953,21 @@
       "featured": false
     },
     {
+      "asin": "1735126705",
+      "en_title": "Mission: Career Transition for Government Professionals",
+      "category": "Office",
+      "bullets": [
+        "Designed for government professionals",
+        "Helpful guide for career changes",
+        "Available now on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1735126705?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T12:01:48+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B09GG9LRQX",
       "en_title": "Lavazza Professional Cucumber Mint Freshpack, 100/CT",
       "category": "Kitchen",
@@ -2023,6 +1978,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B09GG9LRQX?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T06:01:25+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "1840686936",
+      "en_title": "Beasts And Beauties: Cinema's Monsters, Killer Apes & Missing Links",
+      "category": "Other",
+      "bullets": [
+        "Explore cinema history and iconic creatures",
+        "Features deep dives into classic monster films",
+        "Great addition for movie fans and collectors"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1840686936?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T12:01:48+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -2043,6 +2013,21 @@
       "featured": false
     },
     {
+      "asin": "B004J3X47A",
+      "en_title": "Samson Meteor Mic USB Condenser Recording Desktop Microphone",
+      "category": "Tech",
+      "bullets": [
+        "USB condenser microphone for desktop recording",
+        "Great for podcasts, streaming, and music",
+        "Compact design for easy setup"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B004J3X47A?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T12:01:48+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B09GKNW77B",
       "en_title": "Robitussin Children's Elderberry Chest Congestion DM 4 fl oz",
       "category": "Health & Beauty",
@@ -2053,6 +2038,36 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B09GKNW77B?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T06:01:25+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "1990778127",
+      "en_title": "True Beauty, Vol. 6: A WEBTOON Unscrolled Graphic Novel",
+      "category": "Other",
+      "bullets": [
+        "Official WEBTOON Unscrolled graphic novel volume 6",
+        "Engaging full-color print format for fans of the series",
+        "Great addition to any graphic novel or comic book collection"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1990778127?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T12:01:48+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "1947845497",
+      "en_title": "Thorn City: A Novel",
+      "category": "Other",
+      "bullets": [
+        "Engaging fiction novel",
+        "Discover the thrilling story",
+        "Great addition to your bookshelf"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1947845497?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T12:01:48+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -2083,6 +2098,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/172829388X?tag=dailysmar0dac-20",
       "created_at": "2026-11-29T18:59:08+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B07KPZWBQL",
+      "en_title": "GUM Proxabrush Go-Betweens Interdental Brushes, 10 Count (6 Pack)",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Six packs containing 10 interdental brushes each",
+        "Designed for effective cleaning between teeth",
+        "Great for reaching tight spaces where floss misses"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B07KPZWBQL?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T12:01:41+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
@@ -2129,6 +2159,21 @@
       "affiliate_url": "https://www.amazon.com/dp/B0CKM7C4G3?tag=dailysmar0dac-20",
       "created_at": "2026-11-30T14:59:50+00:00",
       "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B006MDQDDM",
+      "en_title": "Acte V",
+      "category": "Other",
+      "bullets": [
+        "Quality product available on Amazon",
+        "Check current availability and deals",
+        "Easy to order online"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B006MDQDDM?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T12:01:41+00:00",
+      "badge": "Price drop",
       "is_new": false,
       "featured": false
     },
@@ -2188,6 +2233,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/1960692003?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T00:01:55+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "1948011662",
+      "en_title": "Plague Doctors: How Hawaii Battled the Pandemic",
+      "category": "Other",
+      "bullets": [
+        "Compelling read about Hawaii's historical response",
+        "Fascinating historical insights and details",
+        "Now on sale for a limited time"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1948011662?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T12:01:48+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -2310,6 +2370,21 @@
       "created_at": "2026-11-29T19:03:10+00:00",
       "badge": null,
       "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "1848222602",
+      "en_title": "Bernard Berenson: Connoisseurship and the Art Market",
+      "category": "Other",
+      "bullets": [
+        "Explore the world of art connoisseurship",
+        "Discover insights into the art market",
+        "Essential reading for art enthusiasts"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1848222602?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T12:01:48+00:00",
+      "badge": null,
+      "is_new": true,
       "featured": false
     },
     {
@@ -2478,6 +2553,21 @@
       "featured": false
     },
     {
+      "asin": "3659264474",
+      "en_title": "Extraction of Pectin from Lemon Peel",
+      "category": "Other",
+      "bullets": [
+        "Learn the process of pectin extraction",
+        "Utilize lemon peel efficiently",
+        "Great reference material for projects"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/3659264474?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T12:01:48+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B00DJYY1R2",
       "en_title": "Beistle Decorative Cornstalks Backdrop",
       "category": "Home",
@@ -2523,6 +2613,21 @@
       "featured": false
     },
     {
+      "asin": "2070129586",
+      "en_title": "Chaka: Une epopee bantoue (French Edition)",
+      "category": "Other",
+      "bullets": [
+        "Available in a French edition paperback format",
+        "Classic historical epic literature",
+        "Add this notable title to your personal reading list"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/2070129586?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T12:01:48+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "0578695553",
       "en_title": "Black Professional's Guide: White Privilege in the Workplace",
       "category": "Office",
@@ -2533,21 +2638,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/0578695553?tag=dailysmar0dac-20",
       "created_at": "2026-11-30T01:50:59+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B08N6WT5ZX",
-      "en_title": "SAFAVIEH Haines 1-Drawer Bottom Shelf Accent Table",
-      "category": "Home",
-      "bullets": [
-        "Features a convenient storage drawer for small items",
-        "Includes an open bottom shelf for display or storage",
-        "Stylish accent piece fits perfectly in any room"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B08N6WT5ZX?tag=dailysmar0dac-20",
-      "created_at": "2026-11-29T17:54:45+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2688,21 +2778,6 @@
       "featured": false
     },
     {
-      "asin": "B07H3GX432",
-      "en_title": "Safavieh Menken Grey Velvet and Chrome Side Chair, Set of 2",
-      "category": "Home",
-      "bullets": [
-        "Elegant grey velvet upholstery",
-        "Modern chrome frame finish",
-        "Convenient set of two chairs"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B07H3GX432?tag=dailysmar0dac-20",
-      "created_at": "2026-11-29T17:54:45+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B08FY3396J",
       "en_title": "Dog Puzzle Toy for Smart Dogs",
       "category": "Pets",
@@ -2748,21 +2823,6 @@
       "featured": false
     },
     {
-      "asin": "B06XGL7N4H",
-      "en_title": "Sudbury Two-Tone Chalice and Paten Set, 6 Inch",
-      "category": "Other",
-      "bullets": [
-        "Elegant two-tone finish design",
-        "Includes matching 6-inch chalice and paten",
-        "High-quality craftsmanship for liturgical use"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B06XGL7N4H?tag=dailysmar0dac-20",
-      "created_at": "2026-11-29T17:54:45+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B08NZ3Y7T2",
       "en_title": "The Toilers of the Sea",
       "category": "Other",
@@ -2778,21 +2838,6 @@
       "featured": false
     },
     {
-      "asin": "B072F7GY8Q",
-      "en_title": "B-Sides And Rarities",
-      "category": "Other",
-      "bullets": [
-        "Features a collection of B-sides and rarities",
-        "Great addition to your music library",
-        "Explore hard-to-find tracks and hidden gems"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B072F7GY8Q?tag=dailysmar0dac-20",
-      "created_at": "2026-11-29T17:54:45+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "0578319055",
       "en_title": "The Eden Option: Choosing a Story 1 Life in a Story 2 World",
       "category": "Other",
@@ -2803,21 +2848,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/0578319055?tag=dailysmar0dac-20",
       "created_at": "2026-11-30T01:50:59+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B084YY2QS1",
-      "en_title": "Among Kings: The Amazing Adventure of the People Who Toppled Leopold I",
-      "category": "Other",
-      "bullets": [
-        "Compelling historical account of the fight against King Leopold II",
-        "Detailed narrative on the resistance movement and its impact",
-        "Engaging read for history enthusiasts and truth seekers"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B084YY2QS1?tag=dailysmar0dac-20",
-      "created_at": "2026-11-29T17:54:45+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2898,21 +2928,6 @@
       "featured": false
     },
     {
-      "asin": "B0756K4ZG5",
-      "en_title": "Mr. Blue",
-      "category": "Other",
-      "bullets": [
-        "Useful product now on Amazon",
-        "Check price history on camelcamelcamel",
-        "Great addition to your daily routine"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0756K4ZG5?tag=dailysmar0dac-20",
-      "created_at": "2026-11-29T17:54:45+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "0801479398",
       "en_title": "The Empire State Building: The Making of a Landmark",
       "category": "Other",
@@ -2953,21 +2968,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/146712821X?tag=dailysmar0dac-20",
       "created_at": "2026-12-01T08:36:14+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B08641VG8N",
-      "en_title": "1100 Short & Useful Korean Phrases for Beginners",
-      "category": "Other",
-      "bullets": [
-        "Features 1100 short and useful Korean phrases",
-        "Designed specifically for beginners",
-        "Great resource for learning Korean"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B08641VG8N?tag=dailysmar0dac-20",
-      "created_at": "2026-11-29T18:03:29+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
