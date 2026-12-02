@@ -1,8 +1,6 @@
 name: Daily report
 
 on:
-  schedule:
-    - cron: "47 2 * * *"   # 23:47 BRT (02:47 UTC), depois do último Short do dia
   workflow_dispatch:
 
 permissions:

@@ -27,7 +27,18 @@ jobs:
           cache: pip
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
       - run: pip install -r requirements.txt
+      - name: Check daily quota
+        id: quota
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, datetime
+          log = json.load(open("data/social_log.json"))
+          today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+          n = sum(1 for v in log.values() if (v.get("uploaded_at") or "").startswith(today))
+          print("skip=" + ("true" if n >= int("${{ github.event.inputs.limit || '3' }}") else "false"))
+          PY
       - name: Restore previous renders
+        if: steps.quota.outputs.skip != 'true'
         run: |
           if git ls-remote --exit-code origin media >/dev/null; then
             git fetch -q origin media
@@ -35,11 +46,13 @@ jobs:
             git reset -q -- output 2>/dev/null || true   # não deixar output/ preparado para commit na main
           fi
       - name: Render
+        if: steps.quota.outputs.skip != 'true'
         env:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: python -u main.py --render --limit "${{ github.event.inputs.limit || '3' }}"
       - name: Publish via APIs (YouTube / Pinterest)
+        if: steps.quota.outputs.skip != 'true'
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
@@ -49,6 +62,7 @@ jobs:
           PINTEREST_REFRESH_TOKEN: ${{ secrets.PINTEREST_REFRESH_TOKEN }}
         run: python -u main.py --social --limit "${{ github.event.inputs.limit || '3' }}"
       - name: Commit publish log to main
+        if: steps.quota.outputs.skip != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -60,11 +74,14 @@ jobs:
             git pull -q --rebase --autostash origin main && git push -q origin HEAD:main
           fi
       - name: Push output to media branch
+        if: steps.quota.outputs.skip != 'true'
         run: |
           mkdir -p /tmp/out && cp -r output/. /tmp/out/
           git checkout -q --orphan media-tmp
           git rm -rq --cached . && git clean -fdq -e output
           rm -rf output && mkdir output && cp -r /tmp/out/. output/
+          rm -rf output/bg                              # cache de fundos não vai para o repositório
+          find output -type f -size +90M -delete
           git add -f output
           git commit -qm "media: render $(date -u +%FT%TZ) [skip ci]"
           git push -qf origin media-tmp:media

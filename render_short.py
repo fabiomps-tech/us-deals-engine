@@ -293,11 +293,16 @@ def _pixabay_query(requests, key, query, seed):
         hits = [h for h in r.json().get("hits", []) if 8 <= h.get("duration", 0) <= 60]
         if hits:
             v = hits[seed % len(hits)]
-            vf = v["videos"].get("large") if v["videos"].get("large", {}).get("url") else v["videos"]["medium"]
-            path = BG_DIR / f"x{v['id']}.mp4"
-            if not path.exists():
-                path.write_bytes(requests.get(vf["url"], timeout=120).content)
-            return path, "video", f"Background video by {v.get('user', 'a Pixabay creator')} on Pixabay"
+            # menor variante que ainda cubra 1080p; arquivos grandes estouram o limite de 100 MB do GitHub
+            variants = [v["videos"].get(k) or {} for k in ("medium", "small", "large")]
+            vf = next((x for x in variants if x.get("url") and (x.get("size") or 0) <= 40_000_000), None)
+            if vf:
+                path = BG_DIR / f"x{v['id']}.mp4"
+                if not path.exists():
+                    path.write_bytes(requests.get(vf["url"], timeout=120).content)
+                if path.stat().st_size <= 40_000_000:
+                    return path, "video", f"Background video by {v.get('user', 'a Pixabay creator')} on Pixabay"
+                path.unlink(missing_ok=True)
         r = requests.get("https://pixabay.com/api/", timeout=30,
                          params={"key": key, "q": query, "orientation": "vertical", "image_type": "photo",
                                  "per_page": 20, "safesearch": "true"})
