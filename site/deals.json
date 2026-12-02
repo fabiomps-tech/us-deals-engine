@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-02T02:03-05:00",
+  "updated_et": "2026-12-02T04:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
     {
@@ -133,6 +133,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0CHT92L2V?tag=dailysmar0dac-20",
       "created_at": "2026-12-01T21:01:40+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B07PBCZNPT",
+      "en_title": "Littlearth Unisex-Adult NFL Pet Jersey, Medium",
+      "category": "Pets",
+      "bullets": [
+        "Show off your favorite NFL team spirit with your pet",
+        "Available in team colors with official team styling",
+        "Medium size designed for a comfortable fit"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B07PBCZNPT?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T09:01:29+00:00",
       "badge": "Big price drop",
       "is_new": true,
       "featured": false
@@ -633,21 +648,6 @@
       "featured": false
     },
     {
-      "asin": "B08KRDN585",
-      "en_title": "Baby Shark 6 Bin Toy Storage Organizer",
-      "category": "Toys & Games",
-      "bullets": [
-        "Features fun Baby Shark graphics",
-        "Includes six fabric storage bins",
-        "Helps keep playrooms organized"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B08KRDN585?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T08:36:21+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B07MCCVZYC",
       "en_title": "Premier Protein 30g High Protein Shake, Vanilla, 12 Pack",
       "category": "Health & Beauty",
@@ -690,6 +690,21 @@
       "created_at": "2026-12-02T06:01:25+00:00",
       "badge": "Big price drop",
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B08KRDN585",
+      "en_title": "Baby Shark 6 Bin Toy Storage Organizer",
+      "category": "Toys & Games",
+      "bullets": [
+        "Features fun Baby Shark graphics",
+        "Includes six fabric storage bins",
+        "Helps keep playrooms organized"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B08KRDN585?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T08:36:21+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
       "featured": false
     },
     {
@@ -843,16 +858,16 @@
       "featured": false
     },
     {
-      "asin": "1421428709",
-      "en_title": "Gamer Nation: Video Games and American Culture",
+      "asin": "B07MSFHSB8",
+      "en_title": "Design Works Crafts ABC Cute Animals Cross Stitch Kit",
       "category": "Toys & Games",
       "bullets": [
-        "Explore video games and American culture",
-        "Engaging read for gaming enthusiasts",
-        "Discover cultural impacts of gaming"
+        "Cute animals cross stitch kit design",
+        "Multicolor crafting project",
+        "Great for creative craft lovers"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/1421428709?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T08:36:14+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B07MSFHSB8?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T09:01:29+00:00",
       "badge": "Big price drop",
       "is_new": true,
       "featured": false
@@ -978,6 +993,21 @@
       "featured": false
     },
     {
+      "asin": "0810886189",
+      "en_title": "Georges Bizet: A Biography",
+      "category": "Other",
+      "bullets": [
+        "Detailed biographical account of Georges Bizet",
+        "Explore the life of the renowned composer",
+        "Great addition to any music lover's library"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/0810886189?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T09:01:29+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0H6BBKDC2",
       "en_title": "Modern Pink 6 Drawer Dresser with LED Lights & Charging Station",
       "category": "Home",
@@ -1034,21 +1064,6 @@
       "affiliate_url": "https://www.amazon.com/dp/B0CCK77W7B?tag=dailysmar0dac-20",
       "created_at": "2026-12-01T18:01:44+00:00",
       "badge": "Big price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "1465266607",
-      "en_title": "Experiments in Environmental Science",
-      "category": "Toys & Games",
-      "bullets": [
-        "Engaging experiments in environmental science",
-        "Hands-on learning experience for kids",
-        "Explore ecology and nature concepts"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1465266607?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T08:36:14+00:00",
-      "badge": "Price drop",
       "is_new": true,
       "featured": false
     },
@@ -1110,6 +1125,21 @@
       "created_at": "2026-12-02T00:01:55+00:00",
       "badge": "Big price drop",
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "1421428709",
+      "en_title": "Gamer Nation: Video Games and American Culture",
+      "category": "Toys & Games",
+      "bullets": [
+        "Explore video games and American culture",
+        "Engaging read for gaming enthusiasts",
+        "Discover cultural impacts of gaming"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1421428709?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T08:36:14+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -1203,16 +1233,16 @@
       "featured": false
     },
     {
-      "asin": "B0FBSC7LKD",
-      "en_title": "Klever EcoExcelXD Safety Cutter 10 Pack",
-      "category": "Tools",
+      "asin": "B07MTNK128",
+      "en_title": "NMC 14\" x 10\" Aluminum Sign",
+      "category": "Office",
       "bullets": [
-        "Made from 100% recycled plastic",
-        "Comes in a convenient 10 pack",
-        "Designed for safe cutting"
+        "Measures 14 inches by 10 inches",
+        "Made of durable aluminum material",
+        "Suitable for both homes and businesses"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FBSC7LKD?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T08:36:14+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B07MTNK128?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T09:01:29+00:00",
       "badge": "Price drop",
       "is_new": true,
       "featured": false
@@ -1248,18 +1278,18 @@
       "featured": false
     },
     {
-      "asin": "B07YVSH6F1",
-      "en_title": "Unique Loom Dual Surface Felt Rug Pad, 1/4 Inch Thick, 4 Ft Square",
-      "category": "Home",
+      "asin": "0822956233",
+      "en_title": "The Formation of College English",
+      "category": "Office",
       "bullets": [
-        "One quarter inch thick felt surface for extra cushioning",
-        "Dual surface design helps keep rugs securely in place",
-        "Convenient four foot square size for versatile use"
+        "Focuses on composition, literacy, and culture",
+        "Essential reading for academic studies",
+        "Great addition to your textbook collection"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B07YVSH6F1?tag=dailysmar0dac-20",
-      "created_at": "2026-11-29T17:54:45+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
+      "affiliate_url": "https://www.amazon.com/dp/0822956233?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T09:01:29+00:00",
+      "badge": "Price drop",
+      "is_new": true,
       "featured": false
     },
     {
@@ -1293,16 +1323,31 @@
       "featured": false
     },
     {
-      "asin": "B0845RB5GZ",
-      "en_title": "Carstens Coastal Beach Bedding Quilt, Twin Size",
+      "asin": "B086VTFB8Z",
+      "en_title": "Greendale Home Fashions 20-Inch Pillow, Canvas Aruba",
       "category": "Home",
       "bullets": [
-        "Beautiful coastal design perfect for summer decor",
-        "Twin size quilt provides lightweight comfort",
-        "Ideal for adding a beachy vibe to your bedroom"
+        "Measures 20 inches",
+        "Pack of 1 pillow",
+        "Canvas Aruba color"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B0845RB5GZ?tag=dailysmar0dac-20",
-      "created_at": "2026-11-29T17:54:45+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B086VTFB8Z?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T09:01:29+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "1465266607",
+      "en_title": "Experiments in Environmental Science",
+      "category": "Toys & Games",
+      "bullets": [
+        "Engaging experiments in environmental science",
+        "Hands-on learning experience for kids",
+        "Explore ecology and nature concepts"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1465266607?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T08:36:14+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
@@ -1453,6 +1498,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/0281090521?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T07:02:36+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "0822959232",
+      "en_title": "Toward a Civil Discourse: Rhetoric, Literacy, and Culture",
+      "category": "Office",
+      "bullets": [
+        "Explores rhetoric, literacy, and culture",
+        "Engaging academic discourse perspective",
+        "Valuable resource for cultural studies"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/0822959232?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T09:01:29+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -1653,6 +1713,21 @@
       "featured": false
     },
     {
+      "asin": "B0FBSC7LKD",
+      "en_title": "Klever EcoExcelXD Safety Cutter 10 Pack",
+      "category": "Tools",
+      "bullets": [
+        "Made from 100% recycled plastic",
+        "Comes in a convenient 10 pack",
+        "Designed for safe cutting"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0FBSC7LKD?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T08:36:14+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B0GNWY35PX",
       "en_title": "Klein Tools Replacement Helmet Fan for Cat. No. 60141",
       "category": "Tools",
@@ -1683,21 +1758,6 @@
       "featured": false
     },
     {
-      "asin": "B0FLDT8ZYV",
-      "en_title": "Law Firm KPIs Productivity and Profitability Insights",
-      "category": "Office",
-      "bullets": [
-        "Tracks essential law firm productivity metrics",
-        "Analyzes profitability trends and performance",
-        "Useful resource for professional practice management"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FLDT8ZYV?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T08:36:14+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B0FQW47T32",
       "en_title": "DWVO Solid Wood Cat Wall Shelves and Perches",
       "category": "Pets",
@@ -1709,6 +1769,21 @@
       "affiliate_url": "https://www.amazon.com/dp/B0FQW47T32?tag=dailysmar0dac-20",
       "created_at": "2026-12-01T15:01:48+00:00",
       "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "0811710939",
+      "en_title": "Embroidery Basics: A NeedleKnowledge Book",
+      "category": "Other",
+      "bullets": [
+        "Comprehensive guide for embroidery beginners",
+        "Clear instructional content from NeedleKnowledge",
+        "Currently marked down on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/0811710939?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T09:01:29+00:00",
+      "badge": "Price drop",
       "is_new": true,
       "featured": false
     },
@@ -1753,21 +1828,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B01GRZCUIQ?tag=dailysmar0dac-20",
       "created_at": "2026-11-30T14:59:50+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0845RCGR6",
-      "en_title": "ADJ Products Entour Chill",
-      "category": "Tech",
-      "bullets": [
-        "Professional atmospheric effect machine",
-        "Reliable performance for events and shows",
-        "Current deal available on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0845RCGR6?tag=dailysmar0dac-20",
-      "created_at": "2026-11-29T17:54:45+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
@@ -1818,16 +1878,16 @@
       "featured": false
     },
     {
-      "asin": "1449786596",
-      "en_title": "God's Weigh to Your Ideal Body",
-      "category": "Health & Beauty",
+      "asin": "B0853XZKMN",
+      "en_title": "Peepers by PeeperSpecs Dylan Honey Tortoise 53 mm",
+      "category": "Fashion",
       "bullets": [
-        "Focuses on your body glorifying God",
-        "Explores a faith-based approach to wellness",
-        "Helps you find your ideal balance"
+        "Stylish Honey Tortoise frame design",
+        "53 mm sizing for a comfortable fit",
+        "Classic everyday eyewear option"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/1449786596?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T08:36:14+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B0853XZKMN?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T09:01:29+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -1848,16 +1908,16 @@
       "featured": false
     },
     {
-      "asin": "1449090354",
-      "en_title": "Dad, Now What's for Dinner? Collection of Family Favorites",
-      "category": "Kitchen",
+      "asin": "B07MPK2XSV",
+      "en_title": "Dragons: Race to the Edge - Seasons 3 & 4 [DVD]",
+      "category": "Toys & Games",
       "bullets": [
-        "Collection of family favorite recipes",
-        "Great cooking gift idea for dads",
-        "Explore new dinner ideas"
+        "Features Seasons 3 and 4 of Dragons: Race to the Edge",
+        "Format: DVD",
+        "Great addition to your movie collection"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/1449090354?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T08:36:14+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B07MPK2XSV?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T09:01:29+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -1938,36 +1998,6 @@
       "featured": false
     },
     {
-      "asin": "1467122319",
-      "en_title": "Tonawanda and North Tonawanda: 1940-1960 (Images of America)",
-      "category": "Other",
-      "bullets": [
-        "Features historical images from 1940 to 1960",
-        "Covers Tonawanda and North Tonawanda",
-        "Part of the Images of America series"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1467122319?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T08:36:14+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "1467124680",
-      "en_title": "Italians of Lackawanna County (Images of Modern America)",
-      "category": "Other",
-      "bullets": [
-        "Explore local history",
-        "Part of the Images of Modern America series",
-        "Features historical photographs"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1467124680?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T08:36:14+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "6078614452",
       "en_title": "La canción del lobo (Spanish Edition)",
       "category": "Other",
@@ -2010,21 +2040,6 @@
       "created_at": "2026-11-29T18:03:29+00:00",
       "badge": "Price drop",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "1467128945",
-      "en_title": "New Smyrna Beach (Then and Now)",
-      "category": "Other",
-      "bullets": [
-        "Explore the history of New Smyrna Beach",
-        "Compare past and present local views",
-        "Great book for local history fans"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1467128945?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T08:36:14+00:00",
-      "badge": null,
-      "is_new": true,
       "featured": false
     },
     {
@@ -2178,6 +2193,21 @@
       "featured": false
     },
     {
+      "asin": "084784661X",
+      "en_title": "Cinema Her Way: Visionary Female Directors in Their Own Words",
+      "category": "Other",
+      "bullets": [
+        "Explores the work of visionary female directors",
+        "Features insights in the directors' own words",
+        "Great addition to any film lover's library"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/084784661X?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T09:01:29+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "1974743535",
       "en_title": "Last Quarter, Vol. 1",
       "category": "Other",
@@ -2283,6 +2313,21 @@
       "featured": false
     },
     {
+      "asin": "0824895622",
+      "en_title": "Zen Evangelist: Shenhui, Sudde...assics in East Asian Buddhism",
+      "category": "Other",
+      "bullets": [
+        "Explores classics in East Asian Buddhism",
+        "Focuses on Zen figures like Shenhui",
+        "Currently marked down on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/0824895622?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T09:01:29+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B01BY0O8AW",
       "en_title": "DERALE Fluid Cooler",
       "category": "Automotive",
@@ -2293,6 +2338,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B01BY0O8AW?tag=dailysmar0dac-20",
       "created_at": "2026-11-30T09:10:16+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0FLDT8ZYV",
+      "en_title": "Law Firm KPIs Productivity and Profitability Insights",
+      "category": "Office",
+      "bullets": [
+        "Tracks essential law firm productivity metrics",
+        "Analyzes profitability trends and performance",
+        "Useful resource for professional practice management"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0FLDT8ZYV?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T08:36:14+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2403,36 +2463,6 @@
       "featured": false
     },
     {
-      "asin": "B0F8Q9DYDM",
-      "en_title": "Anthology of the Noble Biography",
-      "category": "Other",
-      "bullets": [
-        "Explores the noble biography and historical traditions",
-        "Great addition to your library collection",
-        "Currently on a limited-time deal"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0F8Q9DYDM?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T08:36:14+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "146712821X",
-      "en_title": "Stennis Space Center (Images of America)",
-      "category": "Other",
-      "bullets": [
-        "Explore the history of Stennis Space Center",
-        "Features a collection of classic images",
-        "Great addition to any history collection"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/146712821X?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T08:36:14+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B019NC3KPC",
       "en_title": "Valeo 715278 HVAC Air Adjustment Motor",
       "category": "Automotive",
@@ -2458,6 +2488,36 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B00DJYY1R2?tag=dailysmar0dac-20",
       "created_at": "2026-11-30T01:50:59+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "1449786596",
+      "en_title": "God's Weigh to Your Ideal Body",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Focuses on your body glorifying God",
+        "Explores a faith-based approach to wellness",
+        "Helps you find your ideal balance"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1449786596?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T08:36:14+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "1449090354",
+      "en_title": "Dad, Now What's for Dinner? Collection of Family Favorites",
+      "category": "Kitchen",
+      "bullets": [
+        "Collection of family favorite recipes",
+        "Great cooking gift idea for dads",
+        "Explore new dinner ideas"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1449090354?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T08:36:14+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2523,6 +2583,36 @@
       "featured": false
     },
     {
+      "asin": "1467122319",
+      "en_title": "Tonawanda and North Tonawanda: 1940-1960 (Images of America)",
+      "category": "Other",
+      "bullets": [
+        "Features historical images from 1940 to 1960",
+        "Covers Tonawanda and North Tonawanda",
+        "Part of the Images of America series"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1467122319?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T08:36:14+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "1467124680",
+      "en_title": "Italians of Lackawanna County (Images of Modern America)",
+      "category": "Other",
+      "bullets": [
+        "Explore local history",
+        "Part of the Images of Modern America series",
+        "Features historical photographs"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1467124680?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T08:36:14+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "1266715916",
       "en_title": "5 Steps to a 5: AP Biology",
       "category": "Office",
@@ -2583,6 +2673,21 @@
       "featured": false
     },
     {
+      "asin": "1467128945",
+      "en_title": "New Smyrna Beach (Then and Now)",
+      "category": "Other",
+      "bullets": [
+        "Explore the history of New Smyrna Beach",
+        "Compare past and present local views",
+        "Great book for local history fans"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1467128945?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T08:36:14+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B07H3GX432",
       "en_title": "Safavieh Menken Grey Velvet and Chrome Side Chair, Set of 2",
       "category": "Home",
@@ -2592,21 +2697,6 @@
         "Convenient set of two chairs"
       ],
       "affiliate_url": "https://www.amazon.com/dp/B07H3GX432?tag=dailysmar0dac-20",
-      "created_at": "2026-11-29T17:54:45+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B07695Q46J",
-      "en_title": "Tentproinc RV Awning Sun Shade Canopy Shelter",
-      "category": "Outdoors",
-      "bullets": [
-        "Provides essential shade and privacy for your RV setup",
-        "Durable design built for long-term outdoor protection",
-        "Backed by a comprehensive 3-year warranty"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B07695Q46J?tag=dailysmar0dac-20",
       "created_at": "2026-11-29T17:54:45+00:00",
       "badge": null,
       "is_new": false,
@@ -2833,6 +2923,36 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/0801479398?tag=dailysmar0dac-20",
       "created_at": "2026-11-30T01:50:59+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0F8Q9DYDM",
+      "en_title": "Anthology of the Noble Biography",
+      "category": "Other",
+      "bullets": [
+        "Explores the noble biography and historical traditions",
+        "Great addition to your library collection",
+        "Currently on a limited-time deal"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0F8Q9DYDM?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T08:36:14+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "146712821X",
+      "en_title": "Stennis Space Center (Images of America)",
+      "category": "Other",
+      "bullets": [
+        "Explore the history of Stennis Space Center",
+        "Features a collection of classic images",
+        "Great addition to any history collection"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/146712821X?tag=dailysmar0dac-20",
+      "created_at": "2026-12-01T08:36:14+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
