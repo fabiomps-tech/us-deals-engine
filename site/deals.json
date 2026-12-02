@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-02T01:02-05:00",
+  "updated_et": "2026-12-02T02:03-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
     {
@@ -93,6 +93,21 @@
       "featured": true
     },
     {
+      "asin": "B08HVSP44D",
+      "en_title": "Creative Teaching Press Finances and Career Resource Center",
+      "category": "Office",
+      "bullets": [
+        "Great educational resource center for teaching finances and careers",
+        "Helps students learn essential life skills",
+        "Published by Creative Teaching Press"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B08HVSP44D?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T07:02:36+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B07FB5TJY3",
       "en_title": "Comstock Simply Blueberry Pie Filling & Topping, 21 Oz",
       "category": "Kitchen",
@@ -134,6 +149,51 @@
       "affiliate_url": "https://www.amazon.com/dp/B004GEB83E?tag=dailysmar0dac-20",
       "created_at": "2026-12-01T12:01:41+00:00",
       "badge": "Big price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0BPC1SRKM",
+      "en_title": "Akai Professional APC Key 25 MK2 USB MIDI Controller",
+      "category": "Tech",
+      "bullets": [
+        "Velocity-sensitive mini keys for expressive playing",
+        "40 RGB pads for launching clips and samples",
+        "Seamless 1:1 mapping for Ableton Live"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0BPC1SRKM?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T07:02:49+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0GZ4NF5DC",
+      "en_title": "Horizon Group USA Slimygloop Gelli Gels",
+      "category": "Toys & Games",
+      "bullets": [
+        "Fun slime and gelli activity",
+        "Inspired by Kpop Demon Hunters Saja Boys",
+        "Great gift idea for kids"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0GZ4NF5DC?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T07:02:39+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0DRW7GTNT",
+      "en_title": "LEGO Disney Moana 2 Kakamora Barge 572 pcs",
+      "category": "Toys & Games",
+      "bullets": [
+        "Features 572 pieces for creative building fun",
+        "Inspired by Disney Moana 2",
+        "Includes iconic Kakamora characters and details"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0DRW7GTNT?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T07:02:39+00:00",
+      "badge": "Hot deal",
       "is_new": true,
       "featured": false
     },
@@ -753,6 +813,21 @@
       "featured": false
     },
     {
+      "asin": "020575516X",
+      "en_title": "Social Work Practice: A Generalist Approach",
+      "category": "Office",
+      "bullets": [
+        "Covers core generalist social work practice",
+        "Essential guide for students and professionals",
+        "Clear and practical approach to casework"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/020575516X?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T07:02:36+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "0231140274",
       "en_title": "Domestic Violence: Intersections in Social Work Knowledge Series",
       "category": "Office",
@@ -1248,6 +1323,21 @@
       "featured": false
     },
     {
+      "asin": "B08GRZL4CK",
+      "en_title": "E-Z Ink Remanufactured Ink Cartridges for 288 XP-430",
+      "category": "Office",
+      "bullets": [
+        "Compatible with 288 XP-430 printers",
+        "Remanufactured replacement ink cartridges",
+        "Currently on sale with a price drop"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B08GRZL4CK?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T07:02:36+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0DNLBFR4V",
       "en_title": "Northland Eye-Candy Paddle Shad Swimbait Black",
       "category": "Outdoors",
@@ -1323,6 +1413,21 @@
       "featured": false
     },
     {
+      "asin": "0199682461",
+      "en_title": "New Frontiers in Open Innovation by Chesbrough",
+      "category": "Office",
+      "bullets": [
+        "Explores modern open innovation strategies",
+        "Written by leading industry expert Chesbrough",
+        "Essential reading for business professionals"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/0199682461?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T07:02:36+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B006MDQDDM",
       "en_title": "Acte V",
       "category": "Other",
@@ -1334,6 +1439,21 @@
       "affiliate_url": "https://www.amazon.com/dp/B006MDQDDM?tag=dailysmar0dac-20",
       "created_at": "2026-12-01T12:01:41+00:00",
       "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "0281090521",
+      "en_title": "Fresh from The Word 2025: Daily Studies from Around the World",
+      "category": "Office",
+      "bullets": [
+        "Features daily studies from around the world",
+        "Dated for the year 2025",
+        "Great addition to your daily reading routine"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/0281090521?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T07:02:36+00:00",
+      "badge": null,
       "is_new": true,
       "featured": false
     },
@@ -1438,6 +1558,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B07F6CBXQ2?tag=dailysmar0dac-20",
       "created_at": "2026-12-01T21:01:40+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "0230207162",
+      "en_title": "The Feminine in Management Consulting Interactions",
+      "category": "Office",
+      "bullets": [
+        "Explores the feminine in management",
+        "Focuses on consulting interactions",
+        "Available now on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/0230207162?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T07:02:36+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -1573,6 +1708,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0FQW47T32?tag=dailysmar0dac-20",
       "created_at": "2026-12-01T15:01:48+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B08JHLDTWL",
+      "en_title": "My Brest Friend Deluxe Nursing Pillow, Soft Rose",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Soft Rose color design",
+        "Deluxe nursing pillow style",
+        "Pillow cover and support"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B08JHLDTWL?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T07:02:36+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -2043,6 +2193,21 @@
       "featured": false
     },
     {
+      "asin": "0199746354",
+      "en_title": "Criminal Ingenuity: Moore, Cover, and Modernist Literature",
+      "category": "Other",
+      "bullets": [
+        "Explores modernist literature and culture",
+        "Focuses on Moore and Cover",
+        "Available now on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/0199746354?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T07:02:36+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "0063325438",
       "en_title": "Grandpere's Ghost Swamp",
       "category": "Toys & Games",
@@ -2218,6 +2383,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/1981137866?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T00:01:55+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "0262543141",
+      "en_title": "Supernova (The MIT Press Essential Knowledge Series)",
+      "category": "Other",
+      "bullets": [
+        "Part of The MIT Press Essential Knowledge series",
+        "Clear and accessible guide on supernovas",
+        "Currently on sale on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/0262543141?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T07:02:36+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
