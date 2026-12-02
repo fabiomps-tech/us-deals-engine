@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-01T16:02-05:00",
+  "updated_et": "2026-12-01T19:03-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
     {
@@ -134,6 +134,21 @@
       "affiliate_url": "https://www.amazon.com/dp/B004GEB83E?tag=dailysmar0dac-20",
       "created_at": "2026-12-01T12:01:41+00:00",
       "badge": "Big price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0FNFCPFW4",
+      "en_title": "Pantene Abundant & Strong Daily Scalp Serum, 2 oz",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Strengthens scalp's hold on roots",
+        "Formulated as a daily scalp serum",
+        "Comes in a convenient 2 oz bottle"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0FNFCPFW4?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T00:02:24+00:00",
+      "badge": "Hot deal",
       "is_new": true,
       "featured": false
     },
@@ -405,6 +420,21 @@
       "created_at": "2026-11-30T09:10:16+00:00",
       "badge": "Big price drop",
       "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "3954810646",
+      "en_title": "Essential Solos for Tenor and",
+      "category": "Other",
+      "bullets": [
+        "Essential solos for tenor practice",
+        "Advance Music publication",
+        "Great addition to your sheet music library"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/3954810646?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T00:01:55+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
       "featured": false
     },
     {
@@ -708,6 +738,21 @@
       "featured": false
     },
     {
+      "asin": "1974749142",
+      "en_title": "Snowball Earth, Vol. 3",
+      "category": "Other",
+      "bullets": [
+        "Volume 3 in the Snowball Earth series",
+        "Great addition to your collection",
+        "Available online through Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1974749142?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T00:01:55+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B006L1K8KY",
       "en_title": "Sunex 1/2-Inch Drive 35-mm Deep Impact Socket",
       "category": "Tools",
@@ -808,6 +853,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0FBSC7LKD?tag=dailysmar0dac-20",
       "created_at": "2026-12-01T08:36:14+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "4088841964",
+      "en_title": "One Piece Volume 109 Japanese Manga",
+      "category": "Toys & Games",
+      "bullets": [
+        "Japanese language edition",
+        "Volume 109 of the One Piece manga series",
+        "Add to your manga collection today"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/4088841964?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T00:01:55+00:00",
       "badge": "Price drop",
       "is_new": true,
       "featured": false
@@ -975,6 +1035,21 @@
       "created_at": "2026-11-29T18:59:08+00:00",
       "badge": "Price drop",
       "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "1963183150",
+      "en_title": "How Do You Roll Your R's?: A S...with Confidence (Si Sabo Kids)",
+      "category": "Toys & Games",
+      "bullets": [
+        "Learn to roll your R's with confidence",
+        "Designed for kids to master pronunciation",
+        "Great new addition to your child's book collection"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1963183150?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T00:01:55+00:00",
+      "badge": null,
+      "is_new": true,
       "featured": false
     },
     {
@@ -1173,6 +1248,21 @@
       "featured": false
     },
     {
+      "asin": "1974740722",
+      "en_title": "Blue Box, Vol. 7",
+      "category": "Toys & Games",
+      "bullets": [
+        "Volume 7 of the popular manga series",
+        "Engaging story and artwork",
+        "Great addition to your collection"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1974740722?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T00:01:55+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B01GRZCUIQ",
       "en_title": "Safavieh Montauk Collection Area Rug, 6' x 9', Blue / Multi",
       "category": "Home",
@@ -1258,6 +1348,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/1449786596?tag=dailysmar0dac-20",
       "created_at": "2026-12-01T08:36:14+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "1975475992",
+      "en_title": "Yosemite 2025 12x24 Inch Scenic Nature Calendar",
+      "category": "Office",
+      "bullets": [
+        "Features stunning scenic nature photography of Yosemite",
+        "Large 12 by 24 inch format when open",
+        "Dated for the 2025 year"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1975475992?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T00:01:55+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -1378,6 +1483,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/1467124680?tag=dailysmar0dac-20",
       "created_at": "2026-12-01T08:36:14+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "6078614452",
+      "en_title": "La canción del lobo (Spanish Edition)",
+      "category": "Other",
+      "bullets": [
+        "Spanish edition book format",
+        "Engaging reading experience",
+        "Available for purchase on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/6078614452?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T00:01:55+00:00",
       "badge": "Price drop",
       "is_new": true,
       "featured": false
@@ -1533,6 +1653,36 @@
       "featured": false
     },
     {
+      "asin": "1960692003",
+      "en_title": "SMOKY ESCAPE: Knoxville FBI - Book Three",
+      "category": "Other",
+      "bullets": [
+        "Book Three in the Knoxville FBI series",
+        "Titled SMOKY ESCAPE",
+        "Available now on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1960692003?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T00:01:55+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "1974743535",
+      "en_title": "Last Quarter, Vol. 1",
+      "category": "Other",
+      "bullets": [
+        "Volume 1 edition available",
+        "Great addition to your collection",
+        "Check online for availability"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1974743535?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T00:01:55+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "0063325438",
       "en_title": "Grandpere's Ghost Swamp",
       "category": "Toys & Games",
@@ -1680,6 +1830,36 @@
       "created_at": "2026-11-30T09:10:16+00:00",
       "badge": null,
       "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "196144187X",
+      "en_title": "A Will and a Way (Mysteries of Cobble Hill Farm)",
+      "category": "Other",
+      "bullets": [
+        "Part of the Mysteries of Cobble Hill Farm series",
+        "Engaging mystery read for book lovers",
+        "Currently on sale on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/196144187X?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T00:01:55+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "1981137866",
+      "en_title": "The Joke’s Over, You Can Come ...wed Through Grief and Survived",
+      "category": "Other",
+      "bullets": [
+        "Navigates the journey through grief and survival",
+        "Engaging and heartfelt reading experience",
+        "Available now with convenient online ordering"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1981137866?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T00:01:55+00:00",
+      "badge": null,
+      "is_new": true,
       "featured": false
     },
     {
