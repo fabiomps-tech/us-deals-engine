@@ -1,7 +1,22 @@
 {
-  "updated_et": "2026-12-03T13:03-05:00",
+  "updated_et": "2026-12-03T16:06-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
+    {
+      "asin": "B003ZOD23U",
+      "en_title": "Rico's Cheddar Cheese Sauce, 107 Ounce Can",
+      "category": "Kitchen",
+      "bullets": [
+        "Large 107 ounce can size",
+        "Delicious cheddar cheese flavor",
+        "Great for parties and gatherings"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B003ZOD23U?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T21:01:39+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": true
+    },
     {
       "asin": "B00NC6TQE0",
       "en_title": "Sinful: A New York City Romance - Complete Series",
@@ -78,6 +93,111 @@
       "featured": true
     },
     {
+      "asin": "B0HJ1698H5",
+      "en_title": "Babylea Seamless Wireless Bra with Jelly Strip",
+      "category": "Fashion",
+      "bullets": [
+        "No underwire design for all-day comfort",
+        "Seamless wireless construction for a smooth look",
+        "Features supportive jelly strip technology"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0HJ1698H5?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T21:02:17+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B001QCKS4O",
+      "en_title": "Purina Pro Plan Chicken & Rice Dry Dog Food, 35 lb Bag",
+      "category": "Pets",
+      "bullets": [
+        "35 lb bag of dry dog food",
+        "Complete essentials formula with chicken and rice",
+        "Eligible for Subscribe and Save options"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B001QCKS4O?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T21:02:15+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0HRTRXGV2",
+      "en_title": "Vomeepeak Carbon Fiber Pickleball Paddle",
+      "category": "Outdoors",
+      "bullets": [
+        "Carbon fiber face for powerful shots and high spin",
+        "Honeycomb core provides enhanced shock absorption",
+        "Lightweight precision design for better control"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0HRTRXGV2?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T21:02:11+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0GX4ZBLZ7",
+      "en_title": "Ephaclad 12-Cup Silicone Muffin Pan",
+      "category": "Kitchen",
+      "bullets": [
+        "Sturdy carbon steel frame for stability",
+        "Non-stick surface for easy release",
+        "Dishwasher safe for quick cleanup"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0GX4ZBLZ7?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T21:02:08+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0DJ7KMM1N",
+      "en_title": "YOEYOU Rechargeable Red Light Therapy Face Mask",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Features 850nm near infrared LED technology",
+        "Includes 4 versatile light modes",
+        "Portable design for facial rejuvenation skincare"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0DJ7KMM1N?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T21:02:04+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B09ZGS2B2M",
+      "en_title": "Focusrite Vocaster One Podcasting USB Interface",
+      "category": "Tech",
+      "bullets": [
+        "Designed specifically for solo creators and podcasters",
+        "Includes Auto Gain and voice Enhance controls",
+        "Features a built-in Mute button for easy audio management"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B09ZGS2B2M?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T21:02:04+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0HMVQ5QF1",
+      "en_title": "GNMN Active Noise Cancelling Wireless Earbuds",
+      "category": "Tech",
+      "bullets": [
+        "Active noise cancellation for focused listening",
+        "Impressive 96 hours of total playback time",
+        "Convenient wireless design for everyday use"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0HMVQ5QF1?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T21:02:01+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0852VJ6RD",
       "en_title": "VEHHE USB-C Arc Electric Candle Lighter",
       "category": "Home",
@@ -90,7 +210,7 @@
       "created_at": "2026-12-03T18:02:11+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0G48PY5QN",
@@ -678,51 +798,6 @@
       "featured": false
     },
     {
-      "asin": "B0H7BPGRL1",
-      "en_title": "Fawarior Women's Bamboo Quarter Crew Socks 6-Pack",
-      "category": "Fashion",
-      "bullets": [
-        "Made with soft and stretchy viscose derived from bamboo",
-        "Comes in a convenient 6-pack for everyday wear",
-        "Comfortable quarter-crew design"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0H7BPGRL1?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T21:02:30+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B087G8GNSS",
-      "en_title": "BYMORE 219-Pcs Doll Clothes and Accessories Kit",
-      "category": "Toys & Games",
-      "bullets": [
-        "Huge 219-piece doll clothes and accessories kit",
-        "Includes princess gowns, fashion skirts, and hangers",
-        "Fits standard 11 to 12-inch dolls"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B087G8GNSS?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T21:02:10+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0HBWSPZW1",
-      "en_title": "Joltekon 4000A Car Jump Starter with 150PSI Air Compressor",
-      "category": "Automotive",
-      "bullets": [
-        "Powerful 4000A jump starter supports up to 9L gas and 8L diesel engines",
-        "Built-in 150PSI air compressor features auto-shutoff functionality",
-        "Equipped with an emergency light for roadside safety"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0HBWSPZW1?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T21:02:01+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B0CWVZKMQ7",
       "en_title": "House on Rockingham [DVD]",
       "category": "Other",
@@ -768,21 +843,6 @@
       "featured": false
     },
     {
-      "asin": "B000CFUAIU",
-      "en_title": "ARP Stainless Steel Power Water Pump Pulley Bolt Kit",
-      "category": "Automotive",
-      "bullets": [
-        "Stainless steel construction for durability",
-        "Designed for power water pump pulley applications",
-        "Complete bolt kit for easy replacement"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B000CFUAIU?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T21:01:47+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B09CGMTF6R",
       "en_title": "The Lord of the Rings Motion Picture Trilogy Extended Edition Blu-ray",
       "category": "Other",
@@ -810,6 +870,51 @@
       "created_at": "2026-12-03T06:01:56+00:00",
       "badge": "Hot deal",
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0H7BPGRL1",
+      "en_title": "Fawarior Women's Bamboo Quarter Crew Socks 6-Pack",
+      "category": "Fashion",
+      "bullets": [
+        "Made with soft and stretchy viscose derived from bamboo",
+        "Comes in a convenient 6-pack for everyday wear",
+        "Comfortable quarter-crew design"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0H7BPGRL1?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T21:02:30+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B087G8GNSS",
+      "en_title": "BYMORE 219-Pcs Doll Clothes and Accessories Kit",
+      "category": "Toys & Games",
+      "bullets": [
+        "Huge 219-piece doll clothes and accessories kit",
+        "Includes princess gowns, fashion skirts, and hangers",
+        "Fits standard 11 to 12-inch dolls"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B087G8GNSS?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T21:02:10+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0HBWSPZW1",
+      "en_title": "Joltekon 4000A Car Jump Starter with 150PSI Air Compressor",
+      "category": "Automotive",
+      "bullets": [
+        "Powerful 4000A jump starter supports up to 9L gas and 8L diesel engines",
+        "Built-in 150PSI air compressor features auto-shutoff functionality",
+        "Equipped with an emergency light for roadside safety"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0HBWSPZW1?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T21:02:01+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
       "featured": false
     },
     {
@@ -1248,81 +1353,6 @@
       "featured": false
     },
     {
-      "asin": "B0GQ3HSWS5",
-      "en_title": "TREKURE Portable Car Battery Jumper Starter 5000A",
-      "category": "Automotive",
-      "bullets": [
-        "Powerful 5000A portable car battery jumper starter",
-        "Works with up to 10L gas or 8L diesel engines",
-        "Features a 2000LM flashlight and magnetic build"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0GQ3HSWS5?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T03:01:53+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0FMRDZQN7",
-      "en_title": "Ahosoutly Infrared Thermometer Laser Temperature Gun",
-      "category": "Tools",
-      "bullets": [
-        "Measures temperatures from -58F to 1112F",
-        "Quick and accurate laser targeting",
-        "Slightly better price than last time"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FMRDZQN7?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T03:01:51+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0H4Q6SVB6",
-      "en_title": "WynWerth 1x12ft Retractable Ratchet Straps 4-Pack",
-      "category": "Tools",
-      "bullets": [
-        "4-pack of 1 inch by 12 feet retractable ratchet straps",
-        "Heavy duty tie down straps built for secure hauling",
-        "Features a robust 1800lb break strength capacity"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0H4Q6SVB6?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T03:01:46+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0FNFCPFW4",
-      "en_title": "Pantene Abundant & Strong Daily Scalp Serum, 2 oz",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Strengthens scalp's hold on roots",
-        "Formulated as a daily scalp serum",
-        "Comes in a convenient 2 oz bottle"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FNFCPFW4?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T00:02:24+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B000SRKB22",
-      "en_title": "Stash Tea Wild Raspberry Hibiscus - 20 Count",
-      "category": "Kitchen",
-      "bullets": [
-        "Contains 20 tea bags per pack",
-        "Flavored with wild raspberry and hibiscus",
-        "Great option for tea lovers"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B000SRKB22?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T21:01:47+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B0DM4JJGDJ",
       "en_title": "Speedo Women's Swim Goggle Biofuse 2.0",
       "category": "Outdoors",
@@ -1350,6 +1380,21 @@
       "created_at": "2026-12-03T11:44:09+00:00",
       "badge": "Big price drop",
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B000CFUAIU",
+      "en_title": "ARP Stainless Steel Power Water Pump Pulley Bolt Kit",
+      "category": "Automotive",
+      "bullets": [
+        "Stainless steel construction for durability",
+        "Designed for power water pump pulley applications",
+        "Complete bolt kit for easy replacement"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B000CFUAIU?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T21:01:47+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -1413,6 +1458,21 @@
       "featured": false
     },
     {
+      "asin": "B007HM3222",
+      "en_title": "Team Hipower",
+      "category": "Tech",
+      "bullets": [
+        "Reliable performance for your daily needs",
+        "Great value addition to your setup",
+        "Compact and easy to use anywhere"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B007HM3222?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T21:01:39+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B002ZZ3LR2",
       "en_title": "LEE Sortkwik Fingertip Moistener, 1.75 oz, 2-Pack",
       "category": "Office",
@@ -1425,6 +1485,21 @@
       "created_at": "2026-12-03T11:44:09+00:00",
       "badge": "Big price drop",
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B000SRKB22",
+      "en_title": "Stash Tea Wild Raspberry Hibiscus - 20 Count",
+      "category": "Kitchen",
+      "bullets": [
+        "Contains 20 tea bags per pack",
+        "Flavored with wild raspberry and hibiscus",
+        "Great option for tea lovers"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B000SRKB22?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T21:01:47+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -1484,21 +1559,6 @@
       "affiliate_url": "https://www.amazon.com/dp/B00H3PN106?tag=dailysmar0dac-20",
       "created_at": "2026-12-03T12:01:39+00:00",
       "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B000BH4YS6",
-      "en_title": "Disciple of the Heinous Path",
-      "category": "Other",
-      "bullets": [
-        "Now on sale with a notable price drop",
-        "Discover the complete story and content",
-        "Great addition to your collection"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B000BH4YS6?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T21:01:47+00:00",
-      "badge": "Big price drop",
       "is_new": true,
       "featured": false
     },
@@ -1683,6 +1743,21 @@
       "featured": false
     },
     {
+      "asin": "B0CTCKDB9D",
+      "en_title": "Linen Outdoor Waterproof Curtains 4 Pcs 54x84 Cream",
+      "category": "Home",
+      "bullets": [
+        "Set of 4 waterproof outdoor curtain panels",
+        "Measures 54 x 84 inches per panel in cream",
+        "Durable linen style designed for patio use"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CTCKDB9D?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T21:01:39+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "0810886189",
       "en_title": "Georges Bizet: A Biography",
       "category": "Other",
@@ -1713,61 +1788,16 @@
       "featured": false
     },
     {
-      "asin": "B086P6BMD2",
-      "en_title": "Pool Mate Luxury Swimming Pool Chaise Lounge Chair, Vanilla",
-      "category": "Outdoors",
-      "bullets": [
-        "Luxury swimming pool chaise lounge chair",
-        "Finished in a stylish vanilla color",
-        "Currently marked down on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B086P6BMD2?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T21:01:47+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B000E0I4WM",
-      "en_title": "Hefty Cinch Sak Extra Large Trash Bags 20 Count Pack of 6",
-      "category": "Home",
-      "bullets": [
-        "Extra large capacity for big cleanups",
-        "Convenient cinch closure makes tying easy",
-        "Includes six 20-count boxes for convenience"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B000E0I4WM?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T21:01:47+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B000EA2D9C",
-      "en_title": "Wholesome Sweeteners 6 Pack",
-      "category": "Kitchen",
-      "bullets": [
-        "Gluten free and vegan sweetener",
-        "Convenient 6 pack size",
-        "16 ounce containers"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B000EA2D9C?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T21:01:47+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "1974749142",
-      "en_title": "Snowball Earth, Vol. 3",
+      "asin": "B000BH4YS6",
+      "en_title": "Disciple of the Heinous Path",
       "category": "Other",
       "bullets": [
-        "Volume 3 in the Snowball Earth series",
-        "Great addition to your collection",
-        "Available online through Amazon"
+        "Now on sale with a notable price drop",
+        "Discover the complete story and content",
+        "Great addition to your collection"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/1974749142?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T00:01:55+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B000BH4YS6?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T21:01:47+00:00",
       "badge": "Big price drop",
       "is_new": false,
       "featured": false
@@ -2043,21 +2073,6 @@
       "featured": false
     },
     {
-      "asin": "B086P8DXSN",
-      "en_title": "Pool Mate Luxury Swimming Pool Chaise Lounge Chair, White Large",
-      "category": "Outdoors",
-      "bullets": [
-        "Features a large white design for relaxation",
-        "Luxury style built for swimming pool comfort",
-        "Current price available on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B086P8DXSN?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T21:01:47+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B00FXN3344",
       "en_title": "Drill America #16 High Speed Steel Drill Bit 12-Pack",
       "category": "Tools",
@@ -2118,18 +2133,18 @@
       "featured": false
     },
     {
-      "asin": "B07WSH67FH",
-      "en_title": "Poshi Marinated Snack Asparagus 5-Pack",
-      "category": "Kitchen",
+      "asin": "B086P6BMD2",
+      "en_title": "Pool Mate Luxury Swimming Pool Chaise Lounge Chair, Vanilla",
+      "category": "Outdoors",
       "bullets": [
-        "Convenient 5-pack of marinated asparagus",
-        "Gluten-free snack option",
-        "Each pack contains 0.34 oz"
+        "Luxury swimming pool chaise lounge chair",
+        "Finished in a stylish vanilla color",
+        "Currently marked down on Amazon"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B07WSH67FH?tag=dailysmar0dac-20",
+      "affiliate_url": "https://www.amazon.com/dp/B086P6BMD2?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T21:01:47+00:00",
-      "badge": null,
-      "is_new": true,
+      "badge": "Price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -2283,6 +2298,21 @@
       "featured": false
     },
     {
+      "asin": "B000E0I4WM",
+      "en_title": "Hefty Cinch Sak Extra Large Trash Bags 20 Count Pack of 6",
+      "category": "Home",
+      "bullets": [
+        "Extra large capacity for big cleanups",
+        "Convenient cinch closure makes tying easy",
+        "Includes six 20-count boxes for convenience"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B000E0I4WM?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T21:01:47+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B004BFFSYS",
       "en_title": "BAZIC Retractable Sketching Pens 2-Pack 4-Packs",
       "category": "Office",
@@ -2313,18 +2343,18 @@
       "featured": false
     },
     {
-      "asin": "B000MUTAIQ",
-      "en_title": "Gates A70 Hi-Power II Belt",
-      "category": "Automotive",
+      "asin": "B000EA2D9C",
+      "en_title": "Wholesome Sweeteners 6 Pack",
+      "category": "Kitchen",
       "bullets": [
-        "High-power reliable belt design",
-        "Standard replacement part",
-        "Quality construction"
+        "Gluten free and vegan sweetener",
+        "Convenient 6 pack size",
+        "16 ounce containers"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B000MUTAIQ?tag=dailysmar0dac-20",
+      "affiliate_url": "https://www.amazon.com/dp/B000EA2D9C?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T21:01:47+00:00",
-      "badge": null,
-      "is_new": true,
+      "badge": "Price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -2368,21 +2398,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B08GRZL4CK?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T07:02:36+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0DNLBFR4V",
-      "en_title": "Northland Eye-Candy Paddle Shad Swimbait Black",
-      "category": "Outdoors",
-      "bullets": [
-        "Paddle shad swimbait design",
-        "Classic black color option",
-        "Useful fishing tackle addition"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0DNLBFR4V?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T03:01:45+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
@@ -2445,6 +2460,21 @@
       "created_at": "2026-12-02T09:01:29+00:00",
       "badge": null,
       "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0CX911VWB",
+      "en_title": "Yakuza Fiancé: Raise wa Tanin ga Ii Vol. 8",
+      "category": "Other",
+      "bullets": [
+        "Volume 8 of the popular series",
+        "Available on Amazon",
+        "Check current pricing"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CX911VWB?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T21:01:39+00:00",
+      "badge": null,
+      "is_new": true,
       "featured": false
     },
     {
@@ -2538,6 +2568,21 @@
       "featured": false
     },
     {
+      "asin": "B0CSYGGDTZ",
+      "en_title": "Your Letter",
+      "category": "Other",
+      "bullets": [
+        "Available now on Amazon",
+        "Great addition to your collection",
+        "Check today's price online"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CSYGGDTZ?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T21:01:39+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "0811710939",
       "en_title": "Embroidery Basics: A NeedleKnowledge Book",
       "category": "Other",
@@ -2568,16 +2613,16 @@
       "featured": false
     },
     {
-      "asin": "1974740722",
-      "en_title": "Blue Box, Vol. 7",
-      "category": "Toys & Games",
+      "asin": "B086P8DXSN",
+      "en_title": "Pool Mate Luxury Swimming Pool Chaise Lounge Chair, White Large",
+      "category": "Outdoors",
       "bullets": [
-        "Volume 7 of the popular manga series",
-        "Engaging story and artwork",
-        "Great addition to your collection"
+        "Features a large white design for relaxation",
+        "Luxury style built for swimming pool comfort",
+        "Current price available on Amazon"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/1974740722?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T00:01:55+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B086P8DXSN?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T21:01:47+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2613,21 +2658,6 @@
       "featured": false
     },
     {
-      "asin": "1975475992",
-      "en_title": "Yosemite 2025 12x24 Inch Scenic Nature Calendar",
-      "category": "Office",
-      "bullets": [
-        "Features stunning scenic nature photography of Yosemite",
-        "Large 12 by 24 inch format when open",
-        "Dated for the 2025 year"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1975475992?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T00:01:55+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B07MPK2XSV",
       "en_title": "Dragons: Race to the Edge - Seasons 3 & 4 [DVD]",
       "category": "Toys & Games",
@@ -2655,6 +2685,21 @@
       "created_at": "2026-12-03T11:44:09+00:00",
       "badge": null,
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B07WSH67FH",
+      "en_title": "Poshi Marinated Snack Asparagus 5-Pack",
+      "category": "Kitchen",
+      "bullets": [
+        "Convenient 5-pack of marinated asparagus",
+        "Gluten-free snack option",
+        "Each pack contains 0.34 oz"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B07WSH67FH?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T21:01:47+00:00",
+      "badge": null,
+      "is_new": false,
       "featured": false
     },
     {
@@ -2793,6 +2838,21 @@
       "featured": false
     },
     {
+      "asin": "B000MUTAIQ",
+      "en_title": "Gates A70 Hi-Power II Belt",
+      "category": "Automotive",
+      "bullets": [
+        "High-power reliable belt design",
+        "Standard replacement part",
+        "Quality construction"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B000MUTAIQ?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T21:01:47+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "1947845497",
       "en_title": "Thorn City: A Novel",
       "category": "Other",
@@ -2823,21 +2883,6 @@
       "featured": false
     },
     {
-      "asin": "1960692003",
-      "en_title": "SMOKY ESCAPE: Knoxville FBI - Book Three",
-      "category": "Other",
-      "bullets": [
-        "Book Three in the Knoxville FBI series",
-        "Titled SMOKY ESCAPE",
-        "Available now on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1960692003?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T00:01:55+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "1948011662",
       "en_title": "Plague Doctors: How Hawaii Battled the Pandemic",
       "category": "Other",
@@ -2863,21 +2908,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/084784661X?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T09:01:29+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "1974743535",
-      "en_title": "Last Quarter, Vol. 1",
-      "category": "Other",
-      "bullets": [
-        "Volume 1 edition available",
-        "Great addition to your collection",
-        "Check online for availability"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1974743535?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T00:01:55+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2923,36 +2953,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/0824895622?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T09:01:29+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "196144187X",
-      "en_title": "A Will and a Way (Mysteries of Cobble Hill Farm)",
-      "category": "Other",
-      "bullets": [
-        "Part of the Mysteries of Cobble Hill Farm series",
-        "Engaging mystery read for book lovers",
-        "Currently on sale on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/196144187X?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T00:01:55+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "1981137866",
-      "en_title": "The Joke’s Over, You Can Come ...wed Through Grief and Survived",
-      "category": "Other",
-      "bullets": [
-        "Navigates the journey through grief and survival",
-        "Engaging and heartfelt reading experience",
-        "Available now with convenient online ordering"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1981137866?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T00:01:55+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
