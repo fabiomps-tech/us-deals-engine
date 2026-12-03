@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-02T22:02-05:00",
+  "updated_et": "2026-12-03T01:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
     {
@@ -150,6 +150,111 @@
       "created_at": "2026-12-01T21:01:40+00:00",
       "badge": "Big price drop",
       "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B01HDC236Q",
+      "en_title": "APC UPS Battery Backup (BE425M) for Routers and Office Electronics",
+      "category": "Tech",
+      "bullets": [
+        "Provides 425VA/255W backup power capacity",
+        "Essential protection for routers and office electronics",
+        "Keeps your devices running during unexpected outages"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B01HDC236Q?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T06:02:16+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0GJFL3WHS",
+      "en_title": "Cricut Explore 5 Essential Bundle Taupe",
+      "category": "Tools",
+      "bullets": [
+        "Includes supplies for 65 projects",
+        "Works with over 100 materials",
+        "Features a sleek simplified design"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0GJFL3WHS?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T06:02:16+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0GKHGCPCJ",
+      "en_title": "Polaroid Now 3rd Gen I-Type Instant Film Camera - Pink",
+      "category": "Tech",
+      "bullets": [
+        "3rd generation i-type instant film camera",
+        "Fun and vibrant pink colorway",
+        "Camera only, film sold separately"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0GKHGCPCJ?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T06:02:16+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "0593434382",
+      "en_title": "Dr. Seuss How the Grinch Stole Christmas! Full Color Edition",
+      "category": "Toys & Games",
+      "bullets": [
+        "Classic holiday story by Dr. Seuss",
+        "Full color edition with vibrant illustrations",
+        "Great addition to your family holiday traditions"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/0593434382?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T06:02:16+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B01C5QS1T8",
+      "en_title": "iHealth Track Smart Upper Arm Blood Pressure Monitor",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Equipped with a wide-range cuff for comfortable fit",
+        "Smart connectivity to track your blood pressure readings easily",
+        "Clear upper arm design for reliable measurements"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B01C5QS1T8?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T06:02:16+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0B1JPPG2L",
+      "en_title": "Breville Bambino Espresso Machine, Brushed Stainless Steel",
+      "category": "Kitchen",
+      "bullets": [
+        "Brushed stainless steel finish",
+        "Compact and sleek countertop design",
+        "Reliable espresso brewing performance"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0B1JPPG2L?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T06:02:14+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0CNS894RH",
+      "en_title": "Theragun Therabody Relief Massage Gun",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Designed for daily comfort and relaxation",
+        "Features 3 adjustable speed settings",
+        "Available via Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CNS894RH?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T06:02:14+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
       "featured": false
     },
     {
@@ -633,111 +738,6 @@
       "featured": false
     },
     {
-      "asin": "B07ZK6PM4N",
-      "en_title": "CRAFTSMAN 20V MAX Impact Driver Kit",
-      "category": "Tools",
-      "bullets": [
-        "Delivers up to 2,800 RPM for demanding driving tasks",
-        "Built-in LED work light illuminates dark workspaces",
-        "Includes battery, charger, and 1/4 inch impact driver"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B07ZK6PM4N?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T06:01:55+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B07GC96BCN",
-      "en_title": "OraVet Dental Chews for Large Dogs 30 Count 2-Pack",
-      "category": "Pets",
-      "bullets": [
-        "BOGO deal on two 30-count packs",
-        "Designed for large dogs 50 pounds and up",
-        "Save extra with Subscribe and Save options"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B07GC96BCN?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T06:01:44+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0DVM3BJHK",
-      "en_title": "SAMSUNG 27-inch Odyssey QD-OLED G8 4K Gaming Monitor",
-      "category": "Tech",
-      "bullets": [
-        "Stunning 4K resolution with vibrant QD-OLED display technology",
-        "Ultra-smooth 240Hz refresh rate for competitive gaming",
-        "Blazing-fast 0.03ms response time with DisplayHDR True Black 400"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0DVM3BJHK?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T06:01:39+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0DYD56G2Y",
-      "en_title": "DJI Osmo Nano Standard Combo (128GB)",
-      "category": "Tech",
-      "bullets": [
-        "Features a 4K wearable camera design",
-        "Equipped with a 1/1.3-inch sensor",
-        "Includes 128GB of storage capacity"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0DYD56G2Y?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T06:01:34+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B07BKLWYZS",
-      "en_title": "Samsonite Freeform 28-Inch Large Checked Spinner Luggage",
-      "category": "Outdoors",
-      "bullets": [
-        "Durable checked suitcase in navy blue with dual 360-degree spinner wheels",
-        "Extra savings available when applying coupon code TRAVELTUES20",
-        "Includes a free travel item choice of Amazon Fire TV Select Stick"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B07BKLWYZS?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T06:01:33+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0HMWQPZ6W",
-      "en_title": "TODOYONUS Incline Treadmill for Home",
-      "category": "Health & Beauty",
-      "bullets": [
-        "99 percent pre-assembled for quick setup",
-        "Features 18 percent auto incline",
-        "Supports up to 400 lbs"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0HMWQPZ6W?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T06:01:33+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0HSTHNNBP",
-      "en_title": "TODOYONUS Magnetic Exercise Bike",
-      "category": "Health & Beauty",
-      "bullets": [
-        "0 to 100 resistance levels",
-        "Silent belt drive mechanism",
-        "Supports up to 300 lbs capacity"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0HSTHNNBP?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T06:01:33+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B0CWVZKMQ7",
       "en_title": "House on Rockingham [DVD]",
       "category": "Other",
@@ -750,21 +750,6 @@
       "created_at": "2026-12-03T00:01:36+00:00",
       "badge": "Big price drop",
       "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B07MCCVZYC",
-      "en_title": "Premier Protein 30g High Protein Shake, Vanilla, 12 Pack",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Packed with 30g of high-quality protein per shake",
-        "Convenient 12-pack for on-the-go nutrition",
-        "Smooth and delicious vanilla flavor"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B07MCCVZYC?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T14:59:50+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
       "featured": false
     },
     {
@@ -798,18 +783,138 @@
       "featured": false
     },
     {
-      "asin": "B0FKTRDXBB",
-      "en_title": "Gabby's Dollhouse Fairylandia Fairy & Pandy Paws Rings 2-Pack",
-      "category": "Toys & Games",
+      "asin": "B09CGMTF6R",
+      "en_title": "The Lord of the Rings Motion Picture Trilogy Extended Edition Blu-ray",
+      "category": "Other",
       "bullets": [
-        "Features favorite characters Fairy and Pandy Paws",
-        "Fun 2-pack ring set for kids",
-        "Great gift for fans of Gabby's Dollhouse"
+        "Includes the Extended Edition of the trilogy",
+        "Remastered on Blu-ray format",
+        "Available at Amazon and Walmart"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FKTRDXBB?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T06:01:25+00:00",
-      "badge": "Big price drop",
+      "affiliate_url": "https://www.amazon.com/dp/B09CGMTF6R?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T06:02:18+00:00",
+      "badge": "Hot deal",
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B01L2ZS882",
+      "en_title": "Weezer - Pinkerton LP Vinyl",
+      "category": "Other",
+      "bullets": [
+        "Classic Weezer Pinkerton album on vinyl",
+        "Green Album also currently on sale",
+        "Available to order on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B01L2ZS882?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T06:01:56+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B07ZK6PM4N",
+      "en_title": "CRAFTSMAN 20V MAX Impact Driver Kit",
+      "category": "Tools",
+      "bullets": [
+        "Delivers up to 2,800 RPM for demanding driving tasks",
+        "Built-in LED work light illuminates dark workspaces",
+        "Includes battery, charger, and 1/4 inch impact driver"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B07ZK6PM4N?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T06:01:55+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B07GC96BCN",
+      "en_title": "OraVet Dental Chews for Large Dogs 30 Count 2-Pack",
+      "category": "Pets",
+      "bullets": [
+        "BOGO deal on two 30-count packs",
+        "Designed for large dogs 50 pounds and up",
+        "Save extra with Subscribe and Save options"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B07GC96BCN?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T06:01:44+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0DVM3BJHK",
+      "en_title": "SAMSUNG 27-inch Odyssey QD-OLED G8 4K Gaming Monitor",
+      "category": "Tech",
+      "bullets": [
+        "Stunning 4K resolution with vibrant QD-OLED display technology",
+        "Ultra-smooth 240Hz refresh rate for competitive gaming",
+        "Blazing-fast 0.03ms response time with DisplayHDR True Black 400"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0DVM3BJHK?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T06:01:39+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0DYD56G2Y",
+      "en_title": "DJI Osmo Nano Standard Combo (128GB)",
+      "category": "Tech",
+      "bullets": [
+        "Features a 4K wearable camera design",
+        "Equipped with a 1/1.3-inch sensor",
+        "Includes 128GB of storage capacity"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0DYD56G2Y?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T06:01:34+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B07BKLWYZS",
+      "en_title": "Samsonite Freeform 28-Inch Large Checked Spinner Luggage",
+      "category": "Outdoors",
+      "bullets": [
+        "Durable checked suitcase in navy blue with dual 360-degree spinner wheels",
+        "Extra savings available when applying coupon code TRAVELTUES20",
+        "Includes a free travel item choice of Amazon Fire TV Select Stick"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B07BKLWYZS?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T06:01:33+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0HMWQPZ6W",
+      "en_title": "TODOYONUS Incline Treadmill for Home",
+      "category": "Health & Beauty",
+      "bullets": [
+        "99 percent pre-assembled for quick setup",
+        "Features 18 percent auto incline",
+        "Supports up to 400 lbs"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0HMWQPZ6W?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T06:01:33+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0HSTHNNBP",
+      "en_title": "TODOYONUS Magnetic Exercise Bike",
+      "category": "Health & Beauty",
+      "bullets": [
+        "0 to 100 resistance levels",
+        "Silent belt drive mechanism",
+        "Supports up to 300 lbs capacity"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0HSTHNNBP?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T06:01:33+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
       "featured": false
     },
     {
@@ -1248,6 +1353,21 @@
       "featured": false
     },
     {
+      "asin": "B0FKTRDXBB",
+      "en_title": "Gabby's Dollhouse Fairylandia Fairy & Pandy Paws Rings 2-Pack",
+      "category": "Toys & Games",
+      "bullets": [
+        "Features favorite characters Fairy and Pandy Paws",
+        "Fun 2-pack ring set for kids",
+        "Great gift for fans of Gabby's Dollhouse"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0FKTRDXBB?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T06:01:25+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B0CTKYWV8V",
       "en_title": "Nike Unisex Big Kids Elite 23",
       "category": "Fashion",
@@ -1368,21 +1488,6 @@
       "featured": false
     },
     {
-      "asin": "1421428709",
-      "en_title": "Gamer Nation: Video Games and American Culture",
-      "category": "Toys & Games",
-      "bullets": [
-        "Explore video games and American culture",
-        "Engaging read for gaming enthusiasts",
-        "Discover cultural impacts of gaming"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1421428709?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T08:36:14+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0B3J9Z9KG",
       "en_title": "Hudson Baby Unisex Baby Plush Sleeveless Elephants 18-24 Months",
       "category": "Fashion",
@@ -1393,21 +1498,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0B3J9Z9KG?tag=dailysmar0dac-20",
       "created_at": "2026-12-01T18:01:44+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0CJT7X1S9",
-      "en_title": "Root Candles 2-Count Unscented 9-Inch Beeswax",
-      "category": "Home",
-      "bullets": [
-        "Crafted from quality beeswax",
-        "Convenient 2-count 9-inch pack",
-        "Clean-burning and unscented design"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CJT7X1S9?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T14:59:50+00:00",
       "badge": "Big price drop",
       "is_new": false,
       "featured": false
@@ -1683,21 +1773,6 @@
       "featured": false
     },
     {
-      "asin": "1465266607",
-      "en_title": "Experiments in Environmental Science",
-      "category": "Toys & Games",
-      "bullets": [
-        "Engaging experiments in environmental science",
-        "Hands-on learning experience for kids",
-        "Explore ecology and nature concepts"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1465266607?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T08:36:14+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B000E0I4WM",
       "en_title": "Hefty Cinch Sak Extra Large Trash Bags 20 Count Pack of 6",
       "category": "Home",
@@ -1803,21 +1878,6 @@
       "featured": false
     },
     {
-      "asin": "B09GVHFJZN",
-      "en_title": "ARTEZA Paint by Numbers Kit",
-      "category": "Home",
-      "bullets": [
-        "Includes all needed paints and brushes",
-        "Great for home or office decor",
-        "Relaxing creative activity"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B09GVHFJZN?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T06:01:25+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "0199682461",
       "en_title": "New Frontiers in Open Innovation by Chesbrough",
       "category": "Office",
@@ -1878,21 +1938,6 @@
       "featured": false
     },
     {
-      "asin": "B0CK562MYF",
-      "en_title": "Neutrogena Oil-Free Eye Makeup Remover & Cleanser, 2 Pack",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Gentle eye makeup remover and cleanser",
-        "Comes in a convenient 2-pack",
-        "Oil-free formula"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CK562MYF?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T14:59:50+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B07L9RW1F9",
       "en_title": "Bernat Alize Blanket-EZ Yarn, Powder Pink",
       "category": "Home",
@@ -1923,21 +1968,6 @@
       "featured": false
     },
     {
-      "asin": "B09GWDTH37",
-      "en_title": "K2 Skate Vo2 S 90",
-      "category": "Outdoors",
-      "bullets": [
-        "High-performance inline skates by K2 Skate",
-        "Vo2 S 90 model designed for smooth rolling",
-        "Currently on markdown on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B09GWDTH37?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T06:01:25+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B0CX56DY6R",
       "en_title": "ZEDODIER Tank Top Hanger",
       "category": "Home",
@@ -1950,21 +1980,6 @@
       "created_at": "2026-12-03T00:01:36+00:00",
       "badge": null,
       "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0CLHCBJWZ",
-      "en_title": "Xprite 4FT CB Radio Antenna for Polaris RZR Can-Am Jeep",
-      "category": "Automotive",
-      "bullets": [
-        "Designed for Polaris RZR, Can-Am, Buggy, and Jeep vehicles",
-        "4-foot CB radio antenna for reliable communication",
-        "Currently marked down 15% off the original price"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CLHCBJWZ?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T14:59:50+00:00",
-      "badge": "Price drop",
-      "is_new": false,
       "featured": false
     },
     {
@@ -1998,6 +2013,21 @@
       "featured": false
     },
     {
+      "asin": "B0FMF6ZXSY",
+      "en_title": "IPOW Pet Heated Water Bowl BPA-Free Spill-Proof Green",
+      "category": "Pets",
+      "bullets": [
+        "BPA-free construction for safe daily use",
+        "Spill-proof design helps keep floors clean",
+        "Heated water bowl keeps pets hydrated in winter"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0FMF6ZXSY?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T06:01:46+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "0811710939",
       "en_title": "Embroidery Basics: A NeedleKnowledge Book",
       "category": "Other",
@@ -2023,6 +2053,36 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B08JHLDTWL?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T07:02:36+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0FSNRF3XR",
+      "en_title": "Memoire Archives x Bubbly Brunch Eau De Parfum 1.7 oz",
+      "category": "Health & Beauty",
+      "bullets": [
+        "1.7 fluid ounce size for everyday wear",
+        "Bubbly Brunch fragrance blend by Memoire Archives",
+        "Eau de parfum formulation for lasting scent"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0FSNRF3XR?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T06:01:46+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "0415791081",
+      "en_title": "Small States and International Relations and Global Politics",
+      "category": "Office",
+      "bullets": [
+        "Covers global politics and international relations",
+        "Focuses on the role of small states in the world",
+        "Essential reading for students and scholars"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/0415791081?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T06:01:46+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -2238,21 +2298,6 @@
       "featured": false
     },
     {
-      "asin": "B09GG9LRQX",
-      "en_title": "Lavazza Professional Cucumber Mint Freshpack, 100/CT",
-      "category": "Kitchen",
-      "bullets": [
-        "Cucumber mint flavor",
-        "Freshpack design",
-        "100 count per carton"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B09GG9LRQX?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T06:01:25+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "1840686936",
       "en_title": "Beasts And Beauties: Cinema's Monsters, Killer Apes & Missing Links",
       "category": "Other",
@@ -2278,21 +2323,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B004J3X47A?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T12:01:48+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B09GKNW77B",
-      "en_title": "Robitussin Children's Elderberry Chest Congestion DM 4 fl oz",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Formulated for children",
-        "Elderberry flavor",
-        "4 fluid ounce bottle"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B09GKNW77B?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T06:01:25+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -2388,6 +2418,21 @@
       "featured": false
     },
     {
+      "asin": "B09GVHFJZN",
+      "en_title": "ARTEZA Paint by Numbers Kit",
+      "category": "Home",
+      "bullets": [
+        "Includes all needed paints and brushes",
+        "Great for home or office decor",
+        "Relaxing creative activity"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B09GVHFJZN?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T06:01:25+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B07KPZWBQL",
       "en_title": "GUM Proxabrush Go-Betweens Interdental Brushes, 10 Count (6 Pack)",
       "category": "Health & Beauty",
@@ -2433,21 +2478,6 @@
       "featured": false
     },
     {
-      "asin": "B0CKM7C4G3",
-      "en_title": "adidas Men's Short Sleeve Soccer Jersey",
-      "category": "Fashion",
-      "bullets": [
-        "Short sleeve design for casual wear",
-        "Power Red and Orlando City SC colors",
-        "Available in size Large"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CKM7C4G3?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T14:59:50+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B006MDQDDM",
       "en_title": "Acte V",
       "category": "Other",
@@ -2459,21 +2489,6 @@
       "affiliate_url": "https://www.amazon.com/dp/B006MDQDDM?tag=dailysmar0dac-20",
       "created_at": "2026-12-01T12:01:41+00:00",
       "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0CGGQ1B47",
-      "en_title": "Dorman 425-209 Steering Coupling for Select Dodge and Plymouth Models",
-      "category": "Automotive",
-      "bullets": [
-        "Direct replacement for a proper fit",
-        "Engineered for reliable steering performance",
-        "Compatible with specific Dodge and Plymouth vehicles"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CGGQ1B47?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T14:59:50+00:00",
-      "badge": null,
       "is_new": false,
       "featured": false
     },
@@ -2583,16 +2598,16 @@
       "featured": false
     },
     {
-      "asin": "B07MC5BYLF",
-      "en_title": "Samsill 1 Inch 3 Ring Binder Portfolio",
-      "category": "Office",
+      "asin": "B09GWDTH37",
+      "en_title": "K2 Skate Vo2 S 90",
+      "category": "Outdoors",
       "bullets": [
-        "Versatile 1-inch 3-ring binder design",
-        "Functions as a portfolio, organizer, and planner",
-        "Great for keeping your notes and journal together"
+        "High-performance inline skates by K2 Skate",
+        "Vo2 S 90 model designed for smooth rolling",
+        "Currently on markdown on Amazon"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B07MC5BYLF?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T14:59:50+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B09GWDTH37?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T06:01:25+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2748,21 +2763,6 @@
       "featured": false
     },
     {
-      "asin": "1449786596",
-      "en_title": "God's Weigh to Your Ideal Body",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Focuses on your body glorifying God",
-        "Explores a faith-based approach to wellness",
-        "Helps you find your ideal balance"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1449786596?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T08:36:14+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "1975475992",
       "en_title": "Yosemite 2025 12x24 Inch Scenic Nature Calendar",
       "category": "Office",
@@ -2773,21 +2773,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/1975475992?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T00:01:55+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "1449090354",
-      "en_title": "Dad, Now What's for Dinner? Collection of Family Favorites",
-      "category": "Kitchen",
-      "bullets": [
-        "Collection of family favorite recipes",
-        "Great cooking gift idea for dads",
-        "Explore new dinner ideas"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1449090354?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T08:36:14+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2883,16 +2868,16 @@
       "featured": false
     },
     {
-      "asin": "B0CHL9DLB9",
-      "en_title": "Sophomore",
-      "category": "Other",
+      "asin": "B09GG9LRQX",
+      "en_title": "Lavazza Professional Cucumber Mint Freshpack, 100/CT",
+      "category": "Kitchen",
       "bullets": [
-        "Useful everyday item",
-        "Great addition to your routine",
-        "Check today's price on Amazon"
+        "Cucumber mint flavor",
+        "Freshpack design",
+        "100 count per carton"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CHL9DLB9?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T14:59:50+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B09GG9LRQX?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T06:01:25+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2908,6 +2893,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/1467128945?tag=dailysmar0dac-20",
       "created_at": "2026-12-01T08:36:14+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B09GKNW77B",
+      "en_title": "Robitussin Children's Elderberry Chest Congestion DM 4 fl oz",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Formulated for children",
+        "Elderberry flavor",
+        "4 fluid ounce bottle"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B09GKNW77B?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T06:01:25+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
