@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-03T10:04-05:00",
+  "updated_et": "2026-12-03T13:03-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
     {
@@ -14,7 +14,7 @@
       "affiliate_url": "https://www.amazon.com/dp/B00NC6TQE0?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T18:01:43+00:00",
       "badge": "Big price drop",
-      "is_new": true,
+      "is_new": false,
       "featured": true
     },
     {
@@ -63,6 +63,141 @@
       "featured": true
     },
     {
+      "asin": "B000N321S8",
+      "en_title": "Performance Tool 3/8-Inch Drive 4mm Hex Bit Socket",
+      "category": "Tools",
+      "bullets": [
+        "Features a 3/8-inch drive",
+        "Equipped with a 4mm hex bit",
+        "Reliable addition to your toolbox"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B000N321S8?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T18:01:36+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0852VJ6RD",
+      "en_title": "VEHHE USB-C Arc Electric Candle Lighter",
+      "category": "Home",
+      "bullets": [
+        "Wind-resistant plasma arc technology",
+        "Flexible neck with safety lock design",
+        "Convenient LED battery display and hook storage"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0852VJ6RD?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T18:02:11+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0G48PY5QN",
+      "en_title": "Homture 10.1 Inch WiFi Digital Picture Frame HD Touchscreen",
+      "category": "Tech",
+      "bullets": [
+        "Full HD IPS touchscreen for clear photo viewing",
+        "WiFi connectivity for easy wireless photo sharing",
+        "Apply promo code 19KGEFNC at checkout for extra savings"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0G48PY5QN?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T18:02:01+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0HJ4XVZL8",
+      "en_title": "HOKOILN H9 Rechargeable 1100 Lumens Water-Resistant Headlamp",
+      "category": "Outdoors",
+      "bullets": [
+        "Bright 1100 lumens with spot and flood light options",
+        "Offers 11 lighting modes including red, green, and blue light",
+        "Built-in 2500mAh battery with convenient USB-C charging"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0HJ4XVZL8?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T18:01:55+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0H3CJDB5W",
+      "en_title": "Yeti Rambler 30 oz. Purple",
+      "category": "Kitchen",
+      "bullets": [
+        "Generous 30 oz. capacity for your favorite drinks",
+        "Eye-catching purple finish",
+        "Durable design for everyday use"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0H3CJDB5W?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T18:01:50+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0DSVNVKV5",
+      "en_title": "Topcee Double Sided Moisture Wicking Cooling Blanket",
+      "category": "Home",
+      "bullets": [
+        "Arc-Chill Q-Max greater than 0.5 cool fiber for hot sleepers",
+        "Oeko-TEX 100 percent certified soft and breathable material",
+        "Double-sided bed throw design for year-round comfort"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0DSVNVKV5?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T18:01:46+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0HH9N2Q3Y",
+      "en_title": "Remote Control Interactive Cat Toy and Treat Dispenser",
+      "category": "Pets",
+      "bullets": [
+        "Remote control interactive design keeps pets entertained",
+        "Moving treat dispenser rewards your cat or dog",
+        "Use promo code VTX2FNEB through 12/10/2026"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0HH9N2Q3Y?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T18:01:46+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0GDFT78X9",
+      "en_title": "YOEYOU Wireless Heated Nasal Mask",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Wireless design for convenient nighttime relaxation",
+        "Provides soothing warmth for dry air relief",
+        "Use promo code PPYD02LI and clip on-page coupon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0GDFT78X9?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T18:01:43+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0GVY83W8M",
+      "en_title": "EagleStone 5-in-1 Dinosaur Bean Bag Toss Game",
+      "category": "Toys & Games",
+      "bullets": [
+        "Features 5 fun games in one set including bean bag toss, ring toss, and sticky ball target",
+        "Folds flat for easy storage and portability",
+        "Designed for both indoor and outdoor play"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0GVY83W8M?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T18:01:38+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0FQTYRMY1",
       "en_title": "Lukaree 2 Pack Wormwood Black Walnut Cleanse Tincture",
       "category": "Health & Beauty",
@@ -75,7 +210,7 @@
       "created_at": "2026-12-03T15:02:17+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0H5KCJ164",
@@ -90,7 +225,7 @@
       "created_at": "2026-12-03T15:02:00+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0DMNWZCLR",
@@ -588,66 +723,6 @@
       "featured": false
     },
     {
-      "asin": "B0G6DSMFLF",
-      "en_title": "Sonoro Kate 100% Cotton Paisley Quilt Set King Size",
-      "category": "Home",
-      "bullets": [
-        "Made from 100% breathable cotton",
-        "Cozy and lightweight for all-season comfort",
-        "Includes one quilt and two pillow shams"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0G6DSMFLF?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T18:02:16+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0BTCZ2RR9",
-      "en_title": "Camkory Digital Camera FHD 1080P with 32G Card and 16X Zoom",
-      "category": "Tech",
-      "bullets": [
-        "FHD 1080P video resolution",
-        "Includes 32G memory card",
-        "Easy to use for kids with 16X zoom"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0BTCZ2RR9?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T18:02:16+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0HBPLV8XH",
-      "en_title": "Lockin Solar Smart Lock with Fingerprint and Handle",
-      "category": "Home",
-      "bullets": [
-        "Features solar charging capability for reliable power",
-        "Convenient fingerprint recognition for easy entry",
-        "Secure deadbolt design with an attached handle"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0HBPLV8XH?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T18:02:13+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0F83S6328",
-      "en_title": "LEUOA Bug Catcher for Kids with 6X Magnifier",
-      "category": "Toys & Games",
-      "bullets": [
-        "Features a built-in 6X magnifier for detailed bug viewing",
-        "Great STEM educational toy for kids exploration",
-        "Available at a special discount using checkout code"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0F83S6328?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T18:01:45+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B0CWVZKMQ7",
       "en_title": "House on Rockingham [DVD]",
       "category": "Other",
@@ -735,6 +810,66 @@
       "created_at": "2026-12-03T06:01:56+00:00",
       "badge": "Hot deal",
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0G6DSMFLF",
+      "en_title": "Sonoro Kate 100% Cotton Paisley Quilt Set King Size",
+      "category": "Home",
+      "bullets": [
+        "Made from 100% breathable cotton",
+        "Cozy and lightweight for all-season comfort",
+        "Includes one quilt and two pillow shams"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0G6DSMFLF?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T18:02:16+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0BTCZ2RR9",
+      "en_title": "Camkory Digital Camera FHD 1080P with 32G Card and 16X Zoom",
+      "category": "Tech",
+      "bullets": [
+        "FHD 1080P video resolution",
+        "Includes 32G memory card",
+        "Easy to use for kids with 16X zoom"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0BTCZ2RR9?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T18:02:16+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0HBPLV8XH",
+      "en_title": "Lockin Solar Smart Lock with Fingerprint and Handle",
+      "category": "Home",
+      "bullets": [
+        "Features solar charging capability for reliable power",
+        "Convenient fingerprint recognition for easy entry",
+        "Secure deadbolt design with an attached handle"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0HBPLV8XH?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T18:02:13+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0F83S6328",
+      "en_title": "LEUOA Bug Catcher for Kids with 6X Magnifier",
+      "category": "Toys & Games",
+      "bullets": [
+        "Features a built-in 6X magnifier for detailed bug viewing",
+        "Great STEM educational toy for kids exploration",
+        "Available at a special discount using checkout code"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0F83S6328?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T18:01:45+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
       "featured": false
     },
     {
@@ -1173,36 +1308,6 @@
       "featured": false
     },
     {
-      "asin": "B0D7GJV2HB",
-      "en_title": "Mens Winter Boots Insulated Waterproof Snow Boot",
-      "category": "Fashion",
-      "bullets": [
-        "Insulated design to keep your feet warm",
-        "Waterproof construction for snow and wet weather",
-        "Secure lace-up style for a snug fit"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0D7GJV2HB?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T21:02:04+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0HJ1W15T6",
-      "en_title": "Estefanlo Cordless Hand Massager with Heat",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Features soothing heat and compression",
-        "Includes 3 modes and 2 heat levels",
-        "Comes with a washable silicone liner"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0HJ1W15T6?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T21:01:42+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B000SRKB22",
       "en_title": "Stash Tea Wild Raspberry Hibiscus - 20 Count",
       "category": "Kitchen",
@@ -1243,21 +1348,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B01J6BZT68?tag=dailysmar0dac-20",
       "created_at": "2026-12-03T11:44:09+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0B94PP4MW",
-      "en_title": "Arena Unisex Teen Kids Junior Training Fins",
-      "category": "Outdoors",
-      "bullets": [
-        "Designed specifically for kids and teens",
-        "Ideal for swimming and swim training",
-        "Sky blue colorway in size 12.5-13.5 US"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0B94PP4MW?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T18:01:43+00:00",
       "badge": "Big price drop",
       "is_new": true,
       "featured": false
@@ -1308,21 +1398,6 @@
       "featured": false
     },
     {
-      "asin": "B0CTKYWV8V",
-      "en_title": "Nike Unisex Big Kids Elite 23",
-      "category": "Fashion",
-      "bullets": [
-        "Designed for boys and girls",
-        "Classic white and black colorway",
-        "Available in small size"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CTKYWV8V?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T18:01:43+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B08234GFLV",
       "en_title": "d-c-fix Decorative Marble Film Roll 17\" x 78\" 4-Pack",
       "category": "Home",
@@ -1333,21 +1408,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B08234GFLV?tag=dailysmar0dac-20",
       "created_at": "2026-12-03T12:01:39+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B00JB0A3KW",
-      "en_title": "Conversations",
-      "category": "Other",
-      "bullets": [
-        "Great option for your reading and collection",
-        "Currently marked down on Amazon",
-        "Discover more details online today"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B00JB0A3KW?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T18:01:43+00:00",
       "badge": "Big price drop",
       "is_new": true,
       "featured": false
@@ -1365,21 +1425,6 @@
       "created_at": "2026-12-03T11:44:09+00:00",
       "badge": "Big price drop",
       "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "3954810646",
-      "en_title": "Essential Solos for Tenor and",
-      "category": "Other",
-      "bullets": [
-        "Essential solos for tenor practice",
-        "Advance Music publication",
-        "Great addition to your sheet music library"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/3954810646?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T00:01:55+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
       "featured": false
     },
     {
@@ -1503,6 +1548,21 @@
       "featured": false
     },
     {
+      "asin": "B0B94PP4MW",
+      "en_title": "Arena Unisex Teen Kids Junior Training Fins",
+      "category": "Outdoors",
+      "bullets": [
+        "Designed specifically for kids and teens",
+        "Ideal for swimming and swim training",
+        "Sky blue colorway in size 12.5-13.5 US"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0B94PP4MW?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T18:01:43+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B01BI6S0CO",
       "en_title": "12 Inch Emoji Poop Pillow",
       "category": "Home",
@@ -1518,16 +1578,46 @@
       "featured": false
     },
     {
-      "asin": "B0D73XVRCP",
-      "en_title": "Iwata Digital WS400 Series S2 Clear 1.3 HD Spray Gun",
-      "category": "Tools",
+      "asin": "B0CTKYWV8V",
+      "en_title": "Nike Unisex Big Kids Elite 23",
+      "category": "Fashion",
       "bullets": [
-        "Digital display for precise control",
-        "1.3 HD spray gun performance",
-        "Designed for clear coat applications"
+        "Designed for boys and girls",
+        "Classic white and black colorway",
+        "Available in small size"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B0D73XVRCP?tag=dailysmar0dac-20",
+      "affiliate_url": "https://www.amazon.com/dp/B0CTKYWV8V?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T18:01:43+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B00JB0A3KW",
+      "en_title": "Conversations",
+      "category": "Other",
+      "bullets": [
+        "Great option for your reading and collection",
+        "Currently marked down on Amazon",
+        "Discover more details online today"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B00JB0A3KW?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T18:01:43+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0078U9808",
+      "en_title": "Yukon Gear & Axle YA F880017 Differential 1541H Alloy",
+      "category": "Automotive",
+      "bullets": [
+        "Features durable 1541H alloy construction",
+        "Designed for specific differential applications",
+        "Currently marked down on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0078U9808?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T18:01:36+00:00",
       "badge": "Price drop",
       "is_new": true,
       "featured": false
@@ -1593,66 +1683,6 @@
       "featured": false
     },
     {
-      "asin": "B0BBS57V3T",
-      "en_title": "Under Armour Men's Essential Fleece Joggers",
-      "category": "Fashion",
-      "bullets": [
-        "Comfortable fleece fabric",
-        "Essential style for daily wear",
-        "Classic black color in medium"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0BBS57V3T?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T18:01:43+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0GSBJNTXM",
-      "en_title": "GE Profile Opal Nugget Ice Maker with XL Side Tank",
-      "category": "Kitchen",
-      "bullets": [
-        "Produces up to 38 lbs of nugget ice per day",
-        "Includes an XL side tank for extra capacity",
-        "Compact countertop design fits easily anywhere"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0GSBJNTXM?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T21:01:40+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0GSBNZLCS",
-      "en_title": "GE Profile Opal Nugget Ice Maker with Side Tank",
-      "category": "Kitchen",
-      "bullets": [
-        "Makes crunchable nugget ice",
-        "Includes extra-large side tank",
-        "Produces up to 38 lbs per day"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0GSBNZLCS?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T21:01:40+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0GSB79NH6",
-      "en_title": "GE Profile Opal Nugget Ice Maker with Side Tank",
-      "category": "Kitchen",
-      "bullets": [
-        "Makes crunchable nugget ice",
-        "Includes extra-large side tank",
-        "Produces up to 38 lbs per day"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0GSB79NH6?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T21:01:40+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "0810886189",
       "en_title": "Georges Bizet: A Biography",
       "category": "Other",
@@ -1665,21 +1695,6 @@
       "created_at": "2026-12-02T09:01:29+00:00",
       "badge": "Big price drop",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0BGVNGKZV",
-      "en_title": "Under Armour Men's Rival Fleece OD Green/White X-Large",
-      "category": "Fashion",
-      "bullets": [
-        "Made by Under Armour for men",
-        "Size X-Large in OD Green and White",
-        "Classic fleece style for comfort"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0BGVNGKZV?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T18:01:43+00:00",
-      "badge": "Price drop",
-      "is_new": true,
       "featured": false
     },
     {
@@ -1725,21 +1740,6 @@
       "created_at": "2026-12-02T21:01:47+00:00",
       "badge": "Price drop",
       "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0H38CKSXV",
-      "en_title": "VEVOR Beach Cart with 10 Inch Solid Wheels",
-      "category": "Outdoors",
-      "bullets": [
-        "Equipped with large 10-inch solid wheels",
-        "Designed for easy gear transport on sand",
-        "Sturdy construction for outdoor trips"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0H38CKSXV?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T21:01:40+00:00",
-      "badge": "Price drop",
-      "is_new": false,
       "featured": false
     },
     {
@@ -1833,6 +1833,21 @@
       "featured": false
     },
     {
+      "asin": "B0D73XVRCP",
+      "en_title": "Iwata Digital WS400 Series S2 Clear 1.3 HD Spray Gun",
+      "category": "Tools",
+      "bullets": [
+        "Digital display for precise control",
+        "1.3 HD spray gun performance",
+        "Designed for clear coat applications"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0D73XVRCP?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T18:01:43+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B096MND3PY",
       "en_title": "HEAD Synthetic Gut Tennis String 17 Gauge Pink",
       "category": "Outdoors",
@@ -1920,6 +1935,21 @@
       "created_at": "2026-12-03T06:01:46+00:00",
       "badge": null,
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0BBS57V3T",
+      "en_title": "Under Armour Men's Essential Fleece Joggers",
+      "category": "Fashion",
+      "bullets": [
+        "Comfortable fleece fabric",
+        "Essential style for daily wear",
+        "Classic black color in medium"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0BBS57V3T?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T18:01:43+00:00",
+      "badge": "Price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -2073,16 +2103,16 @@
       "featured": false
     },
     {
-      "asin": "4088841964",
-      "en_title": "One Piece Volume 109 Japanese Manga",
-      "category": "Toys & Games",
+      "asin": "B0BGVNGKZV",
+      "en_title": "Under Armour Men's Rival Fleece OD Green/White X-Large",
+      "category": "Fashion",
       "bullets": [
-        "Japanese language edition",
-        "Volume 109 of the One Piece manga series",
-        "Add to your manga collection today"
+        "Made by Under Armour for men",
+        "Size X-Large in OD Green and White",
+        "Classic fleece style for comfort"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/4088841964?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T00:01:55+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B0BGVNGKZV?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T18:01:43+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
@@ -2130,21 +2160,6 @@
       "created_at": "2026-12-02T09:01:29+00:00",
       "badge": "Price drop",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0BJW11J3R",
-      "en_title": "SKL Home Welcome to The Show Hand Towel Set",
-      "category": "Home",
-      "bullets": [
-        "Decorative hand towel set by SKL Home",
-        "Great addition to your bathroom decor",
-        "Welcome to The Show design"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0BJW11J3R?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T18:01:43+00:00",
-      "badge": null,
-      "is_new": true,
       "featured": false
     },
     {
@@ -2253,6 +2268,21 @@
       "featured": false
     },
     {
+      "asin": "B0B7KZSY2T",
+      "en_title": "ASENKU Dog Winter Coat Fleece for Small Medium Large Dogs",
+      "category": "Pets",
+      "bullets": [
+        "Designed for small, medium, and large dogs",
+        "Fleece material provides winter warmth",
+        "Comfortable fit for cold weather"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0B7KZSY2T?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T18:01:36+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B004BFFSYS",
       "en_title": "BAZIC Retractable Sketching Pens 2-Pack 4-Packs",
       "category": "Office",
@@ -2265,6 +2295,21 @@
       "created_at": "2026-12-02T12:01:48+00:00",
       "badge": "Price drop",
       "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0078U9WEU",
+      "en_title": "Yukon Gear & Axle Car Differential 1541H Alloy",
+      "category": "Automotive",
+      "bullets": [
+        "Made with durable 1541H alloy",
+        "Designed for reliable car differential performance",
+        "Quality part from Yukon Gear & Axle"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0078U9WEU?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T18:01:36+00:00",
+      "badge": null,
+      "is_new": true,
       "featured": false
     },
     {
@@ -2430,51 +2475,6 @@
       "created_at": "2026-12-03T00:01:36+00:00",
       "badge": null,
       "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "1963183150",
-      "en_title": "How Do You Roll Your R's?: A S...with Confidence (Si Sabo Kids)",
-      "category": "Toys & Games",
-      "bullets": [
-        "Learn to roll your R's with confidence",
-        "Designed for kids to master pronunciation",
-        "Great new addition to your child's book collection"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1963183150?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T00:01:55+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B07FPZ8ZD9",
-      "en_title": "Mechanix Wear Durahide M-Pact Work Gloves, Large Brown",
-      "category": "Tools",
-      "bullets": [
-        "DuraHide leather construction for extreme durability",
-        "M-Pact impact protection safeguards your hands",
-        "Designed for heavy-duty work and reliable grip"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B07FPZ8ZD9?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T21:01:40+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B07F6CBXQ2",
-      "en_title": "Chef Craft Classic Cupcake Liners, 50 Count, Dark Green",
-      "category": "Kitchen",
-      "bullets": [
-        "50 count dark green cupcake liners",
-        "Classic baking essential for treats",
-        "Great for everyday use or parties"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B07F6CBXQ2?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T21:01:40+00:00",
-      "badge": null,
-      "is_new": false,
       "featured": false
     },
     {
@@ -2658,6 +2658,21 @@
       "featured": false
     },
     {
+      "asin": "B0BJW11J3R",
+      "en_title": "SKL Home Welcome to The Show Hand Towel Set",
+      "category": "Home",
+      "bullets": [
+        "Decorative hand towel set by SKL Home",
+        "Great addition to your bathroom decor",
+        "Welcome to The Show design"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0BJW11J3R?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T18:01:43+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B0044SH08Y",
       "en_title": "School Smart 3-Hole Punched Filler Paper, Blue, 100 Sheets",
       "category": "Office",
@@ -2684,21 +2699,6 @@
       "affiliate_url": "https://www.amazon.com/dp/B0BQHSRH2H?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T15:01:52+00:00",
       "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "6078614452",
-      "en_title": "La canción del lobo (Spanish Edition)",
-      "category": "Other",
-      "bullets": [
-        "Spanish edition book format",
-        "Engaging reading experience",
-        "Available for purchase on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/6078614452?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T00:01:55+00:00",
-      "badge": "Price drop",
       "is_new": false,
       "featured": false
     },
