@@ -1,22 +1,7 @@
 {
-  "updated_et": "2026-12-03T06:45-05:00",
+  "updated_et": "2026-12-03T07:03-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
-    {
-      "asin": "B0G7LGQ8Y7",
-      "en_title": "Glitch Ditch 88 [Blu-ray]",
-      "category": "Tech",
-      "bullets": [
-        "Format: Blu-ray",
-        "Great addition to your movie collection",
-        "Currently heavily discounted"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0G7LGQ8Y7?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T15:01:48+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": true
-    },
     {
       "asin": "B00NC6TQE0",
       "en_title": "Sinful: A New York City Romance - Complete Series",
@@ -43,6 +28,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B01FAKPTCS?tag=dailysmar0dac-20",
       "created_at": "2026-12-03T11:44:09+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B000P18UJC",
+      "en_title": "Freud Double Flute Straight Bit 1/4 Inch Shank",
+      "category": "Tools",
+      "bullets": [
+        "Features a 1/4 inch shank for precision work",
+        "Double flute design for smooth cutting performance",
+        "Reliable router bit for woodworking projects"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B000P18UJC?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T12:01:39+00:00",
       "badge": "Big price drop",
       "is_new": true,
       "featured": true
@@ -1173,21 +1173,6 @@
       "featured": false
     },
     {
-      "asin": "B0H5JSPD7R",
-      "en_title": "COOFANDY Men's Slim Fit Turtleneck Sweater",
-      "category": "Fashion",
-      "bullets": [
-        "Slim fit casual dress knitted design",
-        "Lightweight and thermal classic wear",
-        "Long sleeve textured turtleneck style"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0H5JSPD7R?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T15:02:45+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B000SRKB22",
       "en_title": "Stash Tea Wild Raspberry Hibiscus - 20 Count",
       "category": "Kitchen",
@@ -1263,6 +1248,36 @@
       "featured": false
     },
     {
+      "asin": "B00U1RZ9CG",
+      "en_title": "Samsung DE47-00006A Microwave Part",
+      "category": "Kitchen",
+      "bullets": [
+        "Compatible with Samsung, Maytag, and Kenmore microwaves",
+        "Direct replacement part for your kitchen appliance",
+        "Currently marked down by over 25 percent"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B00U1RZ9CG?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T12:01:39+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B00US3SLX2",
+      "en_title": "Clara Clark 4 Piece Sheet Set",
+      "category": "Home",
+      "bullets": [
+        "Wrinkle resistant fabric keeps your bed looking neat",
+        "Fade and stain resistant for long-lasting use",
+        "Complete 4 piece sheet set for your bedroom"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B00US3SLX2?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T12:01:39+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0FKTRDXBB",
       "en_title": "Gabby's Dollhouse Fairylandia Fairy & Pandy Paws Rings 2-Pack",
       "category": "Toys & Games",
@@ -1288,6 +1303,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0CTKYWV8V?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T18:01:43+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B08234GFLV",
+      "en_title": "d-c-fix Decorative Marble Film Roll 17\" x 78\" 4-Pack",
+      "category": "Home",
+      "bullets": [
+        "Decorative marble design",
+        "Dimensions: 17\" x 78\" per roll",
+        "Convenient 4-pack bundle"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B08234GFLV?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T12:01:39+00:00",
       "badge": "Big price drop",
       "is_new": true,
       "featured": false
@@ -1353,21 +1383,6 @@
       "featured": false
     },
     {
-      "asin": "B099FK3WQB",
-      "en_title": "Tramontina OnyxPro Hard Anodized Small Sauce Pan with Lid",
-      "category": "Kitchen",
-      "bullets": [
-        "Durable hard anodized construction",
-        "Includes a matching lid",
-        "Compact small sauce pan size"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B099FK3WQB?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T15:01:48+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "020575516X",
       "en_title": "Social Work Practice: A Generalist Approach",
       "category": "Office",
@@ -1398,6 +1413,36 @@
       "featured": false
     },
     {
+      "asin": "B000PSJCQA",
+      "en_title": "Sun",
+      "category": "Other",
+      "bullets": [
+        "Great product available now",
+        "Popular online find",
+        "Check today's price on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B000PSJCQA?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T12:01:39+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B00H3PN106",
+      "en_title": "Safavieh Chatham Collection Premium Wool Area Rug (2'3\" x 5')",
+      "category": "Home",
+      "bullets": [
+        "Made with premium wool fibers",
+        "Classic Chatham collection style",
+        "Compact 2 foot 3 inch by 5 foot size"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B00H3PN106?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T12:01:39+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B000BH4YS6",
       "en_title": "Disciple of the Heinous Path",
       "category": "Other",
@@ -1409,6 +1454,21 @@
       "affiliate_url": "https://www.amazon.com/dp/B000BH4YS6?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T21:01:47+00:00",
       "badge": "Big price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0CNTM7HDT",
+      "en_title": "SharkBite Max 3/4 Inch 90 Degree Elbow",
+      "category": "Tools",
+      "bullets": [
+        "Compatible with PEX, CPVC, PE-RT, and HDPE",
+        "Reliable 3/4 inch 90 degree elbow design",
+        "Currently marked down on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CNTM7HDT?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T12:01:39+00:00",
+      "badge": "Price drop",
       "is_new": true,
       "featured": false
     },
@@ -1443,21 +1503,6 @@
       "featured": false
     },
     {
-      "asin": "B0B3J9Z9KG",
-      "en_title": "Hudson Baby Unisex Baby Plush Sleeveless Elephants 18-24 Months",
-      "category": "Fashion",
-      "bullets": [
-        "Made with plush fabric for warmth",
-        "Adorable elephant design",
-        "Fits babies 18-24 months"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0B3J9Z9KG?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T18:01:44+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B01BI6S0CO",
       "en_title": "12 Inch Emoji Poop Pillow",
       "category": "Home",
@@ -1470,36 +1515,6 @@
       "created_at": "2026-12-03T11:44:09+00:00",
       "badge": "Price drop",
       "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0G5WMJ1CX",
-      "en_title": "OSTBA 1500W 6 Element Infrared Cabinet Heater with Remote",
-      "category": "Home",
-      "bullets": [
-        "Powerful 1500W heating capacity",
-        "Equipped with 6 infrared elements",
-        "Includes convenient remote control"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0G5WMJ1CX?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T15:01:48+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0FQMCJSPQ",
-      "en_title": "Aurora Adorable Palm Pals Dot Birthday Gift - Blue 5 Inches",
-      "category": "Toys & Games",
-      "bullets": [
-        "Measures a compact 5 inches in size",
-        "Fun blue color perfect for birthdays",
-        "Part of the popular Palm Pals collection"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FQMCJSPQ?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T15:01:48+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
       "featured": false
     },
     {
@@ -1548,6 +1563,21 @@
       "featured": false
     },
     {
+      "asin": "B000IRGKUY",
+      "en_title": "Traditional Medicinals Healthy Digestion Tea, 16 Bags",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Contains 16 tea bags",
+        "Supports healthy digestion",
+        "Traditional herbal blend"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B000IRGKUY?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T12:01:39+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B09C8Q9436",
       "en_title": "SHA CERLIN King Bed Frame White",
       "category": "Home",
@@ -1558,6 +1588,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B09C8Q9436?tag=dailysmar0dac-20",
       "created_at": "2026-12-03T09:01:30+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B00FXBTAHK",
+      "en_title": "Drill America Dew Series Powerless Countersink 5/8-60",
+      "category": "Tools",
+      "bullets": [
+        "Dew Series tool from Drill America",
+        "Powerless countersink design",
+        "5/8-60 specification"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B00FXBTAHK?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T12:01:39+00:00",
       "badge": "Price drop",
       "is_new": true,
       "featured": false
@@ -1698,36 +1743,6 @@
       "featured": false
     },
     {
-      "asin": "B0B4BDD61Q",
-      "en_title": "A Voyage Through Time (Live)",
-      "category": "Other",
-      "bullets": [
-        "Live performance recording",
-        "Great addition to your collection",
-        "Check today's discounted price"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0B4BDD61Q?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T18:01:44+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0CCK77W7B",
-      "en_title": "Too Hot",
-      "category": "Other",
-      "bullets": [
-        "Great utility for everyday needs",
-        "Conveniently available on Amazon",
-        "Check today's price to save"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CCK77W7B?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T18:01:44+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B000E0I4WM",
       "en_title": "Hefty Cinch Sak Extra Large Trash Bags 20 Count Pack of 6",
       "category": "Home",
@@ -1738,21 +1753,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B000E0I4WM?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T21:01:47+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B004BFFSYS",
-      "en_title": "BAZIC Retractable Sketching Pens 2-Pack 4-Packs",
-      "category": "Office",
-      "bullets": [
-        "Retractable design for convenience",
-        "Great for sketching and writing",
-        "Comes in a convenient multi-pack"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B004BFFSYS?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T12:01:48+00:00",
       "badge": "Price drop",
       "is_new": true,
       "featured": false
@@ -1799,21 +1799,6 @@
       "affiliate_url": "https://www.amazon.com/dp/1974749142?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T00:01:55+00:00",
       "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0FS6C8385",
-      "en_title": "NUNU LAB Shoe Storage Cabinet for Entryway",
-      "category": "Home",
-      "bullets": [
-        "Keeps your entryway and hallway organized",
-        "Sleek black finish fits modern living rooms",
-        "Durable design for everyday shoe storage"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FS6C8385?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T15:01:48+00:00",
-      "badge": "Price drop",
       "is_new": false,
       "featured": false
     },
@@ -1983,6 +1968,21 @@
       "featured": false
     },
     {
+      "asin": "B00YPLCZF8",
+      "en_title": "SmileGoods Mint Waxed Dental Floss 72 Pack",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Mint flavored waxed dental floss",
+        "Convenient 12-yard size per pack",
+        "Bulk 72 pack ideal for adults and patients"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B00YPLCZF8?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T12:01:39+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0151F0FAI",
       "en_title": "Amana Menu Master Door Handle Kit",
       "category": "Kitchen",
@@ -2008,6 +2008,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B086P8DXSN?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T21:01:47+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B00FXN3344",
+      "en_title": "Drill America #16 High Speed Steel Drill Bit 12-Pack",
+      "category": "Tools",
+      "bullets": [
+        "High speed steel construction for durability",
+        "Handy 12-pack for multiple projects",
+        "KFD series design for reliable drilling performance"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B00FXN3344?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T12:01:39+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -2039,21 +2054,6 @@
       "affiliate_url": "https://www.amazon.com/dp/B0D27J4BYH?tag=dailysmar0dac-20",
       "created_at": "2026-12-03T00:01:36+00:00",
       "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "3659393835",
-      "en_title": "Fartlek and Interval Training in Field Hockey",
-      "category": "Other",
-      "bullets": [
-        "Useful guide for training",
-        "Focuses on field hockey",
-        "Great resource for athletes"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/3659393835?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T12:01:48+00:00",
-      "badge": "Price drop",
       "is_new": true,
       "featured": false
     },
@@ -2133,6 +2133,21 @@
       "featured": false
     },
     {
+      "asin": "B00KWGLNNU",
+      "en_title": "Volkswagen Fuel Tank Cap",
+      "category": "Automotive",
+      "bullets": [
+        "Genuine Volkswagen replacement fuel tank cap",
+        "Direct fit for part number 5C0-201-550E",
+        "Essential maintenance part for your vehicle"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B00KWGLNNU?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T12:01:39+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B01EZ1LOBS",
       "en_title": "Testors Non-Toxic Plastic Cement",
       "category": "Tools",
@@ -2143,21 +2158,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B01EZ1LOBS?tag=dailysmar0dac-20",
       "created_at": "2026-12-03T11:44:09+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0044SH08Y",
-      "en_title": "School Smart 3-Hole Punched Filler Paper, Blue, 100 Sheets",
-      "category": "Office",
-      "bullets": [
-        "Convenient 3-hole punched design",
-        "Standard 8 x 11 inches size",
-        "Contains 100 sheets per pack"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0044SH08Y?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T12:01:48+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -2223,36 +2223,6 @@
       "featured": false
     },
     {
-      "asin": "1735126705",
-      "en_title": "Mission: Career Transition for Government Professionals",
-      "category": "Office",
-      "bullets": [
-        "Designed for government professionals",
-        "Helpful guide for career changes",
-        "Available now on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1735126705?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T12:01:48+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "1840686936",
-      "en_title": "Beasts And Beauties: Cinema's Monsters, Killer Apes & Missing Links",
-      "category": "Other",
-      "bullets": [
-        "Explore cinema history and iconic creatures",
-        "Features deep dives into classic monster films",
-        "Great addition for movie fans and collectors"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1840686936?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T12:01:48+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "1447430085",
       "en_title": "A Guide to Perfume Production and Ingredients of Perfumery",
       "category": "Health & Beauty",
@@ -2283,33 +2253,18 @@
       "featured": false
     },
     {
-      "asin": "B004J3X47A",
-      "en_title": "Samson Meteor Mic USB Condenser Recording Desktop Microphone",
-      "category": "Tech",
+      "asin": "B004BFFSYS",
+      "en_title": "BAZIC Retractable Sketching Pens 2-Pack 4-Packs",
+      "category": "Office",
       "bullets": [
-        "USB condenser microphone for desktop recording",
-        "Great for podcasts, streaming, and music",
-        "Compact design for easy setup"
+        "Retractable design for convenience",
+        "Great for sketching and writing",
+        "Comes in a convenient multi-pack"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B004J3X47A?tag=dailysmar0dac-20",
+      "affiliate_url": "https://www.amazon.com/dp/B004BFFSYS?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T12:01:48+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "1990778127",
-      "en_title": "True Beauty, Vol. 6: A WEBTOON Unscrolled Graphic Novel",
-      "category": "Other",
-      "bullets": [
-        "Official WEBTOON Unscrolled graphic novel volume 6",
-        "Engaging full-color print format for fans of the series",
-        "Great addition to any graphic novel or comic book collection"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1990778127?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T12:01:48+00:00",
-      "badge": null,
-      "is_new": true,
+      "badge": "Price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -2323,21 +2278,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B000MUTAIQ?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T21:01:47+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "1947845497",
-      "en_title": "Thorn City: A Novel",
-      "category": "Other",
-      "bullets": [
-        "Engaging fiction novel",
-        "Discover the thrilling story",
-        "Great addition to your bookshelf"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1947845497?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T12:01:48+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -2523,21 +2463,6 @@
       "featured": false
     },
     {
-      "asin": "1948011662",
-      "en_title": "Plague Doctors: How Hawaii Battled the Pandemic",
-      "category": "Other",
-      "bullets": [
-        "Compelling read about Hawaii's historical response",
-        "Fascinating historical insights and details",
-        "Now on sale for a limited time"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1948011662?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T12:01:48+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B07FPZ8ZD9",
       "en_title": "Mechanix Wear Durahide M-Pact Work Gloves, Large Brown",
       "category": "Tools",
@@ -2598,36 +2523,6 @@
       "featured": false
     },
     {
-      "asin": "B0BK8N1YG1",
-      "en_title": "Fintie Case for iPad 10th Generation 10.9-inch",
-      "category": "Tech",
-      "bullets": [
-        "Designed specifically for the iPad 10th Generation 10.9-inch",
-        "Reliable protection for your tablet device",
-        "Sleek and functional everyday case design"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0BK8N1YG1?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T18:01:44+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "1848222602",
-      "en_title": "Bernard Berenson: Connoisseurship and the Art Market",
-      "category": "Other",
-      "bullets": [
-        "Explore the world of art connoisseurship",
-        "Discover insights into the art market",
-        "Essential reading for art enthusiasts"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1848222602?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T12:01:48+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "1514463849",
       "en_title": "SSN 14",
       "category": "Other",
@@ -2653,21 +2548,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0GRWHTQ92?tag=dailysmar0dac-20",
       "created_at": "2026-12-01T21:01:40+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0FQW47T32",
-      "en_title": "DWVO Solid Wood Cat Wall Shelves and Perches",
-      "category": "Pets",
-      "bullets": [
-        "Crafted from solid wood for durability",
-        "Provides engaging perches and shelving for cats",
-        "Helps create a vertical playground for your pet"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FQW47T32?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T15:01:48+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2718,18 +2598,18 @@
       "featured": false
     },
     {
-      "asin": "3659264474",
-      "en_title": "Extraction of Pectin from Lemon Peel",
+      "asin": "3659393835",
+      "en_title": "Fartlek and Interval Training in Field Hockey",
       "category": "Other",
       "bullets": [
-        "Learn the process of pectin extraction",
-        "Utilize lemon peel efficiently",
-        "Great reference material for projects"
+        "Useful guide for training",
+        "Focuses on field hockey",
+        "Great resource for athletes"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/3659264474?tag=dailysmar0dac-20",
+      "affiliate_url": "https://www.amazon.com/dp/3659393835?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T12:01:48+00:00",
-      "badge": null,
-      "is_new": true,
+      "badge": "Price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -2793,21 +2673,6 @@
       "featured": false
     },
     {
-      "asin": "B0FQW29N2F",
-      "en_title": "PlayShifu Orboot Core Interactive STEM Globe",
-      "category": "Toys & Games",
-      "bullets": [
-        "Interactive STEM science and geography learning toy",
-        "Engaging educational experience for kids",
-        "Fun way to explore the world"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FQW29N2F?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T15:01:48+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B003WLVHFQ",
       "en_title": "Wesley: A Heart Transformed Can Change the World",
       "category": "Other",
@@ -2823,18 +2688,18 @@
       "featured": false
     },
     {
-      "asin": "2070129586",
-      "en_title": "Chaka: Une epopee bantoue (French Edition)",
-      "category": "Other",
+      "asin": "B0044SH08Y",
+      "en_title": "School Smart 3-Hole Punched Filler Paper, Blue, 100 Sheets",
+      "category": "Office",
       "bullets": [
-        "Available in a French edition paperback format",
-        "Classic historical epic literature",
-        "Add this notable title to your personal reading list"
+        "Convenient 3-hole punched design",
+        "Standard 8 x 11 inches size",
+        "Contains 100 sheets per pack"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/2070129586?tag=dailysmar0dac-20",
+      "affiliate_url": "https://www.amazon.com/dp/B0044SH08Y?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T12:01:48+00:00",
       "badge": null,
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -2853,6 +2718,21 @@
       "featured": false
     },
     {
+      "asin": "1735126705",
+      "en_title": "Mission: Career Transition for Government Professionals",
+      "category": "Office",
+      "bullets": [
+        "Designed for government professionals",
+        "Helpful guide for career changes",
+        "Available now on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1735126705?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T12:01:48+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B09GG9LRQX",
       "en_title": "Lavazza Professional Cucumber Mint Freshpack, 100/CT",
       "category": "Kitchen",
@@ -2863,6 +2743,36 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B09GG9LRQX?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T06:01:25+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "1840686936",
+      "en_title": "Beasts And Beauties: Cinema's Monsters, Killer Apes & Missing Links",
+      "category": "Other",
+      "bullets": [
+        "Explore cinema history and iconic creatures",
+        "Features deep dives into classic monster films",
+        "Great addition for movie fans and collectors"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1840686936?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T12:01:48+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B004J3X47A",
+      "en_title": "Samson Meteor Mic USB Condenser Recording Desktop Microphone",
+      "category": "Tech",
+      "bullets": [
+        "USB condenser microphone for desktop recording",
+        "Great for podcasts, streaming, and music",
+        "Compact design for easy setup"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B004J3X47A?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T12:01:48+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2883,6 +2793,36 @@
       "featured": false
     },
     {
+      "asin": "1990778127",
+      "en_title": "True Beauty, Vol. 6: A WEBTOON Unscrolled Graphic Novel",
+      "category": "Other",
+      "bullets": [
+        "Official WEBTOON Unscrolled graphic novel volume 6",
+        "Engaging full-color print format for fans of the series",
+        "Great addition to any graphic novel or comic book collection"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1990778127?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T12:01:48+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "1947845497",
+      "en_title": "Thorn City: A Novel",
+      "category": "Other",
+      "bullets": [
+        "Engaging fiction novel",
+        "Discover the thrilling story",
+        "Great addition to your bookshelf"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1947845497?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T12:01:48+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "1960692003",
       "en_title": "SMOKY ESCAPE: Knoxville FBI - Book Three",
       "category": "Other",
@@ -2893,6 +2833,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/1960692003?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T00:01:55+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "1948011662",
+      "en_title": "Plague Doctors: How Hawaii Battled the Pandemic",
+      "category": "Other",
+      "bullets": [
+        "Compelling read about Hawaii's historical response",
+        "Fascinating historical insights and details",
+        "Now on sale for a limited time"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1948011662?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T12:01:48+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2938,6 +2893,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/0199746354?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T07:02:36+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "1848222602",
+      "en_title": "Bernard Berenson: Connoisseurship and the Art Market",
+      "category": "Other",
+      "bullets": [
+        "Explore the world of art connoisseurship",
+        "Discover insights into the art market",
+        "Essential reading for art enthusiasts"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1848222602?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T12:01:48+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2998,6 +2968,36 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/0262543141?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T07:02:36+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "3659264474",
+      "en_title": "Extraction of Pectin from Lemon Peel",
+      "category": "Other",
+      "bullets": [
+        "Learn the process of pectin extraction",
+        "Utilize lemon peel efficiently",
+        "Great reference material for projects"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/3659264474?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T12:01:48+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "2070129586",
+      "en_title": "Chaka: Une epopee bantoue (French Edition)",
+      "category": "Other",
+      "bullets": [
+        "Available in a French edition paperback format",
+        "Classic historical epic literature",
+        "Add this notable title to your personal reading list"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/2070129586?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T12:01:48+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
