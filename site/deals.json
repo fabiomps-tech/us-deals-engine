@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-03T07:03-05:00",
+  "updated_et": "2026-12-03T10:04-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
     {
@@ -63,34 +63,124 @@
       "featured": true
     },
     {
-      "asin": "B07FB5TJY3",
-      "en_title": "Comstock Simply Blueberry Pie Filling & Topping, 21 Oz",
-      "category": "Kitchen",
+      "asin": "B0FQTYRMY1",
+      "en_title": "Lukaree 2 Pack Wormwood Black Walnut Cleanse Tincture",
+      "category": "Health & Beauty",
       "bullets": [
-        "Convenient 21 ounce can of blueberry pie filling and topping",
-        "Made with real fruit for delicious flavor",
-        "Great for pies, desserts, and baking recipes"
+        "2-pack rapid gut detox tincture",
+        "Formulated with wormwood and black walnut",
+        "Includes garlic, pumpkin seeds, soursop, and oregano"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B07FB5TJY3?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T21:01:40+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
+      "affiliate_url": "https://www.amazon.com/dp/B0FQTYRMY1?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T15:02:17+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
       "featured": true
     },
     {
-      "asin": "B0CHT92L2V",
-      "en_title": "Delta Children Disney Minnie Mouse Golf and Hockey Game",
-      "category": "Toys & Games",
+      "asin": "B0H5KCJ164",
+      "en_title": "Cordless Electric Leaf Blower with 2x Batteries and Charger",
+      "category": "Outdoors",
       "bullets": [
-        "Features fun Disney Minnie Mouse design",
-        "Includes 4 golf and hockey balls",
-        "Great active play set for kids"
+        "Powerful 600CFM airflow for efficient yard cleanup",
+        "Includes two 4.0Ah batteries and a fast charger",
+        "Lightweight portable design with two speed modes"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CHT92L2V?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T21:01:40+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
+      "affiliate_url": "https://www.amazon.com/dp/B0H5KCJ164?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T15:02:00+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
       "featured": true
+    },
+    {
+      "asin": "B0DMNWZCLR",
+      "en_title": "Dreame Robot Vacuum Accessories Kit",
+      "category": "Home",
+      "bullets": [
+        "Compatible with X50 Ultra, L50 Ultra, and L40s Ultra models",
+        "Includes Detangling DuoBrush, side brushes, filters, and bags",
+        "Comes with mop pads and cleaning solution for complete upkeep"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0DMNWZCLR?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T15:01:48+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0048EZNR4",
+      "en_title": "OGX Renewing + Argan Oil of Morocco Hair Oil 3.3 fl oz",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Infused with argan oil of Morocco",
+        "Helps penetrate hair shafts",
+        "Renews and restores shine"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0048EZNR4?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T15:01:45+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0DGTHLVR3",
+      "en_title": "HOVERAir X1 PROMAX 8K Foldable Follow Drone",
+      "category": "Tech",
+      "bullets": [
+        "Captures stunning 8K resolution video",
+        "Features 42kmh tracking for action shots",
+        "Compact and foldable design for easy travel"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0DGTHLVR3?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T15:01:45+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0C6668B7Z",
+      "en_title": "MALORY 126mm Brass Top Low Voltage In Ground Landscape Well Light",
+      "category": "Home",
+      "bullets": [
+        "Features a durable brass top design",
+        "Low voltage in ground landscape well light",
+        "Free shipping available with Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0C6668B7Z?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T15:01:45+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0CDCFGF1V",
+      "en_title": "HOVERAir X1 125g Foldable 2.7K Camera Drone",
+      "category": "Tech",
+      "bullets": [
+        "Weighs only 125g for extreme portability",
+        "Features convenient palm takeoff",
+        "Captures stunning 2.7K camera footage"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CDCFGF1V?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T15:01:45+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0D14XS1LQ",
+      "en_title": "Benadryl Children's Allergy Liquid 8 fl. oz 2-Pack",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Contains diphenhydramine HCl antihistamine for kids",
+        "Cherry flavor liquid medicine formulated for children",
+        "Convenient pack of two 8 fl. oz bottles"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0D14XS1LQ?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T15:01:45+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
     },
     {
       "asin": "B0FF5FGWJN",
@@ -558,111 +648,6 @@
       "featured": false
     },
     {
-      "asin": "B0HNJW53MS",
-      "en_title": "Ekouaer Ruched Summer Short Sleeve Crew Neck Top",
-      "category": "Fashion",
-      "bullets": [
-        "Comfortable crew neck design",
-        "Stylish ruched short sleeve detailing",
-        "Versatile for both summer work and casual wear"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0HNJW53MS?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T15:02:31+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0FRZZF4Y1",
-      "en_title": "DIYtoolifz 12\" Cordless Snow Shovel for Milwaukee 18V Battery",
-      "category": "Tools",
-      "bullets": [
-        "Compatible with Milwaukee 18V batteries",
-        "Features a 23 ft throw distance and LED light",
-        "Cordless 12-inch electric snow blower design"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FRZZF4Y1?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T15:02:27+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0GRFTFM3R",
-      "en_title": "YOTON 2.5K Indoor Camera 4-Pack",
-      "category": "Tech",
-      "bullets": [
-        "2.5K Ultra HD resolution",
-        "5G WiFi baby monitor and pet cam",
-        "Features auto tracking"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0GRFTFM3R?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T15:02:27+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0D2PCGR7M",
-      "en_title": "Teen Girls Period Underwear 6 Pack",
-      "category": "Health & Beauty",
-      "bullets": [
-        "6 pack of period underwear designed for teen girls",
-        "Features extended coverage in both front and back",
-        "15 percent limited time deal available now"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0D2PCGR7M?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T15:02:27+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0HBWN5YCL",
-      "en_title": "Lyeasw Solar Powered Dog Statue with Butterfly Light",
-      "category": "Outdoors",
-      "bullets": [
-        "Features a charming butterfly light on the nose",
-        "Made with durable polystone base material",
-        "Stands approximately 8 inches tall for outdoor decor"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0HBWN5YCL?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T15:02:25+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0CMH9MT2X",
-      "en_title": "LIVOWALNY Cordless Tire Inflator for DeWalt 20V",
-      "category": "Automotive",
-      "bullets": [
-        "Compatible with DeWalt 20V battery power",
-        "Up to 160 PSI cordless portable electric air pump",
-        "Equipped with a digital pressure gauge for cars and bikes"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CMH9MT2X?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T15:02:20+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0H6P92GZC",
-      "en_title": "Cordless Ankle Heating Pad with Vibration",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Features 5 heat levels and 5 vibration modes for customized comfort",
-        "Equipped with a long-lasting 5000mAh rechargeable battery",
-        "Includes a convenient auto-off timer for safe use"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0H6P92GZC?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T15:02:18+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B0CWVZKMQ7",
       "en_title": "House on Rockingham [DVD]",
       "category": "Other",
@@ -690,6 +675,21 @@
       "created_at": "2026-12-02T09:01:29+00:00",
       "badge": "Big price drop",
       "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0DS8SMNRB",
+      "en_title": "HP 527pm 27\" WQHD LCD Monitor",
+      "category": "Tech",
+      "bullets": [
+        "27-inch viewable display size",
+        "Sharp 2560 x 1440 WQHD resolution",
+        "Quality LCD monitor by HP"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0DS8SMNRB?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T15:01:43+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
       "featured": false
     },
     {
@@ -735,6 +735,111 @@
       "created_at": "2026-12-03T06:01:56+00:00",
       "badge": "Hot deal",
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0HNJW53MS",
+      "en_title": "Ekouaer Ruched Summer Short Sleeve Crew Neck Top",
+      "category": "Fashion",
+      "bullets": [
+        "Comfortable crew neck design",
+        "Stylish ruched short sleeve detailing",
+        "Versatile for both summer work and casual wear"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0HNJW53MS?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T15:02:31+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0FRZZF4Y1",
+      "en_title": "DIYtoolifz 12\" Cordless Snow Shovel for Milwaukee 18V Battery",
+      "category": "Tools",
+      "bullets": [
+        "Compatible with Milwaukee 18V batteries",
+        "Features a 23 ft throw distance and LED light",
+        "Cordless 12-inch electric snow blower design"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0FRZZF4Y1?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T15:02:27+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0GRFTFM3R",
+      "en_title": "YOTON 2.5K Indoor Camera 4-Pack",
+      "category": "Tech",
+      "bullets": [
+        "2.5K Ultra HD resolution",
+        "5G WiFi baby monitor and pet cam",
+        "Features auto tracking"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0GRFTFM3R?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T15:02:27+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0D2PCGR7M",
+      "en_title": "Teen Girls Period Underwear 6 Pack",
+      "category": "Health & Beauty",
+      "bullets": [
+        "6 pack of period underwear designed for teen girls",
+        "Features extended coverage in both front and back",
+        "15 percent limited time deal available now"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0D2PCGR7M?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T15:02:27+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0HBWN5YCL",
+      "en_title": "Lyeasw Solar Powered Dog Statue with Butterfly Light",
+      "category": "Outdoors",
+      "bullets": [
+        "Features a charming butterfly light on the nose",
+        "Made with durable polystone base material",
+        "Stands approximately 8 inches tall for outdoor decor"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0HBWN5YCL?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T15:02:25+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0CMH9MT2X",
+      "en_title": "LIVOWALNY Cordless Tire Inflator for DeWalt 20V",
+      "category": "Automotive",
+      "bullets": [
+        "Compatible with DeWalt 20V battery power",
+        "Up to 160 PSI cordless portable electric air pump",
+        "Equipped with a digital pressure gauge for cars and bikes"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CMH9MT2X?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T15:02:20+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0H6P92GZC",
+      "en_title": "Cordless Ankle Heating Pad with Vibration",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Features 5 heat levels and 5 vibration modes for customized comfort",
+        "Equipped with a long-lasting 5000mAh rechargeable battery",
+        "Includes a convenient auto-off timer for safe use"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0H6P92GZC?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T15:02:18+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
       "featured": false
     },
     {
@@ -1098,81 +1203,6 @@
       "featured": false
     },
     {
-      "asin": "B0FQJK149C",
-      "en_title": "GXCROR Waterproof Leather Palm Winter Touchscreen Gloves",
-      "category": "Fashion",
-      "bullets": [
-        "Waterproof design for winter weather",
-        "Leather palm for a secure grip",
-        "Touchscreen compatible fingertips"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FQJK149C?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T18:02:18+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0C3TGRLLM",
-      "en_title": "DEWALT 20V MAX Cordless Drill Driver Set",
-      "category": "Tools",
-      "bullets": [
-        "Includes 20V MAX 2.0 Ah battery and charger",
-        "Features a 1/2 inch chuck and 2-speed settings",
-        "Great around the house for DIYers"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0C3TGRLLM?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T18:02:18+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0FKRXC5FH",
-      "en_title": "Fruit of the Loom Men's Cotton Stretch Boxer Briefs 6-Pack",
-      "category": "Fashion",
-      "bullets": [
-        "Made with 94% cotton and 6% spandex for stretch",
-        "Available in 9",
-        "Comes in a convenient 6-pack with assorted colors"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FKRXC5FH?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T18:02:06+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B085VM9ZDD",
-      "en_title": "Amazon eero 6 Mesh Wi-Fi 6 Router (1-Pack)",
-      "category": "Tech",
-      "bullets": [
-        "Amazon eero 6 Mesh Wi-Fi 6 Router 1-pack",
-        "Sold and shipped by Amazon with free shipping",
-        "Upgrade your home network with Wi-Fi 6 technology"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B085VM9ZDD?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T18:01:57+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0FWD1MS82",
-      "en_title": "Apple iPad Pro 13-inch M5",
-      "category": "Tech",
-      "bullets": [
-        "Features an Ultra Retina XDR Display",
-        "Equipped with 256GB storage capacity",
-        "Powered by the M5 chip"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FWD1MS82?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T18:01:51+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B000SRKB22",
       "en_title": "Stash Tea Wild Raspberry Hibiscus - 20 Count",
       "category": "Kitchen",
@@ -1230,21 +1260,6 @@
       "created_at": "2026-12-02T18:01:43+00:00",
       "badge": "Big price drop",
       "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0C11YDHB8",
-      "en_title": "The Last Horizon Books 1-4 Kindle Edition by Will Wight",
-      "category": "Other",
-      "bullets": [
-        "Includes books 1 through 4 of The Last Horizon series",
-        "Available as a Free Kindle Edition",
-        "Highly rated fantasy reads by author Will Wight"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0C11YDHB8?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T18:02:21+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
       "featured": false
     },
     {
@@ -1363,21 +1378,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/3954810646?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T00:01:55+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0973RWWTB",
-      "en_title": "Mayan Space Station",
-      "category": "Toys & Games",
-      "bullets": [
-        "Unique Mayan space station theme",
-        "Fun building toy set for kids",
-        "Great addition to your collection"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0973RWWTB?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T18:01:44+00:00",
       "badge": "Big price drop",
       "is_new": false,
       "featured": false
@@ -1533,36 +1533,6 @@
       "featured": false
     },
     {
-      "asin": "B0C9RYXPPY",
-      "en_title": "Hallmark Channel Countdown to Christmas 9-Movie Collection 2",
-      "category": "Toys & Games",
-      "bullets": [
-        "Includes 9 holiday movies",
-        "Part of the popular Countdown to Christmas collection",
-        "Great for cozy movie nights"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0C9RYXPPY?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T15:01:52+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0FHBWLJF6",
-      "en_title": "Holiday Countdown to Christmas Book",
-      "category": "Home",
-      "bullets": [
-        "Features a collection of holiday stories including Chateau Christmas",
-        "Great way to count down the days to Christmas",
-        "Priced at $19.99 down from $23.77"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FHBWLJF6?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T15:01:52+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B000IRGKUY",
       "en_title": "Traditional Medicinals Healthy Digestion Tea, 16 Bags",
       "category": "Health & Beauty",
@@ -1573,6 +1543,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B000IRGKUY?tag=dailysmar0dac-20",
       "created_at": "2026-12-03T12:01:39+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0FJMS1QTZ",
+      "en_title": "Rainbow Loom Autoloom Twin DIY Kit",
+      "category": "Toys & Games",
+      "bullets": [
+        "Includes 1500 rubber bands and beads",
+        "Autoloom twin DIY crafting kit",
+        "Fun creative activity for kids"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0FJMS1QTZ?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T15:01:43+00:00",
       "badge": "Price drop",
       "is_new": true,
       "featured": false
@@ -1713,21 +1698,6 @@
       "featured": false
     },
     {
-      "asin": "B0H6BBKDC2",
-      "en_title": "Modern Pink 6 Drawer Dresser with LED Lights & Charging Station",
-      "category": "Home",
-      "bullets": [
-        "Features built-in LED lighting for a modern look",
-        "Includes a convenient charging station for your devices",
-        "Six spacious drawers for organizing your bedroom"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0H6BBKDC2?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T21:01:40+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B086P6BMD2",
       "en_title": "Pool Mate Luxury Swimming Pool Chaise Lounge Chair, Vanilla",
       "category": "Outdoors",
@@ -1818,6 +1788,21 @@
       "featured": false
     },
     {
+      "asin": "B0F1V92HD1",
+      "en_title": "Rugshop Bohemian Stripe Non-Slip Runner Rug 2' x 8' Black",
+      "category": "Home",
+      "bullets": [
+        "Bohemian stripe lines design",
+        "Convenient 2 by 8 foot runner size",
+        "Features a non-slip backing"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0F1V92HD1?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T15:01:43+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B01AY74H8Y",
       "en_title": "Buyers Products 24 Inch Tool Box",
       "category": "Automotive",
@@ -1863,6 +1848,36 @@
       "featured": false
     },
     {
+      "asin": "B0C9RYXPPY",
+      "en_title": "Hallmark Channel Countdown to Christmas 9-Movie Collection 2",
+      "category": "Toys & Games",
+      "bullets": [
+        "Includes 9 holiday movies",
+        "Part of the popular Countdown to Christmas collection",
+        "Great for cozy movie nights"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0C9RYXPPY?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T15:01:52+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0FHBWLJF6",
+      "en_title": "Holiday Countdown to Christmas Book",
+      "category": "Home",
+      "bullets": [
+        "Features a collection of holiday stories including Chateau Christmas",
+        "Great way to count down the days to Christmas",
+        "Priced at $19.99 down from $23.77"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0FHBWLJF6?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T15:01:52+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B0CX56DY6R",
       "en_title": "ZEDODIER Tank Top Hanger",
       "category": "Home",
@@ -1873,21 +1888,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0CX56DY6R?tag=dailysmar0dac-20",
       "created_at": "2026-12-03T00:01:36+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B003L15PKA",
-      "en_title": "BSX Black Helmet Sweatbands",
-      "category": "Outdoors",
-      "bullets": [
-        "Modern accessory design",
-        "Lightweight construction",
-        "Helps manage sweat effectively"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B003L15PKA?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T15:01:52+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -1933,6 +1933,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0FSNRF3XR?tag=dailysmar0dac-20",
       "created_at": "2026-12-03T06:01:46+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0DD3K5M2T",
+      "en_title": "Reincarnated as a Sword (Light Novel) Vol. 16",
+      "category": "Toys & Games",
+      "bullets": [
+        "Volume 16 of the light novel series",
+        "Engaging fantasy reading experience",
+        "Available now on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0DD3K5M2T?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T15:01:43+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -2178,21 +2193,6 @@
       "featured": false
     },
     {
-      "asin": "B0BQHSRH2H",
-      "en_title": "Oral-B Clic Manual Toothbrush, 1 Count",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Features a 1 Count design",
-        "Manual toothbrush for daily use",
-        "Convenient oral care essential"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0BQHSRH2H?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T15:01:52+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B0B8JXZ91D",
       "en_title": "When Everything's Gone [DVD]",
       "category": "Other",
@@ -2308,21 +2308,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/1441970274?tag=dailysmar0dac-20",
       "created_at": "2026-12-03T09:01:30+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B005MKSMSA",
-      "en_title": "Black Hills",
-      "category": "Other",
-      "bullets": [
-        "Available on Amazon",
-        "Track price history easily",
-        "Check current availability"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B005MKSMSA?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T15:01:52+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -2538,16 +2523,16 @@
       "featured": false
     },
     {
-      "asin": "B0GRWHTQ92",
-      "en_title": "Powerbuilt 3 Ton All-in-One Hydraulic Bottle Jack",
-      "category": "Automotive",
+      "asin": "B003L15PKA",
+      "en_title": "BSX Black Helmet Sweatbands",
+      "category": "Outdoors",
       "bullets": [
-        "3 ton capacity all-in-one design",
-        "Reliable hydraulic bottle jack performance",
-        "Grey finish for a sleek look"
+        "Modern accessory design",
+        "Lightweight construction",
+        "Helps manage sweat effectively"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B0GRWHTQ92?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T21:01:40+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B003L15PKA?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T15:01:52+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2609,21 +2594,6 @@
       "affiliate_url": "https://www.amazon.com/dp/3659393835?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T12:01:48+00:00",
       "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0GYB81BKJ",
-      "en_title": "Storkcraft Malta 6 Drawer Dresser in Driftwood",
-      "category": "Home",
-      "bullets": [
-        "Features six spacious drawers for ample storage",
-        "Comes with pre-installed tracks for easy setup",
-        "Stylish driftwood finish complements any room"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0GYB81BKJ?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T18:01:44+00:00",
-      "badge": null,
       "is_new": false,
       "featured": false
     },
@@ -2698,6 +2668,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0044SH08Y?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T12:01:48+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0BQHSRH2H",
+      "en_title": "Oral-B Clic Manual Toothbrush, 1 Count",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Features a 1 Count design",
+        "Manual toothbrush for daily use",
+        "Convenient oral care essential"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0BQHSRH2H?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T15:01:52+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2818,6 +2803,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/1947845497?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T12:01:48+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B005MKSMSA",
+      "en_title": "Black Hills",
+      "category": "Other",
+      "bullets": [
+        "Available on Amazon",
+        "Track price history easily",
+        "Check current availability"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B005MKSMSA?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T15:01:52+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
