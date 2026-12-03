@@ -1,22 +1,7 @@
 {
-  "updated_et": "2026-12-03T04:02-05:00",
+  "updated_et": "2026-12-03T06:45-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
-    {
-      "asin": "B004GEAR90",
-      "en_title": "The Tenderfoot Bride",
-      "category": "Other",
-      "bullets": [
-        "Engaging historical romance story",
-        "Perfect for e-reader devices",
-        "Great addition to your digital library"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B004GEAR90?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T12:01:41+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": true
-    },
     {
       "asin": "B0G7LGQ8Y7",
       "en_title": "Glitch Ditch 88 [Blu-ray]",
@@ -33,36 +18,6 @@
       "featured": true
     },
     {
-      "asin": "B004J4XGMC",
-      "en_title": "Signing Their Rights Away: The United States Constitution",
-      "category": "Other",
-      "bullets": [
-        "Explore the United States Constitution",
-        "Discover historical details and facts",
-        "Great addition to any reading collection"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B004J4XGMC?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T12:01:41+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": true
-    },
-    {
-      "asin": "B006T3ITSC",
-      "en_title": "The Pyramids: The Mystery, Cult...nce of Egypt's Great Monuments",
-      "category": "Other",
-      "bullets": [
-        "Explore the mystery of Egypt's great monuments",
-        "Discover the cultural significance of the pyramids",
-        "Deep dive into ancient history and architecture"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B006T3ITSC?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T12:01:41+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": true
-    },
-    {
       "asin": "B00NC6TQE0",
       "en_title": "Sinful: A New York City Romance - Complete Series",
       "category": "Other",
@@ -73,6 +28,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B00NC6TQE0?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T18:01:43+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B01FAKPTCS",
+      "en_title": "Leviton Male Panel Receptacle Connector",
+      "category": "Tools",
+      "bullets": [
+        "Orange male panel receptacle connector",
+        "Model 16R21-UO design",
+        "Reliable electrical connection part"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B01FAKPTCS?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T11:44:09+00:00",
       "badge": "Big price drop",
       "is_new": true,
       "featured": true
@@ -105,7 +75,7 @@
       "created_at": "2026-12-01T21:01:40+00:00",
       "badge": "Big price drop",
       "is_new": false,
-      "featured": false
+      "featured": true
     },
     {
       "asin": "B0CHT92L2V",
@@ -120,6 +90,36 @@
       "created_at": "2026-12-01T21:01:40+00:00",
       "badge": "Big price drop",
       "is_new": false,
+      "featured": true
+    },
+    {
+      "asin": "B0FF5FGWJN",
+      "en_title": "Amazon Essentials Women's Wool-Blend Longline Coat",
+      "category": "Fashion",
+      "bullets": [
+        "Relaxed-fit double-breasted design",
+        "Stylish longline wool-blend silhouette",
+        "Limited quantity available on Woot"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0FF5FGWJN?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T11:44:26+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0FQ1SPZ4H",
+      "en_title": "Flower Crystal Headbands Pack of 8",
+      "category": "Fashion",
+      "bullets": [
+        "Includes 8 stylish rhinestone wave headbands",
+        "Designed to be non-slip and comfortable",
+        "Stretchy hair accessories for daily wear"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0FQ1SPZ4H?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T11:44:23+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
       "featured": false
     },
     {
@@ -693,21 +693,6 @@
       "featured": false
     },
     {
-      "asin": "B004GEB83E",
-      "en_title": "The Judy Moody Collection Book 1",
-      "category": "Toys & Games",
-      "bullets": [
-        "Engaging book for young readers",
-        "First book in the Judy Moody series",
-        "Great gift idea for kids"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B004GEB83E?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T12:01:41+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B000CFUAIU",
       "en_title": "ARP Stainless Steel Power Water Pump Pulley Bolt Kit",
       "category": "Automotive",
@@ -1203,36 +1188,6 @@
       "featured": false
     },
     {
-      "asin": "B0CJ4KF5J7",
-      "en_title": "Unicorn Overlord for PlayStation 5",
-      "category": "Toys & Games",
-      "bullets": [
-        "Experience Unicorn Overlord on PlayStation 5",
-        "Immerse yourself in tactical RPG gameplay",
-        "Add this title to your PS5 game collection"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CJ4KF5J7?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T12:02:23+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0C67VTX88",
-      "en_title": "CRAFTSMAN V20 RP Cordless Leaf Blower Kit",
-      "category": "Tools",
-      "bullets": [
-        "Up to 110 MPH power for efficient cleanup",
-        "Brushless motor for high performance",
-        "Lightweight handheld design with 5.0Ah battery"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0C67VTX88?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T12:02:02+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B000SRKB22",
       "en_title": "Stash Tea Wild Raspberry Hibiscus - 20 Count",
       "category": "Kitchen",
@@ -1258,6 +1213,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0DM4JJGDJ?tag=dailysmar0dac-20",
       "created_at": "2026-12-03T00:01:36+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B01J6BZT68",
+      "en_title": "PEScience Alphamine Thermogenic Pre-Workout, Raspberry Lemonade",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Raspberry Lemonade flavor",
+        "Thermogenic pre-workout formula",
+        "Popular fitness supplement"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B01J6BZT68?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T11:44:09+00:00",
       "badge": "Big price drop",
       "is_new": true,
       "featured": false
@@ -1338,6 +1308,21 @@
       "featured": false
     },
     {
+      "asin": "B002ZZ3LR2",
+      "en_title": "LEE Sortkwik Fingertip Moistener, 1.75 oz, 2-Pack",
+      "category": "Office",
+      "bullets": [
+        "Makes handling paper and currency effortless",
+        "Non-greasy, odorless formula keeps hands clean",
+        "Convenient two-pack for home and office use"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B002ZZ3LR2?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T11:44:09+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "3954810646",
       "en_title": "Essential Solos for Tenor and",
       "category": "Other",
@@ -1398,6 +1383,21 @@
       "featured": false
     },
     {
+      "asin": "B01B9HVEH0",
+      "en_title": "SAFAVIEH Casablanca Collection Living Room Bedroom Rug",
+      "category": "Home",
+      "bullets": [
+        "Part of the SAFAVIEH Casablanca Collection",
+        "Designed for living room and bedroom spaces",
+        "Currently on sale with a notable discount"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B01B9HVEH0?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T11:44:09+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B000BH4YS6",
       "en_title": "Disciple of the Heinous Path",
       "category": "Other",
@@ -1455,6 +1455,21 @@
       "created_at": "2026-12-01T18:01:44+00:00",
       "badge": "Big price drop",
       "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B01BI6S0CO",
+      "en_title": "12 Inch Emoji Poop Pillow",
+      "category": "Home",
+      "bullets": [
+        "Fun and expressive design",
+        "Comfortable 12-inch size",
+        "Great decorative accent piece"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B01BI6S0CO?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T11:44:09+00:00",
+      "badge": "Price drop",
+      "is_new": true,
       "featured": false
     },
     {
@@ -1803,6 +1818,36 @@
       "featured": false
     },
     {
+      "asin": "B0868Q35YJ",
+      "en_title": "Mini Self Warming Kitten Bed 20 Inch",
+      "category": "Pets",
+      "bullets": [
+        "20-inch self-warming cat bed for indoor cats",
+        "Designed to keep your kitten cozy and warm",
+        "Great resting spot for everyday use"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0868Q35YJ?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T11:44:09+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B01AY74H8Y",
+      "en_title": "Buyers Products 24 Inch Tool Box",
+      "category": "Automotive",
+      "bullets": [
+        "Reliable storage for trucks and trailers",
+        "Durable construction for heavy-duty use",
+        "Convenient access for your tools and gear"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B01AY74H8Y?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T11:44:09+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0BCF88RMJ",
       "en_title": "Goplus 7ft Prelit Half-Shape Christmas Tree",
       "category": "Home",
@@ -1935,6 +1980,21 @@
       "created_at": "2026-12-02T09:01:29+00:00",
       "badge": "Price drop",
       "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0151F0FAI",
+      "en_title": "Amana Menu Master Door Handle Kit",
+      "category": "Kitchen",
+      "bullets": [
+        "Genuine replacement door handle kit",
+        "Designed for Amana equipment",
+        "Easy installation process"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0151F0FAI?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T11:44:09+00:00",
+      "badge": null,
+      "is_new": true,
       "featured": false
     },
     {
@@ -2073,6 +2133,21 @@
       "featured": false
     },
     {
+      "asin": "B01EZ1LOBS",
+      "en_title": "Testors Non-Toxic Plastic Cement",
+      "category": "Tools",
+      "bullets": [
+        "Non-toxic formula for safety",
+        "Ideal for plastic models",
+        "Easy to use adhesive"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B01EZ1LOBS?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T11:44:09+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0044SH08Y",
       "en_title": "School Smart 3-Hole Punched Filler Paper, Blue, 100 Sheets",
       "category": "Office",
@@ -2085,21 +2160,6 @@
       "created_at": "2026-12-02T12:01:48+00:00",
       "badge": null,
       "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0G7KK49P2",
-      "en_title": "VEVOR 42 FT Baseball Batting Cage Net",
-      "category": "Outdoors",
-      "bullets": [
-        "Generous 42-foot length for complete practice sessions",
-        "Suitable for both baseball and softball training",
-        "Reliable net design for backyard or field use"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0G7KK49P2?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T15:01:48+00:00",
-      "badge": "Price drop",
-      "is_new": false,
       "featured": false
     },
     {
@@ -2373,51 +2433,6 @@
       "featured": false
     },
     {
-      "asin": "B07KPZWBQL",
-      "en_title": "GUM Proxabrush Go-Betweens Interdental Brushes, 10 Count (6 Pack)",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Six packs containing 10 interdental brushes each",
-        "Designed for effective cleaning between teeth",
-        "Great for reaching tight spaces where floss misses"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B07KPZWBQL?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T12:01:41+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0FS7JC8FH",
-      "en_title": "YITAMOTOR 6 Inch Running Boards Nerf Bar Rails",
-      "category": "Automotive",
-      "bullets": [
-        "Durable 6-inch running boards for your vehicle",
-        "Stylish black finish to upgrade your ride",
-        "Provides secure and reliable stepping support"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FS7JC8FH?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T15:01:48+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0G6F23WDL",
-      "en_title": "Marsail Split King Adjustable Bed Base",
-      "category": "Home",
-      "bullets": [
-        "Features built-in LED lighting",
-        "Quick 3-minute easy setup",
-        "Split king adjustable design"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0G6F23WDL?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T15:01:48+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "0199682461",
       "en_title": "New Frontiers in Open Innovation by Chesbrough",
       "category": "Office",
@@ -2429,21 +2444,6 @@
       "affiliate_url": "https://www.amazon.com/dp/0199682461?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T07:02:36+00:00",
       "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B006MDQDDM",
-      "en_title": "Acte V",
-      "category": "Other",
-      "bullets": [
-        "Quality product available on Amazon",
-        "Check current availability and deals",
-        "Easy to order online"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B006MDQDDM?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T12:01:41+00:00",
-      "badge": "Price drop",
       "is_new": false,
       "featured": false
     },
@@ -2808,6 +2808,21 @@
       "featured": false
     },
     {
+      "asin": "B003WLVHFQ",
+      "en_title": "Wesley: A Heart Transformed Can Change the World",
+      "category": "Other",
+      "bullets": [
+        "Inspiring book about transformation",
+        "Discover how a heart can change the world",
+        "Available now on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B003WLVHFQ?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T11:44:09+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "2070129586",
       "en_title": "Chaka: Une epopee bantoue (French Edition)",
       "category": "Other",
@@ -2820,21 +2835,6 @@
       "created_at": "2026-12-02T12:01:48+00:00",
       "badge": null,
       "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0G6ZHKMCD",
-      "en_title": "Delletir Wall Mounted Sliding Kitchen & Bathroom Organizer",
-      "category": "Kitchen",
-      "bullets": [
-        "Wall mounted design saves valuable space",
-        "Sliding mechanism for easy access to stored items",
-        "Suitable for both kitchen and bathroom organization"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0G6ZHKMCD?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T15:01:48+00:00",
-      "badge": null,
-      "is_new": false,
       "featured": false
     },
     {
