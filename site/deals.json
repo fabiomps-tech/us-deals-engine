@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-02T16:03-05:00",
+  "updated_et": "2026-12-02T19:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
     {
@@ -165,6 +165,66 @@
       "created_at": "2026-12-01T21:01:40+00:00",
       "badge": "Big price drop",
       "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0F8VF2LW5",
+      "en_title": "WarmEmbrace 4-Piece Scented Soy Wax Candle Set",
+      "category": "Home",
+      "bullets": [
+        "Includes four lovely fragrances: lavender, vanilla, jasmine, rose, and sandalwood",
+        "Made with natural organic soy wax in charming glass jars",
+        "Offers up to 160 hours of long-lasting burn time"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0F8VF2LW5?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T00:02:15+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0F9KS1SVV",
+      "en_title": "ORGSTA Portable Bluetooth Thermal Label Maker Machine with Tape",
+      "category": "Office",
+      "bullets": [
+        "Portable thermal label maker with included tape",
+        "Bluetooth connectivity for easy smartphone printing",
+        "Features multiple templates for versatile organization"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0F9KS1SVV?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T00:02:10+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0DZ8KWG7C",
+      "en_title": "PackIt Freezable Mod 3-In-1 Lunch Box True Blue",
+      "category": "Kitchen",
+      "bullets": [
+        "Features built-in freezable technology",
+        "Spacious 4.5L capacity for meals",
+        "Available in True Blue color"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0DZ8KWG7C?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T00:02:10+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0FJ8D65XY",
+      "en_title": "YUOIOYU Portable Electric Drum Set Kit",
+      "category": "Toys & Games",
+      "bullets": [
+        "Dual built-in speakers for sound anywhere",
+        "Includes drum sticks and foot pedals",
+        "Great Christmas or birthday gift for all ages"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0FJ8D65XY?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T00:02:10+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
       "featured": false
     },
     {
@@ -693,17 +753,17 @@
       "featured": false
     },
     {
-      "asin": "B0FNFCPFW4",
-      "en_title": "Pantene Abundant & Strong Daily Scalp Serum, 2 oz",
-      "category": "Health & Beauty",
+      "asin": "B0CWVZKMQ7",
+      "en_title": "House on Rockingham [DVD]",
+      "category": "Other",
       "bullets": [
-        "Strengthens scalp's hold on roots",
-        "Formulated as a daily scalp serum",
-        "Comes in a convenient 2 oz bottle"
+        "Classic film available on DVD format",
+        "Great addition to any movie collection",
+        "Check out today's deal online"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FNFCPFW4?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T00:02:24+00:00",
-      "badge": "Hot deal",
+      "affiliate_url": "https://www.amazon.com/dp/B0CWVZKMQ7?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T00:01:36+00:00",
+      "badge": "Big price drop",
       "is_new": true,
       "featured": false
     },
@@ -765,6 +825,21 @@
       "created_at": "2026-12-02T06:01:25+00:00",
       "badge": "Big price drop",
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0FNFCPFW4",
+      "en_title": "Pantene Abundant & Strong Daily Scalp Serum, 2 oz",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Strengthens scalp's hold on roots",
+        "Formulated as a daily scalp serum",
+        "Comes in a convenient 2 oz bottle"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0FNFCPFW4?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T00:02:24+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
       "featured": false
     },
     {
@@ -933,21 +1008,6 @@
       "featured": false
     },
     {
-      "asin": "B09VYCGH89",
-      "en_title": "Stella & Chewy's Cage Free Shredrs Dog Food 24-Pack",
-      "category": "Pets",
-      "bullets": [
-        "Made with cage-free chicken and duck",
-        "Great premium dog food for picky eaters",
-        "Convenient 2.8oz pouches in a 24-pack"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B09VYCGH89?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T01:51:44+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0DJRZ3X6B",
       "en_title": "Funko Pop! Movies: North by Northwest Model Figure",
       "category": "Toys & Games",
@@ -960,21 +1020,6 @@
       "created_at": "2026-11-30T09:10:16+00:00",
       "badge": "Big price drop",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "3954810646",
-      "en_title": "Essential Solos for Tenor and",
-      "category": "Other",
-      "bullets": [
-        "Essential solos for tenor practice",
-        "Advance Music publication",
-        "Great addition to your sheet music library"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/3954810646?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T00:01:55+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
       "featured": false
     },
     {
@@ -1003,6 +1048,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/020575516X?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T07:02:36+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0DM4JJGDJ",
+      "en_title": "Speedo Women's Swim Goggle Biofuse 2.0",
+      "category": "Outdoors",
+      "bullets": [
+        "Designed specifically for women",
+        "Engineered with Biofuse 2.0 technology",
+        "Comfortable and secure fit for swimming"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0DM4JJGDJ?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T00:01:36+00:00",
       "badge": "Big price drop",
       "is_new": true,
       "featured": false
@@ -1083,6 +1143,21 @@
       "featured": false
     },
     {
+      "asin": "3954810646",
+      "en_title": "Essential Solos for Tenor and",
+      "category": "Other",
+      "bullets": [
+        "Essential solos for tenor practice",
+        "Advance Music publication",
+        "Great addition to your sheet music library"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/3954810646?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T00:01:55+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B0973RWWTB",
       "en_title": "Mayan Space Station",
       "category": "Toys & Games",
@@ -1128,21 +1203,6 @@
       "featured": false
     },
     {
-      "asin": "1974749142",
-      "en_title": "Snowball Earth, Vol. 3",
-      "category": "Other",
-      "bullets": [
-        "Volume 3 in the Snowball Earth series",
-        "Great addition to your collection",
-        "Available online through Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1974749142?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T00:01:55+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B000BH4YS6",
       "en_title": "Disciple of the Heinous Path",
       "category": "Other",
@@ -1154,6 +1214,21 @@
       "affiliate_url": "https://www.amazon.com/dp/B000BH4YS6?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T21:01:47+00:00",
       "badge": "Big price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0CKNZJ6MT",
+      "en_title": "Weewooday 5 Pcs Cat Hat Set - Panda, Rabbit, Bee, Strawberry, Flower",
+      "category": "Pets",
+      "bullets": [
+        "Set includes 5 adorable designs like panda, rabbit, bee, strawberry, and flower",
+        "Fun accessories to dress up your cat for photos and special occasions",
+        "Comfortable materials designed for everyday pet wear"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CKNZJ6MT?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T00:01:36+00:00",
+      "badge": "Price drop",
       "is_new": true,
       "featured": false
     },
@@ -1368,21 +1443,6 @@
       "featured": false
     },
     {
-      "asin": "4088841964",
-      "en_title": "One Piece Volume 109 Japanese Manga",
-      "category": "Toys & Games",
-      "bullets": [
-        "Japanese language edition",
-        "Volume 109 of the One Piece manga series",
-        "Add to your manga collection today"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/4088841964?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T00:01:55+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B0BGVNGKZV",
       "en_title": "Under Armour Men's Rival Fleece OD Green/White X-Large",
       "category": "Fashion",
@@ -1578,6 +1638,21 @@
       "featured": false
     },
     {
+      "asin": "1974749142",
+      "en_title": "Snowball Earth, Vol. 3",
+      "category": "Other",
+      "bullets": [
+        "Volume 3 in the Snowball Earth series",
+        "Great addition to your collection",
+        "Available online through Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1974749142?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T00:01:55+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B0FS6C8385",
       "en_title": "NUNU LAB Shoe Storage Cabinet for Entryway",
       "category": "Home",
@@ -1698,21 +1773,6 @@
       "featured": false
     },
     {
-      "asin": "1963183150",
-      "en_title": "How Do You Roll Your R's?: A S...with Confidence (Si Sabo Kids)",
-      "category": "Toys & Games",
-      "bullets": [
-        "Learn to roll your R's with confidence",
-        "Designed for kids to master pronunciation",
-        "Great new addition to your child's book collection"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1963183150?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T00:01:55+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B0CK562MYF",
       "en_title": "Neutrogena Oil-Free Eye Makeup Remover & Cleanser, 2 Pack",
       "category": "Health & Beauty",
@@ -1788,6 +1848,21 @@
       "featured": false
     },
     {
+      "asin": "B0CX56DY6R",
+      "en_title": "ZEDODIER Tank Top Hanger",
+      "category": "Home",
+      "bullets": [
+        "Rotatable design for easy access",
+        "Maximizes closet storage space",
+        "Holds up to 24 bras or tank tops"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CX56DY6R?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T00:01:36+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B01KORO72U",
       "en_title": "merka United States Map Placemat with Non-Slip Backing",
       "category": "Home",
@@ -1828,21 +1903,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0FBSC7LKD?tag=dailysmar0dac-20",
       "created_at": "2026-12-01T08:36:14+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0GNWY35PX",
-      "en_title": "Klein Tools Replacement Helmet Fan for Cat. No. 60141",
-      "category": "Tools",
-      "bullets": [
-        "Genuine Klein Tools replacement helmet fan",
-        "Designed specifically for Cat. No. 60141",
-        "Keep cool on the job site with reliable airflow"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0GNWY35PX?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T09:10:16+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
@@ -1893,21 +1953,6 @@
       "featured": false
     },
     {
-      "asin": "1974740722",
-      "en_title": "Blue Box, Vol. 7",
-      "category": "Toys & Games",
-      "bullets": [
-        "Volume 7 of the popular manga series",
-        "Engaging story and artwork",
-        "Great addition to your collection"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1974740722?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T00:01:55+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B086P8DXSN",
       "en_title": "Pool Mate Luxury Swimming Pool Chaise Lounge Chair, White Large",
       "category": "Outdoors",
@@ -1938,6 +1983,21 @@
       "featured": false
     },
     {
+      "asin": "B0CKZHVMDR",
+      "en_title": "Revenue Architecture Book",
+      "category": "Office",
+      "bullets": [
+        "Comprehensive guide on revenue architecture",
+        "Useful resource for business professionals",
+        "Available for purchase on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CKZHVMDR?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T00:01:36+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0CKZ38N9K",
       "en_title": "Majestic Cut-Less Dyneema Gloves",
       "category": "Tools",
@@ -1953,18 +2013,18 @@
       "featured": false
     },
     {
-      "asin": "B07QGH7F65",
-      "en_title": "SAFAVIEH Madison Collection Area Rug for Living Room Bedroom",
-      "category": "Home",
+      "asin": "B0D27J4BYH",
+      "en_title": "Finding the Money [Blu-ray]",
+      "category": "Tech",
       "bullets": [
-        "Ideal for living room and bedroom decor",
-        "Part of the popular Madison Collection",
-        "Currently on sale with a discount"
+        "Now available on Blu-ray format",
+        "Current price reduction available",
+        "Add to your movie collection today"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B07QGH7F65?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T09:10:16+00:00",
-      "badge": "Price drop",
-      "is_new": false,
+      "affiliate_url": "https://www.amazon.com/dp/B0D27J4BYH?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T00:01:36+00:00",
+      "badge": null,
+      "is_new": true,
       "featured": false
     },
     {
@@ -1998,18 +2058,18 @@
       "featured": false
     },
     {
-      "asin": "1975475992",
-      "en_title": "Yosemite 2025 12x24 Inch Scenic Nature Calendar",
-      "category": "Office",
+      "asin": "4088841964",
+      "en_title": "One Piece Volume 109 Japanese Manga",
+      "category": "Toys & Games",
       "bullets": [
-        "Features stunning scenic nature photography of Yosemite",
-        "Large 12 by 24 inch format when open",
-        "Dated for the 2025 year"
+        "Japanese language edition",
+        "Volume 109 of the One Piece manga series",
+        "Add to your manga collection today"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/1975475992?tag=dailysmar0dac-20",
+      "affiliate_url": "https://www.amazon.com/dp/4088841964?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T00:01:55+00:00",
-      "badge": null,
-      "is_new": true,
+      "badge": "Price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -2058,21 +2118,6 @@
       "featured": false
     },
     {
-      "asin": "B0FM5MWW72",
-      "en_title": "Villeroy & Boch Toy's Delight Set, Large, 13 oz",
-      "category": "Kitchen",
-      "bullets": [
-        "Large 13 oz capacity",
-        "Festive Toy's Delight design",
-        "Quality Villeroy & Boch craft"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FM5MWW72?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T01:50:59+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0044SH08Y",
       "en_title": "School Smart 3-Hole Punched Filler Paper, Blue, 100 Sheets",
       "category": "Office",
@@ -2118,16 +2163,16 @@
       "featured": false
     },
     {
-      "asin": "6078614452",
-      "en_title": "La canción del lobo (Spanish Edition)",
+      "asin": "B0B8JXZ91D",
+      "en_title": "When Everything's Gone [DVD]",
       "category": "Other",
       "bullets": [
-        "Spanish edition book format",
-        "Engaging reading experience",
-        "Available for purchase on Amazon"
+        "Format: DVD edition",
+        "Available now on Amazon",
+        "Great addition to your collection"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/6078614452?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T00:01:55+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B0B8JXZ91D?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T00:01:36+00:00",
       "badge": "Price drop",
       "is_new": true,
       "featured": false
@@ -2328,21 +2373,6 @@
       "featured": false
     },
     {
-      "asin": "B0HBRY9CGD",
-      "en_title": "Sizzix Clear Stamps Set with Rubber Stamps and 10 Cutting Dies",
-      "category": "Toys & Games",
-      "bullets": [
-        "Includes both rubber stamps and cutting dies",
-        "Great for card making and paper crafting",
-        "On sale now with a current price drop"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0HBRY9CGD?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T01:50:59+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0CKM7C4G3",
       "en_title": "adidas Men's Short Sleeve Soccer Jersey",
       "category": "Fashion",
@@ -2373,36 +2403,6 @@
       "featured": false
     },
     {
-      "asin": "B098TS48C6",
-      "en_title": "Safavieh Outdoor Collection Table",
-      "category": "Outdoors",
-      "bullets": [
-        "Comes fully assembled",
-        "Part of the Safavieh Outdoor Collection",
-        "Ready to use right out of the box"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B098TS48C6?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T09:10:16+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "1526797151",
-      "en_title": "The Dark Side of Alice in Wonderland",
-      "category": "Other",
-      "bullets": [
-        "Explore a fascinating literary perspective",
-        "Currently marked down on Amazon",
-        "Great addition to your reading list"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1526797151?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T09:10:16+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0CGGQ1B47",
       "en_title": "Dorman 425-209 Steering Coupling for Select Dodge and Plymouth Models",
       "category": "Automotive",
@@ -2418,18 +2418,33 @@
       "featured": false
     },
     {
-      "asin": "1960692003",
-      "en_title": "SMOKY ESCAPE: Knoxville FBI - Book Three",
+      "asin": "B0CLFJ7QGT",
+      "en_title": "Resting in Jesus: A 30 Day Martha Devotional Journal Guide",
       "category": "Other",
       "bullets": [
-        "Book Three in the Knoxville FBI series",
-        "Titled SMOKY ESCAPE",
-        "Available now on Amazon"
+        "Guided 30-day devotional journal",
+        "Helps you focus on resting in Jesus",
+        "Great tool for daily reflection"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/1960692003?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T00:01:55+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B0CLFJ7QGT?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T00:01:36+00:00",
       "badge": null,
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "1963183150",
+      "en_title": "How Do You Roll Your R's?: A S...with Confidence (Si Sabo Kids)",
+      "category": "Toys & Games",
+      "bullets": [
+        "Learn to roll your R's with confidence",
+        "Designed for kids to master pronunciation",
+        "Great new addition to your child's book collection"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1963183150?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T00:01:55+00:00",
+      "badge": null,
+      "is_new": false,
       "featured": false
     },
     {
@@ -2478,21 +2493,6 @@
       "featured": false
     },
     {
-      "asin": "1974743535",
-      "en_title": "Last Quarter, Vol. 1",
-      "category": "Other",
-      "bullets": [
-        "Volume 1 edition available",
-        "Great addition to your collection",
-        "Check online for availability"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1974743535?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T00:01:55+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "0199746354",
       "en_title": "Criminal Ingenuity: Moore, Cover, and Modernist Literature",
       "category": "Other",
@@ -2518,21 +2518,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B07F6CBXQ2?tag=dailysmar0dac-20",
       "created_at": "2026-12-01T21:01:40+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "0063325438",
-      "en_title": "Grandpere's Ghost Swamp",
-      "category": "Toys & Games",
-      "bullets": [
-        "Explore the mysterious adventure of Grandpere's Ghost Swamp",
-        "Great addition to your collection",
-        "Check today's price on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/0063325438?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T01:50:59+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2658,6 +2643,21 @@
       "featured": false
     },
     {
+      "asin": "1974740722",
+      "en_title": "Blue Box, Vol. 7",
+      "category": "Toys & Games",
+      "bullets": [
+        "Volume 7 of the popular manga series",
+        "Engaging story and artwork",
+        "Great addition to your collection"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1974740722?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T00:01:55+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B0DR3MW15X",
       "en_title": "Crosley Furniture Isla 3-Piece Kitchen Storage Pantry Set, Navy",
       "category": "Kitchen",
@@ -2670,36 +2670,6 @@
       "created_at": "2026-11-30T09:10:16+00:00",
       "badge": null,
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "196144187X",
-      "en_title": "A Will and a Way (Mysteries of Cobble Hill Farm)",
-      "category": "Other",
-      "bullets": [
-        "Part of the Mysteries of Cobble Hill Farm series",
-        "Engaging mystery read for book lovers",
-        "Currently on sale on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/196144187X?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T00:01:55+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "1981137866",
-      "en_title": "The Joke’s Over, You Can Come ...wed Through Grief and Survived",
-      "category": "Other",
-      "bullets": [
-        "Navigates the journey through grief and survival",
-        "Engaging and heartfelt reading experience",
-        "Available now with convenient online ordering"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1981137866?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T00:01:55+00:00",
-      "badge": null,
-      "is_new": true,
       "featured": false
     },
     {
@@ -2773,6 +2743,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/1449786596?tag=dailysmar0dac-20",
       "created_at": "2026-12-01T08:36:14+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "1975475992",
+      "en_title": "Yosemite 2025 12x24 Inch Scenic Nature Calendar",
+      "category": "Office",
+      "bullets": [
+        "Features stunning scenic nature photography of Yosemite",
+        "Large 12 by 24 inch format when open",
+        "Dated for the 2025 year"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1975475992?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T00:01:55+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2883,6 +2868,21 @@
       "featured": false
     },
     {
+      "asin": "6078614452",
+      "en_title": "La canción del lobo (Spanish Edition)",
+      "category": "Other",
+      "bullets": [
+        "Spanish edition book format",
+        "Engaging reading experience",
+        "Available for purchase on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/6078614452?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T00:01:55+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B0CHL9DLB9",
       "en_title": "Sophomore",
       "category": "Other",
@@ -2913,46 +2913,61 @@
       "featured": false
     },
     {
-      "asin": "0578319055",
-      "en_title": "The Eden Option: Choosing a Story 1 Life in a Story 2 World",
+      "asin": "1960692003",
+      "en_title": "SMOKY ESCAPE: Knoxville FBI - Book Three",
       "category": "Other",
       "bullets": [
-        "Explore the compelling narrative of The Eden Option",
-        "Discover a fresh perspective on modern storytelling",
+        "Book Three in the Knoxville FBI series",
+        "Titled SMOKY ESCAPE",
         "Available now on Amazon"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/0578319055?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T01:50:59+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/1960692003?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T00:01:55+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
     },
     {
-      "asin": "0739439960",
-      "en_title": "What the Bible Is All About",
+      "asin": "1974743535",
+      "en_title": "Last Quarter, Vol. 1",
       "category": "Other",
       "bullets": [
-        "Comprehensive guide to the Bible",
-        "Helps deepen your understanding",
-        "Clear and accessible insights"
+        "Volume 1 edition available",
+        "Great addition to your collection",
+        "Check online for availability"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/0739439960?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T01:50:59+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/1974743535?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T00:01:55+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
     },
     {
-      "asin": "0801479398",
-      "en_title": "The Empire State Building: The Making of a Landmark",
+      "asin": "196144187X",
+      "en_title": "A Will and a Way (Mysteries of Cobble Hill Farm)",
       "category": "Other",
       "bullets": [
-        "Discover the fascinating history behind the making of a landmark",
-        "Learn about the construction and creation of the Empire State Building",
-        "A must-read for architecture and history enthusiasts"
+        "Part of the Mysteries of Cobble Hill Farm series",
+        "Engaging mystery read for book lovers",
+        "Currently on sale on Amazon"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/0801479398?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T01:50:59+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/196144187X?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T00:01:55+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "1981137866",
+      "en_title": "The Joke’s Over, You Can Come ...wed Through Grief and Survived",
+      "category": "Other",
+      "bullets": [
+        "Navigates the journey through grief and survival",
+        "Engaging and heartfelt reading experience",
+        "Available now with convenient online ordering"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1981137866?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T00:01:55+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2983,21 +2998,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/146712821X?tag=dailysmar0dac-20",
       "created_at": "2026-12-01T08:36:14+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "0764368141",
-      "en_title": "On the National Language: The Fate of America's Endangered Tongues",
-      "category": "Other",
-      "bullets": [
-        "Explores the fascinating history of America's endangered tongues",
-        "Engaging and insightful read for language and culture enthusiasts",
-        "Discover the diverse linguistic heritage found across the United States"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/0764368141?tag=dailysmar0dac-20",
-      "created_at": "2026-11-30T01:50:59+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
