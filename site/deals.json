@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-03T01:02-05:00",
+  "updated_et": "2026-12-03T04:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
     {
@@ -12,21 +12,6 @@
         "Great addition to your digital library"
       ],
       "affiliate_url": "https://www.amazon.com/dp/B004GEAR90?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T12:01:41+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": true
-    },
-    {
-      "asin": "B004SO5SD8",
-      "en_title": "Invisible Monsters: A Novel",
-      "category": "Other",
-      "bullets": [
-        "Compelling novel by a bestselling author",
-        "Massive price drop available right now",
-        "Add this gripping read to your bookshelf"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B004SO5SD8?tag=dailysmar0dac-20",
       "created_at": "2026-12-01T12:01:41+00:00",
       "badge": "Big price drop",
       "is_new": false,
@@ -104,23 +89,8 @@
       "affiliate_url": "https://www.amazon.com/dp/B08HVSP44D?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T07:02:36+00:00",
       "badge": "Big price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B07PBCZNPT",
-      "en_title": "Littlearth Unisex-Adult NFL Pet Jersey, Medium",
-      "category": "Pets",
-      "bullets": [
-        "Show off your favorite NFL team spirit with your pet",
-        "Available in team colors with official team styling",
-        "Medium size designed for a comfortable fit"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B07PBCZNPT?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T09:01:29+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": false
+      "is_new": false,
+      "featured": true
     },
     {
       "asin": "B07FB5TJY3",
@@ -693,51 +663,6 @@
       "featured": false
     },
     {
-      "asin": "B0BPC1SRKM",
-      "en_title": "Akai Professional APC Key 25 MK2 USB MIDI Controller",
-      "category": "Tech",
-      "bullets": [
-        "Velocity-sensitive mini keys for expressive playing",
-        "40 RGB pads for launching clips and samples",
-        "Seamless 1:1 mapping for Ableton Live"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0BPC1SRKM?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T07:02:49+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0GZ4NF5DC",
-      "en_title": "Horizon Group USA Slimygloop Gelli Gels",
-      "category": "Toys & Games",
-      "bullets": [
-        "Fun slime and gelli activity",
-        "Inspired by Kpop Demon Hunters Saja Boys",
-        "Great gift idea for kids"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0GZ4NF5DC?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T07:02:39+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0DRW7GTNT",
-      "en_title": "LEGO Disney Moana 2 Kakamora Barge 572 pcs",
-      "category": "Toys & Games",
-      "bullets": [
-        "Features 572 pieces for creative building fun",
-        "Inspired by Disney Moana 2",
-        "Includes iconic Kakamora characters and details"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0DRW7GTNT?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T07:02:39+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B0CWVZKMQ7",
       "en_title": "House on Rockingham [DVD]",
       "category": "Other",
@@ -750,6 +675,21 @@
       "created_at": "2026-12-03T00:01:36+00:00",
       "badge": "Big price drop",
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B07PBCZNPT",
+      "en_title": "Littlearth Unisex-Adult NFL Pet Jersey, Medium",
+      "category": "Pets",
+      "bullets": [
+        "Show off your favorite NFL team spirit with your pet",
+        "Available in team colors with official team styling",
+        "Medium size designed for a comfortable fit"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B07PBCZNPT?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T09:01:29+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -810,6 +750,51 @@
       "created_at": "2026-12-03T06:01:56+00:00",
       "badge": "Hot deal",
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0BPC1SRKM",
+      "en_title": "Akai Professional APC Key 25 MK2 USB MIDI Controller",
+      "category": "Tech",
+      "bullets": [
+        "Velocity-sensitive mini keys for expressive playing",
+        "40 RGB pads for launching clips and samples",
+        "Seamless 1:1 mapping for Ableton Live"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0BPC1SRKM?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T07:02:49+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0GZ4NF5DC",
+      "en_title": "Horizon Group USA Slimygloop Gelli Gels",
+      "category": "Toys & Games",
+      "bullets": [
+        "Fun slime and gelli activity",
+        "Inspired by Kpop Demon Hunters Saja Boys",
+        "Great gift idea for kids"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0GZ4NF5DC?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T07:02:39+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0DRW7GTNT",
+      "en_title": "LEGO Disney Moana 2 Kakamora Barge 572 pcs",
+      "category": "Toys & Games",
+      "bullets": [
+        "Features 572 pieces for creative building fun",
+        "Inspired by Disney Moana 2",
+        "Includes iconic Kakamora characters and details"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0DRW7GTNT?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T07:02:39+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
       "featured": false
     },
     {
@@ -1248,21 +1233,6 @@
       "featured": false
     },
     {
-      "asin": "B08KRDN585",
-      "en_title": "Baby Shark 6 Bin Toy Storage Organizer",
-      "category": "Toys & Games",
-      "bullets": [
-        "Features fun Baby Shark graphics",
-        "Includes six fabric storage bins",
-        "Helps keep playrooms organized"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B08KRDN585?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T08:36:21+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B000SRKB22",
       "en_title": "Stash Tea Wild Raspberry Hibiscus - 20 Count",
       "category": "Kitchen",
@@ -1278,21 +1248,6 @@
       "featured": false
     },
     {
-      "asin": "020575516X",
-      "en_title": "Social Work Practice: A Generalist Approach",
-      "category": "Office",
-      "bullets": [
-        "Covers core generalist social work practice",
-        "Essential guide for students and professionals",
-        "Clear and practical approach to casework"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/020575516X?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T07:02:36+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B0DM4JJGDJ",
       "en_title": "Speedo Women's Swim Goggle Biofuse 2.0",
       "category": "Outdoors",
@@ -1303,21 +1258,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0DM4JJGDJ?tag=dailysmar0dac-20",
       "created_at": "2026-12-03T00:01:36+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B07MSFHSB8",
-      "en_title": "Design Works Crafts ABC Cute Animals Cross Stitch Kit",
-      "category": "Toys & Games",
-      "bullets": [
-        "Cute animals cross stitch kit design",
-        "Multicolor crafting project",
-        "Great for creative craft lovers"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B07MSFHSB8?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T09:01:29+00:00",
       "badge": "Big price drop",
       "is_new": true,
       "featured": false
@@ -1443,18 +1383,18 @@
       "featured": false
     },
     {
-      "asin": "0810886189",
-      "en_title": "Georges Bizet: A Biography",
-      "category": "Other",
+      "asin": "020575516X",
+      "en_title": "Social Work Practice: A Generalist Approach",
+      "category": "Office",
       "bullets": [
-        "Detailed biographical account of Georges Bizet",
-        "Explore the life of the renowned composer",
-        "Great addition to any music lover's library"
+        "Covers core generalist social work practice",
+        "Essential guide for students and professionals",
+        "Clear and practical approach to casework"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/0810886189?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T09:01:29+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/020575516X?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T07:02:36+00:00",
       "badge": "Big price drop",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -1485,6 +1425,21 @@
       "created_at": "2026-12-03T00:01:36+00:00",
       "badge": "Price drop",
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B07MSFHSB8",
+      "en_title": "Design Works Crafts ABC Cute Animals Cross Stitch Kit",
+      "category": "Toys & Games",
+      "bullets": [
+        "Cute animals cross stitch kit design",
+        "Multicolor crafting project",
+        "Great for creative craft lovers"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B07MSFHSB8?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T09:01:29+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -1578,6 +1533,21 @@
       "featured": false
     },
     {
+      "asin": "B09C8Q9436",
+      "en_title": "SHA CERLIN King Bed Frame White",
+      "category": "Home",
+      "bullets": [
+        "No box spring needed",
+        "Clean white finish",
+        "King size bed frame"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B09C8Q9436?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T09:01:30+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0BBS57V3T",
       "en_title": "Under Armour Men's Essential Fleece Joggers",
       "category": "Fashion",
@@ -1588,21 +1558,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0BBS57V3T?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T18:01:43+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B07MTNK128",
-      "en_title": "NMC 14\" x 10\" Aluminum Sign",
-      "category": "Office",
-      "bullets": [
-        "Measures 14 inches by 10 inches",
-        "Made of durable aluminum material",
-        "Suitable for both homes and businesses"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B07MTNK128?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T09:01:29+00:00",
       "badge": "Price drop",
       "is_new": true,
       "featured": false
@@ -1653,6 +1608,21 @@
       "featured": false
     },
     {
+      "asin": "0810886189",
+      "en_title": "Georges Bizet: A Biography",
+      "category": "Other",
+      "bullets": [
+        "Detailed biographical account of Georges Bizet",
+        "Explore the life of the renowned composer",
+        "Great addition to any music lover's library"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/0810886189?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T09:01:29+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B0BGVNGKZV",
       "en_title": "Under Armour Men's Rival Fleece OD Green/White X-Large",
       "category": "Fashion",
@@ -1663,6 +1633,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0BGVNGKZV?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T18:01:43+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0BSR69DDP",
+      "en_title": "Filofax Lifestyle Refill, Personal, To Do, 20 Sheets",
+      "category": "Office",
+      "bullets": [
+        "Personal size refill for planners",
+        "Includes 20 sheets of To Do pages",
+        "Helps organize your daily lifestyle tasks"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0BSR69DDP?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T09:01:30+00:00",
       "badge": "Price drop",
       "is_new": true,
       "featured": false
@@ -1698,36 +1683,6 @@
       "featured": false
     },
     {
-      "asin": "0822956233",
-      "en_title": "The Formation of College English",
-      "category": "Office",
-      "bullets": [
-        "Focuses on composition, literacy, and culture",
-        "Essential reading for academic studies",
-        "Great addition to your textbook collection"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/0822956233?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T09:01:29+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B004SSYARE",
-      "en_title": "Kings County Tools Tap and Die Set",
-      "category": "Tools",
-      "bullets": [
-        "High quality tool set",
-        "Reliable workshop equipment",
-        "Essential for threading tasks"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B004SSYARE?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T12:01:41+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0B4BDD61Q",
       "en_title": "A Voyage Through Time (Live)",
       "category": "Other",
@@ -1740,21 +1695,6 @@
       "created_at": "2026-12-01T18:01:44+00:00",
       "badge": "Big price drop",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B086VTFB8Z",
-      "en_title": "Greendale Home Fashions 20-Inch Pillow, Canvas Aruba",
-      "category": "Home",
-      "bullets": [
-        "Measures 20 inches",
-        "Pack of 1 pillow",
-        "Canvas Aruba color"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B086VTFB8Z?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T09:01:29+00:00",
-      "badge": "Price drop",
-      "is_new": true,
       "featured": false
     },
     {
@@ -1863,106 +1803,31 @@
       "featured": false
     },
     {
-      "asin": "B08GRZL4CK",
-      "en_title": "E-Z Ink Remanufactured Ink Cartridges for 288 XP-430",
-      "category": "Office",
-      "bullets": [
-        "Compatible with 288 XP-430 printers",
-        "Remanufactured replacement ink cartridges",
-        "Currently on sale with a price drop"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B08GRZL4CK?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T07:02:36+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "0199682461",
-      "en_title": "New Frontiers in Open Innovation by Chesbrough",
-      "category": "Office",
-      "bullets": [
-        "Explores modern open innovation strategies",
-        "Written by leading industry expert Chesbrough",
-        "Essential reading for business professionals"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/0199682461?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T07:02:36+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "0281090521",
-      "en_title": "Fresh from The Word 2025: Daily Studies from Around the World",
-      "category": "Office",
-      "bullets": [
-        "Features daily studies from around the world",
-        "Dated for the year 2025",
-        "Great addition to your daily reading routine"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/0281090521?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T07:02:36+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "0822959232",
-      "en_title": "Toward a Civil Discourse: Rhetoric, Literacy, and Culture",
-      "category": "Office",
-      "bullets": [
-        "Explores rhetoric, literacy, and culture",
-        "Engaging academic discourse perspective",
-        "Valuable resource for cultural studies"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/0822959232?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T09:01:29+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B006L1K8KY",
-      "en_title": "Sunex 1/2-Inch Drive 35-mm Deep Impact Socket",
-      "category": "Tools",
-      "bullets": [
-        "Features a 1/2-inch drive size",
-        "Designed with a 35-mm deep impact socket",
-        "Great addition to your toolkit"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B006L1K8KY?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T12:01:41+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B07L9RW1F9",
-      "en_title": "Bernat Alize Blanket-EZ Yarn, Powder Pink",
+      "asin": "B0BCF88RMJ",
+      "en_title": "Goplus 7ft Prelit Half-Shape Christmas Tree",
       "category": "Home",
       "bullets": [
-        "Loop yarn designed for finger knitting",
-        "Soft powder pink color",
-        "No needles or hooks required"
+        "7-foot prelit half-shape design",
+        "Great for home, party, and holiday decor",
+        "Space-saving wall-hugging profile"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B07L9RW1F9?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T12:01:41+00:00",
-      "badge": "Price drop",
-      "is_new": false,
+      "affiliate_url": "https://www.amazon.com/dp/B0BCF88RMJ?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T09:01:30+00:00",
+      "badge": null,
+      "is_new": true,
       "featured": false
     },
     {
-      "asin": "0230207162",
-      "en_title": "The Feminine in Management Consulting Interactions",
-      "category": "Office",
+      "asin": "B096MND3PY",
+      "en_title": "HEAD Synthetic Gut Tennis String 17 Gauge Pink",
+      "category": "Outdoors",
       "bullets": [
-        "Explores the feminine in management",
-        "Focuses on consulting interactions",
-        "Available now on Amazon"
+        "17 gauge pink tennis string",
+        "660 foot length spool",
+        "Synthetic gut construction"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/0230207162?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T07:02:36+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B096MND3PY?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T09:01:30+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -1983,21 +1848,6 @@
       "featured": false
     },
     {
-      "asin": "B0FBSC7LKD",
-      "en_title": "Klever EcoExcelXD Safety Cutter 10 Pack",
-      "category": "Tools",
-      "bullets": [
-        "Made from 100% recycled plastic",
-        "Comes in a convenient 10 pack",
-        "Designed for safe cutting"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FBSC7LKD?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T08:36:14+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B003L15PKA",
       "en_title": "BSX Black Helmet Sweatbands",
       "category": "Outdoors",
@@ -2013,6 +1863,21 @@
       "featured": false
     },
     {
+      "asin": "B099GJDQYY",
+      "en_title": "Signature Design by Ashley 10-Inch Foundation, California King",
+      "category": "Home",
+      "bullets": [
+        "California King size bed foundation",
+        "Stylish black finish",
+        "Designed by Signature Design by Ashley"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B099GJDQYY?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T09:01:30+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0FMF6ZXSY",
       "en_title": "IPOW Pet Heated Water Bowl BPA-Free Spill-Proof Green",
       "category": "Pets",
@@ -2023,36 +1888,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0FMF6ZXSY?tag=dailysmar0dac-20",
       "created_at": "2026-12-03T06:01:46+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "0811710939",
-      "en_title": "Embroidery Basics: A NeedleKnowledge Book",
-      "category": "Other",
-      "bullets": [
-        "Comprehensive guide for embroidery beginners",
-        "Clear instructional content from NeedleKnowledge",
-        "Currently marked down on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/0811710939?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T09:01:29+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B08JHLDTWL",
-      "en_title": "My Brest Friend Deluxe Nursing Pillow, Soft Rose",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Soft Rose color design",
-        "Deluxe nursing pillow style",
-        "Pillow cover and support"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B08JHLDTWL?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T07:02:36+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -2085,6 +1920,21 @@
       "created_at": "2026-12-03T06:01:46+00:00",
       "badge": null,
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B07MTNK128",
+      "en_title": "NMC 14\" x 10\" Aluminum Sign",
+      "category": "Office",
+      "bullets": [
+        "Measures 14 inches by 10 inches",
+        "Made of durable aluminum material",
+        "Suitable for both homes and businesses"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B07MTNK128?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T09:01:29+00:00",
+      "badge": "Price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -2148,21 +1998,6 @@
       "featured": false
     },
     {
-      "asin": "B0853XZKMN",
-      "en_title": "Peepers by PeeperSpecs Dylan Honey Tortoise 53 mm",
-      "category": "Fashion",
-      "bullets": [
-        "Stylish Honey Tortoise frame design",
-        "53 mm sizing for a comfortable fit",
-        "Classic everyday eyewear option"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0853XZKMN?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T09:01:29+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "4088841964",
       "en_title": "One Piece Volume 109 Japanese Manga",
       "category": "Toys & Games",
@@ -2178,21 +2013,6 @@
       "featured": false
     },
     {
-      "asin": "B07MPK2XSV",
-      "en_title": "Dragons: Race to the Edge - Seasons 3 & 4 [DVD]",
-      "category": "Toys & Games",
-      "bullets": [
-        "Features Seasons 3 and 4 of Dragons: Race to the Edge",
-        "Format: DVD",
-        "Great addition to your movie collection"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B07MPK2XSV?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T09:01:29+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B07WSH67FH",
       "en_title": "Poshi Marinated Snack Asparagus 5-Pack",
       "category": "Kitchen",
@@ -2205,6 +2025,36 @@
       "created_at": "2026-12-02T21:01:47+00:00",
       "badge": null,
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0BS334136",
+      "en_title": "Zinus Heidi Metal Platform Bed Frame, White, Twin",
+      "category": "Home",
+      "bullets": [
+        "Sturdy metal platform bed frame",
+        "Features easy assembly",
+        "Clean white twin size design"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0BS334136?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T09:01:30+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "0822956233",
+      "en_title": "The Formation of College English",
+      "category": "Office",
+      "bullets": [
+        "Focuses on composition, literacy, and culture",
+        "Essential reading for academic studies",
+        "Great addition to your textbook collection"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/0822956233?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T09:01:29+00:00",
+      "badge": "Price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -2253,6 +2103,21 @@
       "featured": false
     },
     {
+      "asin": "B086VTFB8Z",
+      "en_title": "Greendale Home Fashions 20-Inch Pillow, Canvas Aruba",
+      "category": "Home",
+      "bullets": [
+        "Measures 20 inches",
+        "Pack of 1 pillow",
+        "Canvas Aruba color"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B086VTFB8Z?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T09:01:29+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B0BQHSRH2H",
       "en_title": "Oral-B Clic Manual Toothbrush, 1 Count",
       "category": "Health & Beauty",
@@ -2283,6 +2148,21 @@
       "featured": false
     },
     {
+      "asin": "1443725323",
+      "en_title": "Matthew Arnold Book",
+      "category": "Other",
+      "bullets": [
+        "Written by Matthew Arnold",
+        "Available on Amazon",
+        "Great addition to your collection"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1443725323?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T09:01:30+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "1735126705",
       "en_title": "Mission: Career Transition for Government Professionals",
       "category": "Office",
@@ -2308,6 +2188,36 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/1840686936?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T12:01:48+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "1447430085",
+      "en_title": "A Guide to Perfume Production and Ingredients of Perfumery",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Comprehensive guide to perfume production",
+        "Detailed insights into perfumery ingredients",
+        "Currently marked down on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1447430085?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T09:01:30+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B09CLTPVMR",
+      "en_title": "USA Sealing Stainless Steel Spacer 5/8inch Long",
+      "category": "Tools",
+      "bullets": [
+        "Designed for 1/2-inch screw size",
+        "Made of durable stainless steel material",
+        "Measures 5/8-inch in length"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B09CLTPVMR?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T09:01:30+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -2388,6 +2298,21 @@
       "featured": false
     },
     {
+      "asin": "1441970274",
+      "en_title": "Biomphalaria Snails and Larval Trematodes",
+      "category": "Other",
+      "bullets": [
+        "Biomphalaria Snails and Larval Trematodes",
+        "Currently marked down from original pricing",
+        "Available now on Amazon for purchase"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1441970274?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T09:01:30+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B005MKSMSA",
       "en_title": "Black Hills",
       "category": "Other",
@@ -2400,6 +2325,21 @@
       "created_at": "2026-12-02T15:01:52+00:00",
       "badge": null,
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B08GRZL4CK",
+      "en_title": "E-Z Ink Remanufactured Ink Cartridges for 288 XP-430",
+      "category": "Office",
+      "bullets": [
+        "Compatible with 288 XP-430 printers",
+        "Remanufactured replacement ink cartridges",
+        "Currently on sale with a price drop"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B08GRZL4CK?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T07:02:36+00:00",
+      "badge": "Price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -2478,6 +2418,21 @@
       "featured": false
     },
     {
+      "asin": "0199682461",
+      "en_title": "New Frontiers in Open Innovation by Chesbrough",
+      "category": "Office",
+      "bullets": [
+        "Explores modern open innovation strategies",
+        "Written by leading industry expert Chesbrough",
+        "Essential reading for business professionals"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/0199682461?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T07:02:36+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B006MDQDDM",
       "en_title": "Acte V",
       "category": "Other",
@@ -2490,6 +2445,51 @@
       "created_at": "2026-12-01T12:01:41+00:00",
       "badge": "Price drop",
       "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "0281090521",
+      "en_title": "Fresh from The Word 2025: Daily Studies from Around the World",
+      "category": "Office",
+      "bullets": [
+        "Features daily studies from around the world",
+        "Dated for the year 2025",
+        "Great addition to your daily reading routine"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/0281090521?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T07:02:36+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "0822959232",
+      "en_title": "Toward a Civil Discourse: Rhetoric, Literacy, and Culture",
+      "category": "Office",
+      "bullets": [
+        "Explores rhetoric, literacy, and culture",
+        "Engaging academic discourse perspective",
+        "Valuable resource for cultural studies"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/0822959232?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T09:01:29+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "1503612554",
+      "en_title": "Trading Life: Organ Trafficking and Exploitation",
+      "category": "Other",
+      "bullets": [
+        "Explores illicit networks and exploitation",
+        "Available on Amazon",
+        "Track pricing history using CamelCamelCamel"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1503612554?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T09:01:30+00:00",
+      "badge": null,
+      "is_new": true,
       "featured": false
     },
     {
@@ -2538,21 +2538,6 @@
       "featured": false
     },
     {
-      "asin": "084784661X",
-      "en_title": "Cinema Her Way: Visionary Female Directors in Their Own Words",
-      "category": "Other",
-      "bullets": [
-        "Explores the work of visionary female directors",
-        "Features insights in the directors' own words",
-        "Great addition to any film lover's library"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/084784661X?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T09:01:29+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B07FPZ8ZD9",
       "en_title": "Mechanix Wear Durahide M-Pact Work Gloves, Large Brown",
       "category": "Tools",
@@ -2568,21 +2553,6 @@
       "featured": false
     },
     {
-      "asin": "0199746354",
-      "en_title": "Criminal Ingenuity: Moore, Cover, and Modernist Literature",
-      "category": "Other",
-      "bullets": [
-        "Explores modernist literature and culture",
-        "Focuses on Moore and Cover",
-        "Available now on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/0199746354?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T07:02:36+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B07F6CBXQ2",
       "en_title": "Chef Craft Classic Cupcake Liners, 50 Count, Dark Green",
       "category": "Kitchen",
@@ -2593,6 +2563,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B07F6CBXQ2?tag=dailysmar0dac-20",
       "created_at": "2026-12-01T21:01:40+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "0230207162",
+      "en_title": "The Feminine in Management Consulting Interactions",
+      "category": "Office",
+      "bullets": [
+        "Explores the feminine in management",
+        "Focuses on consulting interactions",
+        "Available now on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/0230207162?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T07:02:36+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2643,16 +2628,16 @@
       "featured": false
     },
     {
-      "asin": "0824895622",
-      "en_title": "Zen Evangelist: Shenhui, Sudde...assics in East Asian Buddhism",
+      "asin": "1514463849",
+      "en_title": "SSN 14",
       "category": "Other",
       "bullets": [
-        "Explores classics in East Asian Buddhism",
-        "Focuses on Zen figures like Shenhui",
-        "Currently marked down on Amazon"
+        "Useful online resources available",
+        "Track price trends easily",
+        "Convenient shopping reference"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/0824895622?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T09:01:29+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/1514463849?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T09:01:30+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -2673,21 +2658,6 @@
       "featured": false
     },
     {
-      "asin": "B0FLDT8ZYV",
-      "en_title": "Law Firm KPIs Productivity and Profitability Insights",
-      "category": "Office",
-      "bullets": [
-        "Tracks essential law firm productivity metrics",
-        "Analyzes profitability trends and performance",
-        "Useful resource for professional practice management"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FLDT8ZYV?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T08:36:14+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0FQW47T32",
       "en_title": "DWVO Solid Wood Cat Wall Shelves and Perches",
       "category": "Pets",
@@ -2698,6 +2668,36 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0FQW47T32?tag=dailysmar0dac-20",
       "created_at": "2026-12-01T15:01:48+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "0811710939",
+      "en_title": "Embroidery Basics: A NeedleKnowledge Book",
+      "category": "Other",
+      "bullets": [
+        "Comprehensive guide for embroidery beginners",
+        "Clear instructional content from NeedleKnowledge",
+        "Currently marked down on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/0811710939?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T09:01:29+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B08JHLDTWL",
+      "en_title": "My Brest Friend Deluxe Nursing Pillow, Soft Rose",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Soft Rose color design",
+        "Deluxe nursing pillow style",
+        "Pillow cover and support"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B08JHLDTWL?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T07:02:36+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2715,21 +2715,6 @@
       "created_at": "2026-12-02T00:01:55+00:00",
       "badge": null,
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "0262543141",
-      "en_title": "Supernova (The MIT Press Essential Knowledge Series)",
-      "category": "Other",
-      "bullets": [
-        "Part of The MIT Press Essential Knowledge series",
-        "Clear and accessible guide on supernovas",
-        "Currently on sale on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/0262543141?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T07:02:36+00:00",
-      "badge": null,
-      "is_new": true,
       "featured": false
     },
     {
@@ -2763,6 +2748,21 @@
       "featured": false
     },
     {
+      "asin": "B0853XZKMN",
+      "en_title": "Peepers by PeeperSpecs Dylan Honey Tortoise 53 mm",
+      "category": "Fashion",
+      "bullets": [
+        "Stylish Honey Tortoise frame design",
+        "53 mm sizing for a comfortable fit",
+        "Classic everyday eyewear option"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0853XZKMN?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T09:01:29+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "1975475992",
       "en_title": "Yosemite 2025 12x24 Inch Scenic Nature Calendar",
       "category": "Office",
@@ -2773,6 +2773,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/1975475992?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T00:01:55+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B07MPK2XSV",
+      "en_title": "Dragons: Race to the Edge - Seasons 3 & 4 [DVD]",
+      "category": "Toys & Games",
+      "bullets": [
+        "Features Seasons 3 and 4 of Dragons: Race to the Edge",
+        "Format: DVD",
+        "Great addition to your movie collection"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B07MPK2XSV?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T09:01:29+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2823,36 +2838,6 @@
       "featured": false
     },
     {
-      "asin": "1467122319",
-      "en_title": "Tonawanda and North Tonawanda: 1940-1960 (Images of America)",
-      "category": "Other",
-      "bullets": [
-        "Features historical images from 1940 to 1960",
-        "Covers Tonawanda and North Tonawanda",
-        "Part of the Images of America series"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1467122319?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T08:36:14+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "1467124680",
-      "en_title": "Italians of Lackawanna County (Images of Modern America)",
-      "category": "Other",
-      "bullets": [
-        "Explore local history",
-        "Part of the Images of Modern America series",
-        "Features historical photographs"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1467124680?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T08:36:14+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "6078614452",
       "en_title": "La canción del lobo (Spanish Edition)",
       "category": "Other",
@@ -2878,21 +2863,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B09GG9LRQX?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T06:01:25+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "1467128945",
-      "en_title": "New Smyrna Beach (Then and Now)",
-      "category": "Other",
-      "bullets": [
-        "Explore the history of New Smyrna Beach",
-        "Compare past and present local views",
-        "Great book for local history fans"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1467128945?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T08:36:14+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2928,6 +2898,21 @@
       "featured": false
     },
     {
+      "asin": "084784661X",
+      "en_title": "Cinema Her Way: Visionary Female Directors in Their Own Words",
+      "category": "Other",
+      "bullets": [
+        "Explores the work of visionary female directors",
+        "Features insights in the directors' own words",
+        "Great addition to any film lover's library"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/084784661X?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T09:01:29+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "1974743535",
       "en_title": "Last Quarter, Vol. 1",
       "category": "Other",
@@ -2938,6 +2923,36 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/1974743535?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T00:01:55+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "0199746354",
+      "en_title": "Criminal Ingenuity: Moore, Cover, and Modernist Literature",
+      "category": "Other",
+      "bullets": [
+        "Explores modernist literature and culture",
+        "Focuses on Moore and Cover",
+        "Available now on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/0199746354?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T07:02:36+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "0824895622",
+      "en_title": "Zen Evangelist: Shenhui, Sudde...assics in East Asian Buddhism",
+      "category": "Other",
+      "bullets": [
+        "Explores classics in East Asian Buddhism",
+        "Focuses on Zen figures like Shenhui",
+        "Currently marked down on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/0824895622?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T09:01:29+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2973,31 +2988,16 @@
       "featured": false
     },
     {
-      "asin": "B0F8Q9DYDM",
-      "en_title": "Anthology of the Noble Biography",
+      "asin": "0262543141",
+      "en_title": "Supernova (The MIT Press Essential Knowledge Series)",
       "category": "Other",
       "bullets": [
-        "Explores the noble biography and historical traditions",
-        "Great addition to your library collection",
-        "Currently on a limited-time deal"
+        "Part of The MIT Press Essential Knowledge series",
+        "Clear and accessible guide on supernovas",
+        "Currently on sale on Amazon"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B0F8Q9DYDM?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T08:36:14+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "146712821X",
-      "en_title": "Stennis Space Center (Images of America)",
-      "category": "Other",
-      "bullets": [
-        "Explore the history of Stennis Space Center",
-        "Features a collection of classic images",
-        "Great addition to any history collection"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/146712821X?tag=dailysmar0dac-20",
-      "created_at": "2026-12-01T08:36:14+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/0262543141?tag=dailysmar0dac-20",
+      "created_at": "2026-12-02T07:02:36+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
