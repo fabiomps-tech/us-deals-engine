@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-03T19:03-05:00",
+  "updated_et": "2026-12-03T22:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
     {
@@ -63,21 +63,6 @@
       "featured": true
     },
     {
-      "asin": "B08HVSP44D",
-      "en_title": "Creative Teaching Press Finances and Career Resource Center",
-      "category": "Office",
-      "bullets": [
-        "Great educational resource center for teaching finances and careers",
-        "Helps students learn essential life skills",
-        "Published by Creative Teaching Press"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B08HVSP44D?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T07:02:36+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": true
-    },
-    {
       "asin": "B000N321S8",
       "en_title": "Performance Tool 3/8-Inch Drive 4mm Hex Bit Socket",
       "category": "Tools",
@@ -91,6 +76,156 @@
       "badge": "Big price drop",
       "is_new": true,
       "featured": true
+    },
+    {
+      "asin": "B00J7ODICM",
+      "en_title": "Rice Chex Gluten-Free Breakfast Cereal 12 oz",
+      "category": "Kitchen",
+      "bullets": [
+        "Gluten free breakfast cereal option",
+        "12 oz box size",
+        "Great for making holiday Chex mix"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B00J7ODICM?tag=dailysmar0dac-20",
+      "created_at": "2026-12-04T03:01:46+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0HRVHQMBH",
+      "en_title": "Etunsia Vacuum Sealer Machine with Built-In Cutter",
+      "category": "Kitchen",
+      "bullets": [
+        "Dry and moist modes with double seal",
+        "Convenient built-in cutter included",
+        "External hose works for jars and canisters"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0HRVHQMBH?tag=dailysmar0dac-20",
+      "created_at": "2026-12-04T03:01:38+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0HHNSX9MB",
+      "en_title": "Vtiisamao 4K Night Vision Goggles with 5000mAh Battery",
+      "category": "Tech",
+      "bullets": [
+        "Captures 4K video for clear nighttime viewing",
+        "Includes a long-lasting 5000mAh battery",
+        "Comes ready to use with a 32GB TF card"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0HHNSX9MB?tag=dailysmar0dac-20",
+      "created_at": "2026-12-04T03:01:38+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0G1YRBGVM",
+      "en_title": "TP-Link 9-in-1 USB-C Hub with 4K HDMI & Ethernet",
+      "category": "Tech",
+      "bullets": [
+        "Features 4K at 60Hz HDMI and Gigabit Ethernet",
+        "Supports 100W Power Delivery pass-through charging",
+        "Includes SD and microSD card slots plus multiple USB ports"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0G1YRBGVM?tag=dailysmar0dac-20",
+      "created_at": "2026-12-04T03:01:37+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0DWJVCXWF",
+      "en_title": "Cooler Master SickleFlow Edge 240 aRGB Liquid Cooler Fan",
+      "category": "Tech",
+      "bullets": [
+        "240mm single-frame liquid cooler fan design",
+        "PWM speeds up to 2,050 RPM for cooling performance",
+        "Features convenient single modular cable and aRGB"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0DWJVCXWF?tag=dailysmar0dac-20",
+      "created_at": "2026-12-04T03:01:37+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0F2GMSL4W",
+      "en_title": "Space Adventure Cobra: The Awakening - Nintendo Switch",
+      "category": "Toys & Games",
+      "bullets": [
+        "Available for Nintendo Switch",
+        "Clip the coupon on the product page",
+        "Free shipping with Prime"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0F2GMSL4W?tag=dailysmar0dac-20",
+      "created_at": "2026-12-04T03:01:37+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0F2GNXY2P",
+      "en_title": "Space Adventure Cobra: The Awakening - PlayStation 5",
+      "category": "Toys & Games",
+      "bullets": [
+        "Available for PlayStation 5",
+        "Clip the coupon on the product page for the deal",
+        "Free shipping with Prime or on orders of $35 or more"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0F2GNXY2P?tag=dailysmar0dac-20",
+      "created_at": "2026-12-04T03:01:37+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0G2SZ2V3L",
+      "en_title": "LEGO Baby Elephant in the Sky 40814 Building Set",
+      "category": "Toys & Games",
+      "bullets": [
+        "Features 402 pieces for adults and ages 18 and up",
+        "Great room decor for new parents and nurseries",
+        "Wonderful gift idea for baby showers for a boy or girl"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0G2SZ2V3L?tag=dailysmar0dac-20",
+      "created_at": "2026-12-04T03:01:37+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0FF59LBYZ",
+      "en_title": "Amazon Essentials Men's Modern Oversized-Fit Heavyweight Parka",
+      "category": "Fashion",
+      "bullets": [
+        "Modern oversized-fit design",
+        "Heavyweight parka jacket",
+        "Available in select sizes and colors"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0FF59LBYZ?tag=dailysmar0dac-20",
+      "created_at": "2026-12-04T03:01:35+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0FRM2WMXZ",
+      "en_title": "adidas Amplifier School Backpack 27L",
+      "category": "Fashion",
+      "bullets": [
+        "Padded 16-inch laptop sleeve to protect your tech",
+        "Spacious 27L capacity holds books and daily gear",
+        "Comfortable to carry for school, gym, and travel"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0FRM2WMXZ?tag=dailysmar0dac-20",
+      "created_at": "2026-12-04T03:01:30+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
     },
     {
       "asin": "B0GR1J7W6S",
@@ -588,171 +723,6 @@
       "featured": false
     },
     {
-      "asin": "B0FNMNWVX7",
-      "en_title": "Teeanzo 4 Pcs Christmas Plush Stockings 18'' Large Faux Fur",
-      "category": "Home",
-      "bullets": [
-        "Set of 4 large 18-inch Christmas stockings",
-        "Features cozy white, brown, and grey faux fur",
-        "Perfect for holiday home decor and mantel hanging"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FNMNWVX7?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T03:02:17+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0GVYHS2GJ",
-      "en_title": "Clear Frosted Bottle Cap Shooter Gun 2PC Black",
-      "category": "Kitchen",
-      "bullets": [
-        "Functions as both a bottle opener and a cap shooter",
-        "Great for parties, BBQs, and bar games",
-        "Convenient 2-piece set in black"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0GVYHS2GJ?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T03:02:17+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0G3W85TSH",
-      "en_title": "Bedsure CoolOxy Cooling Comforter King, Grey",
-      "category": "Home",
-      "bullets": [
-        "King size cooling comforter in grey",
-        "Measures 102 by 90 inches",
-        "Special multi-item deal available"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0G3W85TSH?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T03:02:17+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0G2F78MD3",
-      "en_title": "Colgate Optic White Stain Fighter Whitening Toothpaste 4-Pack",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Four 3.8oz tubes of whitening toothpaste",
-        "Helps remove surface stains for a brighter smile",
-        "Extra savings available with Subscribe and Save"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0G2F78MD3?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T03:02:14+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0824B36NW",
-      "en_title": "Dot's Homestyle Original Seasoned Pretzel Twists, 16 oz",
-      "category": "Kitchen",
-      "bullets": [
-        "16-ounce bag of original seasoned pretzel twists",
-        "Bursting with a unique blend of gourmet spices",
-        "Homestyle snack perfect for sharing or on-the-go"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0824B36NW?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T03:02:14+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0H4ZJRXVY",
-      "en_title": "Medisana Upper Arm Blood Pressure Monitor",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Features a clear 5 inch LED display for easy reading",
-        "Equipped with IHB detection for irregular heartbeats",
-        "Includes an 8.7 to 16.5 inch cuff for men, women, and seniors"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0H4ZJRXVY?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T03:02:14+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0DGXFYQ3F",
-      "en_title": "10-IN-1 Cortisol Supplement with Saffron & Ashwagandha",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Contains 88.5 mg Saffron and KSM-66 Ashwagandha",
-        "Formulated for both women and men",
-        "120 capsules providing a 60-day supply"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0DGXFYQ3F?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T03:02:09+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0BT9MCVMS",
-      "en_title": "LAUSAINT HOME 3-Piece Rocking Bistro Set",
-      "category": "Outdoors",
-      "bullets": [
-        "Includes two comfortable rocking chairs with thick cushions",
-        "Comes with a convenient 2-tier coffee table",
-        "Oversize rattan design perfect for balconies and gardens"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0BT9MCVMS?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T03:02:05+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0FQ5YSYQ1",
-      "en_title": "OVEKPA Red Light Therapy Laser Cap",
-      "category": "Health & Beauty",
-      "bullets": [
-        "FDA cleared laser therapy device",
-        "Promotes hair regrowth for men and women",
-        "Designed for alopecia treatment"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FQ5YSYQ1?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T03:01:58+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0GQLWT74D",
-      "en_title": "Slivamo S10 Cordless Vacuum Cleaner",
-      "category": "Home",
-      "bullets": [
-        "Powerful 40KPA suction with 500W motor",
-        "Up to 45 minutes of cleaning time",
-        "Convenient LED display screen"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0GQLWT74D?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T03:01:54+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0FQX4FRGB",
-      "en_title": "Govee 3-Sided Smart Plug Outlet Extender with RGB Night Light",
-      "category": "Tech",
-      "bullets": [
-        "Features 2 smart outlets and 2 USB ports for easy power management",
-        "Includes a customizable RGB night light to brighten up your space",
-        "Supports app control and voice control for hands-free convenience"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FQX4FRGB?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T03:01:38+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B07PBCZNPT",
       "en_title": "Littlearth Unisex-Adult NFL Pet Jersey, Medium",
       "category": "Pets",
@@ -810,6 +780,171 @@
       "created_at": "2026-12-03T06:01:56+00:00",
       "badge": "Hot deal",
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0FNMNWVX7",
+      "en_title": "Teeanzo 4 Pcs Christmas Plush Stockings 18'' Large Faux Fur",
+      "category": "Home",
+      "bullets": [
+        "Set of 4 large 18-inch Christmas stockings",
+        "Features cozy white, brown, and grey faux fur",
+        "Perfect for holiday home decor and mantel hanging"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0FNMNWVX7?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T03:02:17+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0GVYHS2GJ",
+      "en_title": "Clear Frosted Bottle Cap Shooter Gun 2PC Black",
+      "category": "Kitchen",
+      "bullets": [
+        "Functions as both a bottle opener and a cap shooter",
+        "Great for parties, BBQs, and bar games",
+        "Convenient 2-piece set in black"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0GVYHS2GJ?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T03:02:17+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0G3W85TSH",
+      "en_title": "Bedsure CoolOxy Cooling Comforter King, Grey",
+      "category": "Home",
+      "bullets": [
+        "King size cooling comforter in grey",
+        "Measures 102 by 90 inches",
+        "Special multi-item deal available"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0G3W85TSH?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T03:02:17+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0G2F78MD3",
+      "en_title": "Colgate Optic White Stain Fighter Whitening Toothpaste 4-Pack",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Four 3.8oz tubes of whitening toothpaste",
+        "Helps remove surface stains for a brighter smile",
+        "Extra savings available with Subscribe and Save"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0G2F78MD3?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T03:02:14+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0824B36NW",
+      "en_title": "Dot's Homestyle Original Seasoned Pretzel Twists, 16 oz",
+      "category": "Kitchen",
+      "bullets": [
+        "16-ounce bag of original seasoned pretzel twists",
+        "Bursting with a unique blend of gourmet spices",
+        "Homestyle snack perfect for sharing or on-the-go"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0824B36NW?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T03:02:14+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0H4ZJRXVY",
+      "en_title": "Medisana Upper Arm Blood Pressure Monitor",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Features a clear 5 inch LED display for easy reading",
+        "Equipped with IHB detection for irregular heartbeats",
+        "Includes an 8.7 to 16.5 inch cuff for men, women, and seniors"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0H4ZJRXVY?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T03:02:14+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0DGXFYQ3F",
+      "en_title": "10-IN-1 Cortisol Supplement with Saffron & Ashwagandha",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Contains 88.5 mg Saffron and KSM-66 Ashwagandha",
+        "Formulated for both women and men",
+        "120 capsules providing a 60-day supply"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0DGXFYQ3F?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T03:02:09+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0BT9MCVMS",
+      "en_title": "LAUSAINT HOME 3-Piece Rocking Bistro Set",
+      "category": "Outdoors",
+      "bullets": [
+        "Includes two comfortable rocking chairs with thick cushions",
+        "Comes with a convenient 2-tier coffee table",
+        "Oversize rattan design perfect for balconies and gardens"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0BT9MCVMS?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T03:02:05+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0FQ5YSYQ1",
+      "en_title": "OVEKPA Red Light Therapy Laser Cap",
+      "category": "Health & Beauty",
+      "bullets": [
+        "FDA cleared laser therapy device",
+        "Promotes hair regrowth for men and women",
+        "Designed for alopecia treatment"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0FQ5YSYQ1?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T03:01:58+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0GQLWT74D",
+      "en_title": "Slivamo S10 Cordless Vacuum Cleaner",
+      "category": "Home",
+      "bullets": [
+        "Powerful 40KPA suction with 500W motor",
+        "Up to 45 minutes of cleaning time",
+        "Convenient LED display screen"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0GQLWT74D?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T03:01:54+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0FQX4FRGB",
+      "en_title": "Govee 3-Sided Smart Plug Outlet Extender with RGB Night Light",
+      "category": "Tech",
+      "bullets": [
+        "Features 2 smart outlets and 2 USB ports for easy power management",
+        "Includes a customizable RGB night light to brighten up your space",
+        "Supports app control and voice control for hands-free convenience"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0FQX4FRGB?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T03:01:38+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
       "featured": false
     },
     {
@@ -1123,111 +1258,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0DRW7GTNT?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T07:02:39+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B07ZK6PM4N",
-      "en_title": "CRAFTSMAN 20V MAX Impact Driver Kit",
-      "category": "Tools",
-      "bullets": [
-        "Delivers up to 2,800 RPM for demanding driving tasks",
-        "Built-in LED work light illuminates dark workspaces",
-        "Includes battery, charger, and 1/4 inch impact driver"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B07ZK6PM4N?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T06:01:55+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B07GC96BCN",
-      "en_title": "OraVet Dental Chews for Large Dogs 30 Count 2-Pack",
-      "category": "Pets",
-      "bullets": [
-        "BOGO deal on two 30-count packs",
-        "Designed for large dogs 50 pounds and up",
-        "Save extra with Subscribe and Save options"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B07GC96BCN?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T06:01:44+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0DVM3BJHK",
-      "en_title": "SAMSUNG 27-inch Odyssey QD-OLED G8 4K Gaming Monitor",
-      "category": "Tech",
-      "bullets": [
-        "Stunning 4K resolution with vibrant QD-OLED display technology",
-        "Ultra-smooth 240Hz refresh rate for competitive gaming",
-        "Blazing-fast 0.03ms response time with DisplayHDR True Black 400"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0DVM3BJHK?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T06:01:39+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0DYD56G2Y",
-      "en_title": "DJI Osmo Nano Standard Combo (128GB)",
-      "category": "Tech",
-      "bullets": [
-        "Features a 4K wearable camera design",
-        "Equipped with a 1/1.3-inch sensor",
-        "Includes 128GB of storage capacity"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0DYD56G2Y?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T06:01:34+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B07BKLWYZS",
-      "en_title": "Samsonite Freeform 28-Inch Large Checked Spinner Luggage",
-      "category": "Outdoors",
-      "bullets": [
-        "Durable checked suitcase in navy blue with dual 360-degree spinner wheels",
-        "Extra savings available when applying coupon code TRAVELTUES20",
-        "Includes a free travel item choice of Amazon Fire TV Select Stick"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B07BKLWYZS?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T06:01:33+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0HMWQPZ6W",
-      "en_title": "TODOYONUS Incline Treadmill for Home",
-      "category": "Health & Beauty",
-      "bullets": [
-        "99 percent pre-assembled for quick setup",
-        "Features 18 percent auto incline",
-        "Supports up to 400 lbs"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0HMWQPZ6W?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T06:01:33+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0HSTHNNBP",
-      "en_title": "TODOYONUS Magnetic Exercise Bike",
-      "category": "Health & Beauty",
-      "bullets": [
-        "0 to 100 resistance levels",
-        "Silent belt drive mechanism",
-        "Supports up to 300 lbs capacity"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0HSTHNNBP?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T06:01:33+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false
@@ -2178,6 +2208,36 @@
       "featured": false
     },
     {
+      "asin": "B0CNJ4BNMT",
+      "en_title": "IHR Ideal Home Range Dinner Napkins (Linen & Blue), 16-Count",
+      "category": "Kitchen",
+      "bullets": [
+        "Features a stylish Linen and Blue design",
+        "Pack contains 16 dinner napkins",
+        "Useful addition to your table setting"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CNJ4BNMT?tag=dailysmar0dac-20",
+      "created_at": "2026-12-04T03:01:25+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0D3VL4KN4",
+      "en_title": "Enjoyard Bicycle Surfboard Rack",
+      "category": "Outdoors",
+      "bullets": [
+        "Designed for transporting surfboards by bike",
+        "Great for paddleboards and windsurfing boards",
+        "Sturdy rack for easy gear transport"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0D3VL4KN4?tag=dailysmar0dac-20",
+      "created_at": "2026-12-04T03:01:25+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "1447430085",
       "en_title": "A Guide to Perfume Production and Ingredients of Perfumery",
       "category": "Health & Beauty",
@@ -2324,21 +2384,6 @@
       "affiliate_url": "https://www.amazon.com/dp/B08GRZL4CK?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T07:02:36+00:00",
       "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "0199682461",
-      "en_title": "New Frontiers in Open Innovation by Chesbrough",
-      "category": "Office",
-      "bullets": [
-        "Explores modern open innovation strategies",
-        "Written by leading industry expert Chesbrough",
-        "Essential reading for business professionals"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/0199682461?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T07:02:36+00:00",
-      "badge": null,
       "is_new": false,
       "featured": false
     },
@@ -2538,21 +2583,6 @@
       "featured": false
     },
     {
-      "asin": "B08JHLDTWL",
-      "en_title": "My Brest Friend Deluxe Nursing Pillow, Soft Rose",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Soft Rose color design",
-        "Deluxe nursing pillow style",
-        "Pillow cover and support"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B08JHLDTWL?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T07:02:36+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B086P8DXSN",
       "en_title": "Pool Mate Luxury Swimming Pool Chaise Lounge Chair, White Large",
       "category": "Outdoors",
@@ -2748,21 +2778,6 @@
       "featured": false
     },
     {
-      "asin": "B09GG9LRQX",
-      "en_title": "Lavazza Professional Cucumber Mint Freshpack, 100/CT",
-      "category": "Kitchen",
-      "bullets": [
-        "Cucumber mint flavor",
-        "Freshpack design",
-        "100 count per carton"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B09GG9LRQX?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T06:01:25+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "1840686936",
       "en_title": "Beasts And Beauties: Cinema's Monsters, Killer Apes & Missing Links",
       "category": "Other",
@@ -2908,21 +2923,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/084784661X?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T09:01:29+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "0199746354",
-      "en_title": "Criminal Ingenuity: Moore, Cover, and Modernist Literature",
-      "category": "Other",
-      "bullets": [
-        "Explores modernist literature and culture",
-        "Focuses on Moore and Cover",
-        "Available now on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/0199746354?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T07:02:36+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
