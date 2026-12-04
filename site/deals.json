@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-03T16:06-05:00",
+  "updated_et": "2026-12-03T19:03-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
     {
@@ -91,6 +91,21 @@
       "badge": "Big price drop",
       "is_new": true,
       "featured": true
+    },
+    {
+      "asin": "B0GR1J7W6S",
+      "en_title": "Lindt LINDOR Holiday Assorted Chocolate Candy Truffles Gift Box",
+      "category": "Kitchen",
+      "bullets": [
+        "Holiday assorted chocolate candy truffles",
+        "Comes in a convenient 3.8 oz gift box",
+        "Smooth melting chocolate centers"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0GR1J7W6S?tag=dailysmar0dac-20",
+      "created_at": "2026-12-04T00:02:25+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
     },
     {
       "asin": "B0HJ1698H5",
@@ -738,81 +753,6 @@
       "featured": false
     },
     {
-      "asin": "B0F8VF2LW5",
-      "en_title": "WarmEmbrace 4-Piece Scented Soy Wax Candle Set",
-      "category": "Home",
-      "bullets": [
-        "Includes four lovely fragrances: lavender, vanilla, jasmine, rose, and sandalwood",
-        "Made with natural organic soy wax in charming glass jars",
-        "Offers up to 160 hours of long-lasting burn time"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0F8VF2LW5?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T00:02:15+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0F9KS1SVV",
-      "en_title": "ORGSTA Portable Bluetooth Thermal Label Maker Machine with Tape",
-      "category": "Office",
-      "bullets": [
-        "Portable thermal label maker with included tape",
-        "Bluetooth connectivity for easy smartphone printing",
-        "Features multiple templates for versatile organization"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0F9KS1SVV?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T00:02:10+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0DZ8KWG7C",
-      "en_title": "PackIt Freezable Mod 3-In-1 Lunch Box True Blue",
-      "category": "Kitchen",
-      "bullets": [
-        "Features built-in freezable technology",
-        "Spacious 4.5L capacity for meals",
-        "Available in True Blue color"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0DZ8KWG7C?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T00:02:10+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0FJ8D65XY",
-      "en_title": "YUOIOYU Portable Electric Drum Set Kit",
-      "category": "Toys & Games",
-      "bullets": [
-        "Dual built-in speakers for sound anywhere",
-        "Includes drum sticks and foot pedals",
-        "Great Christmas or birthday gift for all ages"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FJ8D65XY?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T00:02:10+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0CWVZKMQ7",
-      "en_title": "House on Rockingham [DVD]",
-      "category": "Other",
-      "bullets": [
-        "Classic film available on DVD format",
-        "Great addition to any movie collection",
-        "Check out today's deal online"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CWVZKMQ7?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T00:01:36+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B07PBCZNPT",
       "en_title": "Littlearth Unisex-Adult NFL Pet Jersey, Medium",
       "category": "Pets",
@@ -870,6 +810,66 @@
       "created_at": "2026-12-03T06:01:56+00:00",
       "badge": "Hot deal",
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0F8VF2LW5",
+      "en_title": "WarmEmbrace 4-Piece Scented Soy Wax Candle Set",
+      "category": "Home",
+      "bullets": [
+        "Includes four lovely fragrances: lavender, vanilla, jasmine, rose, and sandalwood",
+        "Made with natural organic soy wax in charming glass jars",
+        "Offers up to 160 hours of long-lasting burn time"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0F8VF2LW5?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T00:02:15+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0F9KS1SVV",
+      "en_title": "ORGSTA Portable Bluetooth Thermal Label Maker Machine with Tape",
+      "category": "Office",
+      "bullets": [
+        "Portable thermal label maker with included tape",
+        "Bluetooth connectivity for easy smartphone printing",
+        "Features multiple templates for versatile organization"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0F9KS1SVV?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T00:02:10+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0DZ8KWG7C",
+      "en_title": "PackIt Freezable Mod 3-In-1 Lunch Box True Blue",
+      "category": "Kitchen",
+      "bullets": [
+        "Features built-in freezable technology",
+        "Spacious 4.5L capacity for meals",
+        "Available in True Blue color"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0DZ8KWG7C?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T00:02:10+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0FJ8D65XY",
+      "en_title": "YUOIOYU Portable Electric Drum Set Kit",
+      "category": "Toys & Games",
+      "bullets": [
+        "Dual built-in speakers for sound anywhere",
+        "Includes drum sticks and foot pedals",
+        "Great Christmas or birthday gift for all ages"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0FJ8D65XY?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T00:02:10+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
       "featured": false
     },
     {
@@ -1233,138 +1233,18 @@
       "featured": false
     },
     {
-      "asin": "B0HFRQJG93",
-      "en_title": "4-Slice Smart Touchscreen Toaster with Dual-Zone Control",
-      "category": "Kitchen",
+      "asin": "B0CWVZKMQ7",
+      "en_title": "House on Rockingham [DVD]",
+      "category": "Other",
       "bullets": [
-        "Dual-zone control for independent toasted slices",
-        "Smart touchscreen interface with 6 shade levels",
-        "Extra-wide slots with a convenient single-slice mode"
+        "Classic film available on DVD format",
+        "Great addition to any movie collection",
+        "Check out today's deal online"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B0HFRQJG93?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T03:02:14+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B09T4YZGQR",
-      "en_title": "Shark AI Ultra Robot Vacuum",
-      "category": "Home",
-      "bullets": [
-        "Matrix Clean Navigation for carpets and hard floors",
-        "Great for picking up pet hair",
-        "Convenient black and silver design"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B09T4YZGQR?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T03:02:10+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B004DLYHKQ",
-      "en_title": "Snyder's of Hanover Pretzels 16 oz Bag",
-      "category": "Kitchen",
-      "bullets": [
-        "Choose from sticks or sourdough nibblers",
-        "Convenient 16 oz size bag",
-        "Clip available coupons to save more"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B004DLYHKQ?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T03:02:10+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0GPFKGNY7",
-      "en_title": "HP OfficeJet Pro 9125 Wireless All-in-One Color Inkjet Printer",
-      "category": "Tech",
-      "bullets": [
-        "Wireless all-in-one color inkjet printer",
-        "Includes a 3 month trial of Instant Ink",
-        "AI-capable design for your workspace"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0GPFKGNY7?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T03:02:07+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0H9LS5YC7",
-      "en_title": "Topexplore 10.25\" CarPlay Screen with Streaming Apps",
-      "category": "Automotive",
-      "bullets": [
-        "Features built-in Netflix and YouTube",
-        "Includes a backup camera for safety",
-        "Easy installation on your dash"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0H9LS5YC7?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T03:02:05+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0H9KHT6SH",
-      "en_title": "VEIRFOO PDRN Radiance Hydraglow Facial Oil-In-Cream, 1.14oz",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Reduces the appearance of wrinkles and dullness",
-        "Delivers deep hydration and nourishment",
-        "Creates a radiant glass skin finish"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0H9KHT6SH?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T03:02:05+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B08CX9W7G3",
-      "en_title": "KAIWEETS Digital Multimeter Voltmeter with Case",
-      "category": "Tools",
-      "bullets": [
-        "Measures AC and DC voltage with accurate readings",
-        "Includes double fuses, ohm, continuity, and diode tester",
-        "Features a backlit LCD screen and protective case"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B08CX9W7G3?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T03:01:57+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0FJ1RGCSP",
-      "en_title": "Fieety Cordless 60KPa Stick Vacuum Cleaner",
-      "category": "Home",
-      "bullets": [
-        "Powerful 60KPa suction with a 650W motor",
-        "Runs for up to 70 minutes on a single charge",
-        "Includes a pet brush, 3.3ft hose, and wall mount"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FJ1RGCSP?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T03:01:57+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0DM4JJGDJ",
-      "en_title": "Speedo Women's Swim Goggle Biofuse 2.0",
-      "category": "Outdoors",
-      "bullets": [
-        "Designed specifically for women",
-        "Engineered with Biofuse 2.0 technology",
-        "Comfortable and secure fit for swimming"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0DM4JJGDJ?tag=dailysmar0dac-20",
+      "affiliate_url": "https://www.amazon.com/dp/B0CWVZKMQ7?tag=dailysmar0dac-20",
       "created_at": "2026-12-03T00:01:36+00:00",
       "badge": "Big price drop",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -1425,21 +1305,6 @@
       "created_at": "2026-12-03T12:01:39+00:00",
       "badge": "Big price drop",
       "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0FKTRDXBB",
-      "en_title": "Gabby's Dollhouse Fairylandia Fairy & Pandy Paws Rings 2-Pack",
-      "category": "Toys & Games",
-      "bullets": [
-        "Features favorite characters Fairy and Pandy Paws",
-        "Fun 2-pack ring set for kids",
-        "Great gift for fans of Gabby's Dollhouse"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FKTRDXBB?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T06:01:25+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
       "featured": false
     },
     {
@@ -1518,6 +1383,36 @@
       "featured": false
     },
     {
+      "asin": "B00R59KYHI",
+      "en_title": "10 Strawberry Street Vatican Amber Glass Flute Set of 6",
+      "category": "Kitchen",
+      "bullets": [
+        "Set of 6 elegant amber glass flutes",
+        "Distinctive Vatican design adds style to any table",
+        "Elevate your drinkware collection for gatherings"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B00R59KYHI?tag=dailysmar0dac-20",
+      "created_at": "2026-12-04T00:01:51+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0DM4JJGDJ",
+      "en_title": "Speedo Women's Swim Goggle Biofuse 2.0",
+      "category": "Outdoors",
+      "bullets": [
+        "Designed specifically for women",
+        "Engineered with Biofuse 2.0 technology",
+        "Comfortable and secure fit for swimming"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0DM4JJGDJ?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T00:01:36+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B01B9HVEH0",
       "en_title": "SAFAVIEH Casablanca Collection Living Room Bedroom Rug",
       "category": "Home",
@@ -1573,21 +1468,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0CNTM7HDT?tag=dailysmar0dac-20",
       "created_at": "2026-12-03T12:01:39+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0CKNZJ6MT",
-      "en_title": "Weewooday 5 Pcs Cat Hat Set - Panda, Rabbit, Bee, Strawberry, Flower",
-      "category": "Pets",
-      "bullets": [
-        "Set includes 5 adorable designs like panda, rabbit, bee, strawberry, and flower",
-        "Fun accessories to dress up your cat for photos and special occasions",
-        "Comfortable materials designed for everyday pet wear"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CKNZJ6MT?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T00:01:36+00:00",
       "badge": "Price drop",
       "is_new": true,
       "featured": false
@@ -1728,6 +1608,21 @@
       "featured": false
     },
     {
+      "asin": "B0H1NMMC5B",
+      "en_title": "Serta Tahoe Twin Size Comfort Foam Boucle Fabric",
+      "category": "Home",
+      "bullets": [
+        "Twin size comfort foam construction",
+        "Features supportive Dream Coils",
+        "Stylish boucle fabric upholstery"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0H1NMMC5B?tag=dailysmar0dac-20",
+      "created_at": "2026-12-04T00:01:51+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B00FXBTAHK",
       "en_title": "Drill America Dew Series Powerless Countersink 5/8-60",
       "category": "Tools",
@@ -1738,6 +1633,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B00FXBTAHK?tag=dailysmar0dac-20",
       "created_at": "2026-12-03T12:01:39+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B083N9HS5K",
+      "en_title": "Alaterre Furniture Coventry 2-Shelf Table, White",
+      "category": "Home",
+      "bullets": [
+        "Measures 36” x 22” x 18” for compact placement",
+        "Clean white finish complements various home decors",
+        "Features a convenient two-shelf design for extra storage"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B083N9HS5K?tag=dailysmar0dac-20",
+      "created_at": "2026-12-04T00:01:51+00:00",
       "badge": "Price drop",
       "is_new": true,
       "featured": false
@@ -1803,6 +1713,21 @@
       "featured": false
     },
     {
+      "asin": "B0CKNZJ6MT",
+      "en_title": "Weewooday 5 Pcs Cat Hat Set - Panda, Rabbit, Bee, Strawberry, Flower",
+      "category": "Pets",
+      "bullets": [
+        "Set includes 5 adorable designs like panda, rabbit, bee, strawberry, and flower",
+        "Fun accessories to dress up your cat for photos and special occasions",
+        "Comfortable materials designed for everyday pet wear"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CKNZJ6MT?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T00:01:36+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B0868Q35YJ",
       "en_title": "Mini Self Warming Kitten Bed 20 Inch",
       "category": "Pets",
@@ -1813,6 +1738,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0868Q35YJ?tag=dailysmar0dac-20",
       "created_at": "2026-12-03T11:44:09+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0H1F348D5",
+      "en_title": "SereneLife 36-Inch Mini Foldable Trampoline",
+      "category": "Outdoors",
+      "bullets": [
+        "Compact 36-inch mini foldable design for easy storage",
+        "Sturdy construction supports up to 220 lbs",
+        "Features a vibrant deep blue color"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0H1F348D5?tag=dailysmar0dac-20",
+      "created_at": "2026-12-04T00:01:51+00:00",
       "badge": "Price drop",
       "is_new": true,
       "featured": false
@@ -1843,6 +1783,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B01AY74H8Y?tag=dailysmar0dac-20",
       "created_at": "2026-12-03T11:44:09+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B001FR4P4Y",
+      "en_title": "DuraVent Stainless Steel 15 Degree Elbow Kit",
+      "category": "Home",
+      "bullets": [
+        "Stainless steel construction",
+        "15 degree elbow kit design",
+        "Essential venting component"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B001FR4P4Y?tag=dailysmar0dac-20",
+      "created_at": "2026-12-04T00:01:51+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -1893,6 +1848,21 @@
       "featured": false
     },
     {
+      "asin": "B0G4XG9141",
+      "en_title": "Hallmark National Lampoon's Christmas Vacation Cousin Eddie Ornament",
+      "category": "Home",
+      "bullets": [
+        "Features Cousin Eddie from National Lampoon's Christmas Vacation",
+        "Collectible holiday ornament by Hallmark",
+        "Great addition to your Christmas tree decor"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0G4XG9141?tag=dailysmar0dac-20",
+      "created_at": "2026-12-04T00:01:51+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0C9RYXPPY",
       "en_title": "Hallmark Channel Countdown to Christmas 9-Movie Collection 2",
       "category": "Toys & Games",
@@ -1920,21 +1890,6 @@
       "created_at": "2026-12-02T15:01:52+00:00",
       "badge": "Price drop",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0CX56DY6R",
-      "en_title": "ZEDODIER Tank Top Hanger",
-      "category": "Home",
-      "bullets": [
-        "Rotatable design for easy access",
-        "Maximizes closet storage space",
-        "Holds up to 24 bras or tank tops"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CX56DY6R?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T00:01:36+00:00",
-      "badge": null,
-      "is_new": true,
       "featured": false
     },
     {
@@ -2088,36 +2043,6 @@
       "featured": false
     },
     {
-      "asin": "B0CKZHVMDR",
-      "en_title": "Revenue Architecture Book",
-      "category": "Office",
-      "bullets": [
-        "Comprehensive guide on revenue architecture",
-        "Useful resource for business professionals",
-        "Available for purchase on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CKZHVMDR?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T00:01:36+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0D27J4BYH",
-      "en_title": "Finding the Money [Blu-ray]",
-      "category": "Tech",
-      "bullets": [
-        "Now available on Blu-ray format",
-        "Current price reduction available",
-        "Add to your movie collection today"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0D27J4BYH?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T00:01:36+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B0BGVNGKZV",
       "en_title": "Under Armour Men's Rival Fleece OD Green/White X-Large",
       "category": "Fashion",
@@ -2208,6 +2133,21 @@
       "featured": false
     },
     {
+      "asin": "B0GQCK2G2W",
+      "en_title": "Gretchen's Garden Board Game",
+      "category": "Toys & Games",
+      "bullets": [
+        "Engaging strategy gameplay for garden enthusiasts",
+        "Perfect for family game night fun",
+        "Beautifully designed components and theme"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0GQCK2G2W?tag=dailysmar0dac-20",
+      "created_at": "2026-12-04T00:01:51+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B086VTFB8Z",
       "en_title": "Greendale Home Fashions 20-Inch Pillow, Canvas Aruba",
       "category": "Home",
@@ -2220,21 +2160,6 @@
       "created_at": "2026-12-02T09:01:29+00:00",
       "badge": "Price drop",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0B8JXZ91D",
-      "en_title": "When Everything's Gone [DVD]",
-      "category": "Other",
-      "bullets": [
-        "Format: DVD edition",
-        "Available now on Amazon",
-        "Great addition to your collection"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0B8JXZ91D?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T00:01:36+00:00",
-      "badge": "Price drop",
-      "is_new": true,
       "featured": false
     },
     {
@@ -2328,6 +2253,21 @@
       "featured": false
     },
     {
+      "asin": "B0HCZTGW6Y",
+      "en_title": "Back To Black 20th Anniversary Deluxe Edition Ultra Clear 3 LP",
+      "category": "Other",
+      "bullets": [
+        "Deluxe 20th anniversary edition",
+        "Pressed on high-quality ultra clear vinyl",
+        "Includes a special 3 LP set"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0HCZTGW6Y?tag=dailysmar0dac-20",
+      "created_at": "2026-12-04T00:01:51+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0078U9WEU",
       "en_title": "Yukon Gear & Axle Car Differential 1541H Alloy",
       "category": "Automotive",
@@ -2358,21 +2298,6 @@
       "featured": false
     },
     {
-      "asin": "B0DLH8H94Y",
-      "en_title": "Reclaiming Natural Theology",
-      "category": "Other",
-      "bullets": [
-        "Features an insightful introduction by Owen Anderson",
-        "Explores compelling themes in natural theology",
-        "Currently marked down on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0DLH8H94Y?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T00:01:36+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "1441970274",
       "en_title": "Biomphalaria Snails and Larval Trematodes",
       "category": "Other",
@@ -2398,21 +2323,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B08GRZL4CK?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T07:02:36+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B09GVHFJZN",
-      "en_title": "ARTEZA Paint by Numbers Kit",
-      "category": "Home",
-      "bullets": [
-        "Includes all needed paints and brushes",
-        "Great for home or office decor",
-        "Relaxing creative activity"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B09GVHFJZN?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T06:01:25+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
@@ -2493,21 +2403,6 @@
       "featured": false
     },
     {
-      "asin": "B0CLFJ7QGT",
-      "en_title": "Resting in Jesus: A 30 Day Martha Devotional Journal Guide",
-      "category": "Other",
-      "bullets": [
-        "Guided 30-day devotional journal",
-        "Helps you focus on resting in Jesus",
-        "Great tool for daily reflection"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CLFJ7QGT?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T00:01:36+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "0230207162",
       "en_title": "The Feminine in Management Consulting Interactions",
       "category": "Office",
@@ -2523,18 +2418,48 @@
       "featured": false
     },
     {
-      "asin": "B09GWDTH37",
-      "en_title": "K2 Skate Vo2 S 90",
-      "category": "Outdoors",
+      "asin": "0063235765",
+      "en_title": "The Bright Spot: A Novel (The Sunrise Cove Series, 5)",
+      "category": "Other",
       "bullets": [
-        "High-performance inline skates by K2 Skate",
-        "Vo2 S 90 model designed for smooth rolling",
-        "Currently on markdown on Amazon"
+        "Book 5 in the Sunrise Cove Series",
+        "Engaging contemporary fiction novel",
+        "Great addition to your reading list"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B09GWDTH37?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T06:01:25+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/0063235765?tag=dailysmar0dac-20",
+      "created_at": "2026-12-04T00:01:51+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0CX56DY6R",
+      "en_title": "ZEDODIER Tank Top Hanger",
+      "category": "Home",
+      "bullets": [
+        "Rotatable design for easy access",
+        "Maximizes closet storage space",
+        "Holds up to 24 bras or tank tops"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CX56DY6R?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T00:01:36+00:00",
       "badge": null,
       "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "0063278235",
+      "en_title": "Strive: 8 Steps to Find Your A Self-Help Book",
+      "category": "Other",
+      "bullets": [
+        "Must-read self-help book for personal growth",
+        "Features 8 actionable steps to find your path",
+        "Currently marked down on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/0063278235?tag=dailysmar0dac-20",
+      "created_at": "2026-12-04T00:01:51+00:00",
+      "badge": null,
+      "is_new": true,
       "featured": false
     },
     {
@@ -2583,6 +2508,21 @@
       "featured": false
     },
     {
+      "asin": "0131787853",
+      "en_title": "Mooring Against the Tide: Writing Fiction and Poetry",
+      "category": "Other",
+      "bullets": [
+        "Explore the craft of writing fiction and poetry",
+        "Engaging literary resource for writers",
+        "Available now on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/0131787853?tag=dailysmar0dac-20",
+      "created_at": "2026-12-04T00:01:51+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "0811710939",
       "en_title": "Embroidery Basics: A NeedleKnowledge Book",
       "category": "Other",
@@ -2623,6 +2563,36 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B086P8DXSN?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T21:01:47+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0CKZHVMDR",
+      "en_title": "Revenue Architecture Book",
+      "category": "Office",
+      "bullets": [
+        "Comprehensive guide on revenue architecture",
+        "Useful resource for business professionals",
+        "Available for purchase on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CKZHVMDR?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T00:01:36+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0D27J4BYH",
+      "en_title": "Finding the Money [Blu-ray]",
+      "category": "Tech",
+      "bullets": [
+        "Now available on Blu-ray format",
+        "Current price reduction available",
+        "Add to your movie collection today"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0D27J4BYH?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T00:01:36+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2748,6 +2718,21 @@
       "featured": false
     },
     {
+      "asin": "B0B8JXZ91D",
+      "en_title": "When Everything's Gone [DVD]",
+      "category": "Other",
+      "bullets": [
+        "Format: DVD edition",
+        "Available now on Amazon",
+        "Great addition to your collection"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0B8JXZ91D?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T00:01:36+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "1735126705",
       "en_title": "Mission: Career Transition for Government Professionals",
       "category": "Office",
@@ -2808,21 +2793,6 @@
       "featured": false
     },
     {
-      "asin": "B09GKNW77B",
-      "en_title": "Robitussin Children's Elderberry Chest Congestion DM 4 fl oz",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Formulated for children",
-        "Elderberry flavor",
-        "4 fluid ounce bottle"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B09GKNW77B?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T06:01:25+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "1990778127",
       "en_title": "True Beauty, Vol. 6: A WEBTOON Unscrolled Graphic Novel",
       "category": "Other",
@@ -2868,6 +2838,21 @@
       "featured": false
     },
     {
+      "asin": "B0DLH8H94Y",
+      "en_title": "Reclaiming Natural Theology",
+      "category": "Other",
+      "bullets": [
+        "Features an insightful introduction by Owen Anderson",
+        "Explores compelling themes in natural theology",
+        "Currently marked down on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0DLH8H94Y?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T00:01:36+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B005MKSMSA",
       "en_title": "Black Hills",
       "category": "Other",
@@ -2878,6 +2863,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B005MKSMSA?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T15:01:52+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0CLFJ7QGT",
+      "en_title": "Resting in Jesus: A 30 Day Martha Devotional Journal Guide",
+      "category": "Other",
+      "bullets": [
+        "Guided 30-day devotional journal",
+        "Helps you focus on resting in Jesus",
+        "Great tool for daily reflection"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CLFJ7QGT?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T00:01:36+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
