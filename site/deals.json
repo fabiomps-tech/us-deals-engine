@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-04T13:08-05:00",
+  "updated_et": "2026-12-04T20:05-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
     {
@@ -14,7 +14,7 @@
       "affiliate_url": "https://www.amazon.com/dp/B003ZOD23U?tag=dailysmar0dac-20",
       "created_at": "2026-12-03T21:01:39+00:00",
       "badge": "Big price drop",
-      "is_new": true,
+      "is_new": false,
       "featured": true
     },
     {
@@ -33,6 +33,66 @@
       "featured": true
     },
     {
+      "asin": "B00265M8D4",
+      "en_title": "Titan 12611 7/8 In Ratcheting Wrench",
+      "category": "Tools",
+      "bullets": [
+        "7/8 inch ratcheting wrench design",
+        "Titan 12611 model",
+        "Handy addition to your tool collection"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B00265M8D4?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T01:03:35+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B002BUYYWM",
+      "en_title": "Avery Style Legal Side Tab Dividers, Letter, 25/Pack",
+      "category": "Office",
+      "bullets": [
+        "Legal size side tab dividers",
+        "Clean white finish for professional filing",
+        "Convenient 25 pack for organization"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B002BUYYWM?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T01:03:35+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0B94S62SJ",
+      "en_title": "Lush Decor Qaanitha Rainbow Ombre Throw Blanket, 60\" x 40\"",
+      "category": "Home",
+      "bullets": [
+        "Vibrant rainbow ombre color scheme",
+        "Soft and cozy texture for layering",
+        "Perfect size for lounging or accent decor"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0B94S62SJ?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T01:03:35+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B002CQ87NM",
+      "en_title": "Allied Brass Retro Wave Glass Shelf, Antique Bronze",
+      "category": "Home",
+      "bullets": [
+        "Crafted from solid brass materials",
+        "Features tempered ribbed glass for durability",
+        "Antique bronze finish adds a classic touch"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B002CQ87NM?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T01:03:35+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": true
+    },
+    {
       "asin": "B000Q2TKDU",
       "en_title": "Carmex Classic Lip Balm with SPF 15, 0.15 oz",
       "category": "Health & Beauty",
@@ -45,7 +105,7 @@
       "created_at": "2026-12-04T08:00:55+00:00",
       "badge": "Big price drop",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B01FAKPTCS",
@@ -60,7 +120,7 @@
       "created_at": "2026-12-03T11:44:09+00:00",
       "badge": "Big price drop",
       "is_new": false,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0H1MPFFT9",
@@ -75,7 +135,7 @@
       "created_at": "2026-12-04T18:07:39+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0HRYWP36Z",
@@ -90,7 +150,7 @@
       "created_at": "2026-12-04T18:07:35+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0H5VTZRPS",
@@ -318,126 +378,6 @@
       "featured": false
     },
     {
-      "asin": "B0GR1J7W6S",
-      "en_title": "Lindt LINDOR Holiday Assorted Chocolate Candy Truffles Gift Box",
-      "category": "Kitchen",
-      "bullets": [
-        "Holiday assorted chocolate candy truffles",
-        "Comes in a convenient 3.8 oz gift box",
-        "Smooth melting chocolate centers"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0GR1J7W6S?tag=dailysmar0dac-20",
-      "created_at": "2026-12-04T00:02:25+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0HJ1698H5",
-      "en_title": "Babylea Seamless Wireless Bra with Jelly Strip",
-      "category": "Fashion",
-      "bullets": [
-        "No underwire design for all-day comfort",
-        "Seamless wireless construction for a smooth look",
-        "Features supportive jelly strip technology"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0HJ1698H5?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T21:02:17+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B001QCKS4O",
-      "en_title": "Purina Pro Plan Chicken & Rice Dry Dog Food, 35 lb Bag",
-      "category": "Pets",
-      "bullets": [
-        "35 lb bag of dry dog food",
-        "Complete essentials formula with chicken and rice",
-        "Eligible for Subscribe and Save options"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B001QCKS4O?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T21:02:15+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0HRTRXGV2",
-      "en_title": "Vomeepeak Carbon Fiber Pickleball Paddle",
-      "category": "Outdoors",
-      "bullets": [
-        "Carbon fiber face for powerful shots and high spin",
-        "Honeycomb core provides enhanced shock absorption",
-        "Lightweight precision design for better control"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0HRTRXGV2?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T21:02:11+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0GX4ZBLZ7",
-      "en_title": "Ephaclad 12-Cup Silicone Muffin Pan",
-      "category": "Kitchen",
-      "bullets": [
-        "Sturdy carbon steel frame for stability",
-        "Non-stick surface for easy release",
-        "Dishwasher safe for quick cleanup"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0GX4ZBLZ7?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T21:02:08+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0DJ7KMM1N",
-      "en_title": "YOEYOU Rechargeable Red Light Therapy Face Mask",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Features 850nm near infrared LED technology",
-        "Includes 4 versatile light modes",
-        "Portable design for facial rejuvenation skincare"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0DJ7KMM1N?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T21:02:04+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B09ZGS2B2M",
-      "en_title": "Focusrite Vocaster One Podcasting USB Interface",
-      "category": "Tech",
-      "bullets": [
-        "Designed specifically for solo creators and podcasters",
-        "Includes Auto Gain and voice Enhance controls",
-        "Features a built-in Mute button for easy audio management"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B09ZGS2B2M?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T21:02:04+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0HMVQ5QF1",
-      "en_title": "GNMN Active Noise Cancelling Wireless Earbuds",
-      "category": "Tech",
-      "bullets": [
-        "Active noise cancellation for focused listening",
-        "Impressive 96 hours of total playback time",
-        "Convenient wireless design for everyday use"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0HMVQ5QF1?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T21:02:01+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B000P18UJC",
       "en_title": "Freud Double Flute Straight Bit 1/4 Inch Shank",
       "category": "Tools",
@@ -464,6 +404,126 @@
       "affiliate_url": "https://www.amazon.com/dp/B000N321S8?tag=dailysmar0dac-20",
       "created_at": "2026-12-03T18:01:36+00:00",
       "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0GR1J7W6S",
+      "en_title": "Lindt LINDOR Holiday Assorted Chocolate Candy Truffles Gift Box",
+      "category": "Kitchen",
+      "bullets": [
+        "Holiday assorted chocolate candy truffles",
+        "Comes in a convenient 3.8 oz gift box",
+        "Smooth melting chocolate centers"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0GR1J7W6S?tag=dailysmar0dac-20",
+      "created_at": "2026-12-04T00:02:25+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0HJ1698H5",
+      "en_title": "Babylea Seamless Wireless Bra with Jelly Strip",
+      "category": "Fashion",
+      "bullets": [
+        "No underwire design for all-day comfort",
+        "Seamless wireless construction for a smooth look",
+        "Features supportive jelly strip technology"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0HJ1698H5?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T21:02:17+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B001QCKS4O",
+      "en_title": "Purina Pro Plan Chicken & Rice Dry Dog Food, 35 lb Bag",
+      "category": "Pets",
+      "bullets": [
+        "35 lb bag of dry dog food",
+        "Complete essentials formula with chicken and rice",
+        "Eligible for Subscribe and Save options"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B001QCKS4O?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T21:02:15+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0HRTRXGV2",
+      "en_title": "Vomeepeak Carbon Fiber Pickleball Paddle",
+      "category": "Outdoors",
+      "bullets": [
+        "Carbon fiber face for powerful shots and high spin",
+        "Honeycomb core provides enhanced shock absorption",
+        "Lightweight precision design for better control"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0HRTRXGV2?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T21:02:11+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0GX4ZBLZ7",
+      "en_title": "Ephaclad 12-Cup Silicone Muffin Pan",
+      "category": "Kitchen",
+      "bullets": [
+        "Sturdy carbon steel frame for stability",
+        "Non-stick surface for easy release",
+        "Dishwasher safe for quick cleanup"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0GX4ZBLZ7?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T21:02:08+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0DJ7KMM1N",
+      "en_title": "YOEYOU Rechargeable Red Light Therapy Face Mask",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Features 850nm near infrared LED technology",
+        "Includes 4 versatile light modes",
+        "Portable design for facial rejuvenation skincare"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0DJ7KMM1N?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T21:02:04+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B09ZGS2B2M",
+      "en_title": "Focusrite Vocaster One Podcasting USB Interface",
+      "category": "Tech",
+      "bullets": [
+        "Designed specifically for solo creators and podcasters",
+        "Includes Auto Gain and voice Enhance controls",
+        "Features a built-in Mute button for easy audio management"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B09ZGS2B2M?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T21:02:04+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0HMVQ5QF1",
+      "en_title": "GNMN Active Noise Cancelling Wireless Earbuds",
+      "category": "Tech",
+      "bullets": [
+        "Active noise cancellation for focused listening",
+        "Impressive 96 hours of total playback time",
+        "Convenient wireless design for everyday use"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0HMVQ5QF1?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T21:02:01+00:00",
+      "badge": "Hot deal",
       "is_new": false,
       "featured": false
     },
@@ -1353,21 +1413,6 @@
       "featured": false
     },
     {
-      "asin": "B007HM3222",
-      "en_title": "Team Hipower",
-      "category": "Tech",
-      "bullets": [
-        "Reliable performance for your daily needs",
-        "Great value addition to your setup",
-        "Compact and easy to use anywhere"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B007HM3222?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T21:01:39+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B08R51GZWR",
       "en_title": "Lakewood Organic Beet Ginger Turmeric Juice 32 FZ",
       "category": "Health & Beauty",
@@ -1395,21 +1440,6 @@
       "created_at": "2026-12-02T21:01:47+00:00",
       "badge": "Big price drop",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B00R59KYHI",
-      "en_title": "10 Strawberry Street Vatican Amber Glass Flute Set of 6",
-      "category": "Kitchen",
-      "bullets": [
-        "Set of 6 elegant amber glass flutes",
-        "Distinctive Vatican design adds style to any table",
-        "Elevate your drinkware collection for gatherings"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B00R59KYHI?tag=dailysmar0dac-20",
-      "created_at": "2026-12-04T00:01:51+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
       "featured": false
     },
     {
@@ -1533,18 +1563,33 @@
       "featured": false
     },
     {
-      "asin": "B0H1NMMC5B",
-      "en_title": "Serta Tahoe Twin Size Comfort Foam Boucle Fabric",
-      "category": "Home",
+      "asin": "B0028MN4MY",
+      "en_title": "Bosch 15337 Oxygen Sensor, OE Fitment for Hyundai and Kia",
+      "category": "Automotive",
       "bullets": [
-        "Twin size comfort foam construction",
-        "Features supportive Dream Coils",
-        "Stylish boucle fabric upholstery"
+        "Designed for precise OE fitment",
+        "Compatible with select Hyundai and Kia vehicles",
+        "Reliable performance for your engine"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B0H1NMMC5B?tag=dailysmar0dac-20",
-      "created_at": "2026-12-04T00:01:51+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B0028MN4MY?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T01:03:35+00:00",
       "badge": "Price drop",
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B007HM3222",
+      "en_title": "Team Hipower",
+      "category": "Tech",
+      "bullets": [
+        "Reliable performance for your daily needs",
+        "Great value addition to your setup",
+        "Compact and easy to use anywhere"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B007HM3222?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T21:01:39+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -1563,33 +1608,33 @@
       "featured": false
     },
     {
-      "asin": "B083N9HS5K",
-      "en_title": "Alaterre Furniture Coventry 2-Shelf Table, White",
+      "asin": "B002SSEV9I",
+      "en_title": "ATCO 14\" x 25' Insulated Flex Duct",
       "category": "Home",
       "bullets": [
-        "Measures 36” x 22” x 18” for compact placement",
-        "Clean white finish complements various home decors",
-        "Features a convenient two-shelf design for extra storage"
+        "Durable black insulated flexible duct",
+        "Measures 14 inches by 25 feet",
+        "Great for HVAC and ventilation setups"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B083N9HS5K?tag=dailysmar0dac-20",
-      "created_at": "2026-12-04T00:01:51+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B002SSEV9I?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T01:03:35+00:00",
       "badge": "Price drop",
       "is_new": true,
       "featured": false
     },
     {
-      "asin": "B0CTCKDB9D",
-      "en_title": "Linen Outdoor Waterproof Curtains 4 Pcs 54x84 Cream",
-      "category": "Home",
+      "asin": "B00R59KYHI",
+      "en_title": "10 Strawberry Street Vatican Amber Glass Flute Set of 6",
+      "category": "Kitchen",
       "bullets": [
-        "Set of 4 waterproof outdoor curtain panels",
-        "Measures 54 x 84 inches per panel in cream",
-        "Durable linen style designed for patio use"
+        "Set of 6 elegant amber glass flutes",
+        "Distinctive Vatican design adds style to any table",
+        "Elevate your drinkware collection for gatherings"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CTCKDB9D?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T21:01:39+00:00",
-      "badge": "Price drop",
-      "is_new": true,
+      "affiliate_url": "https://www.amazon.com/dp/B00R59KYHI?tag=dailysmar0dac-20",
+      "created_at": "2026-12-04T00:01:51+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -1713,6 +1758,36 @@
       "featured": false
     },
     {
+      "asin": "B001UEFEII",
+      "en_title": "Spectra Premium C-593 Ignition Coil",
+      "category": "Automotive",
+      "bullets": [
+        "Compatible with select vehicle models",
+        "Reliable replacement ignition coil",
+        "Currently on markdown on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B001UEFEII?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T01:03:35+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B08DRHWRW6",
+      "en_title": "Lush Decor Linen Button Window Panel 40x108 Blue & White",
+      "category": "Home",
+      "bullets": [
+        "Dimensions: 40 inches wide by 108 inches long",
+        "Stylish blue and white color combination",
+        "Features lovely linen button details"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B08DRHWRW6?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T01:03:35+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B002FDCXKA",
       "en_title": "Team Golf NCAA Washington State Towel",
       "category": "Outdoors",
@@ -1728,17 +1803,17 @@
       "featured": false
     },
     {
-      "asin": "B0H1F348D5",
-      "en_title": "SereneLife 36-Inch Mini Foldable Trampoline",
-      "category": "Outdoors",
+      "asin": "B001R1LWOY",
+      "en_title": "VELCRO Brand Sticky Back 8-Inch White Circles Pack of 6",
+      "category": "Home",
       "bullets": [
-        "Compact 36-inch mini foldable design for easy storage",
-        "Sturdy construction supports up to 220 lbs",
-        "Features a vibrant deep blue color"
+        "Convenient 8-inch diameter white circles",
+        "Sticky Back adhesive backing for easy application",
+        "Pack of 6 versatile fastening dots"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B0H1F348D5?tag=dailysmar0dac-20",
-      "created_at": "2026-12-04T00:01:51+00:00",
-      "badge": "Price drop",
+      "affiliate_url": "https://www.amazon.com/dp/B001R1LWOY?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T01:03:35+00:00",
+      "badge": null,
       "is_new": true,
       "featured": false
     },
@@ -1758,16 +1833,16 @@
       "featured": false
     },
     {
-      "asin": "B001FR4P4Y",
-      "en_title": "DuraVent Stainless Steel 15 Degree Elbow Kit",
-      "category": "Home",
+      "asin": "B0028MJC48",
+      "en_title": "Bosch 15388 Oxygen Sensor",
+      "category": "Automotive",
       "bullets": [
-        "Stainless steel construction",
-        "15 degree elbow kit design",
-        "Essential venting component"
+        "Compatible with select Chevrolet, Pontiac, and Saturn models",
+        "Genuine Bosch replacement part",
+        "Currently marked down on Amazon"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B001FR4P4Y?tag=dailysmar0dac-20",
-      "created_at": "2026-12-04T00:01:51+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B0028MJC48?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T01:03:35+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -1785,21 +1860,6 @@
       "created_at": "2026-12-02T18:01:43+00:00",
       "badge": "Price drop",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0G4XG9141",
-      "en_title": "Hallmark National Lampoon's Christmas Vacation Cousin Eddie Ornament",
-      "category": "Home",
-      "bullets": [
-        "Features Cousin Eddie from National Lampoon's Christmas Vacation",
-        "Collectible holiday ornament by Hallmark",
-        "Great addition to your Christmas tree decor"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0G4XG9141?tag=dailysmar0dac-20",
-      "created_at": "2026-12-04T00:01:51+00:00",
-      "badge": null,
-      "is_new": true,
       "featured": false
     },
     {
@@ -1830,36 +1890,6 @@
       "created_at": "2026-12-04T08:00:55+00:00",
       "badge": null,
       "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0C9RYXPPY",
-      "en_title": "Hallmark Channel Countdown to Christmas 9-Movie Collection 2",
-      "category": "Toys & Games",
-      "bullets": [
-        "Includes 9 holiday movies",
-        "Part of the popular Countdown to Christmas collection",
-        "Great for cozy movie nights"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0C9RYXPPY?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T15:01:52+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0FHBWLJF6",
-      "en_title": "Holiday Countdown to Christmas Book",
-      "category": "Home",
-      "bullets": [
-        "Features a collection of holiday stories including Chateau Christmas",
-        "Great way to count down the days to Christmas",
-        "Priced at $19.99 down from $23.77"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FHBWLJF6?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T15:01:52+00:00",
-      "badge": "Price drop",
-      "is_new": false,
       "featured": false
     },
     {
@@ -1953,6 +1983,21 @@
       "featured": false
     },
     {
+      "asin": "B0H1NMMC5B",
+      "en_title": "Serta Tahoe Twin Size Comfort Foam Boucle Fabric",
+      "category": "Home",
+      "bullets": [
+        "Twin size comfort foam construction",
+        "Features supportive Dream Coils",
+        "Stylish boucle fabric upholstery"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0H1NMMC5B?tag=dailysmar0dac-20",
+      "created_at": "2026-12-04T00:01:51+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B00FXBTAHK",
       "en_title": "Drill America Dew Series Powerless Countersink 5/8-60",
       "category": "Tools",
@@ -1968,6 +2013,21 @@
       "featured": false
     },
     {
+      "asin": "B083N9HS5K",
+      "en_title": "Alaterre Furniture Coventry 2-Shelf Table, White",
+      "category": "Home",
+      "bullets": [
+        "Measures 36” x 22” x 18” for compact placement",
+        "Clean white finish complements various home decors",
+        "Features a convenient two-shelf design for extra storage"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B083N9HS5K?tag=dailysmar0dac-20",
+      "created_at": "2026-12-04T00:01:51+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B0BBS57V3T",
       "en_title": "Under Armour Men's Essential Fleece Joggers",
       "category": "Fashion",
@@ -1978,6 +2038,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0BBS57V3T?tag=dailysmar0dac-20",
       "created_at": "2026-12-02T18:01:43+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0CTCKDB9D",
+      "en_title": "Linen Outdoor Waterproof Curtains 4 Pcs 54x84 Cream",
+      "category": "Home",
+      "bullets": [
+        "Set of 4 waterproof outdoor curtain panels",
+        "Measures 54 x 84 inches per panel in cream",
+        "Durable linen style designed for patio use"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CTCKDB9D?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T21:01:39+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
@@ -2073,6 +2148,36 @@
       "featured": false
     },
     {
+      "asin": "B002EC2J60",
+      "en_title": "Bando 2605 Precision Engineered V-Belt",
+      "category": "Automotive",
+      "bullets": [
+        "Precision engineered for reliable performance",
+        "Direct replacement for standard V-belts",
+        "Built for durability under regular use"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B002EC2J60?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T01:03:35+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0026M9CCW",
+      "en_title": "Dorman 800-635 Straight Rigid 3/4 In. OD Pack of 4",
+      "category": "Automotive",
+      "bullets": [
+        "Pack of 4 straight rigid lines",
+        "3/4 inch outer diameter design",
+        "Made by Dorman quality parts"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0026M9CCW?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T01:03:35+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B09HDRH5JP",
       "en_title": "Sigma Electric Outdoor LED Floodlight Kit Gray",
       "category": "Home",
@@ -2083,21 +2188,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B09HDRH5JP?tag=dailysmar0dac-20",
       "created_at": "2026-12-04T18:07:10+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0GQCK2G2W",
-      "en_title": "Gretchen's Garden Board Game",
-      "category": "Toys & Games",
-      "bullets": [
-        "Engaging strategy gameplay for garden enthusiasts",
-        "Perfect for family game night fun",
-        "Beautifully designed components and theme"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0GQCK2G2W?tag=dailysmar0dac-20",
-      "created_at": "2026-12-04T00:01:51+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -2193,36 +2283,6 @@
       "featured": false
     },
     {
-      "asin": "B004BFFSYS",
-      "en_title": "BAZIC Retractable Sketching Pens 2-Pack 4-Packs",
-      "category": "Office",
-      "bullets": [
-        "Retractable design for convenience",
-        "Great for sketching and writing",
-        "Comes in a convenient multi-pack"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B004BFFSYS?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T12:01:48+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0HCZTGW6Y",
-      "en_title": "Back To Black 20th Anniversary Deluxe Edition Ultra Clear 3 LP",
-      "category": "Other",
-      "bullets": [
-        "Deluxe 20th anniversary edition",
-        "Pressed on high-quality ultra clear vinyl",
-        "Includes a special 3 LP set"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0HCZTGW6Y?tag=dailysmar0dac-20",
-      "created_at": "2026-12-04T00:01:51+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B000EA2D9C",
       "en_title": "Wholesome Sweeteners 6 Pack",
       "category": "Kitchen",
@@ -2253,6 +2313,21 @@
       "featured": false
     },
     {
+      "asin": "B0H1F348D5",
+      "en_title": "SereneLife 36-Inch Mini Foldable Trampoline",
+      "category": "Outdoors",
+      "bullets": [
+        "Compact 36-inch mini foldable design for easy storage",
+        "Sturdy construction supports up to 220 lbs",
+        "Features a vibrant deep blue color"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0H1F348D5?tag=dailysmar0dac-20",
+      "created_at": "2026-12-04T00:01:51+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B0F1V92HD1",
       "en_title": "Rugshop Bohemian Stripe Non-Slip Runner Rug 2' x 8' Black",
       "category": "Home",
@@ -2268,21 +2343,6 @@
       "featured": false
     },
     {
-      "asin": "B0CX911VWB",
-      "en_title": "Yakuza Fiancé: Raise wa Tanin ga Ii Vol. 8",
-      "category": "Other",
-      "bullets": [
-        "Volume 8 of the popular series",
-        "Available on Amazon",
-        "Check current pricing"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CX911VWB?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T21:01:39+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B01AY74H8Y",
       "en_title": "Buyers Products 24 Inch Tool Box",
       "category": "Automotive",
@@ -2293,6 +2353,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B01AY74H8Y?tag=dailysmar0dac-20",
       "created_at": "2026-12-03T11:44:09+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B001FR4P4Y",
+      "en_title": "DuraVent Stainless Steel 15 Degree Elbow Kit",
+      "category": "Home",
+      "bullets": [
+        "Stainless steel construction",
+        "15 degree elbow kit design",
+        "Essential venting component"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B001FR4P4Y?tag=dailysmar0dac-20",
+      "created_at": "2026-12-04T00:01:51+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2328,18 +2403,18 @@
       "featured": false
     },
     {
-      "asin": "0063235765",
-      "en_title": "The Bright Spot: A Novel (The Sunrise Cove Series, 5)",
-      "category": "Other",
+      "asin": "B0G4XG9141",
+      "en_title": "Hallmark National Lampoon's Christmas Vacation Cousin Eddie Ornament",
+      "category": "Home",
       "bullets": [
-        "Book 5 in the Sunrise Cove Series",
-        "Engaging contemporary fiction novel",
-        "Great addition to your reading list"
+        "Features Cousin Eddie from National Lampoon's Christmas Vacation",
+        "Collectible holiday ornament by Hallmark",
+        "Great addition to your Christmas tree decor"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/0063235765?tag=dailysmar0dac-20",
+      "affiliate_url": "https://www.amazon.com/dp/B0G4XG9141?tag=dailysmar0dac-20",
       "created_at": "2026-12-04T00:01:51+00:00",
       "badge": null,
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -2358,21 +2433,6 @@
       "featured": false
     },
     {
-      "asin": "0063278235",
-      "en_title": "Strive: 8 Steps to Find Your A Self-Help Book",
-      "category": "Other",
-      "bullets": [
-        "Must-read self-help book for personal growth",
-        "Features 8 actionable steps to find your path",
-        "Currently marked down on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/0063278235?tag=dailysmar0dac-20",
-      "created_at": "2026-12-04T00:01:51+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "0999135880",
       "en_title": "Trailer Park (Hardcover): Parque de Remolque",
       "category": "Other",
@@ -2388,21 +2448,6 @@
       "featured": false
     },
     {
-      "asin": "B003L15PKA",
-      "en_title": "BSX Black Helmet Sweatbands",
-      "category": "Outdoors",
-      "bullets": [
-        "Modern accessory design",
-        "Lightweight construction",
-        "Helps manage sweat effectively"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B003L15PKA?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T15:01:52+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B099GJDQYY",
       "en_title": "Signature Design by Ashley 10-Inch Foundation, California King",
       "category": "Home",
@@ -2415,36 +2460,6 @@
       "created_at": "2026-12-03T09:01:30+00:00",
       "badge": null,
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0CSYGGDTZ",
-      "en_title": "Your Letter",
-      "category": "Other",
-      "bullets": [
-        "Available now on Amazon",
-        "Great addition to your collection",
-        "Check today's price online"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CSYGGDTZ?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T21:01:39+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "0131787853",
-      "en_title": "Mooring Against the Tide: Writing Fiction and Poetry",
-      "category": "Other",
-      "bullets": [
-        "Explore the craft of writing fiction and poetry",
-        "Engaging literary resource for writers",
-        "Available now on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/0131787853?tag=dailysmar0dac-20",
-      "created_at": "2026-12-04T00:01:51+00:00",
-      "badge": null,
-      "is_new": true,
       "featured": false
     },
     {
@@ -2598,21 +2613,6 @@
       "featured": false
     },
     {
-      "asin": "3659393835",
-      "en_title": "Fartlek and Interval Training in Field Hockey",
-      "category": "Other",
-      "bullets": [
-        "Useful guide for training",
-        "Focuses on field hockey",
-        "Great resource for athletes"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/3659393835?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T12:01:48+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B07WSH67FH",
       "en_title": "Poshi Marinated Snack Asparagus 5-Pack",
       "category": "Kitchen",
@@ -2688,16 +2688,16 @@
       "featured": false
     },
     {
-      "asin": "B0044SH08Y",
-      "en_title": "School Smart 3-Hole Punched Filler Paper, Blue, 100 Sheets",
-      "category": "Office",
+      "asin": "B0GQCK2G2W",
+      "en_title": "Gretchen's Garden Board Game",
+      "category": "Toys & Games",
       "bullets": [
-        "Convenient 3-hole punched design",
-        "Standard 8 x 11 inches size",
-        "Contains 100 sheets per pack"
+        "Engaging strategy gameplay for garden enthusiasts",
+        "Perfect for family game night fun",
+        "Beautifully designed components and theme"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B0044SH08Y?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T12:01:48+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B0GQCK2G2W?tag=dailysmar0dac-20",
+      "created_at": "2026-12-04T00:01:51+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2748,21 +2748,6 @@
       "featured": false
     },
     {
-      "asin": "1735126705",
-      "en_title": "Mission: Career Transition for Government Professionals",
-      "category": "Office",
-      "bullets": [
-        "Designed for government professionals",
-        "Helpful guide for career changes",
-        "Available now on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1735126705?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T12:01:48+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "1447430085",
       "en_title": "A Guide to Perfume Production and Ingredients of Perfumery",
       "category": "Health & Beauty",
@@ -2808,16 +2793,16 @@
       "featured": false
     },
     {
-      "asin": "1990778127",
-      "en_title": "True Beauty, Vol. 6: A WEBTOON Unscrolled Graphic Novel",
+      "asin": "B0HCZTGW6Y",
+      "en_title": "Back To Black 20th Anniversary Deluxe Edition Ultra Clear 3 LP",
       "category": "Other",
       "bullets": [
-        "Official WEBTOON Unscrolled graphic novel volume 6",
-        "Engaging full-color print format for fans of the series",
-        "Great addition to any graphic novel or comic book collection"
+        "Deluxe 20th anniversary edition",
+        "Pressed on high-quality ultra clear vinyl",
+        "Includes a special 3 LP set"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/1990778127?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T12:01:48+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B0HCZTGW6Y?tag=dailysmar0dac-20",
+      "created_at": "2026-12-04T00:01:51+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2853,21 +2838,6 @@
       "featured": false
     },
     {
-      "asin": "1947845497",
-      "en_title": "Thorn City: A Novel",
-      "category": "Other",
-      "bullets": [
-        "Engaging fiction novel",
-        "Discover the thrilling story",
-        "Great addition to your bookshelf"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1947845497?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T12:01:48+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0DLH8H94Y",
       "en_title": "Reclaiming Natural Theology",
       "category": "Other",
@@ -2898,16 +2868,16 @@
       "featured": false
     },
     {
-      "asin": "B005MKSMSA",
-      "en_title": "Black Hills",
+      "asin": "B0CX911VWB",
+      "en_title": "Yakuza Fiancé: Raise wa Tanin ga Ii Vol. 8",
       "category": "Other",
       "bullets": [
+        "Volume 8 of the popular series",
         "Available on Amazon",
-        "Track price history easily",
-        "Check current availability"
+        "Check current pricing"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B005MKSMSA?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T15:01:52+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B0CX911VWB?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T21:01:39+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2943,16 +2913,31 @@
       "featured": false
     },
     {
-      "asin": "1948011662",
-      "en_title": "Plague Doctors: How Hawaii Battled the Pandemic",
+      "asin": "0063235765",
+      "en_title": "The Bright Spot: A Novel (The Sunrise Cove Series, 5)",
       "category": "Other",
       "bullets": [
-        "Compelling read about Hawaii's historical response",
-        "Fascinating historical insights and details",
-        "Now on sale for a limited time"
+        "Book 5 in the Sunrise Cove Series",
+        "Engaging contemporary fiction novel",
+        "Great addition to your reading list"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/1948011662?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T12:01:48+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/0063235765?tag=dailysmar0dac-20",
+      "created_at": "2026-12-04T00:01:51+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "0063278235",
+      "en_title": "Strive: 8 Steps to Find Your A Self-Help Book",
+      "category": "Other",
+      "bullets": [
+        "Must-read self-help book for personal growth",
+        "Features 8 actionable steps to find your path",
+        "Currently marked down on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/0063278235?tag=dailysmar0dac-20",
+      "created_at": "2026-12-04T00:01:51+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2973,16 +2958,31 @@
       "featured": false
     },
     {
-      "asin": "3659264474",
-      "en_title": "Extraction of Pectin from Lemon Peel",
+      "asin": "B0CSYGGDTZ",
+      "en_title": "Your Letter",
       "category": "Other",
       "bullets": [
-        "Learn the process of pectin extraction",
-        "Utilize lemon peel efficiently",
-        "Great reference material for projects"
+        "Available now on Amazon",
+        "Great addition to your collection",
+        "Check today's price online"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/3659264474?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T12:01:48+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B0CSYGGDTZ?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T21:01:39+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "0131787853",
+      "en_title": "Mooring Against the Tide: Writing Fiction and Poetry",
+      "category": "Other",
+      "bullets": [
+        "Explore the craft of writing fiction and poetry",
+        "Engaging literary resource for writers",
+        "Available now on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/0131787853?tag=dailysmar0dac-20",
+      "created_at": "2026-12-04T00:01:51+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
