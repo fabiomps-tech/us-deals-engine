@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-06T07:09-05:00",
+  "updated_et": "2026-12-06T15:42-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
     {
@@ -18,21 +18,6 @@
       "featured": true
     },
     {
-      "asin": "B004UN1A34",
-      "en_title": "Carlisle Looped-End Wet Mop with Green Band, Medium",
-      "category": "Home",
-      "bullets": [
-        "Features a convenient green band design",
-        "Medium size for versatile cleaning tasks",
-        "Looped-end construction for lasting use"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B004UN1A34?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T12:11:04+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": true
-    },
-    {
       "asin": "B08ZHJPG91",
       "en_title": "Scosche PowerVolt 20W USB-C Charger",
       "category": "Tech",
@@ -43,21 +28,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B08ZHJPG91?tag=dailysmar0dac-20",
       "created_at": "2026-12-06T12:08:01+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": true
-    },
-    {
-      "asin": "B008BMLOPE",
-      "en_title": "American Isis: The Life and Art of Sylvia Plath",
-      "category": "Other",
-      "bullets": [
-        "Explore the life and art of Sylvia Plath",
-        "Engaging biography for readers",
-        "Discover more with Amazon.com"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B008BMLOPE?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T12:11:04+00:00",
       "badge": "Big price drop",
       "is_new": true,
       "featured": true
@@ -78,6 +48,21 @@
       "featured": true
     },
     {
+      "asin": "B004UN1A34",
+      "en_title": "Carlisle Looped-End Wet Mop with Green Band, Medium",
+      "category": "Home",
+      "bullets": [
+        "Features a convenient green band design",
+        "Medium size for versatile cleaning tasks",
+        "Looped-end construction for lasting use"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B004UN1A34?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T12:11:04+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": true
+    },
+    {
       "asin": "B01FAKPTCS",
       "en_title": "Leviton Male Panel Receptacle Connector",
       "category": "Tools",
@@ -91,6 +76,36 @@
       "badge": "Big price drop",
       "is_new": false,
       "featured": true
+    },
+    {
+      "asin": "B0GVJDMDN6",
+      "en_title": "GIDEON 3-Outlet Voltage Protector Surge Protector",
+      "category": "Home",
+      "bullets": [
+        "3-outlet plug-in surge protector for appliances",
+        "120V 15A 1875W wall outlet capacity",
+        "Over and under voltage protection with delay timer"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0GVJDMDN6?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T20:41:24+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0CDRDK6MR",
+      "en_title": "Candle Warmer Lamp with Timer",
+      "category": "Home",
+      "bullets": [
+        "Features a built-in timer for convenience",
+        "Great Christmas gift option for women",
+        "Safely warms candles without an open flame"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CDRDK6MR?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T20:41:20+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
     },
     {
       "asin": "B0GVYYS286",
@@ -198,51 +213,6 @@
       "featured": false
     },
     {
-      "asin": "B0FW4LT2G3",
-      "en_title": "Google Pixel 10 Pro XL 256GB - Obsidian (Renewed)",
-      "category": "Tech",
-      "bullets": [
-        "Stunning 6.8 inch Super Actua Display",
-        "Triple rear camera system for great photos",
-        "Fast-charging battery lasting over 24 hours"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FW4LT2G3?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T20:40:20+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0HLKP2QT9",
-      "en_title": "Skil PWR CORE 20 Brushless 1/2-Inch Compact Impact Wrench Kit",
-      "category": "Tools",
-      "bullets": [
-        "Brushless motor provides compact and powerful performance",
-        "Includes 2.0Ah USB-C battery for convenient charging",
-        "Comes equipped with a 45W PD charger"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0HLKP2QT9?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T20:40:20+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0080K3CHA",
-      "en_title": "You Can't Make This Stuff Up by Lee Gutkind",
-      "category": "Office",
-      "bullets": [
-        "Complete guide to writing creative nonfiction",
-        "Covers memoir and literary journalism",
-        "Written by expert author Lee Gutkind"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0080K3CHA?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T20:40:16+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B000P18UJC",
       "en_title": "Freud Double Flute Straight Bit 1/4 Inch Shank",
       "category": "Tools",
@@ -255,21 +225,6 @@
       "created_at": "2026-12-03T12:01:39+00:00",
       "badge": "Big price drop",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0DH4BCVX6",
-      "en_title": "Delta Children Gourmet All-in-One Kitchen",
-      "category": "Kitchen",
-      "bullets": [
-        "Includes 20 fun accessories",
-        "Stylish natural and white finish",
-        "Designed for imaginative play"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0DH4BCVX6?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T20:39:49+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
       "featured": false
     },
     {
@@ -318,6 +273,21 @@
       "featured": false
     },
     {
+      "asin": "B008BMLOPE",
+      "en_title": "American Isis: The Life and Art of Sylvia Plath",
+      "category": "Other",
+      "bullets": [
+        "Explore the life and art of Sylvia Plath",
+        "Engaging biography for readers",
+        "Discover more with Amazon.com"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B008BMLOPE?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T12:11:04+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B0DJPPTNRG",
       "en_title": "The Forge - DVD + Digital",
       "category": "Other",
@@ -328,21 +298,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0DJPPTNRG?tag=dailysmar0dac-20",
       "created_at": "2026-12-06T12:08:31+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B00CK8CJLS",
-      "en_title": "The Big Book of Christmas Mysteries",
-      "category": "Other",
-      "bullets": [
-        "Edited by Otto Penzler",
-        "Vintage Crime/Black Lizard edition",
-        "The most complete collection of holiday mysteries"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B00CK8CJLS?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T20:40:09+00:00",
       "badge": "Hot deal",
       "is_new": true,
       "featured": false
@@ -393,18 +348,48 @@
       "featured": false
     },
     {
-      "asin": "B0066WMVPS",
-      "en_title": "RAW Organic 1 1/4 Size Rolling Papers, 300 Count",
-      "category": "Other",
+      "asin": "B0FW4LT2G3",
+      "en_title": "Google Pixel 10 Pro XL 256GB - Obsidian (Renewed)",
+      "category": "Tech",
       "bullets": [
-        "Contains 300 individual organic hemp rolling papers",
-        "Classic 1 1/4 size for a standard experience",
-        "High-quality, unrefined organic materials"
+        "Stunning 6.8 inch Super Actua Display",
+        "Triple rear camera system for great photos",
+        "Fast-charging battery lasting over 24 hours"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B0066WMVPS?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T12:11:04+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
+      "affiliate_url": "https://www.amazon.com/dp/B0FW4LT2G3?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T20:40:20+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0HLKP2QT9",
+      "en_title": "Skil PWR CORE 20 Brushless 1/2-Inch Compact Impact Wrench Kit",
+      "category": "Tools",
+      "bullets": [
+        "Brushless motor provides compact and powerful performance",
+        "Includes 2.0Ah USB-C battery for convenient charging",
+        "Comes equipped with a 45W PD charger"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0HLKP2QT9?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T20:40:20+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0080K3CHA",
+      "en_title": "You Can't Make This Stuff Up by Lee Gutkind",
+      "category": "Office",
+      "bullets": [
+        "Complete guide to writing creative nonfiction",
+        "Covers memoir and literary journalism",
+        "Written by expert author Lee Gutkind"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0080K3CHA?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T20:40:16+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
       "featured": false
     },
     {
@@ -1158,138 +1143,18 @@
       "featured": false
     },
     {
-      "asin": "B0FNMNWVX7",
-      "en_title": "Teeanzo 4 Pcs Christmas Plush Stockings 18'' Large Faux Fur",
-      "category": "Home",
-      "bullets": [
-        "Set of 4 large 18-inch Christmas stockings",
-        "Features cozy white, brown, and grey faux fur",
-        "Perfect for holiday home decor and mantel hanging"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FNMNWVX7?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T03:02:17+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0GVYHS2GJ",
-      "en_title": "Clear Frosted Bottle Cap Shooter Gun 2PC Black",
+      "asin": "B0DH4BCVX6",
+      "en_title": "Delta Children Gourmet All-in-One Kitchen",
       "category": "Kitchen",
       "bullets": [
-        "Functions as both a bottle opener and a cap shooter",
-        "Great for parties, BBQs, and bar games",
-        "Convenient 2-piece set in black"
+        "Includes 20 fun accessories",
+        "Stylish natural and white finish",
+        "Designed for imaginative play"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B0GVYHS2GJ?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T03:02:17+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0G3W85TSH",
-      "en_title": "Bedsure CoolOxy Cooling Comforter King, Grey",
-      "category": "Home",
-      "bullets": [
-        "King size cooling comforter in grey",
-        "Measures 102 by 90 inches",
-        "Special multi-item deal available"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0G3W85TSH?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T03:02:17+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0G2F78MD3",
-      "en_title": "Colgate Optic White Stain Fighter Whitening Toothpaste 4-Pack",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Four 3.8oz tubes of whitening toothpaste",
-        "Helps remove surface stains for a brighter smile",
-        "Extra savings available with Subscribe and Save"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0G2F78MD3?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T03:02:14+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0824B36NW",
-      "en_title": "Dot's Homestyle Original Seasoned Pretzel Twists, 16 oz",
-      "category": "Kitchen",
-      "bullets": [
-        "16-ounce bag of original seasoned pretzel twists",
-        "Bursting with a unique blend of gourmet spices",
-        "Homestyle snack perfect for sharing or on-the-go"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0824B36NW?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T03:02:14+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0H4ZJRXVY",
-      "en_title": "Medisana Upper Arm Blood Pressure Monitor",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Features a clear 5 inch LED display for easy reading",
-        "Equipped with IHB detection for irregular heartbeats",
-        "Includes an 8.7 to 16.5 inch cuff for men, women, and seniors"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0H4ZJRXVY?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T03:02:14+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0DGXFYQ3F",
-      "en_title": "10-IN-1 Cortisol Supplement with Saffron & Ashwagandha",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Contains 88.5 mg Saffron and KSM-66 Ashwagandha",
-        "Formulated for both women and men",
-        "120 capsules providing a 60-day supply"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0DGXFYQ3F?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T03:02:09+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0BT9MCVMS",
-      "en_title": "LAUSAINT HOME 3-Piece Rocking Bistro Set",
-      "category": "Outdoors",
-      "bullets": [
-        "Includes two comfortable rocking chairs with thick cushions",
-        "Comes with a convenient 2-tier coffee table",
-        "Oversize rattan design perfect for balconies and gardens"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0BT9MCVMS?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T03:02:05+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B07PHNX8R7",
-      "en_title": "IN COMMON Magic Myst 4-in-1 Spray for All Hair Types, 8.45 Fl Oz",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Versatile 4-in-1 formula for all hair types",
-        "Generous 8.45 fluid ounce bottle size",
-        "Currently marked down on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B07PHNX8R7?tag=dailysmar0dac-20",
+      "affiliate_url": "https://www.amazon.com/dp/B0DH4BCVX6?tag=dailysmar0dac-20",
       "created_at": "2026-12-05T20:39:49+00:00",
       "badge": "Big price drop",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -1303,21 +1168,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0HDFTWWLW?tag=dailysmar0dac-20",
       "created_at": "2026-12-06T12:08:01+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B07P6KYQ12",
-      "en_title": "Madison Park Spa Waffle 6-Piece Towel Set, Pink",
-      "category": "Home",
-      "bullets": [
-        "Made from 100% cotton with a 600 GSM weight",
-        "Includes a complete 6-piece set for your bathroom",
-        "Features a stylish spa waffle design in pink"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B07P6KYQ12?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T20:39:49+00:00",
       "badge": "Big price drop",
       "is_new": true,
       "featured": false
@@ -1353,6 +1203,21 @@
       "featured": false
     },
     {
+      "asin": "B00CK8CJLS",
+      "en_title": "The Big Book of Christmas Mysteries",
+      "category": "Other",
+      "bullets": [
+        "Edited by Otto Penzler",
+        "Vintage Crime/Black Lizard edition",
+        "The most complete collection of holiday mysteries"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B00CK8CJLS?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T20:40:09+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B09CGMTF6R",
       "en_title": "The Lord of the Rings Motion Picture Trilogy Extended Edition Blu-ray",
       "category": "Other",
@@ -1368,17 +1233,62 @@
       "featured": false
     },
     {
-      "asin": "B01L2ZS882",
-      "en_title": "Weezer - Pinkerton LP Vinyl",
+      "asin": "B0066WMVPS",
+      "en_title": "RAW Organic 1 1/4 Size Rolling Papers, 300 Count",
       "category": "Other",
       "bullets": [
-        "Classic Weezer Pinkerton album on vinyl",
-        "Green Album also currently on sale",
-        "Available to order on Amazon"
+        "Contains 300 individual organic hemp rolling papers",
+        "Classic 1 1/4 size for a standard experience",
+        "High-quality, unrefined organic materials"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B01L2ZS882?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T06:01:56+00:00",
-      "badge": "Hot deal",
+      "affiliate_url": "https://www.amazon.com/dp/B0066WMVPS?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T12:11:04+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B07PHNX8R7",
+      "en_title": "IN COMMON Magic Myst 4-in-1 Spray for All Hair Types, 8.45 Fl Oz",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Versatile 4-in-1 formula for all hair types",
+        "Generous 8.45 fluid ounce bottle size",
+        "Currently marked down on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B07PHNX8R7?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T20:39:49+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B07P6KYQ12",
+      "en_title": "Madison Park Spa Waffle 6-Piece Towel Set, Pink",
+      "category": "Home",
+      "bullets": [
+        "Made from 100% cotton with a 600 GSM weight",
+        "Includes a complete 6-piece set for your bathroom",
+        "Features a stylish spa waffle design in pink"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B07P6KYQ12?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T20:39:49+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B01J6BZT68",
+      "en_title": "PEScience Alphamine Thermogenic Pre-Workout, Raspberry Lemonade",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Raspberry Lemonade flavor",
+        "Thermogenic pre-workout formula",
+        "Popular fitness supplement"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B01J6BZT68?tag=dailysmar0dac-20",
+      "created_at": "2026-12-03T11:44:09+00:00",
+      "badge": "Big price drop",
       "is_new": false,
       "featured": false
     },
@@ -1393,36 +1303,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B00EJ94ZB8?tag=dailysmar0dac-20",
       "created_at": "2026-12-05T12:11:04+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B004FNU3EQ",
-      "en_title": "American Metalcraft 12 oz Dredge Spice Shaker with Lid",
-      "category": "Kitchen",
-      "bullets": [
-        "Made with durable metal construction",
-        "Handy 12 oz capacity for spices and seasonings",
-        "Includes a secure lid for easy shaking and storage"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B004FNU3EQ?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T12:11:04+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B01J6BZT68",
-      "en_title": "PEScience Alphamine Thermogenic Pre-Workout, Raspberry Lemonade",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Raspberry Lemonade flavor",
-        "Thermogenic pre-workout formula",
-        "Popular fitness supplement"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B01J6BZT68?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T11:44:09+00:00",
       "badge": "Big price drop",
       "is_new": false,
       "featured": false
@@ -1458,6 +1338,36 @@
       "featured": false
     },
     {
+      "asin": "B004FNU3EQ",
+      "en_title": "American Metalcraft 12 oz Dredge Spice Shaker with Lid",
+      "category": "Kitchen",
+      "bullets": [
+        "Made with durable metal construction",
+        "Handy 12 oz capacity for spices and seasonings",
+        "Includes a secure lid for easy shaking and storage"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B004FNU3EQ?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T12:11:04+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B08XF4XY91",
+      "en_title": "Drawlab Fired Up Monster Expansion",
+      "category": "Toys & Games",
+      "bullets": [
+        "Exciting monster expansion pack for game night",
+        "Bring fresh challenges to your tabletop gaming",
+        "Great addition for fans of the base game"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B08XF4XY91?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T20:41:00+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B08234GFLV",
       "en_title": "d-c-fix Decorative Marble Film Roll 17\" x 78\" 4-Pack",
       "category": "Home",
@@ -1473,17 +1383,32 @@
       "featured": false
     },
     {
-      "asin": "B0050YYYKS",
-      "en_title": "Champro Adult High Compression or Low Profile Knee Pad (Black)",
-      "category": "Outdoors",
+      "asin": "1419786105",
+      "en_title": "Danny Go's Volcano Adventure: A Picture Book",
+      "category": "Toys & Games",
       "bullets": [
-        "Available in high compression or low profile styles",
-        "Designed for adult athletes needing reliable knee support",
-        "Durable black construction for field sports"
+        "Engaging picture book for young readers",
+        "Features the popular character Danny Go",
+        "Exciting volcano adventure storyline"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B0050YYYKS?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T12:11:04+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/1419786105?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T20:41:00+00:00",
       "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "1400345782",
+      "en_title": "Spurgeon and the Gospels: Leathersoft Comfort Print",
+      "category": "Other",
+      "bullets": [
+        "Features a durable Leathersoft cover",
+        "Utilizes readable Comfort Print type",
+        "Focuses on Spurgeon and the Gospels"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1400345782?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T20:41:00+00:00",
+      "badge": "Big price drop",
       "is_new": true,
       "featured": false
     },
@@ -1515,21 +1440,6 @@
       "created_at": "2026-12-03T11:44:09+00:00",
       "badge": "Big price drop",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B00CTUKHT8",
-      "en_title": "Fully Nylon Insulated Female Disconnect",
-      "category": "Tools",
-      "bullets": [
-        "Fully nylon insulated design for safety and durability",
-        "Features a standard 0.187 x 0.032 inch tab size",
-        "Great for reliable electrical wiring projects"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B00CTUKHT8?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T12:11:04+00:00",
-      "badge": "Price drop",
-      "is_new": true,
       "featured": false
     },
     {
@@ -1578,31 +1488,16 @@
       "featured": false
     },
     {
-      "asin": "B00513XJ9K",
-      "en_title": "SAFAVIEH Kids Wool Area Rug 6x Novelty Ivory & Multi",
-      "category": "Home",
+      "asin": "B0GQJKMCT7",
+      "en_title": "Cricut Value Cardstock, White - 12 in x 12 in (50 Sheets)",
+      "category": "Office",
       "bullets": [
-        "Charming novelty ivory and multi design",
-        "Made with quality wool material",
-        "Spacious 6x sizing for playrooms"
+        "Includes 50 sheets of white cardstock",
+        "Large 12 inch by 12 inch sheet size",
+        "Compatible with Cricut cutting machines"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B00513XJ9K?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T12:11:04+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0813TN2L2",
-      "en_title": "Aerostar 24x24x1 MERV 8 Air Filter 4-Pack",
-      "category": "Home",
-      "bullets": [
-        "MERV 8 rating captures mold and allergy-causing pollen",
-        "Convenient 4-pack for regular home maintenance",
-        "Helps improve indoor air quality"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0813TN2L2?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T20:39:49+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B0GQJKMCT7?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T20:41:00+00:00",
       "badge": "Price drop",
       "is_new": true,
       "featured": false
@@ -1653,21 +1548,6 @@
       "featured": false
     },
     {
-      "asin": "B005DL7XII",
-      "en_title": "JT Sprockets 46T Steel Rear Sprocket",
-      "category": "Automotive",
-      "bullets": [
-        "Durable steel construction",
-        "46 tooth count design",
-        "Natural finish style"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B005DL7XII?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T12:11:04+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B0CNTM7HDT",
       "en_title": "SharkBite Max 3/4 Inch 90 Degree Elbow",
       "category": "Tools",
@@ -1683,17 +1563,17 @@
       "featured": false
     },
     {
-      "asin": "B008DNNXEG",
-      "en_title": "Night Vision",
-      "category": "Tech",
+      "asin": "146424104X",
+      "en_title": "Fatal Glitch: Camp Zero",
+      "category": "Toys & Games",
       "bullets": [
-        "Equipped with night vision capabilities",
-        "Compact and lightweight design",
-        "Easy to use for everyday tasks"
+        "Fun choice for the spooky Halloween season",
+        "Engaging storyline and gameplay",
+        "Great addition to your game collection"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B008DNNXEG?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T12:11:04+00:00",
-      "badge": null,
+      "affiliate_url": "https://www.amazon.com/dp/146424104X?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T20:41:00+00:00",
+      "badge": "Price drop",
       "is_new": true,
       "featured": false
     },
@@ -1713,36 +1593,6 @@
       "featured": false
     },
     {
-      "asin": "B005R20KJW",
-      "en_title": "TYC Left Side Marker for Chevrolet Cruze",
-      "category": "Automotive",
-      "bullets": [
-        "Replacement left side marker for Chevrolet Cruze",
-        "Direct fit for easy installation",
-        "Quality aftermarket automotive part"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B005R20KJW?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T12:11:04+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B083R2BM1P",
-      "en_title": "Hyleys Slim Tea Goji Berry Detox 25 Bags 12 Pack",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Includes 12 packs of 25 tea bags each",
-        "Formulated with goji berry for wellness support",
-        "Convenient tea bag format for easy daily brewing"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B083R2BM1P?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T20:39:49+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B097NRJ12H",
       "en_title": "C-Line Slap-Stick Magnetic Lab Pad, 4.25 X 2.5, Black, 10/Pack",
       "category": "Office",
@@ -1755,6 +1605,21 @@
       "created_at": "2026-12-06T02:26:12+00:00",
       "badge": null,
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0050YYYKS",
+      "en_title": "Champro Adult High Compression or Low Profile Knee Pad (Black)",
+      "category": "Outdoors",
+      "bullets": [
+        "Available in high compression or low profile styles",
+        "Designed for adult athletes needing reliable knee support",
+        "Durable black construction for field sports"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0050YYYKS?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T12:11:04+00:00",
+      "badge": "Price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -1803,6 +1668,21 @@
       "featured": false
     },
     {
+      "asin": "B08XDQS6HP",
+      "en_title": "Bamboo Drawer Dividers 4-Pack, Black",
+      "category": "Home",
+      "bullets": [
+        "Set of 4 black bamboo drawer dividers",
+        "Ideal for organizing home and office drawers",
+        "Keep your drawers neat and clutter-free"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B08XDQS6HP?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T20:41:00+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B09C8Q9436",
       "en_title": "SHA CERLIN King Bed Frame White",
       "category": "Home",
@@ -1848,6 +1728,21 @@
       "featured": false
     },
     {
+      "asin": "1264264844",
+      "en_title": "Basic Concepts in Pharmacology, Sixth Edition",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Covers essential drug class concepts",
+        "Sixth edition study guide",
+        "Great reference for students"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1264264844?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T20:41:00+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B01MRYJVS1",
       "en_title": "PRESTIGE Paints Exterior Paint Italian Roast",
       "category": "Home",
@@ -1863,6 +1758,21 @@
       "featured": false
     },
     {
+      "asin": "B00CTUKHT8",
+      "en_title": "Fully Nylon Insulated Female Disconnect",
+      "category": "Tools",
+      "bullets": [
+        "Fully nylon insulated design for safety and durability",
+        "Features a standard 0.187 x 0.032 inch tab size",
+        "Great for reliable electrical wiring projects"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B00CTUKHT8?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T12:11:04+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B00FXBTAHK",
       "en_title": "Drill America Dew Series Powerless Countersink 5/8-60",
       "category": "Tools",
@@ -1875,21 +1785,6 @@
       "created_at": "2026-12-03T12:01:39+00:00",
       "badge": "Price drop",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B004S6NPMM",
-      "en_title": "Hard-to-Find Fastener Grade 8, 5/16-18 x 3, 10-Pack",
-      "category": "Tools",
-      "bullets": [
-        "Grade 8 steel construction",
-        "Size: 5/16-18 x 3 inches",
-        "Convenient 10-piece pack"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B004S6NPMM?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T12:11:04+00:00",
-      "badge": null,
-      "is_new": true,
       "featured": false
     },
     {
@@ -1938,21 +1833,6 @@
       "featured": false
     },
     {
-      "asin": "B0CZNJJK3Z",
-      "en_title": "Dolicer 4Pcs Artificial Monstera Indoor Outdoor Decor",
-      "category": "Home",
-      "bullets": [
-        "Includes 4 artificial Monstera plants",
-        "Suitable for both indoor and outdoor decor",
-        "Great for party or home decoration"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CZNJJK3Z?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T20:39:49+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B0BSR69DDP",
       "en_title": "Filofax Lifestyle Refill, Personal, To Do, 20 Sheets",
       "category": "Office",
@@ -1979,6 +1859,51 @@
       "affiliate_url": "https://www.amazon.com/dp/B097G4XYXG?tag=dailysmar0dac-20",
       "created_at": "2026-12-06T02:26:12+00:00",
       "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B00513XJ9K",
+      "en_title": "SAFAVIEH Kids Wool Area Rug 6x Novelty Ivory & Multi",
+      "category": "Home",
+      "bullets": [
+        "Charming novelty ivory and multi design",
+        "Made with quality wool material",
+        "Spacious 6x sizing for playrooms"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B00513XJ9K?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T12:11:04+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0813TN2L2",
+      "en_title": "Aerostar 24x24x1 MERV 8 Air Filter 4-Pack",
+      "category": "Home",
+      "bullets": [
+        "MERV 8 rating captures mold and allergy-causing pollen",
+        "Convenient 4-pack for regular home maintenance",
+        "Helps improve indoor air quality"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0813TN2L2?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T20:39:49+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "140518292X",
+      "en_title": "Metric Pattern Cutting for Children's Wear and Babywear",
+      "category": "Other",
+      "bullets": [
+        "Comprehensive guide for children's wear and babywear",
+        "Covers metric pattern cutting techniques",
+        "Currently on sale with a price drop"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/140518292X?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T20:41:00+00:00",
+      "badge": "Price drop",
       "is_new": true,
       "featured": false
     },
@@ -2028,21 +1953,6 @@
       "featured": false
     },
     {
-      "asin": "B0D7M3SW3P",
-      "en_title": "Amethysts & Alchemy: A Neurodivergent-lovers, Cozy Romantic Fantasy",
-      "category": "Other",
-      "bullets": [
-        "Cozy romantic fantasy theme",
-        "Neurodivergent-lovers storyline",
-        "Engaging fiction book read"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0D7M3SW3P?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T20:39:49+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B09M4697FK",
       "en_title": "16 Paw Print Pet Sympathy Cards",
       "category": "Pets",
@@ -2070,6 +1980,36 @@
       "created_at": "2026-12-06T02:26:12+00:00",
       "badge": null,
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "1260116816",
+      "en_title": "Pharmacotherapy: A Pathophysiologic Approach, 11th Edition",
+      "category": "Office",
+      "bullets": [
+        "Eleventh edition of the trusted reference",
+        "Comprehensive pathophysiologic approach",
+        "Essential medical and clinical resource"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1260116816?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T20:41:00+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B005DL7XII",
+      "en_title": "JT Sprockets 46T Steel Rear Sprocket",
+      "category": "Automotive",
+      "bullets": [
+        "Durable steel construction",
+        "46 tooth count design",
+        "Natural finish style"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B005DL7XII?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T12:11:04+00:00",
+      "badge": "Price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -2208,6 +2148,21 @@
       "featured": false
     },
     {
+      "asin": "B008DNNXEG",
+      "en_title": "Night Vision",
+      "category": "Tech",
+      "bullets": [
+        "Equipped with night vision capabilities",
+        "Compact and lightweight design",
+        "Easy to use for everyday tasks"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B008DNNXEG?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T12:11:04+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B096LQKRB8",
       "en_title": "La Cruzada (Bone White Vinyl)",
       "category": "Other",
@@ -2233,6 +2188,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0028MJC48?tag=dailysmar0dac-20",
       "created_at": "2026-12-05T01:03:35+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B005R20KJW",
+      "en_title": "TYC Left Side Marker for Chevrolet Cruze",
+      "category": "Automotive",
+      "bullets": [
+        "Replacement left side marker for Chevrolet Cruze",
+        "Direct fit for easy installation",
+        "Quality aftermarket automotive part"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B005R20KJW?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T12:11:04+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2280,6 +2250,21 @@
       "created_at": "2026-12-06T12:08:01+00:00",
       "badge": null,
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B083R2BM1P",
+      "en_title": "Hyleys Slim Tea Goji Berry Detox 25 Bags 12 Pack",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Includes 12 packs of 25 tea bags each",
+        "Formulated with goji berry for wellness support",
+        "Convenient tea bag format for easy daily brewing"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B083R2BM1P?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T20:39:49+00:00",
+      "badge": null,
+      "is_new": false,
       "featured": false
     },
     {
@@ -2373,21 +2358,6 @@
       "featured": false
     },
     {
-      "asin": "B0CKZ6BGPF",
-      "en_title": "Norse Paganism & Mythology Ultimate Guide",
-      "category": "Other",
-      "bullets": [
-        "Explore Norse paganism and mythology",
-        "Integrate ancient traditions into daily life",
-        "Comprehensive guide for mythology enthusiasts"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CKZ6BGPF?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T20:39:49+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "1119982847",
       "en_title": "Modern Etiquette For Dummies",
       "category": "Office",
@@ -2418,33 +2388,33 @@
       "featured": false
     },
     {
-      "asin": "B0FMF6ZXSY",
-      "en_title": "IPOW Pet Heated Water Bowl BPA-Free Spill-Proof Green",
-      "category": "Pets",
+      "asin": "B004S6NPMM",
+      "en_title": "Hard-to-Find Fastener Grade 8, 5/16-18 x 3, 10-Pack",
+      "category": "Tools",
       "bullets": [
-        "BPA-free construction for safe daily use",
-        "Spill-proof design helps keep floors clean",
-        "Heated water bowl keeps pets hydrated in winter"
+        "Grade 8 steel construction",
+        "Size: 5/16-18 x 3 inches",
+        "Convenient 10-piece pack"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FMF6ZXSY?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T06:01:46+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B004S6NPMM?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T12:11:04+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
     },
     {
-      "asin": "B0FSNRF3XR",
-      "en_title": "Memoire Archives x Bubbly Brunch Eau De Parfum 1.7 oz",
-      "category": "Health & Beauty",
+      "asin": "147226083X",
+      "en_title": "The Life I Stole",
+      "category": "Other",
       "bullets": [
-        "1.7 fluid ounce size for everyday wear",
-        "Bubbly Brunch fragrance blend by Memoire Archives",
-        "Eau de parfum formulation for lasting scent"
+        "Compelling read available on Amazon",
+        "Discover the story in The Life I Stole",
+        "Great addition to your book collection"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FSNRF3XR?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T06:01:46+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/147226083X?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T20:41:00+00:00",
       "badge": null,
-      "is_new": false,
+      "is_new": true,
       "featured": false
     },
     {
@@ -2458,21 +2428,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0DD3K5M2T?tag=dailysmar0dac-20",
       "created_at": "2026-12-03T15:01:43+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "0415791081",
-      "en_title": "Small States and International Relations and Global Politics",
-      "category": "Office",
-      "bullets": [
-        "Covers global politics and international relations",
-        "Focuses on the role of small states in the world",
-        "Essential reading for students and scholars"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/0415791081?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T06:01:46+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2533,6 +2488,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B00FXN3344?tag=dailysmar0dac-20",
       "created_at": "2026-12-03T12:01:39+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0CZNJJK3Z",
+      "en_title": "Dolicer 4Pcs Artificial Monstera Indoor Outdoor Decor",
+      "category": "Home",
+      "bullets": [
+        "Includes 4 artificial Monstera plants",
+        "Suitable for both indoor and outdoor decor",
+        "Great for party or home decoration"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CZNJJK3Z?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T20:39:49+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2733,6 +2703,21 @@
       "featured": false
     },
     {
+      "asin": "B0D7M3SW3P",
+      "en_title": "Amethysts & Alchemy: A Neurodivergent-lovers, Cozy Romantic Fantasy",
+      "category": "Other",
+      "bullets": [
+        "Cozy romantic fantasy theme",
+        "Neurodivergent-lovers storyline",
+        "Engaging fiction book read"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0D7M3SW3P?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T20:39:49+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "1138020265",
       "en_title": "Universities in the Knowledge Society (Studies in Higher Education)",
       "category": "Office",
@@ -2908,6 +2893,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/0063235765?tag=dailysmar0dac-20",
       "created_at": "2026-12-04T00:01:51+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0CKZ6BGPF",
+      "en_title": "Norse Paganism & Mythology Ultimate Guide",
+      "category": "Other",
+      "bullets": [
+        "Explore Norse paganism and mythology",
+        "Integrate ancient traditions into daily life",
+        "Comprehensive guide for mythology enthusiasts"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CKZ6BGPF?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T20:39:49+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
