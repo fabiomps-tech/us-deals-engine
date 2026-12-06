@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-05T15:40-05:00",
+  "updated_et": "2026-12-05T21:27-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
     {
@@ -18,21 +18,6 @@
       "featured": true
     },
     {
-      "asin": "B00265M8D4",
-      "en_title": "Titan 12611 7/8 In Ratcheting Wrench",
-      "category": "Tools",
-      "bullets": [
-        "7/8 inch ratcheting wrench design",
-        "Titan 12611 model",
-        "Handy addition to your tool collection"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B00265M8D4?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T01:03:35+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": true
-    },
-    {
       "asin": "B004UN1A34",
       "en_title": "Carlisle Looped-End Wet Mop with Green Band, Medium",
       "category": "Home",
@@ -43,36 +28,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B004UN1A34?tag=dailysmar0dac-20",
       "created_at": "2026-12-05T12:11:04+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": true
-    },
-    {
-      "asin": "B002BUYYWM",
-      "en_title": "Avery Style Legal Side Tab Dividers, Letter, 25/Pack",
-      "category": "Office",
-      "bullets": [
-        "Legal size side tab dividers",
-        "Clean white finish for professional filing",
-        "Convenient 25 pack for organization"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B002BUYYWM?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T01:03:35+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": true
-    },
-    {
-      "asin": "B0B94S62SJ",
-      "en_title": "Lush Decor Qaanitha Rainbow Ombre Throw Blanket, 60\" x 40\"",
-      "category": "Home",
-      "bullets": [
-        "Vibrant rainbow ombre color scheme",
-        "Soft and cozy texture for layering",
-        "Perfect size for lounging or accent decor"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0B94S62SJ?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T01:03:35+00:00",
       "badge": "Big price drop",
       "is_new": true,
       "featured": true
@@ -93,19 +48,19 @@
       "featured": true
     },
     {
-      "asin": "B002CQ87NM",
-      "en_title": "Allied Brass Retro Wave Glass Shelf, Antique Bronze",
-      "category": "Home",
+      "asin": "B00265M8D4",
+      "en_title": "Titan 12611 7/8 In Ratcheting Wrench",
+      "category": "Tools",
       "bullets": [
-        "Crafted from solid brass materials",
-        "Features tempered ribbed glass for durability",
-        "Antique bronze finish adds a classic touch"
+        "7/8 inch ratcheting wrench design",
+        "Titan 12611 model",
+        "Handy addition to your tool collection"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B002CQ87NM?tag=dailysmar0dac-20",
+      "affiliate_url": "https://www.amazon.com/dp/B00265M8D4?tag=dailysmar0dac-20",
       "created_at": "2026-12-05T01:03:35+00:00",
       "badge": "Big price drop",
-      "is_new": true,
-      "featured": false
+      "is_new": false,
+      "featured": true
     },
     {
       "asin": "B01FAKPTCS",
@@ -120,6 +75,36 @@
       "created_at": "2026-12-03T11:44:09+00:00",
       "badge": "Big price drop",
       "is_new": false,
+      "featured": true
+    },
+    {
+      "asin": "B0CM37ZZLK",
+      "en_title": "Amazon Basics Soft & Strong 2-Ply Toilet Paper, 30 Ultra Rolls",
+      "category": "Home",
+      "bullets": [
+        "30 ultra rolls of 2-ply toilet paper",
+        "Soft and strong everyday essential",
+        "Extra savings available with Subscribe and Save"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CM37ZZLK?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T02:26:53+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B07GSQQTWQ",
+      "en_title": "Scotchgard Outdoor Water Shield Spray 10.5 oz 2-Pack",
+      "category": "Outdoors",
+      "bullets": [
+        "Two 10.5 oz cans of water repellent spray",
+        "Ideal for outerwear, tents, and backpacks",
+        "Compatible with canvas, polyester, and nylon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B07GSQQTWQ?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T02:26:13+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
       "featured": false
     },
     {
@@ -213,6 +198,36 @@
       "featured": false
     },
     {
+      "asin": "B002BUYYWM",
+      "en_title": "Avery Style Legal Side Tab Dividers, Letter, 25/Pack",
+      "category": "Office",
+      "bullets": [
+        "Legal size side tab dividers",
+        "Clean white finish for professional filing",
+        "Convenient 25 pack for organization"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B002BUYYWM?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T01:03:35+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0B94S62SJ",
+      "en_title": "Lush Decor Qaanitha Rainbow Ombre Throw Blanket, 60\" x 40\"",
+      "category": "Home",
+      "bullets": [
+        "Vibrant rainbow ombre color scheme",
+        "Soft and cozy texture for layering",
+        "Perfect size for lounging or accent decor"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0B94S62SJ?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T01:03:35+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B00CK8CJLS",
       "en_title": "The Big Book of Christmas Mysteries",
       "category": "Other",
@@ -225,6 +240,21 @@
       "created_at": "2026-12-05T20:40:09+00:00",
       "badge": "Hot deal",
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B002CQ87NM",
+      "en_title": "Allied Brass Retro Wave Glass Shelf, Antique Bronze",
+      "category": "Home",
+      "bullets": [
+        "Crafted from solid brass materials",
+        "Features tempered ribbed glass for durability",
+        "Antique bronze finish adds a classic touch"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B002CQ87NM?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T01:03:35+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -1233,66 +1263,6 @@
       "featured": false
     },
     {
-      "asin": "B0H7BPGRL1",
-      "en_title": "Fawarior Women's Bamboo Quarter Crew Socks 6-Pack",
-      "category": "Fashion",
-      "bullets": [
-        "Made with soft and stretchy viscose derived from bamboo",
-        "Comes in a convenient 6-pack for everyday wear",
-        "Comfortable quarter-crew design"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0H7BPGRL1?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T21:02:30+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B087G8GNSS",
-      "en_title": "BYMORE 219-Pcs Doll Clothes and Accessories Kit",
-      "category": "Toys & Games",
-      "bullets": [
-        "Huge 219-piece doll clothes and accessories kit",
-        "Includes princess gowns, fashion skirts, and hangers",
-        "Fits standard 11 to 12-inch dolls"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B087G8GNSS?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T21:02:10+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0HBWSPZW1",
-      "en_title": "Joltekon 4000A Car Jump Starter with 150PSI Air Compressor",
-      "category": "Automotive",
-      "bullets": [
-        "Powerful 4000A jump starter supports up to 9L gas and 8L diesel engines",
-        "Built-in 150PSI air compressor features auto-shutoff functionality",
-        "Equipped with an emergency light for roadside safety"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0HBWSPZW1?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T21:02:01+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0CWVZKMQ7",
-      "en_title": "House on Rockingham [DVD]",
-      "category": "Other",
-      "bullets": [
-        "Classic film available on DVD format",
-        "Great addition to any movie collection",
-        "Check out today's deal online"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CWVZKMQ7?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T00:01:36+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B07PHNX8R7",
       "en_title": "IN COMMON Magic Myst 4-in-1 Spray for All Hair Types, 8.45 Fl Oz",
       "category": "Health & Beauty",
@@ -1333,21 +1303,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0DS8SMNRB?tag=dailysmar0dac-20",
       "created_at": "2026-12-03T15:01:43+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B000CFUAIU",
-      "en_title": "ARP Stainless Steel Power Water Pump Pulley Bolt Kit",
-      "category": "Automotive",
-      "bullets": [
-        "Stainless steel construction for durability",
-        "Designed for power water pump pulley applications",
-        "Complete bolt kit for easy replacement"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B000CFUAIU?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T21:01:47+00:00",
       "badge": "Big price drop",
       "is_new": false,
       "featured": false
@@ -1503,21 +1458,6 @@
       "featured": false
     },
     {
-      "asin": "B0028MN4MY",
-      "en_title": "Bosch 15337 Oxygen Sensor, OE Fitment for Hyundai and Kia",
-      "category": "Automotive",
-      "bullets": [
-        "Designed for precise OE fitment",
-        "Compatible with select Hyundai and Kia vehicles",
-        "Reliable performance for your engine"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0028MN4MY?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T01:03:35+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B007HM3222",
       "en_title": "Team Hipower",
       "category": "Tech",
@@ -1563,21 +1503,6 @@
       "featured": false
     },
     {
-      "asin": "B002SSEV9I",
-      "en_title": "ATCO 14\" x 25' Insulated Flex Duct",
-      "category": "Home",
-      "bullets": [
-        "Durable black insulated flexible duct",
-        "Measures 14 inches by 25 feet",
-        "Great for HVAC and ventilation setups"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B002SSEV9I?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T01:03:35+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B08R51GZWR",
       "en_title": "Lakewood Organic Beet Ginger Turmeric Juice 32 FZ",
       "category": "Health & Beauty",
@@ -1590,6 +1515,21 @@
       "created_at": "2026-12-04T18:07:10+00:00",
       "badge": "Big price drop",
       "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B09NC92GCF",
+      "en_title": "OX Tools Pro Dynamic Nylon Tape",
+      "category": "Tools",
+      "bullets": [
+        "Durable nylon construction for tough jobs",
+        "Features UV and water resistance",
+        "Reliable performance from OX Tools"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B09NC92GCF?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T02:26:12+00:00",
+      "badge": "Price drop",
+      "is_new": true,
       "featured": false
     },
     {
@@ -1698,21 +1638,6 @@
       "featured": false
     },
     {
-      "asin": "B000BH4YS6",
-      "en_title": "Disciple of the Heinous Path",
-      "category": "Other",
-      "bullets": [
-        "Now on sale with a notable price drop",
-        "Discover the complete story and content",
-        "Great addition to your collection"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B000BH4YS6?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T21:01:47+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0CNTM7HDT",
       "en_title": "SharkBite Max 3/4 Inch 90 Degree Elbow",
       "category": "Tools",
@@ -1725,66 +1650,6 @@
       "created_at": "2026-12-03T12:01:39+00:00",
       "badge": "Price drop",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0CKNZJ6MT",
-      "en_title": "Weewooday 5 Pcs Cat Hat Set - Panda, Rabbit, Bee, Strawberry, Flower",
-      "category": "Pets",
-      "bullets": [
-        "Set includes 5 adorable designs like panda, rabbit, bee, strawberry, and flower",
-        "Fun accessories to dress up your cat for photos and special occasions",
-        "Comfortable materials designed for everyday pet wear"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CKNZJ6MT?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T00:01:36+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B001UEFEII",
-      "en_title": "Spectra Premium C-593 Ignition Coil",
-      "category": "Automotive",
-      "bullets": [
-        "Compatible with select vehicle models",
-        "Reliable replacement ignition coil",
-        "Currently on markdown on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B001UEFEII?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T01:03:35+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B08DRHWRW6",
-      "en_title": "Lush Decor Linen Button Window Panel 40x108 Blue & White",
-      "category": "Home",
-      "bullets": [
-        "Dimensions: 40 inches wide by 108 inches long",
-        "Stylish blue and white color combination",
-        "Features lovely linen button details"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B08DRHWRW6?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T01:03:35+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B001R1LWOY",
-      "en_title": "VELCRO Brand Sticky Back 8-Inch White Circles Pack of 6",
-      "category": "Home",
-      "bullets": [
-        "Convenient 8-inch diameter white circles",
-        "Sticky Back adhesive backing for easy application",
-        "Pack of 6 versatile fastening dots"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B001R1LWOY?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T01:03:35+00:00",
-      "badge": null,
-      "is_new": true,
       "featured": false
     },
     {
@@ -1818,21 +1683,6 @@
       "featured": false
     },
     {
-      "asin": "B0028MJC48",
-      "en_title": "Bosch 15388 Oxygen Sensor",
-      "category": "Automotive",
-      "bullets": [
-        "Compatible with select Chevrolet, Pontiac, and Saturn models",
-        "Genuine Bosch replacement part",
-        "Currently marked down on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0028MJC48?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T01:03:35+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B005R20KJW",
       "en_title": "TYC Left Side Marker for Chevrolet Cruze",
       "category": "Automotive",
@@ -1858,6 +1708,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B083R2BM1P?tag=dailysmar0dac-20",
       "created_at": "2026-12-05T20:39:49+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B097NRJ12H",
+      "en_title": "C-Line Slap-Stick Magnetic Lab Pad, 4.25 X 2.5, Black, 10/Pack",
+      "category": "Office",
+      "bullets": [
+        "Convenient 4.25 by 2.5 inch size for quick notes",
+        "Magnetic backing for easy mounting on metal surfaces",
+        "Comes in a handy 10-pack of black pads"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B097NRJ12H?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T02:26:12+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -1938,6 +1803,21 @@
       "featured": false
     },
     {
+      "asin": "B0028MN4MY",
+      "en_title": "Bosch 15337 Oxygen Sensor, OE Fitment for Hyundai and Kia",
+      "category": "Automotive",
+      "bullets": [
+        "Designed for precise OE fitment",
+        "Compatible with select Hyundai and Kia vehicles",
+        "Reliable performance for your engine"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0028MN4MY?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T01:03:35+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B00FXBTAHK",
       "en_title": "Drill America Dew Series Powerless Countersink 5/8-60",
       "category": "Tools",
@@ -1978,6 +1858,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B083N9HS5K?tag=dailysmar0dac-20",
       "created_at": "2026-12-04T00:01:51+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B002SSEV9I",
+      "en_title": "ATCO 14\" x 25' Insulated Flex Duct",
+      "category": "Home",
+      "bullets": [
+        "Durable black insulated flexible duct",
+        "Measures 14 inches by 25 feet",
+        "Great for HVAC and ventilation setups"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B002SSEV9I?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T01:03:35+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
@@ -2028,16 +1923,16 @@
       "featured": false
     },
     {
-      "asin": "B002EC2J60",
-      "en_title": "Bando 2605 Precision Engineered V-Belt",
-      "category": "Automotive",
+      "asin": "B097G4XYXG",
+      "en_title": "Hudson Baby Long Sleeve Sleep Sack, Pink Star, 0-6 Months",
+      "category": "Fashion",
       "bullets": [
-        "Precision engineered for reliable performance",
-        "Direct replacement for standard V-belts",
-        "Built for durability under regular use"
+        "Cozy long sleeve design for bedtime",
+        "Cute pink star pattern for baby",
+        "Fits infants aged 0 to 6 months"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B002EC2J60?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T01:03:35+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B097G4XYXG?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T02:26:12+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -2058,16 +1953,31 @@
       "featured": false
     },
     {
-      "asin": "B0026M9CCW",
-      "en_title": "Dorman 800-635 Straight Rigid 3/4 In. OD Pack of 4",
-      "category": "Automotive",
+      "asin": "B09M7RGTS5",
+      "en_title": "100% Racecraft 2 Mountain Bike Eyewear",
+      "category": "Outdoors",
       "bullets": [
-        "Pack of 4 straight rigid lines",
-        "3/4 inch outer diameter design",
-        "Made by Dorman quality parts"
+        "Clear lens for optimal visibility",
+        "Designed for mountain biking",
+        "Topo design edition"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B0026M9CCW?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T01:03:35+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B09M7RGTS5?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T02:26:12+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B093WMPGHW",
+      "en_title": "No Simple Things",
+      "category": "Other",
+      "bullets": [
+        "Discover the thoughtful insights inside No Simple Things",
+        "Enjoy a compelling read for your daily routine",
+        "Great addition to your personal book collection"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B093WMPGHW?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T02:26:12+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -2088,33 +1998,48 @@
       "featured": false
     },
     {
-      "asin": "B000E0I4WM",
-      "en_title": "Hefty Cinch Sak Extra Large Trash Bags 20 Count Pack of 6",
-      "category": "Home",
+      "asin": "B09M4697FK",
+      "en_title": "16 Paw Print Pet Sympathy Cards",
+      "category": "Pets",
       "bullets": [
-        "Extra large capacity for big cleanups",
-        "Convenient cinch closure makes tying easy",
-        "Includes six 20-count boxes for convenience"
+        "Pack of 16 paw print sympathy cards",
+        "Ideal for veterinarians and boarding facilities",
+        "Thoughtful way to reach out to pet owners"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B000E0I4WM?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T21:01:47+00:00",
-      "badge": "Price drop",
-      "is_new": false,
+      "affiliate_url": "https://www.amazon.com/dp/B09M4697FK?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T02:26:12+00:00",
+      "badge": null,
+      "is_new": true,
       "featured": false
     },
     {
-      "asin": "B000EA2D9C",
-      "en_title": "Wholesome Sweeteners 6 Pack",
-      "category": "Kitchen",
+      "asin": "B0942YBJTM",
+      "en_title": "Under Armour Men's Standard White and Black Small Tall Apparel",
+      "category": "Fashion",
       "bullets": [
-        "Gluten free and vegan sweetener",
-        "Convenient 6 pack size",
-        "16 ounce containers"
+        "Under Armour men's standard apparel piece",
+        "Color combination in white and black",
+        "Size small tall for a comfortable fit"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B000EA2D9C?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T21:01:47+00:00",
-      "badge": "Price drop",
-      "is_new": false,
+      "affiliate_url": "https://www.amazon.com/dp/B0942YBJTM?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T02:26:12+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0923TWB3V",
+      "en_title": "Root Candles Pumpkin Spice 3-Wick Glass Candle, 12-Ounce",
+      "category": "Home",
+      "bullets": [
+        "Features a classic pumpkin spice scent for the fall season",
+        "Contains 3 wicks for an even and bright burn",
+        "Comes in a 12-ounce glass jar"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0923TWB3V?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T02:26:12+00:00",
+      "badge": null,
+      "is_new": true,
       "featured": false
     },
     {
@@ -2143,6 +2068,36 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B08TJ241FN?tag=dailysmar0dac-20",
       "created_at": "2026-12-04T18:07:10+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B001UEFEII",
+      "en_title": "Spectra Premium C-593 Ignition Coil",
+      "category": "Automotive",
+      "bullets": [
+        "Compatible with select vehicle models",
+        "Reliable replacement ignition coil",
+        "Currently on markdown on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B001UEFEII?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T01:03:35+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B08DRHWRW6",
+      "en_title": "Lush Decor Linen Button Window Panel 40x108 Blue & White",
+      "category": "Home",
+      "bullets": [
+        "Dimensions: 40 inches wide by 108 inches long",
+        "Stylish blue and white color combination",
+        "Features lovely linen button details"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B08DRHWRW6?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T01:03:35+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
@@ -2189,6 +2144,51 @@
       "affiliate_url": "https://www.amazon.com/dp/B0F1V92HD1?tag=dailysmar0dac-20",
       "created_at": "2026-12-03T15:01:43+00:00",
       "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B001R1LWOY",
+      "en_title": "VELCRO Brand Sticky Back 8-Inch White Circles Pack of 6",
+      "category": "Home",
+      "bullets": [
+        "Convenient 8-inch diameter white circles",
+        "Sticky Back adhesive backing for easy application",
+        "Pack of 6 versatile fastening dots"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B001R1LWOY?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T01:03:35+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B096LQKRB8",
+      "en_title": "La Cruzada (Bone White Vinyl)",
+      "category": "Other",
+      "bullets": [
+        "Bone white vinyl edition",
+        "Add La Cruzada to your collection",
+        "Check today's price on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B096LQKRB8?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T02:26:12+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0028MJC48",
+      "en_title": "Bosch 15388 Oxygen Sensor",
+      "category": "Automotive",
+      "bullets": [
+        "Compatible with select Chevrolet, Pontiac, and Saturn models",
+        "Genuine Bosch replacement part",
+        "Currently marked down on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0028MJC48?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T01:03:35+00:00",
+      "badge": null,
       "is_new": false,
       "featured": false
     },
@@ -2463,6 +2463,21 @@
       "featured": false
     },
     {
+      "asin": "B09CGL854K",
+      "en_title": "Food Is Climate Book",
+      "category": "Other",
+      "bullets": [
+        "Explores the narrative on climate change",
+        "Written by Goodwin",
+        "Available now on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B09CGL854K?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T02:26:12+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B00FXN3344",
       "en_title": "Drill America #16 High Speed Steel Drill Bit 12-Pack",
       "category": "Tools",
@@ -2473,21 +2488,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B00FXN3344?tag=dailysmar0dac-20",
       "created_at": "2026-12-03T12:01:39+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0CKZHVMDR",
-      "en_title": "Revenue Architecture Book",
-      "category": "Office",
-      "bullets": [
-        "Comprehensive guide on revenue architecture",
-        "Useful resource for business professionals",
-        "Available for purchase on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CKZHVMDR?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T00:01:36+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2538,21 +2538,6 @@
       "featured": false
     },
     {
-      "asin": "B07WSH67FH",
-      "en_title": "Poshi Marinated Snack Asparagus 5-Pack",
-      "category": "Kitchen",
-      "bullets": [
-        "Convenient 5-pack of marinated asparagus",
-        "Gluten-free snack option",
-        "Each pack contains 0.34 oz"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B07WSH67FH?tag=dailysmar0dac-20",
-      "created_at": "2026-12-02T21:01:47+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0BS334136",
       "en_title": "Zinus Heidi Metal Platform Bed Frame, White, Twin",
       "category": "Home",
@@ -2578,6 +2563,36 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/1409178080?tag=dailysmar0dac-20",
       "created_at": "2026-12-04T08:00:55+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B002EC2J60",
+      "en_title": "Bando 2605 Precision Engineered V-Belt",
+      "category": "Automotive",
+      "bullets": [
+        "Precision engineered for reliable performance",
+        "Direct replacement for standard V-belts",
+        "Built for durability under regular use"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B002EC2J60?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T01:03:35+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0026M9CCW",
+      "en_title": "Dorman 800-635 Straight Rigid 3/4 In. OD Pack of 4",
+      "category": "Automotive",
+      "bullets": [
+        "Pack of 4 straight rigid lines",
+        "3/4 inch outer diameter design",
+        "Made by Dorman quality parts"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0026M9CCW?tag=dailysmar0dac-20",
+      "created_at": "2026-12-05T01:03:35+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2818,21 +2833,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0078U9WEU?tag=dailysmar0dac-20",
       "created_at": "2026-12-03T18:01:36+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0DLH8H94Y",
-      "en_title": "Reclaiming Natural Theology",
-      "category": "Other",
-      "bullets": [
-        "Features an insightful introduction by Owen Anderson",
-        "Explores compelling themes in natural theology",
-        "Currently marked down on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0DLH8H94Y?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T00:01:36+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
