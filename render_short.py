@@ -207,6 +207,18 @@ _STOP = {"with", "and", "for", "the", "of", "in", "on", "to", "a", "an", "set", 
          "large", "small", "medium", "black", "white", "new", "edition", "vol", "volume", "by", "from"}
 
 
+def _ok_image(path):
+    """Descarta foto baixada corrompida (ex.: página de erro salva como .jpg), que travava o ffmpeg."""
+    try:
+        with Image.open(path) as im:
+            im.verify()
+        return True
+    except Exception:
+        path.unlink(missing_ok=True)
+        print(f"[render] foto de fundo inválida descartada: {path.name}")
+        return False
+
+
 def product_query(item):
     """Busca de fundo específica do produto: a do Gemini (stock_query) ou, sem ela, as últimas palavras
     relevantes do título (onde costuma ficar o tipo de produto: '... Locking Gas Cap')."""
@@ -264,6 +276,8 @@ def _pexels_query(requests, h, query, seed):
             path = BG_DIR / f"p{ph['id']}.jpg"
             if not path.exists():
                 path.write_bytes(requests.get(ph["src"]["portrait"], timeout=60).content)
+            if not _ok_image(path):
+                return None, None, None
             return path, "photo", f"Background photo by {ph.get('photographer', 'a Pexels creator')} on Pexels ({ph.get('url', 'https://www.pexels.com')})"
     except Exception as e:
         print(f"[render] Pexels indisponível ({str(e)[:80]}); usando fundo sólido")
@@ -313,6 +327,8 @@ def _pixabay_query(requests, key, query, seed):
             path = BG_DIR / f"y{ph['id']}.jpg"
             if not path.exists():
                 path.write_bytes(requests.get(ph["largeImageURL"], timeout=60).content)
+            if not _ok_image(path):
+                return None, None, None
             return path, "photo", f"Background photo by {ph.get('user', 'a Pixabay creator')} on Pixabay"
     except Exception as e:
         print(f"[render] Pixabay indisponível ({str(e)[:80]}); usando fundo sólido")
@@ -449,7 +465,7 @@ def render_short(item, dest):
             cmd = [ff, "-y", "-loglevel", "error", *overlay, "-i", str(mp3), "-filter_complex",
                    "[0:v]fps=30,tpad=stop_mode=clone:stop_duration=4,format=yuv420p[v];[1:a]apad[a]",
                    "-map", "[v]", "-map", "[a]", *common]
-        subprocess.run(cmd, check=True)
+        subprocess.run(cmd, check=True, timeout=300)  # nunca deixar um item travar o ciclo
     return total
 
 
