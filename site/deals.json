@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-06T21:40-05:00",
+  "updated_et": "2026-12-07T08:46-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
     {
@@ -15,21 +15,6 @@
       "created_at": "2026-12-03T21:01:39+00:00",
       "badge": "Big price drop",
       "is_new": false,
-      "featured": true
-    },
-    {
-      "asin": "B08ZHJPG91",
-      "en_title": "Scosche PowerVolt 20W USB-C Charger",
-      "category": "Tech",
-      "bullets": [
-        "Fast charging for Lightning devices",
-        "Compact and durable design",
-        "Reliable power delivery on the go"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B08ZHJPG91?tag=dailysmar0dac-20",
-      "created_at": "2026-12-06T12:08:01+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
       "featured": true
     },
     {
@@ -63,19 +48,139 @@
       "featured": true
     },
     {
-      "asin": "B01FAKPTCS",
-      "en_title": "Leviton Male Panel Receptacle Connector",
-      "category": "Tools",
+      "asin": "B0G62KNNXM",
+      "en_title": "YETI Roadie 48 Wheeled Cooler in Venom",
+      "category": "Outdoors",
       "bullets": [
-        "Orange male panel receptacle connector",
-        "Model 16R21-UO design",
-        "Reliable electrical connection part"
+        "Equipped with a retractable periscope handle for easy transport",
+        "Spacious 48 size designed to hold plenty of drinks and food",
+        "Features a striking Venom colorway for standout style"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B01FAKPTCS?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T11:44:09+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
+      "affiliate_url": "https://www.amazon.com/dp/B0G62KNNXM?tag=dailysmar0dac-20",
+      "created_at": "2026-12-07T13:44:43+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
       "featured": true
+    },
+    {
+      "asin": "B0GLHZV5H2",
+      "en_title": "PDRN Marshmallow Whip Cleanser",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Deep cleansing foam for pore care",
+        "Helps manage excess oil and uneven skin tone",
+        "Low pH hydrating and nourishing face wash"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0GLHZV5H2?tag=dailysmar0dac-20",
+      "created_at": "2026-12-07T13:44:39+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0HF4P3HYT",
+      "en_title": "Avidlove Women's Lace Open-Front Babydoll Lingerie Set",
+      "category": "Fashion",
+      "bullets": [
+        "Sheer heart-pattern mesh with lovely scalloped lace cups",
+        "Flattering open-front closure and playful ruffled hem",
+        "Comes complete with a matching thong"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0HF4P3HYT?tag=dailysmar0dac-20",
+      "created_at": "2026-12-07T13:44:35+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0GQSGMZRX",
+      "en_title": "Solati All-Metal Cordless Beard Trimmer & Hair Clipper",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Features a durable all-metal body and smart LED display",
+        "Convenient Type-C rechargeable design for easy power-ups",
+        "Includes 4 guide combs for versatile grooming options"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0GQSGMZRX?tag=dailysmar0dac-20",
+      "created_at": "2026-12-07T13:44:28+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0GQXJNFY7",
+      "en_title": "Vitamin D3 K2 Supplement 10000 IU + K2 MK7 120ct",
+      "category": "Health & Beauty",
+      "bullets": [
+        "10000 IU Vitamin D3 with K2 MK7 200mcg",
+        "Formulated with coconut oil",
+        "Contains 120 count per bottle"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0GQXJNFY7?tag=dailysmar0dac-20",
+      "created_at": "2026-12-07T13:44:28+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0H7HTT475",
+      "en_title": "Soft Chenille Non Slip Stair Treads 12-Pack",
+      "category": "Home",
+      "bullets": [
+        "Made with soft chenille material",
+        "Designed for wooden steps",
+        "Non-slip design for safety"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0H7HTT475?tag=dailysmar0dac-20",
+      "created_at": "2026-12-07T13:44:28+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0HCZDPJMF",
+      "en_title": "Stelle Women's Fleece Lined Wide Leg Sweatpants",
+      "category": "Fashion",
+      "bullets": [
+        "Cozy fleece-lined interior",
+        "Convenient side pockets",
+        "Comfortable high-waisted fit"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0HCZDPJMF?tag=dailysmar0dac-20",
+      "created_at": "2026-12-07T13:44:28+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0H9MBDDL8",
+      "en_title": "Belle Poque Women's Cropped Lightweight Wool Cardigan",
+      "category": "Fashion",
+      "bullets": [
+        "Lightweight wool material for comfortable wear",
+        "Stylish cropped silhouette perfect for layering",
+        "Special discount available with promo code 4VGSG1OU"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0H9MBDDL8?tag=dailysmar0dac-20",
+      "created_at": "2026-12-07T13:44:28+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0HD6T8XP8",
+      "en_title": "Rechargeable Magnetic Hand Warmers 2-Pack",
+      "category": "Outdoors",
+      "bullets": [
+        "Magnetic 2-pack design with 3 adjustable heat levels",
+        "Clear digital screen display with 6000mAh battery life",
+        "Portable pocket heaters perfect for camping and outdoor gifts"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0HD6T8XP8?tag=dailysmar0dac-20",
+      "created_at": "2026-12-07T13:44:26+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
     },
     {
       "asin": "B0015UWVKQ",
@@ -90,7 +195,7 @@
       "created_at": "2026-12-07T02:40:10+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0C6SS643H",
@@ -133,81 +238,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0CDRDK6MR?tag=dailysmar0dac-20",
       "created_at": "2026-12-06T20:41:20+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0GVYYS286",
-      "en_title": "Eraser 4K Ultra HD + Digital",
-      "category": "Tech",
-      "bullets": [
-        "Includes 4K Ultra HD and digital formats",
-        "Shipped free by Amazon",
-        "Sold by GRUV via Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0GVYYS286?tag=dailysmar0dac-20",
-      "created_at": "2026-12-06T12:08:29+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0HJCJJT3N",
-      "en_title": "roborock H60 Ultra-B Cordless Stick Vacuum Cleaner",
-      "category": "Home",
-      "bullets": [
-        "Up to 90 minutes of runtime",
-        "90-degree bendable tube for easy reach",
-        "Green LED dust detection for hard floors and carpets"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0HJCJJT3N?tag=dailysmar0dac-20",
-      "created_at": "2026-12-06T12:08:26+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0HJ9SNKPN",
-      "en_title": "Apple Watch Series 12 GPS 46mm Dark Bronze",
-      "category": "Tech",
-      "bullets": [
-        "46mm Dark Bronze Aluminum Case with Dark Bronze Milanese Loop",
-        "Includes health, fitness, and sleep tracking features",
-        "Built-in heart rate monitoring and safety capabilities"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0HJ9SNKPN?tag=dailysmar0dac-20",
-      "created_at": "2026-12-06T12:08:21+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0CKTYP1JT",
-      "en_title": "Ninja Professional Blender 2.0 with 72oz Pitcher",
-      "category": "Kitchen",
-      "bullets": [
-        "1200W Total Crushing blades for powerful blending",
-        "Auto-iQ Crush program makes smoothies and frozen drinks easy",
-        "Features 4 speeds and dishwasher-safe parts for simple cleanup"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CKTYP1JT?tag=dailysmar0dac-20",
-      "created_at": "2026-12-06T12:08:11+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0F1GC8RWK",
-      "en_title": "Shark CarpetXpert HairPro Cleaner",
-      "category": "Home",
-      "bullets": [
-        "Designed for carpets and area rugs",
-        "Perfect for pets and removing odor",
-        "Deep cleans dirt and picks up pet hair"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0F1GC8RWK?tag=dailysmar0dac-20",
-      "created_at": "2026-12-06T12:08:10+00:00",
       "badge": "Hot deal",
       "is_new": true,
       "featured": false
@@ -258,6 +288,36 @@
       "featured": false
     },
     {
+      "asin": "B08ZHJPG91",
+      "en_title": "Scosche PowerVolt 20W USB-C Charger",
+      "category": "Tech",
+      "bullets": [
+        "Fast charging for Lightning devices",
+        "Compact and durable design",
+        "Reliable power delivery on the go"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B08ZHJPG91?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T12:08:01+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0FK5Q8KCK",
+      "en_title": "Bright Creations Glitter Glue 100-Pack",
+      "category": "Toys & Games",
+      "bullets": [
+        "Includes 100 vibrant glitter glue tubes",
+        "Features assorted glitter-free colors",
+        "Each tube contains 0.35 oz of glue"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0FK5Q8KCK?tag=dailysmar0dac-20",
+      "created_at": "2026-12-07T13:44:16+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0B94S62SJ",
       "en_title": "Lush Decor Qaanitha Rainbow Ombre Throw Blanket, 60\" x 40\"",
       "category": "Home",
@@ -303,36 +363,6 @@
       "featured": false
     },
     {
-      "asin": "B0DJPPTNRG",
-      "en_title": "The Forge - DVD + Digital",
-      "category": "Other",
-      "bullets": [
-        "Includes both DVD and digital formats",
-        "Eligible for free shipping with Prime",
-        "Available now on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0DJPPTNRG?tag=dailysmar0dac-20",
-      "created_at": "2026-12-06T12:08:31+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0DZDXPDC1",
-      "en_title": "Sinkology Parker 26 in Fireclay Farmhouse Sink",
-      "category": "Kitchen",
-      "bullets": [
-        "Durable fireclay farmhouse sink construction",
-        "Classic white finish with 1-hole design",
-        "Spacious 26-inch size for everyday kitchen tasks"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0DZDXPDC1?tag=dailysmar0dac-20",
-      "created_at": "2026-12-06T12:08:01+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B002CQ87NM",
       "en_title": "Allied Brass Retro Wave Glass Shelf, Antique Bronze",
       "category": "Home",
@@ -359,6 +389,81 @@
       "affiliate_url": "https://www.amazon.com/dp/B000Q2TKDU?tag=dailysmar0dac-20",
       "created_at": "2026-12-04T08:00:55+00:00",
       "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0GVYYS286",
+      "en_title": "Eraser 4K Ultra HD + Digital",
+      "category": "Tech",
+      "bullets": [
+        "Includes 4K Ultra HD and digital formats",
+        "Shipped free by Amazon",
+        "Sold by GRUV via Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0GVYYS286?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T12:08:29+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0HJCJJT3N",
+      "en_title": "roborock H60 Ultra-B Cordless Stick Vacuum Cleaner",
+      "category": "Home",
+      "bullets": [
+        "Up to 90 minutes of runtime",
+        "90-degree bendable tube for easy reach",
+        "Green LED dust detection for hard floors and carpets"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0HJCJJT3N?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T12:08:26+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0HJ9SNKPN",
+      "en_title": "Apple Watch Series 12 GPS 46mm Dark Bronze",
+      "category": "Tech",
+      "bullets": [
+        "46mm Dark Bronze Aluminum Case with Dark Bronze Milanese Loop",
+        "Includes health, fitness, and sleep tracking features",
+        "Built-in heart rate monitoring and safety capabilities"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0HJ9SNKPN?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T12:08:21+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0CKTYP1JT",
+      "en_title": "Ninja Professional Blender 2.0 with 72oz Pitcher",
+      "category": "Kitchen",
+      "bullets": [
+        "1200W Total Crushing blades for powerful blending",
+        "Auto-iQ Crush program makes smoothies and frozen drinks easy",
+        "Features 4 speeds and dishwasher-safe parts for simple cleanup"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CKTYP1JT?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T12:08:11+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0F1GC8RWK",
+      "en_title": "Shark CarpetXpert HairPro Cleaner",
+      "category": "Home",
+      "bullets": [
+        "Designed for carpets and area rugs",
+        "Perfect for pets and removing odor",
+        "Deep cleans dirt and picks up pet hair"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0F1GC8RWK?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T12:08:10+00:00",
+      "badge": "Hot deal",
       "is_new": false,
       "featured": false
     },
@@ -1113,21 +1218,6 @@
       "featured": false
     },
     {
-      "asin": "B0HDFTWWLW",
-      "en_title": "GreenPan Stainless Steel Fry Pan Set",
-      "category": "Kitchen",
-      "bullets": [
-        "Includes 8-inch and 12-inch frying pans",
-        "Made with durable stainless steel",
-        "Great addition to any home kitchen"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0HDFTWWLW?tag=dailysmar0dac-20",
-      "created_at": "2026-12-06T12:08:01+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B0DS8SMNRB",
       "en_title": "HP 527pm 27\" WQHD LCD Monitor",
       "category": "Tech",
@@ -1143,18 +1233,18 @@
       "featured": false
     },
     {
-      "asin": "B000NCTKQA",
-      "en_title": "Lilly Miller Moss Out! Dry Formula 6 Pounds",
-      "category": "Outdoors",
+      "asin": "B0DJPPTNRG",
+      "en_title": "The Forge - DVD + Digital",
+      "category": "Other",
       "bullets": [
-        "Dry formula for roofs and structures",
-        "Comes in a convenient 6-pound size",
-        "Current 26.10 percent discount available"
+        "Includes both DVD and digital formats",
+        "Eligible for free shipping with Prime",
+        "Available now on Amazon"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B000NCTKQA?tag=dailysmar0dac-20",
-      "created_at": "2026-12-06T12:08:01+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
+      "affiliate_url": "https://www.amazon.com/dp/B0DJPPTNRG?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T12:08:31+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
       "featured": false
     },
     {
@@ -1169,6 +1259,21 @@
       "affiliate_url": "https://www.amazon.com/dp/B00CK8CJLS?tag=dailysmar0dac-20",
       "created_at": "2026-12-05T20:40:09+00:00",
       "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0DZDXPDC1",
+      "en_title": "Sinkology Parker 26 in Fireclay Farmhouse Sink",
+      "category": "Kitchen",
+      "bullets": [
+        "Durable fireclay farmhouse sink construction",
+        "Classic white finish with 1-hole design",
+        "Spacious 26-inch size for everyday kitchen tasks"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0DZDXPDC1?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T12:08:01+00:00",
+      "badge": "Big price drop",
       "is_new": false,
       "featured": false
     },
@@ -1233,6 +1338,21 @@
       "featured": false
     },
     {
+      "asin": "B0HDFTWWLW",
+      "en_title": "GreenPan Stainless Steel Fry Pan Set",
+      "category": "Kitchen",
+      "bullets": [
+        "Includes 8-inch and 12-inch frying pans",
+        "Made with durable stainless steel",
+        "Great addition to any home kitchen"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0HDFTWWLW?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T12:08:01+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B07P6KYQ12",
       "en_title": "Madison Park Spa Waffle 6-Piece Towel Set, Pink",
       "category": "Home",
@@ -1258,6 +1378,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B01J6BZT68?tag=dailysmar0dac-20",
       "created_at": "2026-12-03T11:44:09+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B000NCTKQA",
+      "en_title": "Lilly Miller Moss Out! Dry Formula 6 Pounds",
+      "category": "Outdoors",
+      "bullets": [
+        "Dry formula for roofs and structures",
+        "Comes in a convenient 6-pound size",
+        "Current 26.10 percent discount available"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B000NCTKQA?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T12:08:01+00:00",
       "badge": "Big price drop",
       "is_new": false,
       "featured": false
@@ -1398,21 +1533,6 @@
       "featured": false
     },
     {
-      "asin": "B002ZZ3LR2",
-      "en_title": "LEE Sortkwik Fingertip Moistener, 1.75 oz, 2-Pack",
-      "category": "Office",
-      "bullets": [
-        "Makes handling paper and currency effortless",
-        "Non-greasy, odorless formula keeps hands clean",
-        "Convenient two-pack for home and office use"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B002ZZ3LR2?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T11:44:09+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B08R51GZWR",
       "en_title": "Lakewood Organic Beet Ginger Turmeric Juice 32 FZ",
       "category": "Health & Beauty",
@@ -1500,6 +1620,21 @@
       "created_at": "2026-12-03T12:01:39+00:00",
       "badge": "Price drop",
       "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0FHGN2M34",
+      "en_title": "Richword White 25pcs Embroidery and Sewing Machine Thread",
+      "category": "Home",
+      "bullets": [
+        "Includes 25 white pieces for your projects",
+        "Great for embroidery and sewing machines",
+        "Currently on a discount from the original price"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0FHGN2M34?tag=dailysmar0dac-20",
+      "created_at": "2026-12-07T13:44:16+00:00",
+      "badge": "Price drop",
+      "is_new": true,
       "featured": false
     },
     {
@@ -1608,6 +1743,21 @@
       "featured": false
     },
     {
+      "asin": "B0DV5D8JHF",
+      "en_title": "Songs For Swingin' Lovers! Vinyl LP",
+      "category": "Other",
+      "bullets": [
+        "Classic Frank Sinatra album on vinyl",
+        "Includes two bonus tracks",
+        "Great addition to any record collection"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0DV5D8JHF?tag=dailysmar0dac-20",
+      "created_at": "2026-12-07T13:44:16+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B000IRGKUY",
       "en_title": "Traditional Medicinals Healthy Digestion Tea, 16 Bags",
       "category": "Health & Beauty",
@@ -1693,21 +1843,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/1264264844?tag=dailysmar0dac-20",
       "created_at": "2026-12-06T20:41:00+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B01MRYJVS1",
-      "en_title": "PRESTIGE Paints Exterior Paint Italian Roast",
-      "category": "Home",
-      "bullets": [
-        "Matched to Valspar Italian Roast color",
-        "Formulated for exterior painting projects",
-        "Now on a price drop on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B01MRYJVS1?tag=dailysmar0dac-20",
-      "created_at": "2026-12-06T12:08:01+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -1953,21 +2088,6 @@
       "featured": false
     },
     {
-      "asin": "B0868Q35YJ",
-      "en_title": "Mini Self Warming Kitten Bed 20 Inch",
-      "category": "Pets",
-      "bullets": [
-        "20-inch self-warming cat bed for indoor cats",
-        "Designed to keep your kitten cozy and warm",
-        "Great resting spot for everyday use"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0868Q35YJ?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T11:44:09+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B08TJ241FN",
       "en_title": "Department 56 Disney Village Figurine, 4 Inch, Multicolor",
       "category": "Toys & Games",
@@ -2148,21 +2268,6 @@
       "featured": false
     },
     {
-      "asin": "B01N5WR74A",
-      "en_title": "Albert Mangelsdorf And His Friends Audio",
-      "category": "Other",
-      "bullets": [
-        "Featuring Albert Mangelsdorf And His Friends",
-        "Great addition to your music collection",
-        "Available on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B01N5WR74A?tag=dailysmar0dac-20",
-      "created_at": "2026-12-06T12:08:01+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B083R2BM1P",
       "en_title": "Hyleys Slim Tea Goji Berry Detox 25 Bags 12 Pack",
       "category": "Health & Beauty",
@@ -2188,21 +2293,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B097NRJ12H?tag=dailysmar0dac-20",
       "created_at": "2026-12-06T02:26:12+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B096MND3PY",
-      "en_title": "HEAD Synthetic Gut Tennis String 17 Gauge Pink",
-      "category": "Outdoors",
-      "bullets": [
-        "17 gauge pink tennis string",
-        "660 foot length spool",
-        "Synthetic gut construction"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B096MND3PY?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T09:01:30+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2283,16 +2373,16 @@
       "featured": false
     },
     {
-      "asin": "B099GJDQYY",
-      "en_title": "Signature Design by Ashley 10-Inch Foundation, California King",
+      "asin": "B01MRYJVS1",
+      "en_title": "PRESTIGE Paints Exterior Paint Italian Roast",
       "category": "Home",
       "bullets": [
-        "California King size bed foundation",
-        "Stylish black finish",
-        "Designed by Signature Design by Ashley"
+        "Matched to Valspar Italian Roast color",
+        "Formulated for exterior painting projects",
+        "Now on a price drop on Amazon"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B099GJDQYY?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T09:01:30+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B01MRYJVS1?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T12:08:01+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2448,21 +2538,6 @@
       "featured": false
     },
     {
-      "asin": "B0BS334136",
-      "en_title": "Zinus Heidi Metal Platform Bed Frame, White, Twin",
-      "category": "Home",
-      "bullets": [
-        "Sturdy metal platform bed frame",
-        "Features easy assembly",
-        "Clean white twin size design"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0BS334136?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T09:01:30+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "1409178080",
       "en_title": "Guess Who Board Game",
       "category": "Toys & Games",
@@ -2518,21 +2593,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B00KWGLNNU?tag=dailysmar0dac-20",
       "created_at": "2026-12-03T12:01:39+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B01EZ1LOBS",
-      "en_title": "Testors Non-Toxic Plastic Cement",
-      "category": "Tools",
-      "bullets": [
-        "Non-toxic formula for safety",
-        "Ideal for plastic models",
-        "Easy to use adhesive"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B01EZ1LOBS?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T11:44:09+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2688,36 +2748,6 @@
       "featured": false
     },
     {
-      "asin": "1447430085",
-      "en_title": "A Guide to Perfume Production and Ingredients of Perfumery",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Comprehensive guide to perfume production",
-        "Detailed insights into perfumery ingredients",
-        "Currently marked down on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1447430085?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T09:01:30+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B09CLTPVMR",
-      "en_title": "USA Sealing Stainless Steel Spacer 5/8inch Long",
-      "category": "Tools",
-      "bullets": [
-        "Designed for 1/2-inch screw size",
-        "Made of durable stainless steel material",
-        "Measures 5/8-inch in length"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B09CLTPVMR?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T09:01:30+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0G2T7Y183",
       "en_title": "Invincible VS: Collector's Edition for PlayStation 5 (Amazon Exclusive",
       "category": "Tech",
@@ -2808,21 +2838,6 @@
       "featured": false
     },
     {
-      "asin": "1441970274",
-      "en_title": "Biomphalaria Snails and Larval Trematodes",
-      "category": "Other",
-      "bullets": [
-        "Biomphalaria Snails and Larval Trematodes",
-        "Currently marked down from original pricing",
-        "Available now on Amazon for purchase"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1441970274?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T09:01:30+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B096LQKRB8",
       "en_title": "La Cruzada (Bone White Vinyl)",
       "category": "Other",
@@ -2853,16 +2868,16 @@
       "featured": false
     },
     {
-      "asin": "1503612554",
-      "en_title": "Trading Life: Organ Trafficking and Exploitation",
+      "asin": "B01N5WR74A",
+      "en_title": "Albert Mangelsdorf And His Friends Audio",
       "category": "Other",
       "bullets": [
-        "Explores illicit networks and exploitation",
-        "Available on Amazon",
-        "Track pricing history using CamelCamelCamel"
+        "Featuring Albert Mangelsdorf And His Friends",
+        "Great addition to your music collection",
+        "Available on Amazon"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/1503612554?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T09:01:30+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B01N5WR74A?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T12:08:01+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2923,21 +2938,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/0999135880?tag=dailysmar0dac-20",
       "created_at": "2026-12-04T08:00:55+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "1514463849",
-      "en_title": "SSN 14",
-      "category": "Other",
-      "bullets": [
-        "Useful online resources available",
-        "Track price trends easily",
-        "Convenient shopping reference"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1514463849?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T09:01:30+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
