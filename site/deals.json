@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-06T15:42-05:00",
+  "updated_et": "2026-12-06T21:40-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
     {
@@ -78,6 +78,36 @@
       "featured": true
     },
     {
+      "asin": "B0015UWVKQ",
+      "en_title": "Powerbuilt 1/2-inch Drive Axle Nut Socket, 36mm",
+      "category": "Tools",
+      "bullets": [
+        "1/2-inch drive 36mm 6 point extra deep axle nut socket",
+        "Great deal on Amazon right now",
+        "Free shipping with Prime or on orders of $35 or more"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0015UWVKQ?tag=dailysmar0dac-20",
+      "created_at": "2026-12-07T02:40:10+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0C6SS643H",
+      "en_title": "SONGMICS 50-Pack Velvet Pants Hangers with Clips",
+      "category": "Home",
+      "bullets": [
+        "50-pack of velvet hangers with adjustable clips",
+        "Shipped and sold by Amazon with free shipping",
+        "About 52 cents per hanger for great value"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0C6SS643H?tag=dailysmar0dac-20",
+      "created_at": "2026-12-07T02:39:35+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0GVJDMDN6",
       "en_title": "GIDEON 3-Outlet Voltage Protector Surge Protector",
       "category": "Home",
@@ -90,7 +120,7 @@
       "created_at": "2026-12-06T20:41:24+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0CDRDK6MR",
@@ -183,36 +213,6 @@
       "featured": false
     },
     {
-      "asin": "B0CM37ZZLK",
-      "en_title": "Amazon Basics Soft & Strong 2-Ply Toilet Paper, 30 Ultra Rolls",
-      "category": "Home",
-      "bullets": [
-        "30 ultra rolls of 2-ply toilet paper",
-        "Soft and strong everyday essential",
-        "Extra savings available with Subscribe and Save"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CM37ZZLK?tag=dailysmar0dac-20",
-      "created_at": "2026-12-06T02:26:53+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B07GSQQTWQ",
-      "en_title": "Scotchgard Outdoor Water Shield Spray 10.5 oz 2-Pack",
-      "category": "Outdoors",
-      "bullets": [
-        "Two 10.5 oz cans of water repellent spray",
-        "Ideal for outerwear, tents, and backpacks",
-        "Compatible with canvas, polyester, and nylon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B07GSQQTWQ?tag=dailysmar0dac-20",
-      "created_at": "2026-12-06T02:26:13+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B000P18UJC",
       "en_title": "Freud Double Flute Straight Bit 1/4 Inch Shank",
       "category": "Tools",
@@ -288,6 +288,21 @@
       "featured": false
     },
     {
+      "asin": "B08F5KF7G3",
+      "en_title": "Unique Loom Solid Shag Rug, 4' 1\" Round, Sandy Brown",
+      "category": "Home",
+      "bullets": [
+        "Measures 4 feet 1 inch round",
+        "Stylish sandy brown color",
+        "Comfortable solid shag design"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B08F5KF7G3?tag=dailysmar0dac-20",
+      "created_at": "2026-12-07T02:39:32+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0DJPPTNRG",
       "en_title": "The Forge - DVD + Digital",
       "category": "Other",
@@ -344,6 +359,36 @@
       "affiliate_url": "https://www.amazon.com/dp/B000Q2TKDU?tag=dailysmar0dac-20",
       "created_at": "2026-12-04T08:00:55+00:00",
       "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0CM37ZZLK",
+      "en_title": "Amazon Basics Soft & Strong 2-Ply Toilet Paper, 30 Ultra Rolls",
+      "category": "Home",
+      "bullets": [
+        "30 ultra rolls of 2-ply toilet paper",
+        "Soft and strong everyday essential",
+        "Extra savings available with Subscribe and Save"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CM37ZZLK?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T02:26:53+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B07GSQQTWQ",
+      "en_title": "Scotchgard Outdoor Water Shield Spray 10.5 oz 2-Pack",
+      "category": "Outdoors",
+      "bullets": [
+        "Two 10.5 oz cans of water repellent spray",
+        "Ideal for outerwear, tents, and backpacks",
+        "Compatible with canvas, polyester, and nylon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B07GSQQTWQ?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T02:26:13+00:00",
+      "badge": "Hot deal",
       "is_new": false,
       "featured": false
     },
@@ -1038,111 +1083,6 @@
       "featured": false
     },
     {
-      "asin": "B01HDC236Q",
-      "en_title": "APC UPS Battery Backup (BE425M) for Routers and Office Electronics",
-      "category": "Tech",
-      "bullets": [
-        "Provides 425VA/255W backup power capacity",
-        "Essential protection for routers and office electronics",
-        "Keeps your devices running during unexpected outages"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B01HDC236Q?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T06:02:16+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0GJFL3WHS",
-      "en_title": "Cricut Explore 5 Essential Bundle Taupe",
-      "category": "Tools",
-      "bullets": [
-        "Includes supplies for 65 projects",
-        "Works with over 100 materials",
-        "Features a sleek simplified design"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0GJFL3WHS?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T06:02:16+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0GKHGCPCJ",
-      "en_title": "Polaroid Now 3rd Gen I-Type Instant Film Camera - Pink",
-      "category": "Tech",
-      "bullets": [
-        "3rd generation i-type instant film camera",
-        "Fun and vibrant pink colorway",
-        "Camera only, film sold separately"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0GKHGCPCJ?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T06:02:16+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "0593434382",
-      "en_title": "Dr. Seuss How the Grinch Stole Christmas! Full Color Edition",
-      "category": "Toys & Games",
-      "bullets": [
-        "Classic holiday story by Dr. Seuss",
-        "Full color edition with vibrant illustrations",
-        "Great addition to your family holiday traditions"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/0593434382?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T06:02:16+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B01C5QS1T8",
-      "en_title": "iHealth Track Smart Upper Arm Blood Pressure Monitor",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Equipped with a wide-range cuff for comfortable fit",
-        "Smart connectivity to track your blood pressure readings easily",
-        "Clear upper arm design for reliable measurements"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B01C5QS1T8?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T06:02:16+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0B1JPPG2L",
-      "en_title": "Breville Bambino Espresso Machine, Brushed Stainless Steel",
-      "category": "Kitchen",
-      "bullets": [
-        "Brushed stainless steel finish",
-        "Compact and sleek countertop design",
-        "Reliable espresso brewing performance"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0B1JPPG2L?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T06:02:14+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0CNS894RH",
-      "en_title": "Theragun Therabody Relief Massage Gun",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Designed for daily comfort and relaxation",
-        "Features 3 adjustable speed settings",
-        "Available via Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CNS894RH?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T06:02:14+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0DH4BCVX6",
       "en_title": "Delta Children Gourmet All-in-One Kitchen",
       "category": "Kitchen",
@@ -1155,6 +1095,21 @@
       "created_at": "2026-12-05T20:39:49+00:00",
       "badge": "Big price drop",
       "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B08FCN6QNS",
+      "en_title": "Unique Loom Solid Shag Collection Area Rug, 4' 1",
+      "category": "Home",
+      "bullets": [
+        "Jet black round area rug",
+        "Solid shag collection style",
+        "Compact 4 foot 1 inch size"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B08FCN6QNS?tag=dailysmar0dac-20",
+      "created_at": "2026-12-07T02:39:32+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
       "featured": false
     },
     {
@@ -1218,18 +1173,18 @@
       "featured": false
     },
     {
-      "asin": "B09CGMTF6R",
-      "en_title": "The Lord of the Rings Motion Picture Trilogy Extended Edition Blu-ray",
-      "category": "Other",
+      "asin": "B08S55CFLC",
+      "en_title": "Sun Zero Easton Blackout Energy Curtain Panel, 40x54, Barley",
+      "category": "Home",
       "bullets": [
-        "Includes the Extended Edition of the trilogy",
-        "Remastered on Blu-ray format",
-        "Available at Amazon and Walmart"
+        "Measures 40 by 54 inches in barley",
+        "Energy efficient blackout design",
+        "Currently marked down on Amazon"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B09CGMTF6R?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T06:02:18+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
+      "affiliate_url": "https://www.amazon.com/dp/B08S55CFLC?tag=dailysmar0dac-20",
+      "created_at": "2026-12-07T02:39:32+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
       "featured": false
     },
     {
@@ -1245,6 +1200,21 @@
       "created_at": "2026-12-05T12:11:04+00:00",
       "badge": "Big price drop",
       "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B08HJ3P8QG",
+      "en_title": "Eco-Friendly Paper Food Containers with Lids 8 oz 50-Sets",
+      "category": "Kitchen",
+      "bullets": [
+        "Includes 50 sets of 8 oz soup cups with lids",
+        "Eco-friendly paper food container design",
+        "Great for soups, meal prep, and leftovers"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B08HJ3P8QG?tag=dailysmar0dac-20",
+      "created_at": "2026-12-07T02:39:32+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
       "featured": false
     },
     {
@@ -1458,21 +1428,6 @@
       "featured": false
     },
     {
-      "asin": "B09NC92GCF",
-      "en_title": "OX Tools Pro Dynamic Nylon Tape",
-      "category": "Tools",
-      "bullets": [
-        "Durable nylon construction for tough jobs",
-        "Features UV and water resistance",
-        "Reliable performance from OX Tools"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B09NC92GCF?tag=dailysmar0dac-20",
-      "created_at": "2026-12-06T02:26:12+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B00R59KYHI",
       "en_title": "10 Strawberry Street Vatican Amber Glass Flute Set of 6",
       "category": "Kitchen",
@@ -1578,6 +1533,36 @@
       "featured": false
     },
     {
+      "asin": "B08NMXZHPT",
+      "en_title": "Hudson Baby Unisex Baby Long Sleeve Bodysuit",
+      "category": "Fashion",
+      "bullets": [
+        "Made with 100% cotton for a soft and gentle feel on baby's skin",
+        "Charming Enchanted Forest design suitable for baby boys and girls",
+        "Designed for infants aged 0 to 6 months"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B08NMXZHPT?tag=dailysmar0dac-20",
+      "created_at": "2026-12-07T02:39:32+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B08KHRLW19",
+      "en_title": "Lush Decor Ruched Ruffle Elastic Bedspread, Twin/Twin-XL/Full",
+      "category": "Home",
+      "bullets": [
+        "Features a beautiful ruched ruffle design",
+        "Fits Twin, Twin-XL, and Full bed sizes",
+        "Comes in a versatile dark gray color"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B08KHRLW19?tag=dailysmar0dac-20",
+      "created_at": "2026-12-07T02:39:32+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B01BI6S0CO",
       "en_title": "12 Inch Emoji Poop Pillow",
       "category": "Home",
@@ -1590,21 +1575,6 @@
       "created_at": "2026-12-03T11:44:09+00:00",
       "badge": "Price drop",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B097NRJ12H",
-      "en_title": "C-Line Slap-Stick Magnetic Lab Pad, 4.25 X 2.5, Black, 10/Pack",
-      "category": "Office",
-      "bullets": [
-        "Convenient 4.25 by 2.5 inch size for quick notes",
-        "Magnetic backing for easy mounting on metal surfaces",
-        "Comes in a handy 10-pack of black pads"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B097NRJ12H?tag=dailysmar0dac-20",
-      "created_at": "2026-12-06T02:26:12+00:00",
-      "badge": null,
-      "is_new": true,
       "featured": false
     },
     {
@@ -1683,21 +1653,6 @@
       "featured": false
     },
     {
-      "asin": "B09C8Q9436",
-      "en_title": "SHA CERLIN King Bed Frame White",
-      "category": "Home",
-      "bullets": [
-        "No box spring needed",
-        "Clean white finish",
-        "King size bed frame"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B09C8Q9436?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T09:01:30+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0H1NMMC5B",
       "en_title": "Serta Tahoe Twin Size Comfort Foam Boucle Fabric",
       "category": "Home",
@@ -1773,6 +1728,21 @@
       "featured": false
     },
     {
+      "asin": "B08XX5MGR9",
+      "en_title": "Hudson Baby Unisex Baby Neutral Cactus Outfit, 6-12 Months",
+      "category": "Fashion",
+      "bullets": [
+        "Unisex design featuring a cute neutral cactus print",
+        "Suitable for babies aged 6 to 12 months",
+        "Made with quality materials for everyday comfort"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B08XX5MGR9?tag=dailysmar0dac-20",
+      "created_at": "2026-12-07T02:39:32+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B00FXBTAHK",
       "en_title": "Drill America Dew Series Powerless Countersink 5/8-60",
       "category": "Tools",
@@ -1818,6 +1788,36 @@
       "featured": false
     },
     {
+      "asin": "B087V7YJ1J",
+      "en_title": "Lexibook Spider-Man Electronic Game",
+      "category": "Toys & Games",
+      "bullets": [
+        "Features fun light and sound effects",
+        "Designed in a cool blue and red Spider-Man theme",
+        "Great entertainment option for fans"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B087V7YJ1J?tag=dailysmar0dac-20",
+      "created_at": "2026-12-07T02:39:32+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B09NC92GCF",
+      "en_title": "OX Tools Pro Dynamic Nylon Tape",
+      "category": "Tools",
+      "bullets": [
+        "Durable nylon construction for tough jobs",
+        "Features UV and water resistance",
+        "Reliable performance from OX Tools"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B09NC92GCF?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T02:26:12+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B0CTCKDB9D",
       "en_title": "Linen Outdoor Waterproof Curtains 4 Pcs 54x84 Cream",
       "category": "Home",
@@ -1830,36 +1830,6 @@
       "created_at": "2026-12-03T21:01:39+00:00",
       "badge": "Price drop",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0BSR69DDP",
-      "en_title": "Filofax Lifestyle Refill, Personal, To Do, 20 Sheets",
-      "category": "Office",
-      "bullets": [
-        "Personal size refill for planners",
-        "Includes 20 sheets of To Do pages",
-        "Helps organize your daily lifestyle tasks"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0BSR69DDP?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T09:01:30+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B097G4XYXG",
-      "en_title": "Hudson Baby Long Sleeve Sleep Sack, Pink Star, 0-6 Months",
-      "category": "Fashion",
-      "bullets": [
-        "Cozy long sleeve design for bedtime",
-        "Cute pink star pattern for baby",
-        "Fits infants aged 0 to 6 months"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B097G4XYXG?tag=dailysmar0dac-20",
-      "created_at": "2026-12-06T02:26:12+00:00",
-      "badge": null,
-      "is_new": true,
       "featured": false
     },
     {
@@ -1923,61 +1893,31 @@
       "featured": false
     },
     {
-      "asin": "B09M7RGTS5",
-      "en_title": "100% Racecraft 2 Mountain Bike Eyewear",
-      "category": "Outdoors",
+      "asin": "B08NX33CHL",
+      "en_title": "Falken Sincera SN250A A/S 165/65R14 79S BSW",
+      "category": "Automotive",
       "bullets": [
-        "Clear lens for optimal visibility",
-        "Designed for mountain biking",
-        "Topo design edition"
+        "All-season passenger car tire",
+        "Size: 165/65R14 with 79S rating",
+        "Reliable performance for daily driving"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B09M7RGTS5?tag=dailysmar0dac-20",
-      "created_at": "2026-12-06T02:26:12+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B08NX33CHL?tag=dailysmar0dac-20",
+      "created_at": "2026-12-07T02:39:32+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
     },
     {
-      "asin": "B093WMPGHW",
-      "en_title": "No Simple Things",
-      "category": "Other",
+      "asin": "B08T8VPLQC",
+      "en_title": "SHUNLI #5 Nylon Coil Zippers - Black Nickel Black",
+      "category": "Home",
       "bullets": [
-        "Discover the thoughtful insights inside No Simple Things",
-        "Enjoy a compelling read for your daily routine",
-        "Great addition to your personal book collection"
+        "Features a sleek black nickel finish",
+        "Reliable #5 nylon coil zipper design",
+        "Great for bag making and DIY sewing projects"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B093WMPGHW?tag=dailysmar0dac-20",
-      "created_at": "2026-12-06T02:26:12+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B09M4697FK",
-      "en_title": "16 Paw Print Pet Sympathy Cards",
-      "category": "Pets",
-      "bullets": [
-        "Pack of 16 paw print sympathy cards",
-        "Ideal for veterinarians and boarding facilities",
-        "Thoughtful way to reach out to pet owners"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B09M4697FK?tag=dailysmar0dac-20",
-      "created_at": "2026-12-06T02:26:12+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0942YBJTM",
-      "en_title": "Under Armour Men's Standard White and Black Small Tall Apparel",
-      "category": "Fashion",
-      "bullets": [
-        "Under Armour men's standard apparel piece",
-        "Color combination in white and black",
-        "Size small tall for a comfortable fit"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0942YBJTM?tag=dailysmar0dac-20",
-      "created_at": "2026-12-06T02:26:12+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B08T8VPLQC?tag=dailysmar0dac-20",
+      "created_at": "2026-12-07T02:39:32+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -2010,21 +1950,6 @@
       "created_at": "2026-12-05T12:11:04+00:00",
       "badge": "Price drop",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0923TWB3V",
-      "en_title": "Root Candles Pumpkin Spice 3-Wick Glass Candle, 12-Ounce",
-      "category": "Home",
-      "bullets": [
-        "Features a classic pumpkin spice scent for the fall season",
-        "Contains 3 wicks for an even and bright burn",
-        "Comes in a 12-ounce glass jar"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0923TWB3V?tag=dailysmar0dac-20",
-      "created_at": "2026-12-06T02:26:12+00:00",
-      "badge": null,
-      "is_new": true,
       "featured": false
     },
     {
@@ -2163,21 +2088,6 @@
       "featured": false
     },
     {
-      "asin": "B096LQKRB8",
-      "en_title": "La Cruzada (Bone White Vinyl)",
-      "category": "Other",
-      "bullets": [
-        "Bone white vinyl edition",
-        "Add La Cruzada to your collection",
-        "Check today's price on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B096LQKRB8?tag=dailysmar0dac-20",
-      "created_at": "2026-12-06T02:26:12+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B0028MJC48",
       "en_title": "Bosch 15388 Oxygen Sensor",
       "category": "Automotive",
@@ -2268,16 +2178,16 @@
       "featured": false
     },
     {
-      "asin": "B0BCF88RMJ",
-      "en_title": "Goplus 7ft Prelit Half-Shape Christmas Tree",
-      "category": "Home",
+      "asin": "B097NRJ12H",
+      "en_title": "C-Line Slap-Stick Magnetic Lab Pad, 4.25 X 2.5, Black, 10/Pack",
+      "category": "Office",
       "bullets": [
-        "7-foot prelit half-shape design",
-        "Great for home, party, and holiday decor",
-        "Space-saving wall-hugging profile"
+        "Convenient 4.25 by 2.5 inch size for quick notes",
+        "Magnetic backing for easy mounting on metal surfaces",
+        "Comes in a handy 10-pack of black pads"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B0BCF88RMJ?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T09:01:30+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B097NRJ12H?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T02:26:12+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2463,21 +2373,6 @@
       "featured": false
     },
     {
-      "asin": "B09CGL854K",
-      "en_title": "Food Is Climate Book",
-      "category": "Other",
-      "bullets": [
-        "Explores the narrative on climate change",
-        "Written by Goodwin",
-        "Available now on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B09CGL854K?tag=dailysmar0dac-20",
-      "created_at": "2026-12-06T02:26:12+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B00FXN3344",
       "en_title": "Drill America #16 High Speed Steel Drill Bit 12-Pack",
       "category": "Tools",
@@ -2518,6 +2413,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/0997806788?tag=dailysmar0dac-20",
       "created_at": "2026-12-04T08:00:55+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B097G4XYXG",
+      "en_title": "Hudson Baby Long Sleeve Sleep Sack, Pink Star, 0-6 Months",
+      "category": "Fashion",
+      "bullets": [
+        "Cozy long sleeve design for bedtime",
+        "Cute pink star pattern for baby",
+        "Fits infants aged 0 to 6 months"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B097G4XYXG?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T02:26:12+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2643,6 +2553,21 @@
       "featured": false
     },
     {
+      "asin": "B09M7RGTS5",
+      "en_title": "100% Racecraft 2 Mountain Bike Eyewear",
+      "category": "Outdoors",
+      "bullets": [
+        "Clear lens for optimal visibility",
+        "Designed for mountain biking",
+        "Topo design edition"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B09M7RGTS5?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T02:26:12+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B0GQCK2G2W",
       "en_title": "Gretchen's Garden Board Game",
       "category": "Toys & Games",
@@ -2673,16 +2598,16 @@
       "featured": false
     },
     {
-      "asin": "1443725323",
-      "en_title": "Matthew Arnold Book",
+      "asin": "B093WMPGHW",
+      "en_title": "No Simple Things",
       "category": "Other",
       "bullets": [
-        "Written by Matthew Arnold",
-        "Available on Amazon",
-        "Great addition to your collection"
+        "Discover the thoughtful insights inside No Simple Things",
+        "Enjoy a compelling read for your daily routine",
+        "Great addition to your personal book collection"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/1443725323?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T09:01:30+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B093WMPGHW?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T02:26:12+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2748,6 +2673,21 @@
       "featured": false
     },
     {
+      "asin": "B09M4697FK",
+      "en_title": "16 Paw Print Pet Sympathy Cards",
+      "category": "Pets",
+      "bullets": [
+        "Pack of 16 paw print sympathy cards",
+        "Ideal for veterinarians and boarding facilities",
+        "Thoughtful way to reach out to pet owners"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B09M4697FK?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T02:26:12+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "1447430085",
       "en_title": "A Guide to Perfume Production and Ingredients of Perfumery",
       "category": "Health & Beauty",
@@ -2808,6 +2748,21 @@
       "featured": false
     },
     {
+      "asin": "B0942YBJTM",
+      "en_title": "Under Armour Men's Standard White and Black Small Tall Apparel",
+      "category": "Fashion",
+      "bullets": [
+        "Under Armour men's standard apparel piece",
+        "Color combination in white and black",
+        "Size small tall for a comfortable fit"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0942YBJTM?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T02:26:12+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B0HCZTGW6Y",
       "en_title": "Back To Black 20th Anniversary Deluxe Edition Ultra Clear 3 LP",
       "category": "Other",
@@ -2838,6 +2793,21 @@
       "featured": false
     },
     {
+      "asin": "B0923TWB3V",
+      "en_title": "Root Candles Pumpkin Spice 3-Wick Glass Candle, 12-Ounce",
+      "category": "Home",
+      "bullets": [
+        "Features a classic pumpkin spice scent for the fall season",
+        "Contains 3 wicks for an even and bright burn",
+        "Comes in a 12-ounce glass jar"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0923TWB3V?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T02:26:12+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "1441970274",
       "en_title": "Biomphalaria Snails and Larval Trematodes",
       "category": "Other",
@@ -2848,6 +2818,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/1441970274?tag=dailysmar0dac-20",
       "created_at": "2026-12-03T09:01:30+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B096LQKRB8",
+      "en_title": "La Cruzada (Bone White Vinyl)",
+      "category": "Other",
+      "bullets": [
+        "Bone white vinyl edition",
+        "Add La Cruzada to your collection",
+        "Check today's price on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B096LQKRB8?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T02:26:12+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2983,6 +2968,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/0131787853?tag=dailysmar0dac-20",
       "created_at": "2026-12-04T00:01:51+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B09CGL854K",
+      "en_title": "Food Is Climate Book",
+      "category": "Other",
+      "bullets": [
+        "Explores the narrative on climate change",
+        "Written by Goodwin",
+        "Available now on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B09CGL854K?tag=dailysmar0dac-20",
+      "created_at": "2026-12-06T02:26:12+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
