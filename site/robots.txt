@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /us-deals-engine/deals.json
+Disallow: /deals.json

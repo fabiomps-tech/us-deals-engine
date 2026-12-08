@@ -13,10 +13,21 @@ import re
 from datetime import timedelta, timezone
 
 _DROP_RE = re.compile(r"down\s+([\d.]+)%", re.I)
+_TOP_CONSUMER_CATEGORIES = {
+    "Tech",
+    "Home",
+    "Kitchen",
+    "Health & Beauty",
+    "Toys & Games",
+    "Pets",
+    "Office",
+    "Outdoors",
+    "Fashion",
+}
 
 
 def _rank(d, now_utc):
-    """Pontua a oferta (sem expor preço): destaque de Slickdeals, tamanho da queda e novidade."""
+    """Pontua a oferta (sem expor preço): destaque de Slickdeals, queda, novidade e categoria de consumo."""
     m = _DROP_RE.search(d.get("raw_title") or "")
     drop = float(m.group(1)) if m else 0.0
     hot = (d.get("source") or "").startswith("slickdeals")
@@ -33,8 +44,9 @@ def _rank(d, now_utc):
         d["badge"] = "Price drop"
     else:
         d["badge"] = None
-    weak_cat = (d.get("category") or "Other") == "Other"
-    d["_score"] = (40 if hot else 0) + drop + (8 if d["is_new"] else 0) - (6 if weak_cat else 0)
+    cat = d.get("category") or "Other"
+    cat_boost = 10 if cat in _TOP_CONSUMER_CATEGORIES else (-12 if cat == "Other" else 0)
+    d["_score"] = (40 if hot else 0) + drop + (8 if d["is_new"] else 0) + cat_boost
     return d
 
 TEMPLATE = """<!DOCTYPE html>
@@ -186,6 +198,10 @@ def build():
             .replace("__YEAR__", str(now.year))
             .replace("__DATA__", data))
     (SITE_DIR / "index.html").write_text(page, encoding="utf-8")
+    (SITE_DIR / "robots.txt").write_text(
+        "User-agent: *\nDisallow: /us-deals-engine/deals.json\nDisallow: /deals.json\n",
+        encoding="utf-8",
+    )
     build_legal(now)
     print(f"[build] site gerado com {len(deals)} deals")
     return len(deals)

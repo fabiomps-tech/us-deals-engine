@@ -1,6 +1,8 @@
 name: Daily report
 
 on:
+  schedule:
+    - cron: "47 2 * * *"   # reserva 02:47 UTC (23:47 BRT) caso o tick externo falhe
   workflow_dispatch:
 
 permissions:
