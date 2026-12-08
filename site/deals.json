@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-08T13:04-05:00",
+  "updated_et": "2026-12-08T13:45-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
     {
@@ -18,18 +18,18 @@
       "featured": true
     },
     {
-      "asin": "B003ZOD23U",
-      "en_title": "Rico's Cheddar Cheese Sauce, 107 Ounce Can",
+      "asin": "B07G7JLRRN",
+      "en_title": "Werther's Original Soft Caramels 2.22 oz",
       "category": "Kitchen",
       "bullets": [
-        "Large 107 ounce can size",
-        "Delicious cheddar cheese flavor",
-        "Great for parties and gatherings"
+        "Classic Werther's Original flavor",
+        "Deliciously soft caramel texture",
+        "Convenient 2.22 oz package size"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B003ZOD23U?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T21:01:39+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B07G7JLRRN?tag=dailysmar0dac-20",
+      "created_at": "2026-12-08T18:42:57+00:00",
       "badge": "Big price drop",
-      "is_new": false,
+      "is_new": true,
       "featured": true
     },
     {
@@ -63,6 +63,81 @@
       "featured": true
     },
     {
+      "asin": "B0HGRC7QPL",
+      "en_title": "Frcdaunrs Cozy Long Sleeve Matching Christmas Pajama Set for Couples",
+      "category": "Fashion",
+      "bullets": [
+        "Soft blend of 95% polyester and 5% spandex for comfort",
+        "Complete matching top and bottom set for couples",
+        "Convenient elastic waistband and chest for a perfect fit"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0HGRC7QPL?tag=dailysmar0dac-20",
+      "created_at": "2026-12-08T18:43:18+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0H4V5B3Z1",
+      "en_title": "Totatuit Velour Velvet 2-Piece V-Neck Sweatsuit",
+      "category": "Fashion",
+      "bullets": [
+        "95% polyester and 5% spandex blend",
+        "Soft everyday wear relaxed fit jogger outfit",
+        "Includes a V-neck long sleeve pullover and pants"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0H4V5B3Z1?tag=dailysmar0dac-20",
+      "created_at": "2026-12-08T18:43:11+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0B768Z27Z",
+      "en_title": "HASAGEI Thermal Running Hat Men's Skull Cap",
+      "category": "Fashion",
+      "bullets": [
+        "Ideal thermal running hat for men",
+        "Works great as a cycling cap under a helmet",
+        "Classic black skull cap design"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0B768Z27Z?tag=dailysmar0dac-20",
+      "created_at": "2026-12-08T18:43:02+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0H9RSNF6Z",
+      "en_title": "Soundcore by Anker Q31i Adaptive Noise Cancelling Headphones",
+      "category": "Tech",
+      "bullets": [
+        "Adaptive noise cancelling technology filters out distractions",
+        "Enjoy up to 50 hours of playtime with ANC enabled",
+        "High-resolution wireless audio with LDAC support"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0H9RSNF6Z?tag=dailysmar0dac-20",
+      "created_at": "2026-12-08T18:43:00+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0H7JY92ZD",
+      "en_title": "Smart Drawing Robot for Kids with 100 Drawing Cards & Markers",
+      "category": "Toys & Games",
+      "bullets": [
+        "Interactive voice guide makes learning to draw fun and engaging",
+        "Includes 100 drawing cards for endless creative possibilities",
+        "Reusable drawing board design saves paper and reduces mess"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0H7JY92ZD?tag=dailysmar0dac-20",
+      "created_at": "2026-12-08T18:42:58+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0CGLMQNS9",
       "en_title": "BABORUI Money Surprise Box with Confetti Explosion",
       "category": "Toys & Games",
@@ -75,7 +150,7 @@
       "created_at": "2026-12-08T18:02:05+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0995PV4W4",
@@ -90,7 +165,7 @@
       "created_at": "2026-12-08T18:02:03+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B002HX5JOU",
@@ -1053,126 +1128,6 @@
       "featured": false
     },
     {
-      "asin": "B0852VJ6RD",
-      "en_title": "VEHHE USB-C Arc Electric Candle Lighter",
-      "category": "Home",
-      "bullets": [
-        "Wind-resistant plasma arc technology",
-        "Flexible neck with safety lock design",
-        "Convenient LED battery display and hook storage"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0852VJ6RD?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T18:02:11+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0G48PY5QN",
-      "en_title": "Homture 10.1 Inch WiFi Digital Picture Frame HD Touchscreen",
-      "category": "Tech",
-      "bullets": [
-        "Full HD IPS touchscreen for clear photo viewing",
-        "WiFi connectivity for easy wireless photo sharing",
-        "Apply promo code 19KGEFNC at checkout for extra savings"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0G48PY5QN?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T18:02:01+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0HJ4XVZL8",
-      "en_title": "HOKOILN H9 Rechargeable 1100 Lumens Water-Resistant Headlamp",
-      "category": "Outdoors",
-      "bullets": [
-        "Bright 1100 lumens with spot and flood light options",
-        "Offers 11 lighting modes including red, green, and blue light",
-        "Built-in 2500mAh battery with convenient USB-C charging"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0HJ4XVZL8?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T18:01:55+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0H3CJDB5W",
-      "en_title": "Yeti Rambler 30 oz. Purple",
-      "category": "Kitchen",
-      "bullets": [
-        "Generous 30 oz. capacity for your favorite drinks",
-        "Eye-catching purple finish",
-        "Durable design for everyday use"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0H3CJDB5W?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T18:01:50+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0DSVNVKV5",
-      "en_title": "Topcee Double Sided Moisture Wicking Cooling Blanket",
-      "category": "Home",
-      "bullets": [
-        "Arc-Chill Q-Max greater than 0.5 cool fiber for hot sleepers",
-        "Oeko-TEX 100 percent certified soft and breathable material",
-        "Double-sided bed throw design for year-round comfort"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0DSVNVKV5?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T18:01:46+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0HH9N2Q3Y",
-      "en_title": "Remote Control Interactive Cat Toy and Treat Dispenser",
-      "category": "Pets",
-      "bullets": [
-        "Remote control interactive design keeps pets entertained",
-        "Moving treat dispenser rewards your cat or dog",
-        "Use promo code VTX2FNEB through 12/10/2026"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0HH9N2Q3Y?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T18:01:46+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0GDFT78X9",
-      "en_title": "YOEYOU Wireless Heated Nasal Mask",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Wireless design for convenient nighttime relaxation",
-        "Provides soothing warmth for dry air relief",
-        "Use promo code PPYD02LI and clip on-page coupon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0GDFT78X9?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T18:01:43+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0GVY83W8M",
-      "en_title": "EagleStone 5-in-1 Dinosaur Bean Bag Toss Game",
-      "category": "Toys & Games",
-      "bullets": [
-        "Features 5 fun games in one set including bean bag toss, ring toss, and sticky ball target",
-        "Folds flat for easy storage and portability",
-        "Designed for both indoor and outdoor play"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0GVY83W8M?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T18:01:38+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0DH4BCVX6",
       "en_title": "Delta Children Gourmet All-in-One Kitchen",
       "category": "Kitchen",
@@ -1185,6 +1140,21 @@
       "created_at": "2026-12-05T20:39:49+00:00",
       "badge": "Big price drop",
       "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0BXF7CN36",
+      "en_title": "Gnu High [ECM Luminessence Series] [LP]",
+      "category": "Tech",
+      "bullets": [
+        "Part of the ECM Luminessence Series",
+        "High-quality vinyl LP format",
+        "Currently discounted on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0BXF7CN36?tag=dailysmar0dac-20",
+      "created_at": "2026-12-08T18:42:57+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
       "featured": false
     },
     {
@@ -1533,6 +1503,21 @@
       "featured": false
     },
     {
+      "asin": "B07G7T9RW3",
+      "en_title": "Pulverize Weed Brush and Vine Concentrate - 32 oz.",
+      "category": "Outdoors",
+      "bullets": [
+        "32 oz. weed and vine concentrate",
+        "Effective formula for tough weeds",
+        "Easy to mix and apply"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B07G7T9RW3?tag=dailysmar0dac-20",
+      "created_at": "2026-12-08T18:42:57+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B019K6ZH2K",
       "en_title": "Blazing Needles Solid Microsuede Pillows, Set of 2, Berry Berry",
       "category": "Home",
@@ -1560,21 +1545,6 @@
       "created_at": "2026-12-08T15:01:46+00:00",
       "badge": "Price drop",
       "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B007HM3222",
-      "en_title": "Team Hipower",
-      "category": "Tech",
-      "bullets": [
-        "Reliable performance for your daily needs",
-        "Great value addition to your setup",
-        "Compact and easy to use anywhere"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B007HM3222?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T21:01:39+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
       "featured": false
     },
     {
@@ -1623,6 +1593,21 @@
       "featured": false
     },
     {
+      "asin": "B07GNSKGHK",
+      "en_title": "They Live [Blu-ray]",
+      "category": "Tech",
+      "bullets": [
+        "High-definition Blu-ray release of the classic sci-fi thriller",
+        "Experience the iconic cult film in crisp visual quality",
+        "A must-have addition for any classic movie collection"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B07GNSKGHK?tag=dailysmar0dac-20",
+      "created_at": "2026-12-08T18:42:57+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B092RK8DXV",
       "en_title": "Green Bay Packers Sherpa Colorblend Cup Sole Slippers - Womens Large",
       "category": "Fashion",
@@ -1633,6 +1618,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B092RK8DXV?tag=dailysmar0dac-20",
       "created_at": "2026-12-08T15:01:46+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0BWFTD1BY",
+      "en_title": "Sun Zero Soho 2-Pack Energy Curtains, Gold, 54\" x 96\"",
+      "category": "Home",
+      "bullets": [
+        "Includes 2 panels measuring 54 inches wide by 96 inches long",
+        "Energy efficient design in a stylish gold color",
+        "Made by trusted brand Sun Zero"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0BWFTD1BY?tag=dailysmar0dac-20",
+      "created_at": "2026-12-08T18:42:57+00:00",
       "badge": "Price drop",
       "is_new": true,
       "featured": false
@@ -1725,6 +1725,21 @@
       "created_at": "2026-12-05T12:11:04+00:00",
       "badge": "Big price drop",
       "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B016X5I85O",
+      "en_title": "MiR Adjustable Weighted Vest, 40 lb",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Adds resistance to your workouts for better results",
+        "Fully adjustable weight for customized training",
+        "Durable design built for intense fitness routines"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B016X5I85O?tag=dailysmar0dac-20",
+      "created_at": "2026-12-08T18:42:57+00:00",
+      "badge": null,
+      "is_new": true,
       "featured": false
     },
     {
@@ -2235,6 +2250,21 @@
       "created_at": "2026-12-07T02:39:32+00:00",
       "badge": null,
       "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B016XAOWNQ",
+      "en_title": "R1 Concepts Front Brake Kit for Acura MDX & RLX",
+      "category": "Automotive",
+      "bullets": [
+        "Fits 2014-2020 Acura MDX and RLX models",
+        "Front brake kit replacement",
+        "Currently down 8.10% on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B016XAOWNQ?tag=dailysmar0dac-20",
+      "created_at": "2026-12-08T18:42:57+00:00",
+      "badge": null,
+      "is_new": true,
       "featured": false
     },
     {
@@ -2853,21 +2883,6 @@
       "featured": false
     },
     {
-      "asin": "B0CX911VWB",
-      "en_title": "Yakuza Fiancé: Raise wa Tanin ga Ii Vol. 8",
-      "category": "Other",
-      "bullets": [
-        "Volume 8 of the popular series",
-        "Available on Amazon",
-        "Check current pricing"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CX911VWB?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T21:01:39+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B01N5WR74A",
       "en_title": "Albert Mangelsdorf And His Friends Audio",
       "category": "Other",
@@ -2938,21 +2953,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/0999135880?tag=dailysmar0dac-20",
       "created_at": "2026-12-04T08:00:55+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0CSYGGDTZ",
-      "en_title": "Your Letter",
-      "category": "Other",
-      "bullets": [
-        "Available now on Amazon",
-        "Great addition to your collection",
-        "Check today's price online"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CSYGGDTZ?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T21:01:39+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
