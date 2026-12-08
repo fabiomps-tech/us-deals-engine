@@ -1,7 +1,22 @@
 {
-  "updated_et": "2026-12-08T06:22-05:00",
+  "updated_et": "2026-12-08T10:06-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
+    {
+      "asin": "B00P00O7TK",
+      "en_title": "Hireko Golf Club Counterweight for Steel Shafts (12 Grams)",
+      "category": "Outdoors",
+      "bullets": [
+        "Designed specifically for golf club steel shafts",
+        "Features a 12-gram weight for balancing",
+        "Currently on sale at over 64% off"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B00P00O7TK?tag=dailysmar0dac-20",
+      "created_at": "2026-12-08T15:01:46+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": true
+    },
     {
       "asin": "B003ZOD23U",
       "en_title": "Rico's Cheddar Cheese Sauce, 107 Ounce Can",
@@ -48,6 +63,96 @@
       "featured": true
     },
     {
+      "asin": "B0DD2WLP66",
+      "en_title": "GRACE KARIN Women's Hooded Warm Winter Fleece Lined Parka",
+      "category": "Fashion",
+      "bullets": [
+        "Fleece-lined design provides maximum warmth in winter",
+        "Fixed hood with stylish faux fur trim keeps out the cold",
+        "Long length parka style offers extra coverage"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0DD2WLP66?tag=dailysmar0dac-20",
+      "created_at": "2026-12-08T15:02:13+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0FP5R9BDZ",
+      "en_title": "GoPro LIT Hero Lightweight 4K60 Waterproof Action Camera",
+      "category": "Tech",
+      "bullets": [
+        "Ultra HD 4K60 video and crisp 12MP photos",
+        "Lightweight and compact waterproof design",
+        "Built-in light for versatile shooting"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0FP5R9BDZ?tag=dailysmar0dac-20",
+      "created_at": "2026-12-08T15:02:10+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0HMX3GPZJ",
+      "en_title": "Blue Corset Mini Dress with Tie-Shoulder Bows",
+      "category": "Fashion",
+      "bullets": [
+        "Corset-inspired silhouette for a flattering look",
+        "Cute tie-shoulder bows and ruched detailing",
+        "Perfect summer graduation sundress in blue XXL"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0HMX3GPZJ?tag=dailysmar0dac-20",
+      "created_at": "2026-12-08T15:01:59+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0HPBDM8C1",
+      "en_title": "Vesgantti 142\" 7-Seater Large Boneless Modular Couch",
+      "category": "Home",
+      "bullets": [
+        "Spacious 142-inch 7-seater modular design",
+        "Comfy boneless style seating for living rooms",
+        "Save 56% off with promo code BK00HNOL"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0HPBDM8C1?tag=dailysmar0dac-20",
+      "created_at": "2026-12-08T15:01:52+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0HTJ8R71W",
+      "en_title": "Vesgantti 118\" Boneless Corduroy Sofa",
+      "category": "Home",
+      "bullets": [
+        "Features a spacious 26-inch deep seat for ultimate comfort",
+        "Measures 80 inches wide with a stylish camel corduroy design",
+        "Save 50 percent off using the promo code at checkout"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0HTJ8R71W?tag=dailysmar0dac-20",
+      "created_at": "2026-12-08T15:01:49+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B09Q59321N",
+      "en_title": "Tribit StormBox Micro 2 Portable Speaker",
+      "category": "Tech",
+      "bullets": [
+        "Best-bang-for-the-buck portable speaker",
+        "Great for bikes and outdoor activities",
+        "Popular choice featured across Reddit"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B09Q59321N?tag=dailysmar0dac-20",
+      "created_at": "2026-12-08T15:01:47+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0CP5RKPKH",
       "en_title": "BTFBM Women Casual Striped Midi Dress",
       "category": "Fashion",
@@ -60,7 +165,7 @@
       "created_at": "2026-12-08T04:29:05+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0F7SYV4YS",
@@ -75,7 +180,7 @@
       "created_at": "2026-12-08T04:29:05+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0HNZPWJCX",
@@ -90,7 +195,7 @@
       "created_at": "2026-12-08T04:29:03+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0C69BVWGB",
@@ -103,141 +208,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0C69BVWGB?tag=dailysmar0dac-20",
       "created_at": "2026-12-08T04:28:57+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0G62KNNXM",
-      "en_title": "YETI Roadie 48 Wheeled Cooler in Venom",
-      "category": "Outdoors",
-      "bullets": [
-        "Equipped with a retractable periscope handle for easy transport",
-        "Spacious 48 size designed to hold plenty of drinks and food",
-        "Features a striking Venom colorway for standout style"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0G62KNNXM?tag=dailysmar0dac-20",
-      "created_at": "2026-12-07T13:44:43+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0GLHZV5H2",
-      "en_title": "PDRN Marshmallow Whip Cleanser",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Deep cleansing foam for pore care",
-        "Helps manage excess oil and uneven skin tone",
-        "Low pH hydrating and nourishing face wash"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0GLHZV5H2?tag=dailysmar0dac-20",
-      "created_at": "2026-12-07T13:44:39+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0HF4P3HYT",
-      "en_title": "Avidlove Women's Lace Open-Front Babydoll Lingerie Set",
-      "category": "Fashion",
-      "bullets": [
-        "Sheer heart-pattern mesh with lovely scalloped lace cups",
-        "Flattering open-front closure and playful ruffled hem",
-        "Comes complete with a matching thong"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0HF4P3HYT?tag=dailysmar0dac-20",
-      "created_at": "2026-12-07T13:44:35+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0GQSGMZRX",
-      "en_title": "Solati All-Metal Cordless Beard Trimmer & Hair Clipper",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Features a durable all-metal body and smart LED display",
-        "Convenient Type-C rechargeable design for easy power-ups",
-        "Includes 4 guide combs for versatile grooming options"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0GQSGMZRX?tag=dailysmar0dac-20",
-      "created_at": "2026-12-07T13:44:28+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0GQXJNFY7",
-      "en_title": "Vitamin D3 K2 Supplement 10000 IU + K2 MK7 120ct",
-      "category": "Health & Beauty",
-      "bullets": [
-        "10000 IU Vitamin D3 with K2 MK7 200mcg",
-        "Formulated with coconut oil",
-        "Contains 120 count per bottle"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0GQXJNFY7?tag=dailysmar0dac-20",
-      "created_at": "2026-12-07T13:44:28+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0H7HTT475",
-      "en_title": "Soft Chenille Non Slip Stair Treads 12-Pack",
-      "category": "Home",
-      "bullets": [
-        "Made with soft chenille material",
-        "Designed for wooden steps",
-        "Non-slip design for safety"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0H7HTT475?tag=dailysmar0dac-20",
-      "created_at": "2026-12-07T13:44:28+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0HCZDPJMF",
-      "en_title": "Stelle Women's Fleece Lined Wide Leg Sweatpants",
-      "category": "Fashion",
-      "bullets": [
-        "Cozy fleece-lined interior",
-        "Convenient side pockets",
-        "Comfortable high-waisted fit"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0HCZDPJMF?tag=dailysmar0dac-20",
-      "created_at": "2026-12-07T13:44:28+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0H9MBDDL8",
-      "en_title": "Belle Poque Women's Cropped Lightweight Wool Cardigan",
-      "category": "Fashion",
-      "bullets": [
-        "Lightweight wool material for comfortable wear",
-        "Stylish cropped silhouette perfect for layering",
-        "Special discount available with promo code 4VGSG1OU"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0H9MBDDL8?tag=dailysmar0dac-20",
-      "created_at": "2026-12-07T13:44:28+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0HD6T8XP8",
-      "en_title": "Rechargeable Magnetic Hand Warmers 2-Pack",
-      "category": "Outdoors",
-      "bullets": [
-        "Magnetic 2-pack design with 3 adjustable heat levels",
-        "Clear digital screen display with 6000mAh battery life",
-        "Portable pocket heaters perfect for camping and outdoor gifts"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0HD6T8XP8?tag=dailysmar0dac-20",
-      "created_at": "2026-12-07T13:44:26+00:00",
       "badge": "Hot deal",
       "is_new": true,
       "featured": false
@@ -270,21 +240,6 @@
       "created_at": "2026-12-06T12:08:01+00:00",
       "badge": "Big price drop",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0FK5Q8KCK",
-      "en_title": "Bright Creations Glitter Glue 100-Pack",
-      "category": "Toys & Games",
-      "bullets": [
-        "Includes 100 vibrant glitter glue tubes",
-        "Features assorted glitter-free colors",
-        "Each tube contains 0.35 oz of glue"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FK5Q8KCK?tag=dailysmar0dac-20",
-      "created_at": "2026-12-07T13:44:16+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
       "featured": false
     },
     {
@@ -333,6 +288,21 @@
       "featured": false
     },
     {
+      "asin": "B00OCYPNIO",
+      "en_title": "Blazing Needles Double-Corded Cushion 20x8 Forest Green",
+      "category": "Home",
+      "bullets": [
+        "Double-corded design for enhanced durability and style",
+        "Comes in a convenient set of two",
+        "Versatile 20\" x 8\" size in classic Forest Green"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B00OCYPNIO?tag=dailysmar0dac-20",
+      "created_at": "2026-12-08T15:01:46+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B00265M8D4",
       "en_title": "Titan 12611 7/8 In Ratcheting Wrench",
       "category": "Tools",
@@ -344,6 +314,141 @@
       "affiliate_url": "https://www.amazon.com/dp/B00265M8D4?tag=dailysmar0dac-20",
       "created_at": "2026-12-05T01:03:35+00:00",
       "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0G62KNNXM",
+      "en_title": "YETI Roadie 48 Wheeled Cooler in Venom",
+      "category": "Outdoors",
+      "bullets": [
+        "Equipped with a retractable periscope handle for easy transport",
+        "Spacious 48 size designed to hold plenty of drinks and food",
+        "Features a striking Venom colorway for standout style"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0G62KNNXM?tag=dailysmar0dac-20",
+      "created_at": "2026-12-07T13:44:43+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0GLHZV5H2",
+      "en_title": "PDRN Marshmallow Whip Cleanser",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Deep cleansing foam for pore care",
+        "Helps manage excess oil and uneven skin tone",
+        "Low pH hydrating and nourishing face wash"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0GLHZV5H2?tag=dailysmar0dac-20",
+      "created_at": "2026-12-07T13:44:39+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0HF4P3HYT",
+      "en_title": "Avidlove Women's Lace Open-Front Babydoll Lingerie Set",
+      "category": "Fashion",
+      "bullets": [
+        "Sheer heart-pattern mesh with lovely scalloped lace cups",
+        "Flattering open-front closure and playful ruffled hem",
+        "Comes complete with a matching thong"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0HF4P3HYT?tag=dailysmar0dac-20",
+      "created_at": "2026-12-07T13:44:35+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0GQSGMZRX",
+      "en_title": "Solati All-Metal Cordless Beard Trimmer & Hair Clipper",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Features a durable all-metal body and smart LED display",
+        "Convenient Type-C rechargeable design for easy power-ups",
+        "Includes 4 guide combs for versatile grooming options"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0GQSGMZRX?tag=dailysmar0dac-20",
+      "created_at": "2026-12-07T13:44:28+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0GQXJNFY7",
+      "en_title": "Vitamin D3 K2 Supplement 10000 IU + K2 MK7 120ct",
+      "category": "Health & Beauty",
+      "bullets": [
+        "10000 IU Vitamin D3 with K2 MK7 200mcg",
+        "Formulated with coconut oil",
+        "Contains 120 count per bottle"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0GQXJNFY7?tag=dailysmar0dac-20",
+      "created_at": "2026-12-07T13:44:28+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0H7HTT475",
+      "en_title": "Soft Chenille Non Slip Stair Treads 12-Pack",
+      "category": "Home",
+      "bullets": [
+        "Made with soft chenille material",
+        "Designed for wooden steps",
+        "Non-slip design for safety"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0H7HTT475?tag=dailysmar0dac-20",
+      "created_at": "2026-12-07T13:44:28+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0HCZDPJMF",
+      "en_title": "Stelle Women's Fleece Lined Wide Leg Sweatpants",
+      "category": "Fashion",
+      "bullets": [
+        "Cozy fleece-lined interior",
+        "Convenient side pockets",
+        "Comfortable high-waisted fit"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0HCZDPJMF?tag=dailysmar0dac-20",
+      "created_at": "2026-12-07T13:44:28+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0H9MBDDL8",
+      "en_title": "Belle Poque Women's Cropped Lightweight Wool Cardigan",
+      "category": "Fashion",
+      "bullets": [
+        "Lightweight wool material for comfortable wear",
+        "Stylish cropped silhouette perfect for layering",
+        "Special discount available with promo code 4VGSG1OU"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0H9MBDDL8?tag=dailysmar0dac-20",
+      "created_at": "2026-12-07T13:44:28+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0HD6T8XP8",
+      "en_title": "Rechargeable Magnetic Hand Warmers 2-Pack",
+      "category": "Outdoors",
+      "bullets": [
+        "Magnetic 2-pack design with 3 adjustable heat levels",
+        "Clear digital screen display with 6000mAh battery life",
+        "Portable pocket heaters perfect for camping and outdoor gifts"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0HD6T8XP8?tag=dailysmar0dac-20",
+      "created_at": "2026-12-07T13:44:26+00:00",
+      "badge": "Hot deal",
       "is_new": false,
       "featured": false
     },
@@ -1173,16 +1278,16 @@
       "featured": false
     },
     {
-      "asin": "B000P18UJC",
-      "en_title": "Freud Double Flute Straight Bit 1/4 Inch Shank",
-      "category": "Tools",
+      "asin": "B0FK5Q8KCK",
+      "en_title": "Bright Creations Glitter Glue 100-Pack",
+      "category": "Toys & Games",
       "bullets": [
-        "Features a 1/4 inch shank for precision work",
-        "Double flute design for smooth cutting performance",
-        "Reliable router bit for woodworking projects"
+        "Includes 100 vibrant glitter glue tubes",
+        "Features assorted glitter-free colors",
+        "Each tube contains 0.35 oz of glue"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B000P18UJC?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T12:01:39+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B0FK5Q8KCK?tag=dailysmar0dac-20",
+      "created_at": "2026-12-07T13:44:16+00:00",
       "badge": "Big price drop",
       "is_new": false,
       "featured": false
@@ -1198,21 +1303,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B000N321S8?tag=dailysmar0dac-20",
       "created_at": "2026-12-03T18:01:36+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0DS8SMNRB",
-      "en_title": "HP 527pm 27\" WQHD LCD Monitor",
-      "category": "Tech",
-      "bullets": [
-        "27-inch viewable display size",
-        "Sharp 2560 x 1440 WQHD resolution",
-        "Quality LCD monitor by HP"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0DS8SMNRB?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T15:01:43+00:00",
       "badge": "Big price drop",
       "is_new": false,
       "featured": false
@@ -1245,6 +1335,21 @@
       "created_at": "2026-12-06T12:08:01+00:00",
       "badge": "Big price drop",
       "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B08S6122GX",
+      "en_title": "Sun Zero Easton Energy Saving Curtain Panel, Denim Blue",
+      "category": "Home",
+      "bullets": [
+        "Energy saving design helps keep your room comfortable",
+        "Stylish denim blue color complements any decor",
+        "Compact 40 x 54 inch size fits standard windows"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B08S6122GX?tag=dailysmar0dac-20",
+      "created_at": "2026-12-08T15:01:46+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
       "featured": false
     },
     {
@@ -1413,21 +1518,6 @@
       "featured": false
     },
     {
-      "asin": "B00U1RZ9CG",
-      "en_title": "Samsung DE47-00006A Microwave Part",
-      "category": "Kitchen",
-      "bullets": [
-        "Compatible with Samsung, Maytag, and Kenmore microwaves",
-        "Direct replacement part for your kitchen appliance",
-        "Currently marked down by over 25 percent"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B00U1RZ9CG?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T12:01:39+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B004FNU3EQ",
       "en_title": "American Metalcraft 12 oz Dredge Spice Shaker with Lid",
       "category": "Kitchen",
@@ -1473,18 +1563,18 @@
       "featured": false
     },
     {
-      "asin": "B08234GFLV",
-      "en_title": "d-c-fix Decorative Marble Film Roll 17\" x 78\" 4-Pack",
-      "category": "Home",
+      "asin": "B00X22C2IQ",
+      "en_title": "Hudson Baby Unisex Forest Animals Long Sleeve",
+      "category": "Fashion",
       "bullets": [
-        "Decorative marble design",
-        "Dimensions: 17\" x 78\" per roll",
-        "Convenient 4-pack bundle"
+        "Cute forest animals design",
+        "Made for 12-18 month sizing",
+        "Soft and comfortable apparel"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B08234GFLV?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T12:01:39+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
+      "affiliate_url": "https://www.amazon.com/dp/B00X22C2IQ?tag=dailysmar0dac-20",
+      "created_at": "2026-12-08T15:01:46+00:00",
+      "badge": "Price drop",
+      "is_new": true,
       "featured": false
     },
     {
@@ -1513,6 +1603,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B019K6ZH2K?tag=dailysmar0dac-20",
       "created_at": "2026-12-08T04:28:54+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B00M3SNIQK",
+      "en_title": "Gibson Athletic Gymnastics Wristbands (Set of 2), Pink",
+      "category": "Outdoors",
+      "bullets": [
+        "Set of two pink gymnastics wristbands",
+        "Designed for athletic and gymnastics use",
+        "Comes in a convenient two-pack"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B00M3SNIQK?tag=dailysmar0dac-20",
+      "created_at": "2026-12-08T15:01:46+00:00",
       "badge": "Price drop",
       "is_new": true,
       "featured": false
@@ -1563,16 +1668,16 @@
       "featured": false
     },
     {
-      "asin": "B0FHGN2M34",
-      "en_title": "Richword White 25pcs Embroidery and Sewing Machine Thread",
-      "category": "Home",
+      "asin": "B092RK8DXV",
+      "en_title": "Green Bay Packers Sherpa Colorblend Cup Sole Slippers - Womens Large",
+      "category": "Fashion",
       "bullets": [
-        "Includes 25 white pieces for your projects",
-        "Great for embroidery and sewing machines",
-        "Currently on a discount from the original price"
+        "Features Green Bay Packers team colors and design",
+        "Cozy sherpa lining for ultimate warmth and comfort",
+        "Durable cup sole for indoor and outdoor wear"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FHGN2M34?tag=dailysmar0dac-20",
-      "created_at": "2026-12-07T13:44:16+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/B092RK8DXV?tag=dailysmar0dac-20",
+      "created_at": "2026-12-08T15:01:46+00:00",
       "badge": "Price drop",
       "is_new": true,
       "featured": false
@@ -1678,36 +1783,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0050YYYKS?tag=dailysmar0dac-20",
       "created_at": "2026-12-05T12:11:04+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B000IRGKUY",
-      "en_title": "Traditional Medicinals Healthy Digestion Tea, 16 Bags",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Contains 16 tea bags",
-        "Supports healthy digestion",
-        "Traditional herbal blend"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B000IRGKUY?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T12:01:39+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0FJMS1QTZ",
-      "en_title": "Rainbow Loom Autoloom Twin DIY Kit",
-      "category": "Toys & Games",
-      "bullets": [
-        "Includes 1500 rubber bands and beads",
-        "Autoloom twin DIY crafting kit",
-        "Fun creative activity for kids"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0FJMS1QTZ?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T15:01:43+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
@@ -1833,6 +1908,21 @@
       "featured": false
     },
     {
+      "asin": "B0FHGN2M34",
+      "en_title": "Richword White 25pcs Embroidery and Sewing Machine Thread",
+      "category": "Home",
+      "bullets": [
+        "Includes 25 white pieces for your projects",
+        "Great for embroidery and sewing machines",
+        "Currently on a discount from the original price"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0FHGN2M34?tag=dailysmar0dac-20",
+      "created_at": "2026-12-07T13:44:16+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "146424104X",
       "en_title": "Fatal Glitch: Camp Zero",
       "category": "Toys & Games",
@@ -1918,21 +2008,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0H1F348D5?tag=dailysmar0dac-20",
       "created_at": "2026-12-04T00:01:51+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0F1V92HD1",
-      "en_title": "Rugshop Bohemian Stripe Non-Slip Runner Rug 2' x 8' Black",
-      "category": "Home",
-      "bullets": [
-        "Bohemian stripe lines design",
-        "Convenient 2 by 8 foot runner size",
-        "Features a non-slip backing"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0F1V92HD1?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T15:01:43+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
@@ -2024,21 +2099,6 @@
       "affiliate_url": "https://www.amazon.com/dp/B097NRJ12H?tag=dailysmar0dac-20",
       "created_at": "2026-12-06T02:26:12+00:00",
       "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0CNTM7HDT",
-      "en_title": "SharkBite Max 3/4 Inch 90 Degree Elbow",
-      "category": "Tools",
-      "bullets": [
-        "Compatible with PEX, CPVC, PE-RT, and HDPE",
-        "Reliable 3/4 inch 90 degree elbow design",
-        "Currently marked down on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CNTM7HDT?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T12:01:39+00:00",
-      "badge": "Price drop",
       "is_new": false,
       "featured": false
     },
@@ -2178,36 +2238,6 @@
       "featured": false
     },
     {
-      "asin": "B0DD3K5M2T",
-      "en_title": "Reincarnated as a Sword (Light Novel) Vol. 16",
-      "category": "Toys & Games",
-      "bullets": [
-        "Volume 16 of the light novel series",
-        "Engaging fantasy reading experience",
-        "Available now on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0DD3K5M2T?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T15:01:43+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B00YPLCZF8",
-      "en_title": "SmileGoods Mint Waxed Dental Floss 72 Pack",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Mint flavored waxed dental floss",
-        "Convenient 12-yard size per pack",
-        "Bulk 72 pack ideal for adults and patients"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B00YPLCZF8?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T12:01:39+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0CZNJJK3Z",
       "en_title": "Dolicer 4Pcs Artificial Monstera Indoor Outdoor Decor",
       "category": "Home",
@@ -2323,21 +2353,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B00CTUKHT8?tag=dailysmar0dac-20",
       "created_at": "2026-12-05T12:11:04+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B00FXBTAHK",
-      "en_title": "Drill America Dew Series Powerless Countersink 5/8-60",
-      "category": "Tools",
-      "bullets": [
-        "Dew Series tool from Drill America",
-        "Powerless countersink design",
-        "5/8-60 specification"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B00FXBTAHK?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T12:01:39+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
@@ -2523,21 +2538,6 @@
       "featured": false
     },
     {
-      "asin": "B000PSJCQA",
-      "en_title": "Sun",
-      "category": "Other",
-      "bullets": [
-        "Great product available now",
-        "Popular online find",
-        "Check today's price on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B000PSJCQA?tag=dailysmar0dac-20",
-      "created_at": "2026-12-03T12:01:39+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B08T8VPLQC",
       "en_title": "SHUNLI #5 Nylon Coil Zippers - Black Nickel Black",
       "category": "Home",
@@ -2610,21 +2610,6 @@
       "created_at": "2026-12-05T01:03:35+00:00",
       "badge": "Price drop",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0DV5D8JHF",
-      "en_title": "Songs For Swingin' Lovers! Vinyl LP",
-      "category": "Other",
-      "bullets": [
-        "Classic Frank Sinatra album on vinyl",
-        "Includes two bonus tracks",
-        "Great addition to any record collection"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0DV5D8JHF?tag=dailysmar0dac-20",
-      "created_at": "2026-12-07T13:44:16+00:00",
-      "badge": "Price drop",
-      "is_new": true,
       "featured": false
     },
     {
@@ -2758,6 +2743,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/1305577418?tag=dailysmar0dac-20",
       "created_at": "2026-12-04T08:00:55+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0DV5D8JHF",
+      "en_title": "Songs For Swingin' Lovers! Vinyl LP",
+      "category": "Other",
+      "bullets": [
+        "Classic Frank Sinatra album on vinyl",
+        "Includes two bonus tracks",
+        "Great addition to any record collection"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0DV5D8JHF?tag=dailysmar0dac-20",
+      "created_at": "2026-12-07T13:44:16+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
