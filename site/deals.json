@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-09T13:04-05:00",
+  "updated_et": "2026-12-09T16:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
     {
@@ -14,20 +14,6 @@
       "created_at": "2026-12-08T15:01:46+00:00",
       "badge": "Big price drop",
       "is_new": false,
-      "featured": true
-    },
-    {
-      "asin": "B07G7JLRRN",
-      "en_title": "Werther's Original Soft Caramels 2.22 oz",
-      "category": "Kitchen",
-      "bullets": [
-        "Classic Werther's Original flavor",
-        "Deliciously soft caramel texture",
-        "Convenient 2.22 oz package size"
-      ],
-      "created_at": "2026-12-08T18:42:57+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
       "featured": true
     },
     {
@@ -73,6 +59,76 @@
       "featured": true
     },
     {
+      "asin": "B07G7JLRRN",
+      "en_title": "Werther's Original Soft Caramels 2.22 oz",
+      "category": "Kitchen",
+      "bullets": [
+        "Classic Werther's Original flavor",
+        "Deliciously soft caramel texture",
+        "Convenient 2.22 oz package size"
+      ],
+      "created_at": "2026-12-08T18:42:57+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": true
+    },
+    {
+      "asin": "B000OM82J0",
+      "en_title": "SUPERthrive Vitamin Solution with Kelp, 4 fl oz",
+      "category": "Outdoors",
+      "bullets": [
+        "0.5-0-0 formula with kelp extract",
+        "For indoor and outdoor plants, houseplants, and trees",
+        "Helps reduce transplant and environmental shock"
+      ],
+      "created_at": "2026-12-09T21:01:27+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0C6FCKQML",
+      "en_title": "DREO Portable Electric Space Heater",
+      "category": "Home",
+      "bullets": [
+        "1500W PTC ceramic fast safety heat",
+        "Ultra-quiet 34dB operation for bedrooms and offices",
+        "Includes remote, 12-hour timer, and 5 modes"
+      ],
+      "created_at": "2026-12-09T21:01:24+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B09TKQCCKF",
+      "en_title": "24-Tube 12\" LED Outdoor Meteor Shower Christmas Lights (Blue)",
+      "category": "Home",
+      "bullets": [
+        "Features 24 tubes of 12-inch blue LED lights",
+        "Designed for outdoor holiday and Christmas decor",
+        "Applies eCoupon code TMWB2BCI at checkout"
+      ],
+      "created_at": "2026-12-09T21:01:14+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0CWPB9CZV",
+      "en_title": "2-Pk WYZE Cam v4 2.5K Wired Security Cameras",
+      "category": "Tech",
+      "bullets": [
+        "Sharp 2.5K resolution for clear video",
+        "Indoor and outdoor weather-resistant design",
+        "Color night vision for enhanced visibility"
+      ],
+      "created_at": "2026-12-09T21:01:05+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B08P5LRY37",
       "en_title": "ALESTOR 12-Outlet Surge Protector Power Strip with 4 USB Ports",
       "category": "Tech",
@@ -84,7 +140,7 @@
       "created_at": "2026-12-09T18:02:13+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0HC6D9TSL",
@@ -409,160 +465,6 @@
       "featured": false
     },
     {
-      "asin": "B0HG1KC6Q8",
-      "en_title": "Loovoo Women's Lightweight Moisture Wicking Athletic Jacket",
-      "category": "Fashion",
-      "bullets": [
-        "Lightweight, moisture-wicking fabric for comfort",
-        "Features a zip-up stand collar and practical side pockets",
-        "Designed for workouts, hiking, and outdoor sun protection"
-      ],
-      "created_at": "2026-12-08T21:01:54+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0HDRWMXD4",
-      "en_title": "Soothfeel Men's Straight Leg Lounge Cotton Sweatpants",
-      "category": "Fashion",
-      "bullets": [
-        "Features convenient zipper pockets for secure storage",
-        "Soft cotton material ideal for lounging, yoga, and athletics",
-        "Includes an adjustable drawstring for a comfortable fit"
-      ],
-      "created_at": "2026-12-08T21:01:47+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0F79PMNBR",
-      "en_title": "OLLY Calm Body Wash Eucalyptus Amber 17oz",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Infused with soothing eucalyptus and amber scent",
-        "Formulated with hydrating hyaluronic acid",
-        "Generous 17oz size for daily use"
-      ],
-      "created_at": "2026-12-08T21:01:31+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0BW2923K7",
-      "en_title": "Melissa & Doug Race Around the World Floor Puzzle",
-      "category": "Toys & Games",
-      "bullets": [
-        "48-piece educational floor puzzle",
-        "Features a colorful race around the world design",
-        "Engaging activity for kids"
-      ],
-      "created_at": "2026-12-08T21:01:30+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0GYW192NR",
-      "en_title": "JOYROOM Magnetic Fast Charging Desk Dock Stand for Apple Watch",
-      "category": "Tech",
-      "bullets": [
-        "Compatible with a wide range of Apple Watch models",
-        "Magnetic fast charging desk dock design",
-        "Sleek black finish for any desk or nightstand"
-      ],
-      "created_at": "2026-12-08T21:01:28+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0HGRC7QPL",
-      "en_title": "Frcdaunrs Cozy Long Sleeve Matching Christmas Pajama Set for Couples",
-      "category": "Fashion",
-      "bullets": [
-        "Soft blend of 95% polyester and 5% spandex for comfort",
-        "Complete matching top and bottom set for couples",
-        "Convenient elastic waistband and chest for a perfect fit"
-      ],
-      "created_at": "2026-12-08T18:43:18+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0H4V5B3Z1",
-      "en_title": "Totatuit Velour Velvet 2-Piece V-Neck Sweatsuit",
-      "category": "Fashion",
-      "bullets": [
-        "95% polyester and 5% spandex blend",
-        "Soft everyday wear relaxed fit jogger outfit",
-        "Includes a V-neck long sleeve pullover and pants"
-      ],
-      "created_at": "2026-12-08T18:43:11+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0B768Z27Z",
-      "en_title": "HASAGEI Thermal Running Hat Men's Skull Cap",
-      "category": "Fashion",
-      "bullets": [
-        "Ideal thermal running hat for men",
-        "Works great as a cycling cap under a helmet",
-        "Classic black skull cap design"
-      ],
-      "created_at": "2026-12-08T18:43:02+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0H9RSNF6Z",
-      "en_title": "Soundcore by Anker Q31i Adaptive Noise Cancelling Headphones",
-      "category": "Tech",
-      "bullets": [
-        "Adaptive noise cancelling technology filters out distractions",
-        "Enjoy up to 50 hours of playtime with ANC enabled",
-        "High-resolution wireless audio with LDAC support"
-      ],
-      "created_at": "2026-12-08T18:43:00+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0H7JY92ZD",
-      "en_title": "Smart Drawing Robot for Kids with 100 Drawing Cards & Markers",
-      "category": "Toys & Games",
-      "bullets": [
-        "Interactive voice guide makes learning to draw fun and engaging",
-        "Includes 100 drawing cards for endless creative possibilities",
-        "Reusable drawing board design saves paper and reduces mess"
-      ],
-      "created_at": "2026-12-08T18:42:58+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0C413LNCG",
-      "en_title": "World War Z - 4K Ultra HD + Blu-ray",
-      "category": "Tech",
-      "bullets": [
-        "Experience the thriller in stunning 4K Ultra HD quality",
-        "Includes both 4K UHD and Blu-ray discs for versatility",
-        "Currently on sale with a notable discount available"
-      ],
-      "created_at": "2026-12-08T21:01:25+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B08S3TX4LV",
       "en_title": "Sooyee 3-Tier Bead Organizer and Storage Box, Pink",
       "category": "Home",
@@ -591,6 +493,20 @@
       "featured": false
     },
     {
+      "asin": "1433300184",
+      "en_title": "El dinero cuenta: Grades 1-2 Reader's Theater",
+      "category": "Office",
+      "bullets": [
+        "Designed for grades 1-2 students",
+        "Focuses on fluency through reader's theater",
+        "Great educational resource for young learners"
+      ],
+      "created_at": "2026-12-09T09:01:30+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0G6GKB7WC",
       "en_title": "Bright And Shining",
       "category": "Home",
@@ -602,6 +518,146 @@
       "created_at": "2026-12-09T00:01:30+00:00",
       "badge": "Big price drop",
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0HG1KC6Q8",
+      "en_title": "Loovoo Women's Lightweight Moisture Wicking Athletic Jacket",
+      "category": "Fashion",
+      "bullets": [
+        "Lightweight, moisture-wicking fabric for comfort",
+        "Features a zip-up stand collar and practical side pockets",
+        "Designed for workouts, hiking, and outdoor sun protection"
+      ],
+      "created_at": "2026-12-08T21:01:54+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0HDRWMXD4",
+      "en_title": "Soothfeel Men's Straight Leg Lounge Cotton Sweatpants",
+      "category": "Fashion",
+      "bullets": [
+        "Features convenient zipper pockets for secure storage",
+        "Soft cotton material ideal for lounging, yoga, and athletics",
+        "Includes an adjustable drawstring for a comfortable fit"
+      ],
+      "created_at": "2026-12-08T21:01:47+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0F79PMNBR",
+      "en_title": "OLLY Calm Body Wash Eucalyptus Amber 17oz",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Infused with soothing eucalyptus and amber scent",
+        "Formulated with hydrating hyaluronic acid",
+        "Generous 17oz size for daily use"
+      ],
+      "created_at": "2026-12-08T21:01:31+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0BW2923K7",
+      "en_title": "Melissa & Doug Race Around the World Floor Puzzle",
+      "category": "Toys & Games",
+      "bullets": [
+        "48-piece educational floor puzzle",
+        "Features a colorful race around the world design",
+        "Engaging activity for kids"
+      ],
+      "created_at": "2026-12-08T21:01:30+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0GYW192NR",
+      "en_title": "JOYROOM Magnetic Fast Charging Desk Dock Stand for Apple Watch",
+      "category": "Tech",
+      "bullets": [
+        "Compatible with a wide range of Apple Watch models",
+        "Magnetic fast charging desk dock design",
+        "Sleek black finish for any desk or nightstand"
+      ],
+      "created_at": "2026-12-08T21:01:28+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0HGRC7QPL",
+      "en_title": "Frcdaunrs Cozy Long Sleeve Matching Christmas Pajama Set for Couples",
+      "category": "Fashion",
+      "bullets": [
+        "Soft blend of 95% polyester and 5% spandex for comfort",
+        "Complete matching top and bottom set for couples",
+        "Convenient elastic waistband and chest for a perfect fit"
+      ],
+      "created_at": "2026-12-08T18:43:18+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0H4V5B3Z1",
+      "en_title": "Totatuit Velour Velvet 2-Piece V-Neck Sweatsuit",
+      "category": "Fashion",
+      "bullets": [
+        "95% polyester and 5% spandex blend",
+        "Soft everyday wear relaxed fit jogger outfit",
+        "Includes a V-neck long sleeve pullover and pants"
+      ],
+      "created_at": "2026-12-08T18:43:11+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0B768Z27Z",
+      "en_title": "HASAGEI Thermal Running Hat Men's Skull Cap",
+      "category": "Fashion",
+      "bullets": [
+        "Ideal thermal running hat for men",
+        "Works great as a cycling cap under a helmet",
+        "Classic black skull cap design"
+      ],
+      "created_at": "2026-12-08T18:43:02+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0H9RSNF6Z",
+      "en_title": "Soundcore by Anker Q31i Adaptive Noise Cancelling Headphones",
+      "category": "Tech",
+      "bullets": [
+        "Adaptive noise cancelling technology filters out distractions",
+        "Enjoy up to 50 hours of playtime with ANC enabled",
+        "High-resolution wireless audio with LDAC support"
+      ],
+      "created_at": "2026-12-08T18:43:00+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0H7JY92ZD",
+      "en_title": "Smart Drawing Robot for Kids with 100 Drawing Cards & Markers",
+      "category": "Toys & Games",
+      "bullets": [
+        "Interactive voice guide makes learning to draw fun and engaging",
+        "Includes 100 drawing cards for endless creative possibilities",
+        "Reusable drawing board design saves paper and reduces mess"
+      ],
+      "created_at": "2026-12-08T18:42:58+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
       "featured": false
     },
     {
@@ -969,87 +1025,17 @@
       "featured": false
     },
     {
-      "asin": "B0GVYYS286",
-      "en_title": "Eraser 4K Ultra HD + Digital",
+      "asin": "B0C413LNCG",
+      "en_title": "World War Z - 4K Ultra HD + Blu-ray",
       "category": "Tech",
       "bullets": [
-        "Includes 4K Ultra HD and digital formats",
-        "Shipped free by Amazon",
-        "Sold by GRUV via Amazon"
+        "Experience the thriller in stunning 4K Ultra HD quality",
+        "Includes both 4K UHD and Blu-ray discs for versatility",
+        "Currently on sale with a notable discount available"
       ],
-      "created_at": "2026-12-06T12:08:29+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0HJCJJT3N",
-      "en_title": "roborock H60 Ultra-B Cordless Stick Vacuum Cleaner",
-      "category": "Home",
-      "bullets": [
-        "Up to 90 minutes of runtime",
-        "90-degree bendable tube for easy reach",
-        "Green LED dust detection for hard floors and carpets"
-      ],
-      "created_at": "2026-12-06T12:08:26+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0HJ9SNKPN",
-      "en_title": "Apple Watch Series 12 GPS 46mm Dark Bronze",
-      "category": "Tech",
-      "bullets": [
-        "46mm Dark Bronze Aluminum Case with Dark Bronze Milanese Loop",
-        "Includes health, fitness, and sleep tracking features",
-        "Built-in heart rate monitoring and safety capabilities"
-      ],
-      "created_at": "2026-12-06T12:08:21+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0CKTYP1JT",
-      "en_title": "Ninja Professional Blender 2.0 with 72oz Pitcher",
-      "category": "Kitchen",
-      "bullets": [
-        "1200W Total Crushing blades for powerful blending",
-        "Auto-iQ Crush program makes smoothies and frozen drinks easy",
-        "Features 4 speeds and dishwasher-safe parts for simple cleanup"
-      ],
-      "created_at": "2026-12-06T12:08:11+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0F1GC8RWK",
-      "en_title": "Shark CarpetXpert HairPro Cleaner",
-      "category": "Home",
-      "bullets": [
-        "Designed for carpets and area rugs",
-        "Perfect for pets and removing odor",
-        "Deep cleans dirt and picks up pet hair"
-      ],
-      "created_at": "2026-12-06T12:08:10+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0BXF7CN36",
-      "en_title": "Gnu High [ECM Luminessence Series] [LP]",
-      "category": "Tech",
-      "bullets": [
-        "Part of the ECM Luminessence Series",
-        "High-quality vinyl LP format",
-        "Currently discounted on Amazon"
-      ],
-      "created_at": "2026-12-08T18:42:57+00:00",
+      "created_at": "2026-12-08T21:01:25+00:00",
       "badge": "Big price drop",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -1090,34 +1076,6 @@
         "Durable black finish"
       ],
       "created_at": "2026-12-09T03:01:58+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0GW864ZPY",
-      "en_title": "Schwer Air-Skin A6 Ultra Lightweight Cut Resistant Work Gloves",
-      "category": "Tools",
-      "bullets": [
-        "A6 cut resistance with ultra lightweight design",
-        "Sandy nitrile coating provides secure wet and oil grip",
-        "Features touchscreen compatibility and reinforced thumb"
-      ],
-      "created_at": "2026-12-08T21:01:50+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0GHRPBH7Z",
-      "en_title": "Focemta Circuit Breaker Finder & Outlet Tester",
-      "category": "Tools",
-      "bullets": [
-        "Locates breakers fast for safe home electrical work",
-        "Features NCV detection 90-135V AC and tests GFCI outlets",
-        "Comes with a convenient case and adapters"
-      ],
-      "created_at": "2026-12-08T21:01:33+00:00",
       "badge": "Hot deal",
       "is_new": true,
       "featured": false
@@ -1190,6 +1148,48 @@
       "created_at": "2026-12-09T12:01:30+00:00",
       "badge": "Big price drop",
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0BXF7CN36",
+      "en_title": "Gnu High [ECM Luminessence Series] [LP]",
+      "category": "Tech",
+      "bullets": [
+        "Part of the ECM Luminessence Series",
+        "High-quality vinyl LP format",
+        "Currently discounted on Amazon"
+      ],
+      "created_at": "2026-12-08T18:42:57+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0GW864ZPY",
+      "en_title": "Schwer Air-Skin A6 Ultra Lightweight Cut Resistant Work Gloves",
+      "category": "Tools",
+      "bullets": [
+        "A6 cut resistance with ultra lightweight design",
+        "Sandy nitrile coating provides secure wet and oil grip",
+        "Features touchscreen compatibility and reinforced thumb"
+      ],
+      "created_at": "2026-12-08T21:01:50+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0GHRPBH7Z",
+      "en_title": "Focemta Circuit Breaker Finder & Outlet Tester",
+      "category": "Tools",
+      "bullets": [
+        "Locates breakers fast for safe home electrical work",
+        "Features NCV detection 90-135V AC and tests GFCI outlets",
+        "Comes with a convenient case and adapters"
+      ],
+      "created_at": "2026-12-08T21:01:33+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
       "featured": false
     },
     {
@@ -1319,20 +1319,6 @@
       "featured": false
     },
     {
-      "asin": "B07HQZN19K",
-      "en_title": "Unique Loom Chromatic Collection Area Rug, Light Blue, 7' x 10'",
-      "category": "Home",
-      "bullets": [
-        "Generous 7 by 10 foot size for living spaces",
-        "Beautiful light blue chromatic collection style",
-        "Adds a stylish accent to your home decor"
-      ],
-      "created_at": "2026-12-08T21:01:25+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B08HJ3P8QG",
       "en_title": "Eco-Friendly Paper Food Containers with Lids 8 oz 50-Sets",
       "category": "Kitchen",
@@ -1344,20 +1330,6 @@
       "created_at": "2026-12-07T02:39:32+00:00",
       "badge": "Big price drop",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B07G7T9RW3",
-      "en_title": "Pulverize Weed Brush and Vine Concentrate - 32 oz.",
-      "category": "Outdoors",
-      "bullets": [
-        "32 oz. weed and vine concentrate",
-        "Effective formula for tough weeds",
-        "Easy to mix and apply"
-      ],
-      "created_at": "2026-12-08T18:42:57+00:00",
-      "badge": "Price drop",
-      "is_new": true,
       "featured": false
     },
     {
@@ -1473,20 +1445,6 @@
       "featured": false
     },
     {
-      "asin": "B07GNSKGHK",
-      "en_title": "They Live [Blu-ray]",
-      "category": "Tech",
-      "bullets": [
-        "High-definition Blu-ray release of the classic sci-fi thriller",
-        "Experience the iconic cult film in crisp visual quality",
-        "A must-have addition for any classic movie collection"
-      ],
-      "created_at": "2026-12-08T18:42:57+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B0GBWX8HRJ",
       "en_title": "VEVOR Commercial Slushie Machine 6L Black",
       "category": "Kitchen",
@@ -1526,20 +1484,6 @@
       "created_at": "2026-12-08T18:01:32+00:00",
       "badge": "Price drop",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0BWFTD1BY",
-      "en_title": "Sun Zero Soho 2-Pack Energy Curtains, Gold, 54\" x 96\"",
-      "category": "Home",
-      "bullets": [
-        "Includes 2 panels measuring 54 inches wide by 96 inches long",
-        "Energy efficient design in a stylish gold color",
-        "Made by trusted brand Sun Zero"
-      ],
-      "created_at": "2026-12-08T18:42:57+00:00",
-      "badge": "Price drop",
-      "is_new": true,
       "featured": false
     },
     {
@@ -1599,6 +1543,20 @@
       "featured": false
     },
     {
+      "asin": "B0GGR59TGP",
+      "en_title": "AKLOT 24-Fret Electric Guitar Violet Venom",
+      "category": "Toys & Games",
+      "bullets": [
+        "Features 24 frets for extended playing range",
+        "Comes with essential accessories included",
+        "Striking Violet Venom finish"
+      ],
+      "created_at": "2026-12-09T09:01:30+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0G6GRF4B2",
       "en_title": "Avian-X LCD Feeder Hen Turkey",
       "category": "Outdoors",
@@ -1610,20 +1568,6 @@
       "created_at": "2026-12-09T00:01:30+00:00",
       "badge": "Price drop",
       "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0DJPPTNRG",
-      "en_title": "The Forge - DVD + Digital",
-      "category": "Other",
-      "bullets": [
-        "Includes both DVD and digital formats",
-        "Eligible for free shipping with Prime",
-        "Available now on Amazon"
-      ],
-      "created_at": "2026-12-06T12:08:31+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
       "featured": false
     },
     {
@@ -1711,17 +1655,17 @@
       "featured": false
     },
     {
-      "asin": "B08XF4XY91",
-      "en_title": "Drawlab Fired Up Monster Expansion",
+      "asin": "B0GGXJR28G",
+      "en_title": "Little Tikes Cape Cottage Playhouse - Red",
       "category": "Toys & Games",
       "bullets": [
-        "Exciting monster expansion pack for game night",
-        "Bring fresh challenges to your tabletop gaming",
-        "Great addition for fans of the base game"
+        "Features working doors and windows",
+        "Designed for boys and girls ages 3 and up",
+        "Classic red cottage design for outdoor or indoor play"
       ],
-      "created_at": "2026-12-06T20:41:00+00:00",
-      "badge": "Price drop",
-      "is_new": false,
+      "created_at": "2026-12-09T09:01:30+00:00",
+      "badge": null,
+      "is_new": true,
       "featured": false
     },
     {
@@ -1736,6 +1680,34 @@
       "created_at": "2026-12-09T00:01:30+00:00",
       "badge": null,
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0GHSHSXH4",
+      "en_title": "Tech21 Samsung Galaxy S26 Ultra Evoclear Case with Magnet",
+      "category": "Tech",
+      "bullets": [
+        "Designed specifically for the Samsung Galaxy S26 Ultra",
+        "Clear finish showcases the original design of your phone",
+        "Built-in magnet for seamless compatibility"
+      ],
+      "created_at": "2026-12-09T09:01:30+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B07HQZN19K",
+      "en_title": "Unique Loom Chromatic Collection Area Rug, Light Blue, 7' x 10'",
+      "category": "Home",
+      "bullets": [
+        "Generous 7 by 10 foot size for living spaces",
+        "Beautiful light blue chromatic collection style",
+        "Adds a stylish accent to your home decor"
+      ],
+      "created_at": "2026-12-08T21:01:25+00:00",
+      "badge": "Price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -1790,20 +1762,6 @@
         "Reliable replacement equipment part"
       ],
       "created_at": "2026-12-09T06:01:23+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B016X5I85O",
-      "en_title": "MiR Adjustable Weighted Vest, 40 lb",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Adds resistance to your workouts for better results",
-        "Fully adjustable weight for customized training",
-        "Durable design built for intense fitness routines"
-      ],
-      "created_at": "2026-12-08T18:42:57+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -1865,17 +1823,17 @@
       "featured": false
     },
     {
-      "asin": "B0C3VWYQS3",
-      "en_title": "ROOMTEC Dog Crate Furniture",
-      "category": "Pets",
+      "asin": "B07G7T9RW3",
+      "en_title": "Pulverize Weed Brush and Vine Concentrate - 32 oz.",
+      "category": "Outdoors",
       "bullets": [
-        "Dimensions measure 46 inches wide by 29 inches deep by 35.5 inches high",
-        "Stylish furniture design blends seamlessly with home decor",
-        "Functional dog crate offers a secure space for your pet"
+        "32 oz. weed and vine concentrate",
+        "Effective formula for tough weeds",
+        "Easy to mix and apply"
       ],
-      "created_at": "2026-12-08T21:01:25+00:00",
-      "badge": null,
-      "is_new": true,
+      "created_at": "2026-12-08T18:42:57+00:00",
+      "badge": "Price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -1889,6 +1847,20 @@
       ],
       "created_at": "2026-12-09T00:01:30+00:00",
       "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "1938093577",
+      "en_title": "Messi, Superstar: His Records, His Life, His Epic Awesomeness",
+      "category": "Other",
+      "bullets": [
+        "Comprehensive look at Messi's record-breaking career",
+        "Engaging biography detailing his life and journey",
+        "Perfect for fans of the legendary superstar"
+      ],
+      "created_at": "2026-12-09T12:01:30+00:00",
+      "badge": "Big price drop",
       "is_new": true,
       "featured": false
     },
@@ -1972,20 +1944,6 @@
         "Classic Safavieh Home Collection piece"
       ],
       "created_at": "2026-12-09T00:01:30+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B07FTZ1BDF",
-      "en_title": "Northwest Friday The 13th Woven Tapestry Blanket",
-      "category": "Home",
-      "bullets": [
-        "Measures 48 by 60 inches",
-        "Features Friday The 13th design",
-        "Great for home decor or lounging"
-      ],
-      "created_at": "2026-12-08T21:01:25+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -2089,17 +2047,31 @@
       "featured": false
     },
     {
-      "asin": "B07GP61PG9",
-      "en_title": "Sweet Home Collection 2 Pack Window Curtains White 84x50",
-      "category": "Home",
+      "asin": "1450505287",
+      "en_title": "The Market Timing Guide",
+      "category": "Office",
       "bullets": [
-        "Includes a convenient 2 pack of window curtains",
-        "Classic white color to match any room decor",
-        "Measures 84 inches by 50 inches in size"
+        "Learn the 5 building blocks of price development",
+        "Essential guide for understanding market timing",
+        "Improve your financial knowledge and strategy"
       ],
-      "created_at": "2026-12-08T21:01:25+00:00",
+      "created_at": "2026-12-09T09:01:30+00:00",
       "badge": null,
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B07GNSKGHK",
+      "en_title": "They Live [Blu-ray]",
+      "category": "Tech",
+      "bullets": [
+        "High-definition Blu-ray release of the classic sci-fi thriller",
+        "Experience the iconic cult film in crisp visual quality",
+        "A must-have addition for any classic movie collection"
+      ],
+      "created_at": "2026-12-08T18:42:57+00:00",
+      "badge": "Price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -2243,6 +2215,20 @@
       "featured": false
     },
     {
+      "asin": "B0BWFTD1BY",
+      "en_title": "Sun Zero Soho 2-Pack Energy Curtains, Gold, 54\" x 96\"",
+      "category": "Home",
+      "bullets": [
+        "Includes 2 panels measuring 54 inches wide by 96 inches long",
+        "Energy efficient design in a stylish gold color",
+        "Made by trusted brand Sun Zero"
+      ],
+      "created_at": "2026-12-08T18:42:57+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B08NMXZHPT",
       "en_title": "Hudson Baby Unisex Baby Long Sleeve Bodysuit",
       "category": "Fashion",
@@ -2313,6 +2299,20 @@
       "featured": false
     },
     {
+      "asin": "B016X5I85O",
+      "en_title": "MiR Adjustable Weighted Vest, 40 lb",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Adds resistance to your workouts for better results",
+        "Fully adjustable weight for customized training",
+        "Durable design built for intense fitness routines"
+      ],
+      "created_at": "2026-12-08T18:42:57+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B0DQQT35S1",
       "en_title": "Havoline 10W-30 Motor Oil, 6 Quarts",
       "category": "Automotive",
@@ -2327,6 +2327,20 @@
       "featured": false
     },
     {
+      "asin": "B0C3VWYQS3",
+      "en_title": "ROOMTEC Dog Crate Furniture",
+      "category": "Pets",
+      "bullets": [
+        "Dimensions measure 46 inches wide by 29 inches deep by 35.5 inches high",
+        "Stylish furniture design blends seamlessly with home decor",
+        "Functional dog crate offers a secure space for your pet"
+      ],
+      "created_at": "2026-12-08T21:01:25+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B0CZG5LB81",
       "en_title": "Rhode Island Novelty 8\" Rainbow Splatter Spider",
       "category": "Toys & Games",
@@ -2336,48 +2350,6 @@
         "Currently on sale on Amazon"
       ],
       "created_at": "2026-12-08T18:01:32+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B08XDQS6HP",
-      "en_title": "Bamboo Drawer Dividers 4-Pack, Black",
-      "category": "Home",
-      "bullets": [
-        "Set of 4 black bamboo drawer dividers",
-        "Ideal for organizing home and office drawers",
-        "Keep your drawers neat and clutter-free"
-      ],
-      "created_at": "2026-12-06T20:41:00+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "1264264844",
-      "en_title": "Basic Concepts in Pharmacology, Sixth Edition",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Covers essential drug class concepts",
-        "Sixth edition study guide",
-        "Great reference for students"
-      ],
-      "created_at": "2026-12-06T20:41:00+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B01MRYJVS1",
-      "en_title": "PRESTIGE Paints Exterior Paint Italian Roast",
-      "category": "Home",
-      "bullets": [
-        "Matched to Valspar Italian Roast color",
-        "Formulated for exterior painting projects",
-        "Now on a price drop on Amazon"
-      ],
-      "created_at": "2026-12-06T12:08:01+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2425,17 +2397,31 @@
       "featured": false
     },
     {
-      "asin": "B016XAOWNQ",
-      "en_title": "R1 Concepts Front Brake Kit for Acura MDX & RLX",
-      "category": "Automotive",
+      "asin": "B07FTZ1BDF",
+      "en_title": "Northwest Friday The 13th Woven Tapestry Blanket",
+      "category": "Home",
       "bullets": [
-        "Fits 2014-2020 Acura MDX and RLX models",
-        "Front brake kit replacement",
-        "Currently down 8.10% on Amazon"
+        "Measures 48 by 60 inches",
+        "Features Friday The 13th design",
+        "Great for home decor or lounging"
       ],
-      "created_at": "2026-12-08T18:42:57+00:00",
+      "created_at": "2026-12-08T21:01:25+00:00",
       "badge": null,
-      "is_new": true,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B07GP61PG9",
+      "en_title": "Sweet Home Collection 2 Pack Window Curtains White 84x50",
+      "category": "Home",
+      "bullets": [
+        "Includes a convenient 2 pack of window curtains",
+        "Classic white color to match any room decor",
+        "Measures 84 inches by 50 inches in size"
+      ],
+      "created_at": "2026-12-08T21:01:25+00:00",
+      "badge": null,
+      "is_new": false,
       "featured": false
     },
     {
@@ -2509,16 +2495,30 @@
       "featured": false
     },
     {
-      "asin": "1400345782",
-      "en_title": "Spurgeon and the Gospels: Leathersoft Comfort Print",
+      "asin": "099898406X",
+      "en_title": "Loving Completely: Creating Great Relationships",
       "category": "Other",
       "bullets": [
-        "Features a durable Leathersoft cover",
-        "Utilizes readable Comfort Print type",
-        "Focuses on Spurgeon and the Gospels"
+        "Guide for creating great relationships",
+        "Focuses on loving completely",
+        "Great resource for personal growth"
       ],
-      "created_at": "2026-12-06T20:41:00+00:00",
-      "badge": "Big price drop",
+      "created_at": "2026-12-09T09:01:30+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B016XAOWNQ",
+      "en_title": "R1 Concepts Front Brake Kit for Acura MDX & RLX",
+      "category": "Automotive",
+      "bullets": [
+        "Fits 2014-2020 Acura MDX and RLX models",
+        "Front brake kit replacement",
+        "Currently down 8.10% on Amazon"
+      ],
+      "created_at": "2026-12-08T18:42:57+00:00",
+      "badge": null,
       "is_new": false,
       "featured": false
     },
@@ -2691,6 +2691,20 @@
       "featured": false
     },
     {
+      "asin": "0998972894",
+      "en_title": "If Only I Knew Then What I Know Now",
+      "category": "Other",
+      "bullets": [
+        "Inspiring stories in women's own words",
+        "Engaging Volume 1 collection",
+        "Great addition to your reading list"
+      ],
+      "created_at": "2026-12-09T09:01:30+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "1137338830",
       "en_title": "The Politics of Social Cohesion",
       "category": "Other",
@@ -2715,20 +2729,6 @@
       ],
       "created_at": "2026-12-06T20:41:00+00:00",
       "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B01N5WR74A",
-      "en_title": "Albert Mangelsdorf And His Friends Audio",
-      "category": "Other",
-      "bullets": [
-        "Featuring Albert Mangelsdorf And His Friends",
-        "Great addition to your music collection",
-        "Available on Amazon"
-      ],
-      "created_at": "2026-12-06T12:08:01+00:00",
-      "badge": null,
       "is_new": false,
       "featured": false
     },
