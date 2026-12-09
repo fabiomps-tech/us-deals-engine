@@ -35,7 +35,6 @@ AFFILIATE_DISCLOSURE = (
 
 RSS_FEEDS = {
     "slickdeals_frontpage": "https://slickdeals.net/newsearch.php?mode=frontpage&searcharea=deals&searchin=first&rss=1",
-    "camelcamelcamel_top_drops": "https://camelcamelcamel.com/top_drops/feed",
     "slickdeals_amazon": "https://slickdeals.net/newsearch.php?q=amazon&searcharea=deals&searchin=first&rss=1",
 }
 

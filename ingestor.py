@@ -87,6 +87,19 @@ def find_asin(entry):
     return None
 
 
+_STALE_YEAR_RE = re.compile(r"\b(201\d|202[0-5])\b")
+_STALE_ITEM_RE = re.compile(r"\b(calendar|planner|diary|almanac)\b", re.I)
+
+
+def is_low_quality_title(title):
+    t = (title or "").strip()
+    if len(t) < 6:
+        return True
+    if _STALE_YEAR_RE.search(t) and _STALE_ITEM_RE.search(t):
+        return True
+    return False
+
+
 def plain(text, limit=1500):
     return re.sub(r"\s+", " ", TAG_RE.sub(" ", html.unescape(text or ""))).strip()[:limit]
 
@@ -103,10 +116,13 @@ def fetch():
             print(f"[fetch] {source}: erro {e}")
             continue
         for entry in feed.entries[:MAX_ITEMS_PER_FEED]:
+            title = plain(entry.get("title"), 300)
+            if is_low_quality_title(title):
+                continue
             asin = find_asin(entry)
             if not asin:
                 continue
-            if db.insert_raw(asin, source, plain(entry.get("title"), 300), plain(entry.get("summary")),
+            if db.insert_raw(asin, source, title, plain(entry.get("summary")),
                              entry.get("link", ""), clean_affiliate_url(asin)):
                 new += 1
     print(f"[fetch] {new} novos deals")

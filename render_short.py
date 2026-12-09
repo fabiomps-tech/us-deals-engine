@@ -504,7 +504,7 @@ def render_pin(item, dest):
 # ---------------------------------------------------------------- orquestração
 def youtube_description(item):
     return (f"{clean_narration(item['script'])}\n\n"
-            f"See today's deals: {SITE_URL}/\n\n"
+            f"See today's deals: {SITE_URL}/?asin={item['asin']}\n\n"
             "#ad #AmazonFinds #shorts\n"
             "As an Amazon Associate I earn from qualifying purchases. Prices and availability change; "
             "check the current price on Amazon.")
@@ -534,7 +534,7 @@ def render(limit=3):
             "youtube_title": f"{it['title']} #shorts #ad"[:100],
             "youtube_description": youtube_description(it) + (f"\n{it['bg_credit']} (illustrative)." if it.get("bg_credit") else ""),
             "pinterest_title": it["pinterest_title"][:100], "pinterest_desc": it["pinterest_desc"],
-            "link": f"{SITE_URL}/", "uploaded_youtube": manifest.get(it["asin"], {}).get("uploaded_youtube", False),
+            "link": f"{SITE_URL}/?asin={it['asin']}", "uploaded_youtube": manifest.get(it["asin"], {}).get("uploaded_youtube", False),
             "uploaded_pinterest": manifest.get(it["asin"], {}).get("uploaded_pinterest", False),
         }
         done += 1

@@ -5,14 +5,21 @@ from html import escape
 from zoneinfo import ZoneInfo
 
 import database as db
-from config import AFFILIATE_DISCLOSURE, BRAND_NAME, SITE_DIR, SITE_URL, US_TZ
+from config import AFFILIATE_DISCLOSURE, AMAZON_TAG, BRAND_NAME, SITE_DIR, SITE_URL, US_TZ
 
-PUBLIC_FIELDS = ("asin", "en_title", "category", "bullets", "affiliate_url", "created_at", "badge", "is_new", "featured")
+PUBLIC_FIELDS = ("asin", "en_title", "category", "bullets", "created_at", "badge", "is_new", "featured")
 
 import re
 from datetime import timedelta, timezone
 
 _DROP_RE = re.compile(r"down\s+([\d.]+)%", re.I)
+_STALE_YEAR_RE = re.compile(r"\b(201\d|202[0-5])\b")
+_STALE_ITEM_RE = re.compile(r"\b(calendar|planner|diary|almanac)\b", re.I)
+
+
+def _is_stale_deal(d):
+    title = f"{d.get('en_title') or ''} {d.get('raw_title') or ''}"
+    return bool(_STALE_YEAR_RE.search(title) and _STALE_ITEM_RE.search(title))
 _TOP_CONSUMER_CATEGORIES = {
     "Tech",
     "Home",
@@ -76,6 +83,13 @@ TEMPLATE = """<!DOCTYPE html>
   <p id="count" class="text-slate-500 text-sm mt-3"></p>
 </header>
 <main class="max-w-6xl mx-auto px-4 pb-16">
+  <section id="direct-pick" class="hidden mb-10">
+    <div class="flex items-end justify-between gap-3 mb-4">
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-amber-300">🎯 Featured from Video / Pin</h2>
+      <a href="./" class="text-xs text-slate-400 underline">Show all deals</a>
+    </div>
+    <div id="direct-card" class="grid gap-5 sm:grid-cols-1 max-w-xl"></div>
+  </section>
   <section id="top" class="mb-10">
     <div class="flex items-end justify-between gap-3 mb-4">
       <h2 class="text-2xl sm:text-3xl font-extrabold">🔥 Today's top deals</h2>
@@ -98,6 +112,12 @@ TEMPLATE = """<!DOCTYPE html>
 <script id="deals-data" type="application/json">__DATA__</script>
 <script>
 const deals = JSON.parse(document.getElementById('deals-data').textContent);
+const AMZ_TAG = "__AMZ_TAG__";
+function openDeal(asin) {
+  if (!asin) return;
+  const u = "https://www.amazon.com/dp/" + encodeURIComponent(asin) + "?tag=" + encodeURIComponent(AMZ_TAG);
+  window.open(u, "_blank", "noopener,noreferrer");
+}
 const grid = document.getElementById('grid'), q = document.getElementById('q'),
       cat = document.getElementById('cat'), count = document.getElementById('count'),
       empty = document.getElementById('empty');
@@ -127,8 +147,8 @@ function card(d, big) {
     </div>
     <h2 class="mt-3 ${big ? 'text-xl font-extrabold' : 'text-lg font-semibold'} leading-snug">${esc(d.en_title)}</h2>
     <ul class="mt-3 space-y-1 text-sm text-slate-300 list-disc list-inside flex-1">${(d.bullets||[]).map(b => `<li>${esc(b)}</li>`).join('')}</ul>
-    <a href="${esc(d.affiliate_url)}" target="_blank" rel="nofollow sponsored noopener"
-       class="mt-5 inline-block text-center rounded-xl bg-amber-400 text-slate-950 font-bold px-4 py-3 hover:bg-amber-300 ${big ? 'text-lg py-4' : ''}">${big ? 'See the deal on Amazon →' : 'Check Current Price on Amazon →'}</a>
+    <button type="button" data-asin="${esc(d.asin)}" onclick="openDeal(this.dataset.asin)"
+       class="mt-5 w-full cursor-pointer text-center rounded-xl bg-amber-400 text-slate-950 font-bold px-4 py-3 hover:bg-amber-300 ${big ? 'text-lg py-4' : ''}">${big ? 'See the deal on Amazon →' : 'Check Current Price on Amazon →'}</button>
     <span class="mt-2 text-[11px] text-slate-500 text-center">#ad · paid link</span>
   </article>`;
 }
@@ -143,6 +163,14 @@ function render() {
   grid.innerHTML = list.filter(d => !feat.includes(d)).map(d => card(d, false)).join('');
   count.textContent = `${list.length} deal${list.length === 1 ? '' : 's'}`;
   empty.classList.toggle('hidden', list.length > 0);
+}
+const targetAsin = (new URLSearchParams(window.location.search).get('asin') || '').trim().toUpperCase();
+if (targetAsin) {
+  const match = deals.find(d => String(d.asin || '').toUpperCase() === targetAsin);
+  if (match) {
+    document.getElementById('direct-card').innerHTML = card(match, true);
+    document.getElementById('direct-pick').classList.remove('hidden');
+  }
 }
 q.addEventListener('input', render); cat.addEventListener('change', render); render();
 </script>
@@ -183,7 +211,11 @@ def build():
     db.init_db()
     now = datetime.now(ZoneInfo(US_TZ))
     now_utc = datetime.now(timezone.utc)
-    ranked = sorted((_rank(d, now_utc) for d in db.ready_deals()), key=lambda d: d["_score"], reverse=True)
+    ranked = sorted(
+        (_rank(d, now_utc) for d in db.ready_deals() if not _is_stale_deal(d)),
+        key=lambda d: d["_score"],
+        reverse=True,
+    )
     for i, d in enumerate(ranked):
         d["featured"] = i < 6 and bool(d["badge"])
     deals = [{k: d.get(k) for k in PUBLIC_FIELDS} for d in ranked]
@@ -196,6 +228,7 @@ def build():
             .replace("__DISCLOSURE__", escape(AFFILIATE_DISCLOSURE))
             .replace("__UPDATED__", now.strftime("%b %d, %Y %I:%M %p"))
             .replace("__YEAR__", str(now.year))
+            .replace("__AMZ_TAG__", escape(AMAZON_TAG))
             .replace("__DATA__", data))
     (SITE_DIR / "index.html").write_text(page, encoding="utf-8")
     (SITE_DIR / "robots.txt").write_text(
