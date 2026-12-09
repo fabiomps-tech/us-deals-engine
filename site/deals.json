@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-09T09:10-05:00",
+  "updated_et": "2026-12-09T10:04-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
     {
@@ -13,7 +13,7 @@
       ],
       "created_at": "2026-12-08T15:01:46+00:00",
       "badge": "Big price drop",
-      "is_new": true,
+      "is_new": false,
       "featured": true
     },
     {
@@ -59,6 +59,104 @@
       "featured": true
     },
     {
+      "asin": "B0FF4MR97N",
+      "en_title": "Rammus Women's Straight Leg Jeans",
+      "category": "Fashion",
+      "bullets": [
+        "Stretchy and buttery-soft denim material",
+        "Comfortable pull-on design with high waist",
+        "Available in 28 and 30 inch lengths"
+      ],
+      "created_at": "2026-12-09T15:02:22+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0HF778V44",
+      "en_title": "Men's Lightweight Fleece-Lined Softshell Hooded Hiking Jacket",
+      "category": "Fashion",
+      "bullets": [
+        "Fleece-lined interior for extra warmth",
+        "Lightweight, breathable softshell material",
+        "Features a protective hood for hiking"
+      ],
+      "created_at": "2026-12-09T15:02:20+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0FM1RXRMJ",
+      "en_title": "NAPRE S40 Cordless Percussion Massage Gun, 3 Angles, 6 Heads",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Features three adjustable angles for targeted muscle relief.",
+        "Includes six interchangeable massage heads for customized therapy.",
+        "Cordless design provides convenient, portable recovery anywhere."
+      ],
+      "created_at": "2026-12-09T15:02:20+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0HB9HC2MW",
+      "en_title": "Soothfeel Men's Fleece Lined Water-Resistant Winter Golf Pants",
+      "category": "Fashion",
+      "bullets": [
+        "Cozy fleece-lined thermal fabric for extra warmth",
+        "Water-resistant design keeps you dry in light rain",
+        "Perfect for golf or outdoor activities in cold weather"
+      ],
+      "created_at": "2026-12-09T15:02:14+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0HF8G8ZZV",
+      "en_title": "Men's Fleece Lined Crewneck Pullover Sweatshirt",
+      "category": "Fashion",
+      "bullets": [
+        "Soft fleece lining for ultimate warmth",
+        "Classic crewneck design for a timeless look",
+        "Comfortable regular fit perfect for layering"
+      ],
+      "created_at": "2026-12-09T15:02:03+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0FPZPB2LT",
+      "en_title": "12-Day Assorted Hot Cocoa Advent Calendar Gift Box",
+      "category": "Kitchen",
+      "bullets": [
+        "Features 12 days of delicious assorted hot cocoa flavors",
+        "Beautifully packaged in a premium Christmas gift box",
+        "Perfect way to count down the holidays with a cozy treat"
+      ],
+      "created_at": "2026-12-09T15:01:49+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0G2STSGW3",
+      "en_title": "LEGO Star Wars Gingerbread AT-AT Walker Building Set",
+      "category": "Toys & Games",
+      "bullets": [
+        "Festive holiday-themed Star Wars building set",
+        "Features a fun gingerbread-style AT-AT design",
+        "Includes 697 pieces for an engaging build experience"
+      ],
+      "created_at": "2026-12-09T15:01:08+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0DM5ZMT2T",
       "en_title": "Zak Designs Sanrio Hello Kitty 19oz Stainless Steel Kids Water Bottle",
       "category": "Kitchen",
@@ -70,7 +168,7 @@
       "created_at": "2026-12-09T12:01:31+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0C8KJJPKF",
@@ -84,7 +182,7 @@
       "created_at": "2026-12-09T09:02:15+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0GMKR3PJ7",
@@ -395,90 +493,6 @@
       "featured": false
     },
     {
-      "asin": "B0DD2WLP66",
-      "en_title": "GRACE KARIN Women's Hooded Warm Winter Fleece Lined Parka",
-      "category": "Fashion",
-      "bullets": [
-        "Fleece-lined design provides maximum warmth in winter",
-        "Fixed hood with stylish faux fur trim keeps out the cold",
-        "Long length parka style offers extra coverage"
-      ],
-      "created_at": "2026-12-08T15:02:13+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0FP5R9BDZ",
-      "en_title": "GoPro LIT Hero Lightweight 4K60 Waterproof Action Camera",
-      "category": "Tech",
-      "bullets": [
-        "Ultra HD 4K60 video and crisp 12MP photos",
-        "Lightweight and compact waterproof design",
-        "Built-in light for versatile shooting"
-      ],
-      "created_at": "2026-12-08T15:02:10+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0HMX3GPZJ",
-      "en_title": "Blue Corset Mini Dress with Tie-Shoulder Bows",
-      "category": "Fashion",
-      "bullets": [
-        "Corset-inspired silhouette for a flattering look",
-        "Cute tie-shoulder bows and ruched detailing",
-        "Perfect summer graduation sundress in blue XXL"
-      ],
-      "created_at": "2026-12-08T15:01:59+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0HPBDM8C1",
-      "en_title": "Vesgantti 142\" 7-Seater Large Boneless Modular Couch",
-      "category": "Home",
-      "bullets": [
-        "Spacious 142-inch 7-seater modular design",
-        "Comfy boneless style seating for living rooms",
-        "Save 56% off with promo code BK00HNOL"
-      ],
-      "created_at": "2026-12-08T15:01:52+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0HTJ8R71W",
-      "en_title": "Vesgantti 118\" Boneless Corduroy Sofa",
-      "category": "Home",
-      "bullets": [
-        "Features a spacious 26-inch deep seat for ultimate comfort",
-        "Measures 80 inches wide with a stylish camel corduroy design",
-        "Save 50 percent off using the promo code at checkout"
-      ],
-      "created_at": "2026-12-08T15:01:49+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B09Q59321N",
-      "en_title": "Tribit StormBox Micro 2 Portable Speaker",
-      "category": "Tech",
-      "bullets": [
-        "Best-bang-for-the-buck portable speaker",
-        "Great for bikes and outdoor activities",
-        "Popular choice featured across Reddit"
-      ],
-      "created_at": "2026-12-08T15:01:47+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B0C413LNCG",
       "en_title": "World War Z - 4K Ultra HD + Blu-ray",
       "category": "Tech",
@@ -549,17 +563,87 @@
       "featured": false
     },
     {
-      "asin": "B00OCYPNIO",
-      "en_title": "Blazing Needles Double-Corded Cushion 20x8 Forest Green",
+      "asin": "B0DD2WLP66",
+      "en_title": "GRACE KARIN Women's Hooded Warm Winter Fleece Lined Parka",
+      "category": "Fashion",
+      "bullets": [
+        "Fleece-lined design provides maximum warmth in winter",
+        "Fixed hood with stylish faux fur trim keeps out the cold",
+        "Long length parka style offers extra coverage"
+      ],
+      "created_at": "2026-12-08T15:02:13+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0FP5R9BDZ",
+      "en_title": "GoPro LIT Hero Lightweight 4K60 Waterproof Action Camera",
+      "category": "Tech",
+      "bullets": [
+        "Ultra HD 4K60 video and crisp 12MP photos",
+        "Lightweight and compact waterproof design",
+        "Built-in light for versatile shooting"
+      ],
+      "created_at": "2026-12-08T15:02:10+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0HMX3GPZJ",
+      "en_title": "Blue Corset Mini Dress with Tie-Shoulder Bows",
+      "category": "Fashion",
+      "bullets": [
+        "Corset-inspired silhouette for a flattering look",
+        "Cute tie-shoulder bows and ruched detailing",
+        "Perfect summer graduation sundress in blue XXL"
+      ],
+      "created_at": "2026-12-08T15:01:59+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0HPBDM8C1",
+      "en_title": "Vesgantti 142\" 7-Seater Large Boneless Modular Couch",
       "category": "Home",
       "bullets": [
-        "Double-corded design for enhanced durability and style",
-        "Comes in a convenient set of two",
-        "Versatile 20\" x 8\" size in classic Forest Green"
+        "Spacious 142-inch 7-seater modular design",
+        "Comfy boneless style seating for living rooms",
+        "Save 56% off with promo code BK00HNOL"
       ],
-      "created_at": "2026-12-08T15:01:46+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
+      "created_at": "2026-12-08T15:01:52+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0HTJ8R71W",
+      "en_title": "Vesgantti 118\" Boneless Corduroy Sofa",
+      "category": "Home",
+      "bullets": [
+        "Features a spacious 26-inch deep seat for ultimate comfort",
+        "Measures 80 inches wide with a stylish camel corduroy design",
+        "Save 50 percent off using the promo code at checkout"
+      ],
+      "created_at": "2026-12-08T15:01:49+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B09Q59321N",
+      "en_title": "Tribit StormBox Micro 2 Portable Speaker",
+      "category": "Tech",
+      "bullets": [
+        "Best-bang-for-the-buck portable speaker",
+        "Great for bikes and outdoor activities",
+        "Popular choice featured across Reddit"
+      ],
+      "created_at": "2026-12-08T15:01:47+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
       "featured": false
     },
     {
@@ -885,34 +969,6 @@
       "featured": false
     },
     {
-      "asin": "B0FW4LT2G3",
-      "en_title": "Google Pixel 10 Pro XL 256GB - Obsidian (Renewed)",
-      "category": "Tech",
-      "bullets": [
-        "Stunning 6.8 inch Super Actua Display",
-        "Triple rear camera system for great photos",
-        "Fast-charging battery lasting over 24 hours"
-      ],
-      "created_at": "2026-12-05T20:40:20+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0080K3CHA",
-      "en_title": "You Can't Make This Stuff Up by Lee Gutkind",
-      "category": "Office",
-      "bullets": [
-        "Complete guide to writing creative nonfiction",
-        "Covers memoir and literary journalism",
-        "Written by expert author Lee Gutkind"
-      ],
-      "created_at": "2026-12-05T20:40:16+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0BXF7CN36",
       "en_title": "Gnu High [ECM Luminessence Series] [LP]",
       "category": "Tech",
@@ -1025,17 +1081,17 @@
       "featured": false
     },
     {
-      "asin": "B08S6122GX",
-      "en_title": "Sun Zero Easton Energy Saving Curtain Panel, Denim Blue",
+      "asin": "B00OCYPNIO",
+      "en_title": "Blazing Needles Double-Corded Cushion 20x8 Forest Green",
       "category": "Home",
       "bullets": [
-        "Energy saving design helps keep your room comfortable",
-        "Stylish denim blue color complements any decor",
-        "Compact 40 x 54 inch size fits standard windows"
+        "Double-corded design for enhanced durability and style",
+        "Comes in a convenient set of two",
+        "Versatile 20\" x 8\" size in classic Forest Green"
       ],
       "created_at": "2026-12-08T15:01:46+00:00",
       "badge": "Big price drop",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -1095,20 +1151,6 @@
       "featured": false
     },
     {
-      "asin": "B0HLKP2QT9",
-      "en_title": "Skil PWR CORE 20 Brushless 1/2-Inch Compact Impact Wrench Kit",
-      "category": "Tools",
-      "bullets": [
-        "Brushless motor provides compact and powerful performance",
-        "Includes 2.0Ah USB-C battery for convenient charging",
-        "Comes equipped with a 45W PD charger"
-      ],
-      "created_at": "2026-12-05T20:40:20+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B08FCN6QNS",
       "en_title": "Unique Loom Solid Shag Collection Area Rug, 4' 1",
       "category": "Home",
@@ -1132,20 +1174,6 @@
         "Great addition to any home kitchen"
       ],
       "created_at": "2026-12-06T12:08:01+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B07P6KYQ12",
-      "en_title": "Madison Park Spa Waffle 6-Piece Towel Set, Pink",
-      "category": "Home",
-      "bullets": [
-        "Made from 100% cotton with a 600 GSM weight",
-        "Includes a complete 6-piece set for your bathroom",
-        "Features a stylish spa waffle design in pink"
-      ],
-      "created_at": "2026-12-05T20:39:49+00:00",
       "badge": "Big price drop",
       "is_new": false,
       "featured": false
@@ -1221,6 +1249,20 @@
       "featured": false
     },
     {
+      "asin": "B08S6122GX",
+      "en_title": "Sun Zero Easton Energy Saving Curtain Panel, Denim Blue",
+      "category": "Home",
+      "bullets": [
+        "Energy saving design helps keep your room comfortable",
+        "Stylish denim blue color complements any decor",
+        "Compact 40 x 54 inch size fits standard windows"
+      ],
+      "created_at": "2026-12-08T15:01:46+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B08S55CFLC",
       "en_title": "Sun Zero Easton Blackout Energy Curtain Panel, 40x54, Barley",
       "category": "Home",
@@ -1244,20 +1286,6 @@
         "Adds a stylish accent to your home decor"
       ],
       "created_at": "2026-12-08T21:01:25+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B00X22C2IQ",
-      "en_title": "Hudson Baby Unisex Forest Animals Long Sleeve",
-      "category": "Fashion",
-      "bullets": [
-        "Cute forest animals design",
-        "Made for 12-18 month sizing",
-        "Soft and comfortable apparel"
-      ],
-      "created_at": "2026-12-08T15:01:46+00:00",
       "badge": "Price drop",
       "is_new": true,
       "featured": false
@@ -1300,20 +1328,6 @@
         "Check today's price to save money"
       ],
       "created_at": "2026-12-09T12:01:30+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B00M3SNIQK",
-      "en_title": "Gibson Athletic Gymnastics Wristbands (Set of 2), Pink",
-      "category": "Outdoors",
-      "bullets": [
-        "Set of two pink gymnastics wristbands",
-        "Designed for athletic and gymnastics use",
-        "Comes in a convenient two-pack"
-      ],
-      "created_at": "2026-12-08T15:01:46+00:00",
       "badge": "Price drop",
       "is_new": true,
       "featured": false
@@ -1459,20 +1473,6 @@
       "featured": false
     },
     {
-      "asin": "B092RK8DXV",
-      "en_title": "Green Bay Packers Sherpa Colorblend Cup Sole Slippers - Womens Large",
-      "category": "Fashion",
-      "bullets": [
-        "Features Green Bay Packers team colors and design",
-        "Cozy sherpa lining for ultimate warmth and comfort",
-        "Durable cup sole for indoor and outdoor wear"
-      ],
-      "created_at": "2026-12-08T15:01:46+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B0BWFTD1BY",
       "en_title": "Sun Zero Soho 2-Pack Energy Curtains, Gold, 54\" x 96\"",
       "category": "Home",
@@ -1510,6 +1510,20 @@
         "Comes in a handy 2 pack set"
       ],
       "created_at": "2026-12-09T00:01:30+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0BF18NBH6",
+      "en_title": "Mizuno Standard Crossed Clubs Meshback Hat, Pearl Blue",
+      "category": "Fashion",
+      "bullets": [
+        "Classic meshback design for breathability",
+        "Stylish Pearl Blue colorway",
+        "One size fits all for a comfortable, versatile fit"
+      ],
+      "created_at": "2026-12-09T12:01:30+00:00",
       "badge": "Price drop",
       "is_new": true,
       "featured": false
@@ -1566,20 +1580,6 @@
         "Available now on Amazon"
       ],
       "created_at": "2026-12-06T12:08:31+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B00CK8CJLS",
-      "en_title": "The Big Book of Christmas Mysteries",
-      "category": "Other",
-      "bullets": [
-        "Edited by Otto Penzler",
-        "Vintage Crime/Black Lizard edition",
-        "The most complete collection of holiday mysteries"
-      ],
-      "created_at": "2026-12-05T20:40:09+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false
@@ -1725,6 +1725,20 @@
       "featured": false
     },
     {
+      "asin": "B00X22C2IQ",
+      "en_title": "Hudson Baby Unisex Forest Animals Long Sleeve",
+      "category": "Fashion",
+      "bullets": [
+        "Cute forest animals design",
+        "Made for 12-18 month sizing",
+        "Soft and comfortable apparel"
+      ],
+      "created_at": "2026-12-08T15:01:46+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B01HQKSXJG",
       "en_title": "Champro Shoulder Pad T-Hooks 1 Inch",
       "category": "Outdoors",
@@ -1778,6 +1792,20 @@
       "created_at": "2026-12-06T20:41:00+00:00",
       "badge": "Price drop",
       "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0BFBCKGP6",
+      "en_title": "L'ANZA Healing Curls Curly Hair Shampoo, 33.8 Fl Oz",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Specifically formulated for curly hair types",
+        "Large 33.8 fluid ounce salon-sized bottle",
+        "Helps hydrate and nourish curls for better definition"
+      ],
+      "created_at": "2026-12-09T12:01:30+00:00",
+      "badge": null,
+      "is_new": true,
       "featured": false
     },
     {
@@ -1848,6 +1876,34 @@
       "created_at": "2026-12-08T04:28:54+00:00",
       "badge": "Price drop",
       "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B00M3SNIQK",
+      "en_title": "Gibson Athletic Gymnastics Wristbands (Set of 2), Pink",
+      "category": "Outdoors",
+      "bullets": [
+        "Set of two pink gymnastics wristbands",
+        "Designed for athletic and gymnastics use",
+        "Comes in a convenient two-pack"
+      ],
+      "created_at": "2026-12-08T15:01:46+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "1950508641",
+      "en_title": "Accelerate: The Science of Lean Software and DevOps",
+      "category": "Office",
+      "bullets": [
+        "Learn the science behind high-performing technology organizations.",
+        "Data-driven insights for improving software delivery performance.",
+        "Essential reading for developers and IT leadership teams."
+      ],
+      "created_at": "2026-12-09T12:01:30+00:00",
+      "badge": null,
+      "is_new": true,
       "featured": false
     },
     {
@@ -2089,6 +2145,20 @@
       "featured": false
     },
     {
+      "asin": "B0BF5RCZTJ",
+      "en_title": "Sharpie S-Gel Gel Pens, Black Ink, 8 Count",
+      "category": "Office",
+      "bullets": [
+        "Features intense black gel ink for bold writing",
+        "No-smear, no-bleed technology for professional results",
+        "Contoured rubber grip for comfortable writing sessions"
+      ],
+      "created_at": "2026-12-09T12:01:30+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0BCR82PTR",
       "en_title": "Gamma Sports Photon Outdoor Pickleballs, 3-Pack",
       "category": "Outdoors",
@@ -2126,6 +2196,20 @@
         "Great addition to your game collection"
       ],
       "created_at": "2026-12-06T20:41:00+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B092RK8DXV",
+      "en_title": "Green Bay Packers Sherpa Colorblend Cup Sole Slippers - Womens Large",
+      "category": "Fashion",
+      "bullets": [
+        "Features Green Bay Packers team colors and design",
+        "Cozy sherpa lining for ultimate warmth and comfort",
+        "Durable cup sole for indoor and outdoor wear"
+      ],
+      "created_at": "2026-12-08T15:01:46+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
@@ -2184,20 +2268,6 @@
       "created_at": "2026-12-09T05:54:18+00:00",
       "badge": "Price drop",
       "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B083R2BM1P",
-      "en_title": "Hyleys Slim Tea Goji Berry Detox 25 Bags 12 Pack",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Includes 12 packs of 25 tea bags each",
-        "Formulated with goji berry for wellness support",
-        "Convenient tea bag format for easy daily brewing"
-      ],
-      "created_at": "2026-12-05T20:39:49+00:00",
-      "badge": null,
-      "is_new": false,
       "featured": false
     },
     {
@@ -2313,34 +2383,6 @@
       "featured": false
     },
     {
-      "asin": "B0CZNJJK3Z",
-      "en_title": "Dolicer 4Pcs Artificial Monstera Indoor Outdoor Decor",
-      "category": "Home",
-      "bullets": [
-        "Includes 4 artificial Monstera plants",
-        "Suitable for both indoor and outdoor decor",
-        "Great for party or home decoration"
-      ],
-      "created_at": "2026-12-05T20:39:49+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B097G4XYXG",
-      "en_title": "Hudson Baby Long Sleeve Sleep Sack, Pink Star, 0-6 Months",
-      "category": "Fashion",
-      "bullets": [
-        "Cozy long sleeve design for bedtime",
-        "Cute pink star pattern for baby",
-        "Fits infants aged 0 to 6 months"
-      ],
-      "created_at": "2026-12-06T02:26:12+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B09M7RGTS5",
       "en_title": "100% Racecraft 2 Mountain Bike Eyewear",
       "category": "Outdoors",
@@ -2355,20 +2397,6 @@
       "featured": false
     },
     {
-      "asin": "B09NC92GCF",
-      "en_title": "OX Tools Pro Dynamic Nylon Tape",
-      "category": "Tools",
-      "bullets": [
-        "Durable nylon construction for tough jobs",
-        "Features UV and water resistance",
-        "Reliable performance from OX Tools"
-      ],
-      "created_at": "2026-12-06T02:26:12+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B09M4697FK",
       "en_title": "16 Paw Print Pet Sympathy Cards",
       "category": "Pets",
@@ -2376,20 +2404,6 @@
         "Pack of 16 paw print sympathy cards",
         "Ideal for veterinarians and boarding facilities",
         "Thoughtful way to reach out to pet owners"
-      ],
-      "created_at": "2026-12-06T02:26:12+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0942YBJTM",
-      "en_title": "Under Armour Men's Standard White and Black Small Tall Apparel",
-      "category": "Fashion",
-      "bullets": [
-        "Under Armour men's standard apparel piece",
-        "Color combination in white and black",
-        "Size small tall for a comfortable fit"
       ],
       "created_at": "2026-12-06T02:26:12+00:00",
       "badge": null,
@@ -2649,6 +2663,20 @@
       "featured": false
     },
     {
+      "asin": "1947237179",
+      "en_title": "Tucker Lake Chronicle: Thirteen Months in the North Woods",
+      "category": "Other",
+      "bullets": [
+        "Chronicles thirteen months in the North Woods",
+        "Engaging narrative for nature and outdoors lovers",
+        "Available now on Amazon"
+      ],
+      "created_at": "2026-12-09T12:01:30+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "1137338830",
       "en_title": "The Politics of Social Cohesion",
       "category": "Other",
@@ -2691,20 +2719,6 @@
       "featured": false
     },
     {
-      "asin": "B096LQKRB8",
-      "en_title": "La Cruzada (Bone White Vinyl)",
-      "category": "Other",
-      "bullets": [
-        "Bone white vinyl edition",
-        "Add La Cruzada to your collection",
-        "Check today's price on Amazon"
-      ],
-      "created_at": "2026-12-06T02:26:12+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B01N5WR74A",
       "en_title": "Albert Mangelsdorf And His Friends Audio",
       "category": "Other",
@@ -2714,20 +2728,6 @@
         "Available on Amazon"
       ],
       "created_at": "2026-12-06T12:08:01+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0CKZ6BGPF",
-      "en_title": "Norse Paganism & Mythology Ultimate Guide",
-      "category": "Other",
-      "bullets": [
-        "Explore Norse paganism and mythology",
-        "Integrate ancient traditions into daily life",
-        "Comprehensive guide for mythology enthusiasts"
-      ],
-      "created_at": "2026-12-05T20:39:49+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
