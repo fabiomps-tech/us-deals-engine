@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-08T19:02-05:00",
+  "updated_et": "2026-12-08T22:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
     {
@@ -28,6 +28,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B07G7JLRRN?tag=dailysmar0dac-20",
       "created_at": "2026-12-08T18:42:57+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B09S328ZWV",
+      "en_title": "Riddell Men's Integrated Football Pants, Black, Medium",
+      "category": "Outdoors",
+      "bullets": [
+        "Men's integrated football pants in black",
+        "Medium size for a comfortable athletic fit",
+        "Features built-in pads for convenience"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B09S328ZWV?tag=dailysmar0dac-20",
+      "created_at": "2026-12-09T03:01:34+00:00",
       "badge": "Big price drop",
       "is_new": true,
       "featured": true
@@ -63,6 +78,36 @@
       "featured": true
     },
     {
+      "asin": "B0FL2YK8SR",
+      "en_title": "Converse Unisex Adult Chuck Relaxed Cap",
+      "category": "Fashion",
+      "bullets": [
+        "Classic Converse branding detail",
+        "Relaxed, comfortable fit",
+        "Versatile everyday style"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0FL2YK8SR?tag=dailysmar0dac-20",
+      "created_at": "2026-12-09T03:01:39+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B07TKNGMJW",
+      "en_title": "The Addams Family / Addams Family Values Blu-ray Collection",
+      "category": "Toys & Games",
+      "bullets": [
+        "Includes two classic Addams Family movies",
+        "Brand new Blu-ray movie collection",
+        "Great option if you are tired of waiting for streaming"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B07TKNGMJW?tag=dailysmar0dac-20",
+      "created_at": "2026-12-09T03:01:37+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0HG1KC6Q8",
       "en_title": "Loovoo Women's Lightweight Moisture Wicking Athletic Jacket",
       "category": "Fashion",
@@ -75,7 +120,7 @@
       "created_at": "2026-12-08T21:01:54+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0HDRWMXD4",
@@ -90,7 +135,7 @@
       "created_at": "2026-12-08T21:01:47+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0F79PMNBR",
@@ -978,126 +1023,6 @@
       "featured": false
     },
     {
-      "asin": "B00J7ODICM",
-      "en_title": "Rice Chex Gluten-Free Breakfast Cereal 12 oz",
-      "category": "Kitchen",
-      "bullets": [
-        "Gluten free breakfast cereal option",
-        "12 oz box size",
-        "Great for making holiday Chex mix"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B00J7ODICM?tag=dailysmar0dac-20",
-      "created_at": "2026-12-04T03:01:46+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0HRVHQMBH",
-      "en_title": "Etunsia Vacuum Sealer Machine with Built-In Cutter",
-      "category": "Kitchen",
-      "bullets": [
-        "Dry and moist modes with double seal",
-        "Convenient built-in cutter included",
-        "External hose works for jars and canisters"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0HRVHQMBH?tag=dailysmar0dac-20",
-      "created_at": "2026-12-04T03:01:38+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0HHNSX9MB",
-      "en_title": "Vtiisamao 4K Night Vision Goggles with 5000mAh Battery",
-      "category": "Tech",
-      "bullets": [
-        "Captures 4K video for clear nighttime viewing",
-        "Includes a long-lasting 5000mAh battery",
-        "Comes ready to use with a 32GB TF card"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0HHNSX9MB?tag=dailysmar0dac-20",
-      "created_at": "2026-12-04T03:01:38+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0G1YRBGVM",
-      "en_title": "TP-Link 9-in-1 USB-C Hub with 4K HDMI & Ethernet",
-      "category": "Tech",
-      "bullets": [
-        "Features 4K at 60Hz HDMI and Gigabit Ethernet",
-        "Supports 100W Power Delivery pass-through charging",
-        "Includes SD and microSD card slots plus multiple USB ports"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0G1YRBGVM?tag=dailysmar0dac-20",
-      "created_at": "2026-12-04T03:01:37+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0DWJVCXWF",
-      "en_title": "Cooler Master SickleFlow Edge 240 aRGB Liquid Cooler Fan",
-      "category": "Tech",
-      "bullets": [
-        "240mm single-frame liquid cooler fan design",
-        "PWM speeds up to 2,050 RPM for cooling performance",
-        "Features convenient single modular cable and aRGB"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0DWJVCXWF?tag=dailysmar0dac-20",
-      "created_at": "2026-12-04T03:01:37+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0F2GMSL4W",
-      "en_title": "Space Adventure Cobra: The Awakening - Nintendo Switch",
-      "category": "Toys & Games",
-      "bullets": [
-        "Available for Nintendo Switch",
-        "Clip the coupon on the product page",
-        "Free shipping with Prime"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0F2GMSL4W?tag=dailysmar0dac-20",
-      "created_at": "2026-12-04T03:01:37+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0F2GNXY2P",
-      "en_title": "Space Adventure Cobra: The Awakening - PlayStation 5",
-      "category": "Toys & Games",
-      "bullets": [
-        "Available for PlayStation 5",
-        "Clip the coupon on the product page for the deal",
-        "Free shipping with Prime or on orders of $35 or more"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0F2GNXY2P?tag=dailysmar0dac-20",
-      "created_at": "2026-12-04T03:01:37+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0G2SZ2V3L",
-      "en_title": "LEGO Baby Elephant in the Sky 40814 Building Set",
-      "category": "Toys & Games",
-      "bullets": [
-        "Features 402 pieces for adults and ages 18 and up",
-        "Great room decor for new parents and nurseries",
-        "Wonderful gift idea for baby showers for a boy or girl"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0G2SZ2V3L?tag=dailysmar0dac-20",
-      "created_at": "2026-12-04T03:01:37+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0DH4BCVX6",
       "en_title": "Delta Children Gourmet All-in-One Kitchen",
       "category": "Kitchen",
@@ -1124,6 +1049,21 @@
       "affiliate_url": "https://www.amazon.com/dp/B0BXF7CN36?tag=dailysmar0dac-20",
       "created_at": "2026-12-08T18:42:57+00:00",
       "badge": "Big price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0CS8FFC1W",
+      "en_title": "Leviton 50 Amp EV Charging Receptacle Outlet",
+      "category": "Tools",
+      "bullets": [
+        "Heavy duty 50 amp capacity",
+        "Designed for EV charging needs",
+        "Durable black finish"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0CS8FFC1W?tag=dailysmar0dac-20",
+      "created_at": "2026-12-09T03:01:58+00:00",
+      "badge": "Hot deal",
       "is_new": true,
       "featured": false
     },
@@ -1413,6 +1353,21 @@
       "featured": false
     },
     {
+      "asin": "B0BBT3NCF8",
+      "en_title": "Belkin TemperedGlass iPhone 14 with Easy Align Tray",
+      "category": "Tech",
+      "bullets": [
+        "Precision engineered 9H hardness tested glass",
+        "Includes Easy Align tray for smooth, bubble-free application",
+        "Retains crystal clear display clarity and touch sensitivity"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0BBT3NCF8?tag=dailysmar0dac-20",
+      "created_at": "2026-12-09T03:01:34+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0GBXYLYSL",
       "en_title": "L. Ultra Thin Pads with Wings, 32 Count",
       "category": "Health & Beauty",
@@ -1573,6 +1528,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B00M3SNIQK?tag=dailysmar0dac-20",
       "created_at": "2026-12-08T15:01:46+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B09QLB1MDK",
+      "en_title": "Department 56 Accessories Figurine",
+      "category": "Home",
+      "bullets": [
+        "Multicolor figurine accessory",
+        "Compact 1.25 inch size",
+        "Part of the Department 56 collection"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B09QLB1MDK?tag=dailysmar0dac-20",
+      "created_at": "2026-12-09T03:01:34+00:00",
       "badge": "Price drop",
       "is_new": true,
       "featured": false
@@ -1758,6 +1728,21 @@
       "featured": false
     },
     {
+      "asin": "B09RTJ958D",
+      "en_title": "PUMA teamRise Jersey White Black Large",
+      "category": "Fashion",
+      "bullets": [
+        "Authentic PUMA teamRise design",
+        "Clean white and black colorway",
+        "Comfortable Large fit for sports"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B09RTJ958D?tag=dailysmar0dac-20",
+      "created_at": "2026-12-09T03:01:34+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B08XF4XY91",
       "en_title": "Drawlab Fired Up Monster Expansion",
       "category": "Toys & Games",
@@ -1908,6 +1893,21 @@
       "featured": false
     },
     {
+      "asin": "B09RLQG1LZ",
+      "en_title": "Applaws Natural Wet Cat Food Crab in Broth 24-Pack",
+      "category": "Pets",
+      "bullets": [
+        "Includes twenty-four 5.5oz cans",
+        "Made with natural ingredients",
+        "Crab in broth recipe"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B09RLQG1LZ?tag=dailysmar0dac-20",
+      "created_at": "2026-12-09T03:01:34+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0GFGCHG1Q",
       "en_title": "Cholula Cremosa Sauce, Cotija and More, 8 fl oz (Pack of 6)",
       "category": "Kitchen",
@@ -1968,6 +1968,51 @@
       "featured": false
     },
     {
+      "asin": "B0B7Z4SWQS",
+      "en_title": "Fruit of the Loom Men's Eversoft Sweatpants, Maroon, X-Large",
+      "category": "Fashion",
+      "bullets": [
+        "Comfortable men's sweatpants",
+        "Rich maroon color",
+        "X-Large size"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0B7Z4SWQS?tag=dailysmar0dac-20",
+      "created_at": "2026-12-09T03:01:34+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B09QV48L5L",
+      "en_title": "Case-Mate BLOX Square Case for 6.8 Inch in Black Gold Marble",
+      "category": "Tech",
+      "bullets": [
+        "Modern square case design",
+        "Fits 6.8 inch device sizes",
+        "Stylish black gold marble finish"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B09QV48L5L?tag=dailysmar0dac-20",
+      "created_at": "2026-12-09T03:01:34+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B09V9R3QX7",
+      "en_title": "Junk Food Unisex Adult NFL Team Lightweight T-Shirt",
+      "category": "Fashion",
+      "bullets": [
+        "Unisex adult sizing for a comfortable fit",
+        "Lightweight t-shirt design for everyday wear",
+        "Features NFL team graphics in black"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B09V9R3QX7?tag=dailysmar0dac-20",
+      "created_at": "2026-12-09T03:01:34+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B00513XJ9K",
       "en_title": "SAFAVIEH Kids Wool Area Rug 6x Novelty Ivory & Multi",
       "category": "Home",
@@ -1993,21 +2038,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0813TN2L2?tag=dailysmar0dac-20",
       "created_at": "2026-12-05T20:39:49+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "131933203X",
-      "en_title": "The Everyday Writer",
-      "category": "Office",
-      "bullets": [
-        "Reliable tool for all your daily writing needs",
-        "Great addition to your desk or workspace",
-        "Check today's price on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/131933203X?tag=dailysmar0dac-20",
-      "created_at": "2026-12-04T08:00:55+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
@@ -2070,6 +2100,21 @@
       "created_at": "2026-12-07T13:44:16+00:00",
       "badge": "Price drop",
       "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0B722TCWZ",
+      "en_title": "Primitives by Kathy Collectible Critter Bat Mouse",
+      "category": "Home",
+      "bullets": [
+        "Adorable Halloween collectible design",
+        "Features a charming bat mouse look",
+        "Fun seasonal decor addition"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0B722TCWZ?tag=dailysmar0dac-20",
+      "created_at": "2026-12-09T03:01:34+00:00",
+      "badge": null,
+      "is_new": true,
       "featured": false
     },
     {
@@ -2250,36 +2295,6 @@
       "created_at": "2026-12-09T00:01:30+00:00",
       "badge": "Price drop",
       "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "1119165962",
-      "en_title": "Framing Community Disaster Resilience",
-      "category": "Office",
-      "bullets": [
-        "Comprehensive guide on community disaster resilience",
-        "Essential reading for planning and preparedness",
-        "Available now with a price drop on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1119165962?tag=dailysmar0dac-20",
-      "created_at": "2026-12-04T08:00:55+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "1119982847",
-      "en_title": "Modern Etiquette For Dummies",
-      "category": "Office",
-      "bullets": [
-        "Navigate social situations with confidence",
-        "Practical advice for modern scenarios",
-        "Easy-to-read guide format"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1119982847?tag=dailysmar0dac-20",
-      "created_at": "2026-12-04T08:00:55+00:00",
-      "badge": null,
-      "is_new": false,
       "featured": false
     },
     {
@@ -2534,21 +2549,6 @@
       "affiliate_url": "https://www.amazon.com/dp/B09NC92GCF?tag=dailysmar0dac-20",
       "created_at": "2026-12-06T02:26:12+00:00",
       "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "1138020265",
-      "en_title": "Universities in the Knowledge Society (Studies in Higher Education)",
-      "category": "Office",
-      "bullets": [
-        "Explores the role of universities in the knowledge society",
-        "Part of the reputable Studies in Higher Education series",
-        "Essential reading for researchers and students"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/1138020265?tag=dailysmar0dac-20",
-      "created_at": "2026-12-04T08:00:55+00:00",
-      "badge": null,
       "is_new": false,
       "featured": false
     },
