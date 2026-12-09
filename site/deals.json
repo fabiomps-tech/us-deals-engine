@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-09T10:04-05:00",
+  "updated_et": "2026-12-09T13:04-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
     {
@@ -59,6 +59,118 @@
       "featured": true
     },
     {
+      "asin": "B0BGV6RBQF",
+      "en_title": "Under Armour Men's Rival Fleece Hoodie, Black/White, X-Large",
+      "category": "Fashion",
+      "bullets": [
+        "Soft, warm fleece material for all-day comfort",
+        "Durable construction perfect for layering",
+        "Classic athletic design with a comfortable fit"
+      ],
+      "created_at": "2026-12-09T12:01:30+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B08P5LRY37",
+      "en_title": "ALESTOR 12-Outlet Surge Protector Power Strip with 4 USB Ports",
+      "category": "Tech",
+      "bullets": [
+        "Features 12 wide-spaced AC outlets for bulky plugs",
+        "Includes 4 high-speed USB charging ports",
+        "6-foot heavy-duty extension cord with 2700 Joules protection"
+      ],
+      "created_at": "2026-12-09T18:02:13+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0HC6D9TSL",
+      "en_title": "iSpring RO10001F Tankless Reverse Osmosis Water Filter",
+      "category": "Kitchen",
+      "bullets": [
+        "Fills 8 oz in just 6 seconds",
+        "High capacity 1000 GPD under sink RO system",
+        "Features an all-in-one composite filter and reminder"
+      ],
+      "created_at": "2026-12-09T18:02:13+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B09Y5HNTW3",
+      "en_title": "KIRUNDO Women's Summer Casual Short Sleeve Jumpsuit",
+      "category": "Fashion",
+      "bullets": [
+        "Lightweight and breathable summer fabric",
+        "Casual short sleeve design for everyday wear",
+        "Versatile style perfect for warm weather"
+      ],
+      "created_at": "2026-12-09T18:02:00+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0FFGYD967",
+      "en_title": "PrinStory Womens Ribbed Pajama Set",
+      "category": "Fashion",
+      "bullets": [
+        "Includes long sleeve top and pants",
+        "Features convenient pockets",
+        "Soft ribbed fabric blend"
+      ],
+      "created_at": "2026-12-09T18:01:57+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0HN5ZLP5K",
+      "en_title": "Ninja DualBrew Coffee Maker (Grounds & Pods, CFP153A)",
+      "category": "Kitchen",
+      "bullets": [
+        "Compatible with both coffee grounds and pods",
+        "Versatile brewing options for any preference",
+        "Compact design fits easily on your countertop"
+      ],
+      "created_at": "2026-12-09T18:01:51+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0DWG1K24K",
+      "en_title": "iRobot Roomba 105 Vac Robot Vacuum with AutoEmpty Dock",
+      "category": "Home",
+      "bullets": [
+        "Includes AutoEmpty dock for hands-free cleanup",
+        "Matches the lowest Amazon price tracked to date",
+        "Shipped and sold directly by Amazon with free shipping"
+      ],
+      "created_at": "2026-12-09T18:01:50+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0H34T5PKZ",
+      "en_title": "iRobot Roomba Plus 415 Combo Robot Vacuum & Mop",
+      "category": "Home",
+      "bullets": [
+        "Combines vacuum and mop capabilities in one device",
+        "Includes the AutoWash dock for easy maintenance",
+        "Great discount available right now on Amazon"
+      ],
+      "created_at": "2026-12-09T18:01:50+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0FF4MR97N",
       "en_title": "Rammus Women's Straight Leg Jeans",
       "category": "Fashion",
@@ -70,7 +182,7 @@
       "created_at": "2026-12-09T15:02:22+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0HF778V44",
@@ -84,7 +196,7 @@
       "created_at": "2026-12-09T15:02:20+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0FM1RXRMJ",
@@ -437,62 +549,6 @@
       "featured": false
     },
     {
-      "asin": "B0CGLMQNS9",
-      "en_title": "BABORUI Money Surprise Box with Confetti Explosion",
-      "category": "Toys & Games",
-      "bullets": [
-        "Features an exciting confetti explosion for cash gifts",
-        "Ideal Christmas gift box choice for friends and family",
-        "Apply eCoupon 30BABORUI at checkout for savings"
-      ],
-      "created_at": "2026-12-08T18:02:05+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0995PV4W4",
-      "en_title": "Dazzle Bright 360 LED Christmas Net Lights",
-      "category": "Home",
-      "bullets": [
-        "Generous 12 feet by 5 feet net light size",
-        "Features 8 lighting modes for custom displays",
-        "Waterproof design with clear wire"
-      ],
-      "created_at": "2026-12-08T18:02:03+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B002HX5JOU",
-      "en_title": "ROCKY Outback GORE-TEX Waterproof Hiker Boots",
-      "category": "Outdoors",
-      "bullets": [
-        "Durable leather construction for hiking or work",
-        "GORE-TEX waterproof membrane keeps feet dry",
-        "Reliable fit that runs true to size"
-      ],
-      "created_at": "2026-12-08T18:01:53+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0HS7NWH99",
-      "en_title": "MAOKOT 4FT Prelit Artificial Christmas Tree with 70 LED Lights",
-      "category": "Home",
-      "bullets": [
-        "Features 70 LED multicolor warm white lights with remote",
-        "Includes 216 PVC branches and a foldable base",
-        "Great for home, office, party, and holiday decor"
-      ],
-      "created_at": "2026-12-08T18:01:39+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B0C413LNCG",
       "en_title": "World War Z - 4K Ultra HD + Blu-ray",
       "category": "Tech",
@@ -521,20 +577,6 @@
       "featured": false
     },
     {
-      "asin": "B08ZHJPG91",
-      "en_title": "Scosche PowerVolt 20W USB-C Charger",
-      "category": "Tech",
-      "bullets": [
-        "Fast charging for Lightning devices",
-        "Compact and durable design",
-        "Reliable power delivery on the go"
-      ],
-      "created_at": "2026-12-06T12:08:01+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B019K72UME",
       "en_title": "Blazing Needles Patterned Jacquard Cushion, 48\" x 24\", Kaleidoscope",
       "category": "Home",
@@ -560,6 +602,62 @@
       "created_at": "2026-12-09T00:01:30+00:00",
       "badge": "Big price drop",
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0CGLMQNS9",
+      "en_title": "BABORUI Money Surprise Box with Confetti Explosion",
+      "category": "Toys & Games",
+      "bullets": [
+        "Features an exciting confetti explosion for cash gifts",
+        "Ideal Christmas gift box choice for friends and family",
+        "Apply eCoupon 30BABORUI at checkout for savings"
+      ],
+      "created_at": "2026-12-08T18:02:05+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0995PV4W4",
+      "en_title": "Dazzle Bright 360 LED Christmas Net Lights",
+      "category": "Home",
+      "bullets": [
+        "Generous 12 feet by 5 feet net light size",
+        "Features 8 lighting modes for custom displays",
+        "Waterproof design with clear wire"
+      ],
+      "created_at": "2026-12-08T18:02:03+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B002HX5JOU",
+      "en_title": "ROCKY Outback GORE-TEX Waterproof Hiker Boots",
+      "category": "Outdoors",
+      "bullets": [
+        "Durable leather construction for hiking or work",
+        "GORE-TEX waterproof membrane keeps feet dry",
+        "Reliable fit that runs true to size"
+      ],
+      "created_at": "2026-12-08T18:01:53+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0HS7NWH99",
+      "en_title": "MAOKOT 4FT Prelit Artificial Christmas Tree with 70 LED Lights",
+      "category": "Home",
+      "bullets": [
+        "Features 70 LED multicolor warm white lights with remote",
+        "Includes 216 PVC branches and a foldable base",
+        "Great for home, office, party, and holiday decor"
+      ],
+      "created_at": "2026-12-08T18:01:39+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
       "featured": false
     },
     {
@@ -941,34 +1039,6 @@
       "featured": false
     },
     {
-      "asin": "B0CM37ZZLK",
-      "en_title": "Amazon Basics Soft & Strong 2-Ply Toilet Paper, 30 Ultra Rolls",
-      "category": "Home",
-      "bullets": [
-        "30 ultra rolls of 2-ply toilet paper",
-        "Soft and strong everyday essential",
-        "Extra savings available with Subscribe and Save"
-      ],
-      "created_at": "2026-12-06T02:26:53+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B07GSQQTWQ",
-      "en_title": "Scotchgard Outdoor Water Shield Spray 10.5 oz 2-Pack",
-      "category": "Outdoors",
-      "bullets": [
-        "Two 10.5 oz cans of water repellent spray",
-        "Ideal for outerwear, tents, and backpacks",
-        "Compatible with canvas, polyester, and nylon"
-      ],
-      "created_at": "2026-12-06T02:26:13+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0BXF7CN36",
       "en_title": "Gnu High [ECM Luminessence Series] [LP]",
       "category": "Tech",
@@ -979,6 +1049,34 @@
       ],
       "created_at": "2026-12-08T18:42:57+00:00",
       "badge": "Big price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0G2SSTGMZ",
+      "en_title": "Chicco Fit360 Rotating Convertible Car Seat with Mirror",
+      "category": "Automotive",
+      "bullets": [
+        "Effortless 360-degree one-hand rotation for easy loading.",
+        "Self-tensioning lock system ensures a secure installation.",
+        "Zip and wash ClearTex fabrics for simple cleaning."
+      ],
+      "created_at": "2026-12-09T18:02:11+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B07N8GBHTS",
+      "en_title": "TEC582 Ceramic Detail Spray (1 Gallon)",
+      "category": "Automotive",
+      "bullets": [
+        "High-performance ceramic spray formula",
+        "Large one-gallon bulk size for extended use",
+        "Save more with Subscribe and Save options"
+      ],
+      "created_at": "2026-12-09T18:02:00+00:00",
+      "badge": "Hot deal",
       "is_new": true,
       "featured": false
     },
@@ -1067,20 +1165,6 @@
       "featured": false
     },
     {
-      "asin": "B0DZDXPDC1",
-      "en_title": "Sinkology Parker 26 in Fireclay Farmhouse Sink",
-      "category": "Kitchen",
-      "bullets": [
-        "Durable fireclay farmhouse sink construction",
-        "Classic white finish with 1-hole design",
-        "Spacious 26-inch size for everyday kitchen tasks"
-      ],
-      "created_at": "2026-12-06T12:08:01+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B00OCYPNIO",
       "en_title": "Blazing Needles Double-Corded Cushion 20x8 Forest Green",
       "category": "Home",
@@ -1160,48 +1244,6 @@
         "Compact 4 foot 1 inch size"
       ],
       "created_at": "2026-12-07T02:39:32+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0HDFTWWLW",
-      "en_title": "GreenPan Stainless Steel Fry Pan Set",
-      "category": "Kitchen",
-      "bullets": [
-        "Includes 8-inch and 12-inch frying pans",
-        "Made with durable stainless steel",
-        "Great addition to any home kitchen"
-      ],
-      "created_at": "2026-12-06T12:08:01+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0CZ7T71MX",
-      "en_title": "Kante 24 Inch Tall Concrete Planter",
-      "category": "Home",
-      "bullets": [
-        "Textured charcoal finish",
-        "24 inches tall",
-        "Great for patio or porch"
-      ],
-      "created_at": "2026-12-08T18:01:32+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B000NCTKQA",
-      "en_title": "Lilly Miller Moss Out! Dry Formula 6 Pounds",
-      "category": "Outdoors",
-      "bullets": [
-        "Dry formula for roofs and structures",
-        "Comes in a convenient 6-pound size",
-        "Current 26.10 percent discount available"
-      ],
-      "created_at": "2026-12-06T12:08:01+00:00",
       "badge": "Big price drop",
       "is_new": false,
       "featured": false
@@ -1403,20 +1445,6 @@
       "featured": false
     },
     {
-      "asin": "B0CZ7NLLQ9",
-      "en_title": "Ideal Security Heavy Screen Door Latch",
-      "category": "Home",
-      "bullets": [
-        "Heavy-duty screen door latch",
-        "Compact dimensions for easy fit",
-        "Reliable security hardware"
-      ],
-      "created_at": "2026-12-08T18:01:32+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B01MDMGKA0",
       "en_title": "Dorman 977-035 Throttle Position Sensor",
       "category": "Automotive",
@@ -1470,6 +1498,34 @@
       "created_at": "2026-12-09T09:01:30+00:00",
       "badge": "Price drop",
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "1943665338",
+      "en_title": "The Spark of Learning: Energizing Learning in Higher Education",
+      "category": "Office",
+      "bullets": [
+        "Explores innovative teaching strategies for higher education",
+        "Focuses on boosting student engagement and enthusiasm",
+        "Practical guide for modern academic environments"
+      ],
+      "created_at": "2026-12-09T12:01:30+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0CZ7T71MX",
+      "en_title": "Kante 24 Inch Tall Concrete Planter",
+      "category": "Home",
+      "bullets": [
+        "Textured charcoal finish",
+        "24 inches tall",
+        "Great for patio or porch"
+      ],
+      "created_at": "2026-12-08T18:01:32+00:00",
+      "badge": "Price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -1552,20 +1608,6 @@
         "Durable construction for hunting use"
       ],
       "created_at": "2026-12-09T00:01:30+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0DDLFVXG2",
-      "en_title": "Junk Food NBA Los Angeles Lakers Fleece Hoodie",
-      "category": "Fashion",
-      "bullets": [
-        "Officially licensed NBA merchandise",
-        "Soft fleece material for warmth",
-        "Great for boys and girls"
-      ],
-      "created_at": "2026-12-08T18:01:32+00:00",
       "badge": "Price drop",
       "is_new": true,
       "featured": false
@@ -1851,20 +1893,6 @@
       "featured": false
     },
     {
-      "asin": "B0CZG5LB81",
-      "en_title": "Rhode Island Novelty 8\" Rainbow Splatter Spider",
-      "category": "Toys & Games",
-      "bullets": [
-        "Fun 8-inch plush toy design",
-        "Eye-catching rainbow splatter pattern",
-        "Currently on sale on Amazon"
-      ],
-      "created_at": "2026-12-08T18:01:32+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B019K6ZH2K",
       "en_title": "Blazing Needles Solid Microsuede Pillows, Set of 2, Berry Berry",
       "category": "Home",
@@ -1902,20 +1930,6 @@
         "Essential reading for developers and IT leadership teams."
       ],
       "created_at": "2026-12-09T12:01:30+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B009NKZEF4",
-      "en_title": "Crayola Classic Broad Line Markers 10 Count Case of 24",
-      "category": "Toys & Games",
-      "bullets": [
-        "Classic broad line markers by Crayola",
-        "Comes in a convenient case of 24 packs",
-        "Each pack includes 10 classic colors"
-      ],
-      "created_at": "2026-12-08T18:01:32+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -2002,6 +2016,20 @@
       "created_at": "2026-12-09T03:01:34+00:00",
       "badge": null,
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0CZ7NLLQ9",
+      "en_title": "Ideal Security Heavy Screen Door Latch",
+      "category": "Home",
+      "bullets": [
+        "Heavy-duty screen door latch",
+        "Compact dimensions for easy fit",
+        "Reliable security hardware"
+      ],
+      "created_at": "2026-12-08T18:01:32+00:00",
+      "badge": "Price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -2229,6 +2257,20 @@
       "featured": false
     },
     {
+      "asin": "B0DDLFVXG2",
+      "en_title": "Junk Food NBA Los Angeles Lakers Fleece Hoodie",
+      "category": "Fashion",
+      "bullets": [
+        "Officially licensed NBA merchandise",
+        "Soft fleece material for warmth",
+        "Great for boys and girls"
+      ],
+      "created_at": "2026-12-08T18:01:32+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B0CSG5YMJN",
       "en_title": "14 Inch Laptop Sleeve Red for Chromebook and Notebook",
       "category": "Tech",
@@ -2271,20 +2313,6 @@
       "featured": false
     },
     {
-      "asin": "B097NRJ12H",
-      "en_title": "C-Line Slap-Stick Magnetic Lab Pad, 4.25 X 2.5, Black, 10/Pack",
-      "category": "Office",
-      "bullets": [
-        "Convenient 4.25 by 2.5 inch size for quick notes",
-        "Magnetic backing for easy mounting on metal surfaces",
-        "Comes in a handy 10-pack of black pads"
-      ],
-      "created_at": "2026-12-06T02:26:12+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0DQQT35S1",
       "en_title": "Havoline 10W-30 Motor Oil, 6 Quarts",
       "category": "Automotive",
@@ -2296,6 +2324,20 @@
       "created_at": "2026-12-09T00:01:30+00:00",
       "badge": "Price drop",
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0CZG5LB81",
+      "en_title": "Rhode Island Novelty 8\" Rainbow Splatter Spider",
+      "category": "Toys & Games",
+      "bullets": [
+        "Fun 8-inch plush toy design",
+        "Eye-catching rainbow splatter pattern",
+        "Currently on sale on Amazon"
+      ],
+      "created_at": "2026-12-08T18:01:32+00:00",
+      "badge": null,
+      "is_new": false,
       "featured": false
     },
     {
@@ -2336,6 +2378,20 @@
         "Now on a price drop on Amazon"
       ],
       "created_at": "2026-12-06T12:08:01+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B009NKZEF4",
+      "en_title": "Crayola Classic Broad Line Markers 10 Count Case of 24",
+      "category": "Toys & Games",
+      "bullets": [
+        "Classic broad line markers by Crayola",
+        "Comes in a convenient case of 24 packs",
+        "Each pack includes 10 classic colors"
+      ],
+      "created_at": "2026-12-08T18:01:32+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2383,34 +2439,6 @@
       "featured": false
     },
     {
-      "asin": "B09M7RGTS5",
-      "en_title": "100% Racecraft 2 Mountain Bike Eyewear",
-      "category": "Outdoors",
-      "bullets": [
-        "Clear lens for optimal visibility",
-        "Designed for mountain biking",
-        "Topo design edition"
-      ],
-      "created_at": "2026-12-06T02:26:12+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B09M4697FK",
-      "en_title": "16 Paw Print Pet Sympathy Cards",
-      "category": "Pets",
-      "bullets": [
-        "Pack of 16 paw print sympathy cards",
-        "Ideal for veterinarians and boarding facilities",
-        "Thoughtful way to reach out to pet owners"
-      ],
-      "created_at": "2026-12-06T02:26:12+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B08T8VPLQC",
       "en_title": "SHUNLI #5 Nylon Coil Zippers - Black Nickel Black",
       "category": "Home",
@@ -2439,34 +2467,6 @@
       "featured": false
     },
     {
-      "asin": "B0923TWB3V",
-      "en_title": "Root Candles Pumpkin Spice 3-Wick Glass Candle, 12-Ounce",
-      "category": "Home",
-      "bullets": [
-        "Features a classic pumpkin spice scent for the fall season",
-        "Contains 3 wicks for an even and bright burn",
-        "Comes in a 12-ounce glass jar"
-      ],
-      "created_at": "2026-12-06T02:26:12+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0CX1ZTZZF",
-      "en_title": "K&N Cold Air Intake System for Toyota Sequoia and Tundra",
-      "category": "Automotive",
-      "bullets": [
-        "Designed for Toyota Sequoia and Tundra models",
-        "Reliable K&N cold air intake system",
-        "Current price down from original list"
-      ],
-      "created_at": "2026-12-08T18:01:32+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B0B8ZLPW9N",
       "en_title": "Torchbeam 9005 LED Bulbs IP68 Waterproof 2-Pack",
       "category": "Automotive",
@@ -2481,20 +2481,6 @@
       "featured": false
     },
     {
-      "asin": "B0CXY8Z3C5",
-      "en_title": "About Time",
-      "category": "Other",
-      "bullets": [
-        "Currently on sale with a notable price drop",
-        "Conveniently available to order on Amazon",
-        "Great addition to your routine"
-      ],
-      "created_at": "2026-12-08T18:01:32+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "0521276764",
       "en_title": "A Guide to Marx's Capital",
       "category": "Other",
@@ -2504,6 +2490,20 @@
         "Currently on sale with a price drop"
       ],
       "created_at": "2026-12-09T06:01:23+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "8446021536",
+      "en_title": "The 120 Days of Sodom (Spanish Edition)",
+      "category": "Other",
+      "bullets": [
+        "Classic literary work in Spanish",
+        "Essential addition to your personal library",
+        "Available for a great deal on Amazon today"
+      ],
+      "created_at": "2026-12-09T12:01:30+00:00",
       "badge": "Price drop",
       "is_new": true,
       "featured": false
@@ -2548,6 +2548,20 @@
       "created_at": "2026-12-09T06:01:23+00:00",
       "badge": null,
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0CX1ZTZZF",
+      "en_title": "K&N Cold Air Intake System for Toyota Sequoia and Tundra",
+      "category": "Automotive",
+      "bullets": [
+        "Designed for Toyota Sequoia and Tundra models",
+        "Reliable K&N cold air intake system",
+        "Current price down from original list"
+      ],
+      "created_at": "2026-12-08T18:01:32+00:00",
+      "badge": null,
+      "is_new": false,
       "featured": false
     },
     {
@@ -2607,17 +2621,17 @@
       "featured": false
     },
     {
-      "asin": "B00DCUTQZ0",
-      "en_title": "Crashing Through Danger",
+      "asin": "B0CXY8Z3C5",
+      "en_title": "About Time",
       "category": "Other",
       "bullets": [
-        "Engaging read for adventure lovers",
-        "Great addition to your bookshelf",
-        "Available now on Amazon"
+        "Currently on sale with a notable price drop",
+        "Conveniently available to order on Amazon",
+        "Great addition to your routine"
       ],
       "created_at": "2026-12-08T18:01:32+00:00",
-      "badge": null,
-      "is_new": true,
+      "badge": "Price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -2705,20 +2719,6 @@
       "featured": false
     },
     {
-      "asin": "B093WMPGHW",
-      "en_title": "No Simple Things",
-      "category": "Other",
-      "bullets": [
-        "Discover the thoughtful insights inside No Simple Things",
-        "Enjoy a compelling read for your daily routine",
-        "Great addition to your personal book collection"
-      ],
-      "created_at": "2026-12-06T02:26:12+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B01N5WR74A",
       "en_title": "Albert Mangelsdorf And His Friends Audio",
       "category": "Other",
@@ -2728,6 +2728,20 @@
         "Available on Amazon"
       ],
       "created_at": "2026-12-06T12:08:01+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B00DCUTQZ0",
+      "en_title": "Crashing Through Danger",
+      "category": "Other",
+      "bullets": [
+        "Engaging read for adventure lovers",
+        "Great addition to your bookshelf",
+        "Available now on Amazon"
+      ],
+      "created_at": "2026-12-08T18:01:32+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2756,20 +2770,6 @@
         "Great addition to your book collection"
       ],
       "created_at": "2026-12-06T20:41:00+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B09CGL854K",
-      "en_title": "Food Is Climate Book",
-      "category": "Other",
-      "bullets": [
-        "Explores the narrative on climate change",
-        "Written by Goodwin",
-        "Available now on Amazon"
-      ],
-      "created_at": "2026-12-06T02:26:12+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
