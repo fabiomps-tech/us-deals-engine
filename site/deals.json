@@ -1,7 +1,22 @@
 {
-  "updated_et": "2026-12-09T01:02-05:00",
+  "updated_et": "2026-12-09T04:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
+    {
+      "asin": "1438889585",
+      "en_title": "2023 Friends Wall Calendar",
+      "category": "Office",
+      "bullets": [
+        "Official 2023 Friends wall calendar",
+        "Great for fans of the hit TV show",
+        "Keep track of your schedule all year"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1438889585?tag=dailysmar0dac-20",
+      "created_at": "2026-12-09T09:01:30+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": true
+    },
     {
       "asin": "B00P00O7TK",
       "en_title": "Hireko Golf Club Counterweight for Steel Shafts (12 Grams)",
@@ -78,6 +93,21 @@
       "featured": true
     },
     {
+      "asin": "B0C8KJJPKF",
+      "en_title": "Oakley Thermonuclear Protection Shell Jacket",
+      "category": "Fashion",
+      "bullets": [
+        "Amber Yellow and Blackout colorway",
+        "Medium size available at this price",
+        "Iconic throwback Thursday design"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0C8KJJPKF?tag=dailysmar0dac-20",
+      "created_at": "2026-12-09T09:02:15+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0GMKR3PJ7",
       "en_title": "Aura Digital HD Picture Frame 10 inch Carver Black Mat",
       "category": "Tech",
@@ -90,7 +120,7 @@
       "created_at": "2026-12-09T05:54:47+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0D1VZ9SQ4",
@@ -558,21 +588,6 @@
       "featured": false
     },
     {
-      "asin": "B0B94S62SJ",
-      "en_title": "Lush Decor Qaanitha Rainbow Ombre Throw Blanket, 60\" x 40\"",
-      "category": "Home",
-      "bullets": [
-        "Vibrant rainbow ombre color scheme",
-        "Soft and cozy texture for layering",
-        "Perfect size for lounging or accent decor"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0B94S62SJ?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T01:03:35+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0G6GKB7WC",
       "en_title": "Bright And Shining",
       "category": "Home",
@@ -600,21 +615,6 @@
       "created_at": "2026-12-08T15:01:46+00:00",
       "badge": "Big price drop",
       "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B00265M8D4",
-      "en_title": "Titan 12611 7/8 In Ratcheting Wrench",
-      "category": "Tools",
-      "bullets": [
-        "7/8 inch ratcheting wrench design",
-        "Titan 12611 model",
-        "Handy addition to your tool collection"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B00265M8D4?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T01:03:35+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
       "featured": false
     },
     {
@@ -1353,21 +1353,6 @@
       "featured": false
     },
     {
-      "asin": "B00EJ94ZB8",
-      "en_title": "Stylemaster El...scot Valance, 60\" x 24\", Lilac",
-      "category": "Home",
-      "bullets": [
-        "Dimensions: 60 inches by 24 inches",
-        "Lovely lilac color option",
-        "Classic window valance style"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B00EJ94ZB8?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T12:11:04+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B004FNU3EQ",
       "en_title": "American Metalcraft 12 oz Dredge Spice Shaker with Lid",
       "category": "Kitchen",
@@ -1608,6 +1593,21 @@
       "featured": false
     },
     {
+      "asin": "B0GBWX8HRJ",
+      "en_title": "VEVOR Commercial Slushie Machine 6L Black",
+      "category": "Kitchen",
+      "bullets": [
+        "1.6 gallon capacity for commercial use",
+        "Sleek black finish matches any setting",
+        "Reliable slushy maker for frozen drinks"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0GBWX8HRJ?tag=dailysmar0dac-20",
+      "created_at": "2026-12-09T09:01:30+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B092RK8DXV",
       "en_title": "Green Bay Packers Sherpa Colorblend Cup Sole Slippers - Womens Large",
       "category": "Fashion",
@@ -1743,6 +1743,21 @@
       "featured": false
     },
     {
+      "asin": "1454824808",
+      "en_title": "Federal Income Taxation of Corporations and Partnerships Casebook",
+      "category": "Office",
+      "bullets": [
+        "Comprehensive guide for tax law studies",
+        "Essential resource for students and practitioners",
+        "Reliable Aspen Casebook series edition"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1454824808?tag=dailysmar0dac-20",
+      "created_at": "2026-12-09T09:01:30+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0B3RWRMG4",
       "en_title": "NCAA LSU Tigers 30oz Tumbler with Slider Lid",
       "category": "Kitchen",
@@ -1758,6 +1773,21 @@
       "featured": false
     },
     {
+      "asin": "1107585724",
+      "en_title": "Think Starter Student's Book",
+      "category": "Office",
+      "bullets": [
+        "Ideal for students starting out",
+        "Engaging learning materials",
+        "Current price reduction available"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1107585724?tag=dailysmar0dac-20",
+      "created_at": "2026-12-09T09:01:30+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B09RTJ958D",
       "en_title": "PUMA teamRise Jersey White Black Large",
       "category": "Fashion",
@@ -1768,6 +1798,36 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B09RTJ958D?tag=dailysmar0dac-20",
       "created_at": "2026-12-09T03:01:34+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0GD4JWJK4",
+      "en_title": "Cambridge 2026-2027 Planner, Sketched Floral",
+      "category": "Office",
+      "bullets": [
+        "Sketched Floral design",
+        "Covers years 2026 and 2027",
+        "Helps keep you organized"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0GD4JWJK4?tag=dailysmar0dac-20",
+      "created_at": "2026-12-09T09:01:30+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "1438889798",
+      "en_title": "2023 Marvel Thor: Love and Thunder Wall Calendar",
+      "category": "Toys & Games",
+      "bullets": [
+        "Official 2023 wall calendar featuring Marvel Thor: Love and Thunder",
+        "Keep track of dates and appointments all year long",
+        "Great gift idea for Marvel fans and collectors"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1438889798?tag=dailysmar0dac-20",
+      "created_at": "2026-12-09T09:01:30+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -1814,21 +1874,6 @@
       "affiliate_url": "https://www.amazon.com/dp/B0DHSPZHBL?tag=dailysmar0dac-20",
       "created_at": "2026-12-08T04:28:54+00:00",
       "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0066WMVPS",
-      "en_title": "RAW Organic 1 1/4 Size Rolling Papers, 300 Count",
-      "category": "Other",
-      "bullets": [
-        "Contains 300 individual organic hemp rolling papers",
-        "Classic 1 1/4 size for a standard experience",
-        "High-quality, unrefined organic materials"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0066WMVPS?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T12:11:04+00:00",
-      "badge": "Big price drop",
       "is_new": false,
       "featured": false
     },
@@ -2088,6 +2133,21 @@
       "featured": false
     },
     {
+      "asin": "142366261X",
+      "en_title": "French Country Cottage Seasons Decorating and Entertaining Ideas",
+      "category": "Home",
+      "bullets": [
+        "Inspirations for home decorating",
+        "Seasonal entertaining ideas",
+        "Charming cottage style"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/142366261X?tag=dailysmar0dac-20",
+      "created_at": "2026-12-09T09:01:30+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B09V9R3QX7",
       "en_title": "Junk Food Unisex Adult NFL Team Lightweight T-Shirt",
       "category": "Fashion",
@@ -2178,6 +2238,21 @@
       "featured": false
     },
     {
+      "asin": "B0GCPMH22C",
+      "en_title": "Bella Sleep + Spa Quilted Hair...",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Features a stylish Blue Stripes and Red Lobsters design",
+        "Quilted construction for added comfort",
+        "Great addition to your daily beauty routine"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0GCPMH22C?tag=dailysmar0dac-20",
+      "created_at": "2026-12-09T09:01:30+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B01M9J3UT0",
       "en_title": "Cutter & Buck Men's UPF Polo Shirt Tour Blue",
       "category": "Fashion",
@@ -2253,21 +2328,6 @@
       "featured": false
     },
     {
-      "asin": "B08DRHWRW6",
-      "en_title": "Lush Decor Linen Button Window Panel 40x108 Blue & White",
-      "category": "Home",
-      "bullets": [
-        "Dimensions: 40 inches wide by 108 inches long",
-        "Stylish blue and white color combination",
-        "Features lovely linen button details"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B08DRHWRW6?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T01:03:35+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0CSG5YMJN",
       "en_title": "14 Inch Laptop Sleeve Red for Chromebook and Notebook",
       "category": "Tech",
@@ -2278,21 +2338,6 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B0CSG5YMJN?tag=dailysmar0dac-20",
       "created_at": "2026-12-08T04:28:54+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B001R1LWOY",
-      "en_title": "VELCRO Brand Sticky Back 8-Inch White Circles Pack of 6",
-      "category": "Home",
-      "bullets": [
-        "Convenient 8-inch diameter white circles",
-        "Sticky Back adhesive backing for easy application",
-        "Pack of 6 versatile fastening dots"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B001R1LWOY?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T01:03:35+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2508,21 +2553,6 @@
       "featured": false
     },
     {
-      "asin": "B0028MN4MY",
-      "en_title": "Bosch 15337 Oxygen Sensor, OE Fitment for Hyundai and Kia",
-      "category": "Automotive",
-      "bullets": [
-        "Designed for precise OE fitment",
-        "Compatible with select Hyundai and Kia vehicles",
-        "Reliable performance for your engine"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0028MN4MY?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T01:03:35+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B00CTUKHT8",
       "en_title": "Fully Nylon Insulated Female Disconnect",
       "category": "Tools",
@@ -2658,21 +2688,6 @@
       "featured": false
     },
     {
-      "asin": "B005DL7XII",
-      "en_title": "JT Sprockets 46T Steel Rear Sprocket",
-      "category": "Automotive",
-      "bullets": [
-        "Durable steel construction",
-        "46 tooth count design",
-        "Natural finish style"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B005DL7XII?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T12:11:04+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0CXY8Z3C5",
       "en_title": "About Time",
       "category": "Other",
@@ -2703,21 +2718,6 @@
       "featured": false
     },
     {
-      "asin": "B001UEFEII",
-      "en_title": "Spectra Premium C-593 Ignition Coil",
-      "category": "Automotive",
-      "bullets": [
-        "Compatible with select vehicle models",
-        "Reliable replacement ignition coil",
-        "Currently on markdown on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B001UEFEII?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T01:03:35+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "1400345782",
       "en_title": "Spurgeon and the Gospels: Leathersoft Comfort Print",
       "category": "Other",
@@ -2729,36 +2729,6 @@
       "affiliate_url": "https://www.amazon.com/dp/1400345782?tag=dailysmar0dac-20",
       "created_at": "2026-12-06T20:41:00+00:00",
       "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0028MJC48",
-      "en_title": "Bosch 15388 Oxygen Sensor",
-      "category": "Automotive",
-      "bullets": [
-        "Compatible with select Chevrolet, Pontiac, and Saturn models",
-        "Genuine Bosch replacement part",
-        "Currently marked down on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0028MJC48?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T01:03:35+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B005R20KJW",
-      "en_title": "TYC Left Side Marker for Chevrolet Cruze",
-      "category": "Automotive",
-      "bullets": [
-        "Replacement left side marker for Chevrolet Cruze",
-        "Direct fit for easy installation",
-        "Quality aftermarket automotive part"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B005R20KJW?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T12:11:04+00:00",
-      "badge": null,
       "is_new": false,
       "featured": false
     },
@@ -2778,6 +2748,21 @@
       "featured": false
     },
     {
+      "asin": "1451497067",
+      "en_title": "The Anointed Church: Toward a Third Article Ecclesiology",
+      "category": "Other",
+      "bullets": [
+        "Explores third article ecclesiology in depth",
+        "Engaging theological insights and perspectives",
+        "Currently marked down on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1451497067?tag=dailysmar0dac-20",
+      "created_at": "2026-12-09T09:01:30+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "0393640256",
       "en_title": "Intimate Relationships: A Guide to Building Connection",
       "category": "Other",
@@ -2793,21 +2778,6 @@
       "featured": false
     },
     {
-      "asin": "B0026M9CCW",
-      "en_title": "Dorman 800-635 Straight Rigid 3/4 In. OD Pack of 4",
-      "category": "Automotive",
-      "bullets": [
-        "Pack of 4 straight rigid lines",
-        "3/4 inch outer diameter design",
-        "Made by Dorman quality parts"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0026M9CCW?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T01:03:35+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B08NX33CHL",
       "en_title": "Falken Sincera SN250A A/S 165/65R14 79S BSW",
       "category": "Automotive",
@@ -2820,6 +2790,21 @@
       "created_at": "2026-12-07T02:39:32+00:00",
       "badge": null,
       "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "1433590336",
+      "en_title": "God's Great Story: A Daily Devotional for Teens",
+      "category": "Other",
+      "bullets": [
+        "Engaging daily devotional designed specifically for teens",
+        "Helps teenagers dive deeper into God's great story",
+        "Great option for daily reading and reflection"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1433590336?tag=dailysmar0dac-20",
+      "created_at": "2026-12-09T09:01:30+00:00",
+      "badge": null,
+      "is_new": true,
       "featured": false
     },
     {
@@ -2863,6 +2848,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/0520215583?tag=dailysmar0dac-20",
       "created_at": "2026-12-09T06:01:23+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "1137338830",
+      "en_title": "The Politics of Social Cohesion",
+      "category": "Other",
+      "bullets": [
+        "Explores identity and citizenship",
+        "Part of a dedicated series",
+        "Available now on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/1137338830?tag=dailysmar0dac-20",
+      "created_at": "2026-12-09T09:01:30+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
