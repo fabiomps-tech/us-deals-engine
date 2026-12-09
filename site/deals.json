@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-09T00:55-05:00",
+  "updated_et": "2026-12-09T01:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
     {
@@ -28,6 +28,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B07G7JLRRN?tag=dailysmar0dac-20",
       "created_at": "2026-12-08T18:42:57+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B06Y135LKC",
+      "en_title": "Champion Authentic Originals Men's Sueded Fleece Sweatshirt",
+      "category": "Fashion",
+      "bullets": [
+        "Authentic Champion original design",
+        "Soft sueded fleece fabric for warmth",
+        "Classic men's sweatshirt style"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B06Y135LKC?tag=dailysmar0dac-20",
+      "created_at": "2026-12-09T06:01:23+00:00",
       "badge": "Big price drop",
       "is_new": true,
       "featured": true
@@ -90,7 +105,7 @@
       "created_at": "2026-12-09T05:54:47+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0F6723TF4",
@@ -513,21 +528,6 @@
       "featured": false
     },
     {
-      "asin": "B002BUYYWM",
-      "en_title": "Avery Style Legal Side Tab Dividers, Letter, 25/Pack",
-      "category": "Office",
-      "bullets": [
-        "Legal size side tab dividers",
-        "Clean white finish for professional filing",
-        "Convenient 25 pack for organization"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B002BUYYWM?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T01:03:35+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B08ZHJPG91",
       "en_title": "Scosche PowerVolt 20W USB-C Charger",
       "category": "Tech",
@@ -585,21 +585,6 @@
       "created_at": "2026-12-09T00:01:30+00:00",
       "badge": "Big price drop",
       "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B002CQ87NM",
-      "en_title": "Allied Brass Retro Wave Glass Shelf, Antique Bronze",
-      "category": "Home",
-      "bullets": [
-        "Crafted from solid brass materials",
-        "Features tempered ribbed glass for durability",
-        "Antique bronze finish adds a classic touch"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B002CQ87NM?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T01:03:35+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
       "featured": false
     },
     {
@@ -1008,96 +993,6 @@
       "featured": false
     },
     {
-      "asin": "B0H1MPFFT9",
-      "en_title": "AUSELILY Women's Long Sleeve Mock Turtleneck Sweatshirt",
-      "category": "Fashion",
-      "bullets": [
-        "Features a comfortable mock turtleneck design",
-        "Long sleeve style perfect for cooler weather",
-        "Available with a special promo code discount on Amazon"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0H1MPFFT9?tag=dailysmar0dac-20",
-      "created_at": "2026-12-04T18:07:39+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0HRYWP36Z",
-      "en_title": "PARIS RHÔNE 5.8Qt Glass Air Fryer and Indoor Grill 2-in-1",
-      "category": "Kitchen",
-      "bullets": [
-        "Versatile 2-in-1 design functions as both an air fryer and indoor grill",
-        "Large 5.8Qt capacity is perfect for family-sized meals",
-        "Features a clear non-stick glass basket for easy monitoring"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0HRYWP36Z?tag=dailysmar0dac-20",
-      "created_at": "2026-12-04T18:07:35+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0H5VTZRPS",
-      "en_title": "200FT Permanent Outdoor LED Lights",
-      "category": "Home",
-      "bullets": [
-        "Features 72 LED RGB eave lights with IP67 waterproof design",
-        "Convenient control via included remote and mobile app",
-        "Clip the product page coupon and use the promo code at checkout"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0H5VTZRPS?tag=dailysmar0dac-20",
-      "created_at": "2026-12-04T18:07:33+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0H7Z8XZXL",
-      "en_title": "Ekouaer 3/4 Sleeve Scoop Neck Business Work Tunic",
-      "category": "Fashion",
-      "bullets": [
-        "Features a versatile scoop neck and 3/4 sleeves",
-        "Casual basic tee designed for work and everyday wear",
-        "Apply code at checkout for the special deal"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0H7Z8XZXL?tag=dailysmar0dac-20",
-      "created_at": "2026-12-04T18:07:29+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0CC6RTL44",
-      "en_title": "Sceptre 32-inch 4K UHD 3840 x 2160 Monitor",
-      "category": "Tech",
-      "bullets": [
-        "Stunning 32-inch 4K UHD resolution for sharp details",
-        "Equipped with 70Hz refresh rate and built-in speakers",
-        "Features dual DisplayPort and dual HDMI ports"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0CC6RTL44?tag=dailysmar0dac-20",
-      "created_at": "2026-12-04T18:07:29+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0D1CBDFP3",
-      "en_title": "NIIMBOT D110 Upgrade Mini Label Maker, Bluetooth Thermal Printer",
-      "category": "Office",
-      "bullets": [
-        "Compact and portable design",
-        "Easy Bluetooth connectivity",
-        "Reliable thermal printing technology"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0D1CBDFP3?tag=dailysmar0dac-20",
-      "created_at": "2026-12-04T18:07:14+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0DH4BCVX6",
       "en_title": "Delta Children Gourmet All-in-One Kitchen",
       "category": "Kitchen",
@@ -1169,6 +1064,21 @@
       "affiliate_url": "https://www.amazon.com/dp/B0GHRPBH7Z?tag=dailysmar0dac-20",
       "created_at": "2026-12-08T21:01:33+00:00",
       "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B01M0J3IBE",
+      "en_title": "Unique Loom Solo Collection Snowflake White Area Rug 2' 2 x 3' 0",
+      "category": "Home",
+      "bullets": [
+        "Snowflake white color brightens any space",
+        "Compact 2' 2 x 3' 0 size fits smaller areas",
+        "Part of the popular Unique Loom Solo Collection"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B01M0J3IBE?tag=dailysmar0dac-20",
+      "created_at": "2026-12-09T06:01:23+00:00",
+      "badge": "Big price drop",
       "is_new": true,
       "featured": false
     },
@@ -1308,21 +1218,6 @@
       "featured": false
     },
     {
-      "asin": "B0DTHJ4QQN",
-      "en_title": "TREKURE 16-in-1 8000A Jump Starter with 160PSI Air Compressor",
-      "category": "Automotive",
-      "bullets": [
-        "Powerful 8000A jump starter for all gas and up to 12L diesel engines.",
-        "Integrated 160PSI air compressor features convenient auto-shutoff.",
-        "Includes essential accessories like safety gloves and a tow rope."
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0DTHJ4QQN?tag=dailysmar0dac-20",
-      "created_at": "2026-12-04T18:07:22+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B08FCN6QNS",
       "en_title": "Unique Loom Solid Shag Collection Area Rug, 4' 1",
       "category": "Home",
@@ -1424,6 +1319,21 @@
       "affiliate_url": "https://www.amazon.com/dp/B0BBT3NCF8?tag=dailysmar0dac-20",
       "created_at": "2026-12-09T03:01:34+00:00",
       "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B06XDH8T21",
+      "en_title": "Pyramex Safety Hi-Vis Safety Vest, Lime, Medium",
+      "category": "Tools",
+      "bullets": [
+        "Features reflective tape for enhanced visibility",
+        "High-visibility lime color stands out",
+        "Medium size designed for a comfortable fit"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B06XDH8T21?tag=dailysmar0dac-20",
+      "created_at": "2026-12-09T06:01:23+00:00",
+      "badge": "Big price drop",
       "is_new": true,
       "featured": false
     },
@@ -1623,6 +1533,21 @@
       "featured": false
     },
     {
+      "asin": "B06XJ65XJF",
+      "en_title": "Slippery Racer Grande XL Snow Disc",
+      "category": "Outdoors",
+      "bullets": [
+        "Designed for both adults and kids",
+        "Sleek green colorway for the slopes",
+        "Extra-large size for added fun"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B06XJ65XJF?tag=dailysmar0dac-20",
+      "created_at": "2026-12-09T06:01:23+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0CZ7NLLQ9",
       "en_title": "Ideal Security Heavy Screen Door Latch",
       "category": "Home",
@@ -1743,6 +1668,21 @@
       "featured": false
     },
     {
+      "asin": "B06Y2CVM5F",
+      "en_title": "Juvale Fairy Garden Accessories for Yard Decor",
+      "category": "Home",
+      "bullets": [
+        "Perfect for decorating fairy gardens",
+        "Great addition to outdoor yard decor",
+        "Charming accessories for miniature setups"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B06Y2CVM5F?tag=dailysmar0dac-20",
+      "created_at": "2026-12-09T06:01:23+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0G6GRF4B2",
       "en_title": "Avian-X LCD Feeder Hen Turkey",
       "category": "Outdoors",
@@ -1800,6 +1740,21 @@
       "created_at": "2026-12-05T20:40:09+00:00",
       "badge": "Hot deal",
       "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0B3RWRMG4",
+      "en_title": "NCAA LSU Tigers 30oz Tumbler with Slider Lid",
+      "category": "Kitchen",
+      "bullets": [
+        "Features official NCAA LSU Tigers team logo",
+        "High lip slider lid prevents spills on the go",
+        "Designed to keep beverages hot or cold for hours"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B0B3RWRMG4?tag=dailysmar0dac-20",
+      "created_at": "2026-12-09T06:01:23+00:00",
+      "badge": null,
+      "is_new": true,
       "featured": false
     },
     {
@@ -1878,6 +1833,21 @@
       "featured": false
     },
     {
+      "asin": "B01HQKSXJG",
+      "en_title": "Champro Shoulder Pad T-Hooks 1 Inch",
+      "category": "Outdoors",
+      "bullets": [
+        "Designed for football shoulder pads",
+        "Standard 1 inch size in black",
+        "Reliable replacement equipment part"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/B01HQKSXJG?tag=dailysmar0dac-20",
+      "created_at": "2026-12-09T06:01:23+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B016X5I85O",
       "en_title": "MiR Adjustable Weighted Vest, 40 lb",
       "category": "Health & Beauty",
@@ -1888,6 +1858,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B016X5I85O?tag=dailysmar0dac-20",
       "created_at": "2026-12-08T18:42:57+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "0393602834",
+      "en_title": "The Norton Anthology of World Literature",
+      "category": "Office",
+      "bullets": [
+        "Comprehensive world literature collection",
+        "Essential reading for literature students",
+        "Available now on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/0393602834?tag=dailysmar0dac-20",
+      "created_at": "2026-12-09T06:01:23+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -2028,21 +2013,6 @@
       "featured": false
     },
     {
-      "asin": "B002SSEV9I",
-      "en_title": "ATCO 14\" x 25' Insulated Flex Duct",
-      "category": "Home",
-      "bullets": [
-        "Durable black insulated flexible duct",
-        "Measures 14 inches by 25 feet",
-        "Great for HVAC and ventilation setups"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B002SSEV9I?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T01:03:35+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B06XD7QZPX",
       "en_title": "Safavieh Grims Large Bowed Round Coffee Table",
       "category": "Home",
@@ -2098,6 +2068,21 @@
       ],
       "affiliate_url": "https://www.amazon.com/dp/B09QV48L5L?tag=dailysmar0dac-20",
       "created_at": "2026-12-09T03:01:34+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "0520296958",
+      "en_title": "How to Do Open Science",
+      "category": "Office",
+      "bullets": [
+        "Learn how to conduct transparent and reproducible research",
+        "Discover essential open science practices and methods",
+        "Available now on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/0520296958?tag=dailysmar0dac-20",
+      "created_at": "2026-12-09T06:01:23+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -2523,21 +2508,6 @@
       "featured": false
     },
     {
-      "asin": "B0D367441M",
-      "en_title": "Cat 5 Salsa Mild Spicy Chili Dip, 16 oz",
-      "category": "Kitchen",
-      "bullets": [
-        "Mild spicy chili flavor profile",
-        "Perfect for dips and snacks",
-        "Convenient 16 ounce jar size"
-      ],
-      "affiliate_url": "https://www.amazon.com/dp/B0D367441M?tag=dailysmar0dac-20",
-      "created_at": "2026-12-04T18:07:10+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0028MN4MY",
       "en_title": "Bosch 15337 Oxygen Sensor, OE Fitment for Hyundai and Kia",
       "category": "Automotive",
@@ -2718,6 +2688,21 @@
       "featured": false
     },
     {
+      "asin": "0521276764",
+      "en_title": "A Guide to Marx's Capital",
+      "category": "Other",
+      "bullets": [
+        "Explore essential economic theory",
+        "Comprehensive guide to Marx's work",
+        "Currently on sale with a price drop"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/0521276764?tag=dailysmar0dac-20",
+      "created_at": "2026-12-09T06:01:23+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B001UEFEII",
       "en_title": "Spectra Premium C-593 Ignition Coil",
       "category": "Automotive",
@@ -2793,18 +2778,18 @@
       "featured": false
     },
     {
-      "asin": "B002EC2J60",
-      "en_title": "Bando 2605 Precision Engineered V-Belt",
-      "category": "Automotive",
+      "asin": "0393640256",
+      "en_title": "Intimate Relationships: A Guide to Building Connection",
+      "category": "Other",
       "bullets": [
-        "Precision engineered for reliable performance",
-        "Direct replacement for standard V-belts",
-        "Built for durability under regular use"
+        "Practical advice for enhancing personal connections",
+        "Easy-to-follow guidance for relationship growth",
+        "Valuable insights for building lasting intimacy"
       ],
-      "affiliate_url": "https://www.amazon.com/dp/B002EC2J60?tag=dailysmar0dac-20",
-      "created_at": "2026-12-05T01:03:35+00:00",
+      "affiliate_url": "https://www.amazon.com/dp/0393640256?tag=dailysmar0dac-20",
+      "created_at": "2026-12-09T06:01:23+00:00",
       "badge": null,
-      "is_new": false,
+      "is_new": true,
       "featured": false
     },
     {
@@ -2865,6 +2850,21 @@
       "created_at": "2026-12-07T13:44:16+00:00",
       "badge": "Price drop",
       "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "0520215583",
+      "en_title": "Theatrical Shows and Ascetic L...",
+      "category": "Other",
+      "bullets": [
+        "Explore unique insights on spiritual marriage and theatrical shows",
+        "Currently marked down from its original price",
+        "Available now on Amazon"
+      ],
+      "affiliate_url": "https://www.amazon.com/dp/0520215583?tag=dailysmar0dac-20",
+      "created_at": "2026-12-09T06:01:23+00:00",
+      "badge": null,
+      "is_new": true,
       "featured": false
     },
     {
