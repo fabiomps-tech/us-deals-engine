@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-09T16:02-05:00",
+  "updated_et": "2026-12-09T16:18-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
     {
@@ -348,6 +348,34 @@
         "Iconic throwback Thursday design"
       ],
       "created_at": "2026-12-09T09:02:15+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0FYK376DT",
+      "en_title": "LEGO Minifigures 100-Piece Puzzle Set 6-Pack",
+      "category": "Toys & Games",
+      "bullets": [
+        "Includes six build and swap character puzzles",
+        "Designed for puzzle fans ages 6 and up",
+        "Eligible for free shipping with Amazon Prime"
+      ],
+      "created_at": "2026-12-09T09:00:58+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0B9MTW1MH",
+      "en_title": "Merach Q1S Magnetic Indoor Rowing Machine",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Magnetic resistance for smooth indoor rowing workouts",
+        "Promo code ILEKCLJ2 available at checkout",
+        "Free shipping included with your order"
+      ],
+      "created_at": "2026-12-09T06:00:56+00:00",
       "badge": "Hot deal",
       "is_new": true,
       "featured": false
@@ -997,34 +1025,6 @@
       "featured": false
     },
     {
-      "asin": "B0GVJDMDN6",
-      "en_title": "GIDEON 3-Outlet Voltage Protector Surge Protector",
-      "category": "Home",
-      "bullets": [
-        "3-outlet plug-in surge protector for appliances",
-        "120V 15A 1875W wall outlet capacity",
-        "Over and under voltage protection with delay timer"
-      ],
-      "created_at": "2026-12-06T20:41:24+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0CDRDK6MR",
-      "en_title": "Candle Warmer Lamp with Timer",
-      "category": "Home",
-      "bullets": [
-        "Features a built-in timer for convenience",
-        "Great Christmas gift option for women",
-        "Safely warms candles without an open flame"
-      ],
-      "created_at": "2026-12-06T20:41:20+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0C413LNCG",
       "en_title": "World War Z - 4K Ultra HD + Blu-ray",
       "category": "Tech",
@@ -1277,6 +1277,20 @@
       "featured": false
     },
     {
+      "asin": "B01KEOVNHA",
+      "en_title": "NFL Green Bay Packers 8-Piece Classic Mini Pennant Décor Set",
+      "category": "Home",
+      "bullets": [
+        "Features 8 classic mini pennants",
+        "Showcases Green Bay Packers team pride",
+        "Great decorative set for fans"
+      ],
+      "created_at": "2026-12-09T06:01:23+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0GBXYLYSL",
       "en_title": "L. Ultra Thin Pads with Wings, 32 Count",
       "category": "Health & Beauty",
@@ -1487,6 +1501,34 @@
       "featured": false
     },
     {
+      "asin": "B0HC31JMQD",
+      "en_title": "DUMOS Wood Lift Top Coffee Table",
+      "category": "Home",
+      "bullets": [
+        "Features a convenient wood lift top design",
+        "Great addition for your living room space",
+        "Stylish and functional home furniture"
+      ],
+      "created_at": "2026-12-09T09:01:30+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B01JZWA9ZY",
+      "en_title": "3dRose Flag of Denmark Scandinavian Cross Mug, 11 oz",
+      "category": "Kitchen",
+      "bullets": [
+        "Classic 11 oz capacity ceramic mug",
+        "Features the Danish Scandinavian cross flag design",
+        "Great gift idea for Denmark enthusiasts"
+      ],
+      "created_at": "2026-12-09T06:01:23+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B01MT7MQRH",
       "en_title": "Hudson Baby Unisex Baby Cotton Sea Captain 5-Pack",
       "category": "Fashion",
@@ -1550,6 +1592,20 @@
         "Features 24 frets for extended playing range",
         "Comes with essential accessories included",
         "Striking Violet Venom finish"
+      ],
+      "created_at": "2026-12-09T09:01:30+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0GK56N2R1",
+      "en_title": "Coast Modern Outdoor Bar Stool - Sand",
+      "category": "Outdoors",
+      "bullets": [
+        "Modern outdoor bar stool design",
+        "Waterproof outdoor chair construction",
+        "Features a stylish sand color"
       ],
       "created_at": "2026-12-09T09:01:30+00:00",
       "badge": "Price drop",
@@ -1669,6 +1725,20 @@
       "featured": false
     },
     {
+      "asin": "B01IVUPLC2",
+      "en_title": "Speck Presidio Case for iPhone 7 Plus - Clear",
+      "category": "Tech",
+      "bullets": [
+        "Designed specifically for the iPhone 7 Plus",
+        "Clear finish shows off your phone design",
+        "Reliable protection from daily drops"
+      ],
+      "created_at": "2026-12-09T06:01:23+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0GGDMV45X",
       "en_title": "Giro Register MIPS II Women's Helmet",
       "category": "Outdoors",
@@ -1778,20 +1848,6 @@
       "created_at": "2026-12-09T06:01:23+00:00",
       "badge": null,
       "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "1419786105",
-      "en_title": "Danny Go's Volcano Adventure: A Picture Book",
-      "category": "Toys & Games",
-      "bullets": [
-        "Engaging picture book for young readers",
-        "Features the popular character Danny Go",
-        "Exciting volcano adventure storyline"
-      ],
-      "created_at": "2026-12-06T20:41:00+00:00",
-      "badge": "Price drop",
-      "is_new": false,
       "featured": false
     },
     {
@@ -1907,6 +1963,34 @@
       "featured": false
     },
     {
+      "asin": "B01K6CK0QA",
+      "en_title": "Unique Loom Medici Collection Blue Area Rug (10' 6 x 16' 5)",
+      "category": "Home",
+      "bullets": [
+        "Spacious 10' 6 x 16' 5 size for large living areas",
+        "Stunning Medici Collection blue design",
+        "Currently on sale on Amazon"
+      ],
+      "created_at": "2026-12-09T06:01:23+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B01K50C5UM",
+      "en_title": "Strictly Briks Translucent Building Bricks Pack of 1008",
+      "category": "Toys & Games",
+      "bullets": [
+        "Pack includes 1008 translucent building bricks",
+        "Dimensions measure 10 by 2.5 by 13 inches",
+        "Compatible with major building brick brands"
+      ],
+      "created_at": "2026-12-09T06:01:23+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B09RLQG1LZ",
       "en_title": "Applaws Natural Wet Cat Food Crab in Broth 24-Pack",
       "category": "Pets",
@@ -1930,6 +2014,20 @@
         "Convenient 8 fl oz size per bottle"
       ],
       "created_at": "2026-12-09T00:01:30+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "0471102695",
+      "en_title": "Janice VanCleave's Rocks and Minerals Science Projects",
+      "category": "Toys & Games",
+      "bullets": [
+        "Engaging science project ideas for kids",
+        "Explore rocks and minerals practically",
+        "Great educational resource for students"
+      ],
+      "created_at": "2026-12-09T06:01:23+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -2030,20 +2128,6 @@
       "created_at": "2026-12-09T03:01:34+00:00",
       "badge": null,
       "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0GQJKMCT7",
-      "en_title": "Cricut Value Cardstock, White - 12 in x 12 in (50 Sheets)",
-      "category": "Office",
-      "bullets": [
-        "Includes 50 sheets of white cardstock",
-        "Large 12 inch by 12 inch sheet size",
-        "Compatible with Cricut cutting machines"
-      ],
-      "created_at": "2026-12-06T20:41:00+00:00",
-      "badge": "Price drop",
-      "is_new": false,
       "featured": false
     },
     {
@@ -2187,20 +2271,6 @@
       "featured": false
     },
     {
-      "asin": "146424104X",
-      "en_title": "Fatal Glitch: Camp Zero",
-      "category": "Toys & Games",
-      "bullets": [
-        "Fun choice for the spooky Halloween season",
-        "Engaging storyline and gameplay",
-        "Great addition to your game collection"
-      ],
-      "created_at": "2026-12-06T20:41:00+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B092RK8DXV",
       "en_title": "Green Bay Packers Sherpa Colorblend Cup Sole Slippers - Womens Large",
       "category": "Fashion",
@@ -2266,20 +2336,6 @@
         "Vibrant red color stands out while on the go"
       ],
       "created_at": "2026-12-08T04:28:54+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B08KHRLW19",
-      "en_title": "Lush Decor Ruched Ruffle Elastic Bedspread, Twin/Twin-XL/Full",
-      "category": "Home",
-      "bullets": [
-        "Features a beautiful ruched ruffle design",
-        "Fits Twin, Twin-XL, and Full bed sizes",
-        "Comes in a versatile dark gray color"
-      ],
-      "created_at": "2026-12-07T02:39:32+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2369,20 +2425,6 @@
       "featured": false
     },
     {
-      "asin": "B08XX5MGR9",
-      "en_title": "Hudson Baby Unisex Baby Neutral Cactus Outfit, 6-12 Months",
-      "category": "Fashion",
-      "bullets": [
-        "Unisex design featuring a cute neutral cactus print",
-        "Suitable for babies aged 6 to 12 months",
-        "Made with quality materials for everyday comfort"
-      ],
-      "created_at": "2026-12-07T02:39:32+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B087V7YJ1J",
       "en_title": "Lexibook Spider-Man Electronic Game",
       "category": "Toys & Games",
@@ -2411,6 +2453,20 @@
       "featured": false
     },
     {
+      "asin": "B01J91EO2U",
+      "en_title": "FH Group Unique Fit Seat Cushion for Most Vehicles",
+      "category": "Automotive",
+      "bullets": [
+        "Designed to fit most cars, trucks, SUVs, and vans",
+        "Provides added comfort for your daily drive",
+        "Easy to install and maintain"
+      ],
+      "created_at": "2026-12-09T06:01:23+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B07GP61PG9",
       "en_title": "Sweet Home Collection 2 Pack Window Curtains White 84x50",
       "category": "Home",
@@ -2420,34 +2476,6 @@
         "Measures 84 inches by 50 inches in size"
       ],
       "created_at": "2026-12-08T21:01:25+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B08T8VPLQC",
-      "en_title": "SHUNLI #5 Nylon Coil Zippers - Black Nickel Black",
-      "category": "Home",
-      "bullets": [
-        "Features a sleek black nickel finish",
-        "Reliable #5 nylon coil zipper design",
-        "Great for bag making and DIY sewing projects"
-      ],
-      "created_at": "2026-12-07T02:39:32+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "1260116816",
-      "en_title": "Pharmacotherapy: A Pathophysiologic Approach, 11th Edition",
-      "category": "Office",
-      "bullets": [
-        "Eleventh edition of the trusted reference",
-        "Comprehensive pathophysiologic approach",
-        "Essential medical and clinical resource"
-      ],
-      "created_at": "2026-12-06T20:41:00+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2565,17 +2593,17 @@
       "featured": false
     },
     {
-      "asin": "B08NX33CHL",
-      "en_title": "Falken Sincera SN250A A/S 165/65R14 79S BSW",
-      "category": "Automotive",
+      "asin": "0520293304",
+      "en_title": "How May I Help You?: An Immigrant's Journey from MBA to Minimum Wage",
+      "category": "Other",
       "bullets": [
-        "All-season passenger car tire",
-        "Size: 165/65R14 with 79S rating",
-        "Reliable performance for daily driving"
+        "Inspiring memoir of an immigrant's journey",
+        "Chronicles the transition from an MBA to minimum wage",
+        "Available now on Amazon"
       ],
-      "created_at": "2026-12-07T02:39:32+00:00",
+      "created_at": "2026-12-09T06:01:23+00:00",
       "badge": null,
-      "is_new": false,
+      "is_new": true,
       "featured": false
     },
     {
@@ -2719,20 +2747,6 @@
       "featured": false
     },
     {
-      "asin": "140518292X",
-      "en_title": "Metric Pattern Cutting for Children's Wear and Babywear",
-      "category": "Other",
-      "bullets": [
-        "Comprehensive guide for children's wear and babywear",
-        "Covers metric pattern cutting techniques",
-        "Currently on sale with a price drop"
-      ],
-      "created_at": "2026-12-06T20:41:00+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B00DCUTQZ0",
       "en_title": "Crashing Through Danger",
       "category": "Other",
@@ -2756,20 +2770,6 @@
         "Available now on Amazon"
       ],
       "created_at": "2026-12-08T04:28:54+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "147226083X",
-      "en_title": "The Life I Stole",
-      "category": "Other",
-      "bullets": [
-        "Compelling read available on Amazon",
-        "Discover the story in The Life I Stole",
-        "Great addition to your book collection"
-      ],
-      "created_at": "2026-12-06T20:41:00+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
