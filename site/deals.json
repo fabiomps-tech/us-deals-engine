@@ -1,7 +1,35 @@
 {
-  "updated_et": "2026-12-10T05:34-05:00",
+  "updated_et": "2026-12-10T07:04-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
+    {
+      "asin": "B0DVRJGX6T",
+      "en_title": "PowerA Advantage Plus Wired Controller for Xbox - Night Blossom",
+      "category": "Tech",
+      "bullets": [
+        "Officially licensed for Xbox Series X|S and Xbox One",
+        "Features adjustable height thumbsticks and hall effect",
+        "Includes mappable buttons for customized gameplay"
+      ],
+      "created_at": "2026-12-10T12:01:43+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0D79G8K7K",
+      "en_title": "PowerA Enhanced Wireless Controller - Pokémon Blossom",
+      "category": "Tech",
+      "bullets": [
+        "Officially licensed by Nintendo",
+        "Compatible with Switch, Switch Lite, and OLED models",
+        "Features a beautiful Pokémon Blossom design"
+      ],
+      "created_at": "2026-12-10T12:01:42+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
     {
       "asin": "B0G12HGHGM",
       "en_title": "Logitech G PRO X2 Wireless Gaming Mouse",
@@ -70,7 +98,7 @@
       "created_at": "2026-12-10T03:01:15+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0C9T3PYQN",
@@ -84,7 +112,7 @@
       "created_at": "2026-12-10T00:01:41+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0CD21WF4B",
@@ -405,7 +433,7 @@
       ],
       "created_at": "2026-12-09T12:01:31+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -661,6 +689,20 @@
       "featured": false
     },
     {
+      "asin": "B0FKS3XVC2",
+      "en_title": "Yaniky Fleece Lined Thick Knit Winter Beanie",
+      "category": "Fashion",
+      "bullets": [
+        "Supersoft and itch-free fabric for sensitive skin",
+        "Thick knit windproof design built for adventure",
+        "Suitable for both men and women"
+      ],
+      "created_at": "2026-12-08T21:01:09+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B0HGRC7QPL",
       "en_title": "Frcdaunrs Cozy Long Sleeve Matching Christmas Pajama Set for Couples",
       "category": "Fashion",
@@ -712,20 +754,6 @@
         "High-resolution wireless audio with LDAC support"
       ],
       "created_at": "2026-12-08T18:43:00+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0H7JY92ZD",
-      "en_title": "Smart Drawing Robot for Kids with 100 Drawing Cards & Markers",
-      "category": "Toys & Games",
-      "bullets": [
-        "Interactive voice guide makes learning to draw fun and engaging",
-        "Includes 100 drawing cards for endless creative possibilities",
-        "Reusable drawing board design saves paper and reduces mess"
-      ],
-      "created_at": "2026-12-08T18:42:58+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false
@@ -829,20 +857,6 @@
       "featured": false
     },
     {
-      "asin": "B0BGV6RBQF",
-      "en_title": "Under Armour Men's Rival Fleece Hoodie, Black/White, X-Large",
-      "category": "Fashion",
-      "bullets": [
-        "Soft, warm fleece material for all-day comfort",
-        "Durable construction perfect for layering",
-        "Classic athletic design with a comfortable fit"
-      ],
-      "created_at": "2026-12-09T12:01:30+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B06Y135LKC",
       "en_title": "Champion Authentic Originals Men's Sueded Fleece Sweatshirt",
       "category": "Fashion",
@@ -866,6 +880,20 @@
         "Features built-in pads for convenience"
       ],
       "created_at": "2026-12-09T03:01:34+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0BGV6RBQF",
+      "en_title": "Under Armour Men's Rival Fleece Hoodie, Black/White, X-Large",
+      "category": "Fashion",
+      "bullets": [
+        "Soft, warm fleece material for all-day comfort",
+        "Durable construction perfect for layering",
+        "Classic athletic design with a comfortable fit"
+      ],
+      "created_at": "2026-12-09T12:01:30+00:00",
       "badge": "Big price drop",
       "is_new": false,
       "featured": false
@@ -969,34 +997,6 @@
       "featured": false
     },
     {
-      "asin": "B0BF778SD7",
-      "en_title": "PrintFresh Sky Blue Peel & Stick Wallpaper",
-      "category": "Home",
-      "bullets": [
-        "Easy peel and stick application",
-        "Beautiful sky blue multi design",
-        "Removable wallpaper for accent walls"
-      ],
-      "created_at": "2026-12-09T12:01:30+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0BXF7CN36",
-      "en_title": "Gnu High [ECM Luminessence Series] [LP]",
-      "category": "Tech",
-      "bullets": [
-        "Part of the ECM Luminessence Series",
-        "High-quality vinyl LP format",
-        "Currently discounted on Amazon"
-      ],
-      "created_at": "2026-12-08T18:42:57+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0762N7QL4",
       "en_title": "Baltimore Ravens NFL Mens Exclusive Beige Moccasin - Size M",
       "category": "Fashion",
@@ -1025,17 +1025,17 @@
       "featured": false
     },
     {
-      "asin": "B0000014J2",
-      "en_title": "Sound Sun Pleasure",
-      "category": "Outdoors",
+      "asin": "B0BF778SD7",
+      "en_title": "PrintFresh Sky Blue Peel & Stick Wallpaper",
+      "category": "Home",
       "bullets": [
-        "Great outdoor item for your sunny days",
-        "Currently marked down on Amazon",
-        "Check today's price to save money"
+        "Easy peel and stick application",
+        "Beautiful sky blue multi design",
+        "Removable wallpaper for accent walls"
       ],
       "created_at": "2026-12-09T12:01:30+00:00",
-      "badge": "Price drop",
-      "is_new": true,
+      "badge": "Big price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -1095,20 +1095,6 @@
       "featured": false
     },
     {
-      "asin": "1943665338",
-      "en_title": "The Spark of Learning: Energizing Learning in Higher Education",
-      "category": "Office",
-      "bullets": [
-        "Explores innovative teaching strategies for higher education",
-        "Focuses on boosting student engagement and enthusiasm",
-        "Practical guide for modern academic environments"
-      ],
-      "created_at": "2026-12-09T12:01:30+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B0BBT3NCF8",
       "en_title": "Belkin TemperedGlass iPhone 14 with Easy Align Tray",
       "category": "Tech",
@@ -1148,34 +1134,6 @@
       "created_at": "2026-12-09T06:01:23+00:00",
       "badge": "Price drop",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0BF18NBH6",
-      "en_title": "Mizuno Standard Crossed Clubs Meshback Hat, Pearl Blue",
-      "category": "Fashion",
-      "bullets": [
-        "Classic meshback design for breathability",
-        "Stylish Pearl Blue colorway",
-        "One size fits all for a comfortable, versatile fit"
-      ],
-      "created_at": "2026-12-09T12:01:30+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0B99G45M4",
-      "en_title": "Case-Mate 3-in-1 Protection Case",
-      "category": "Tech",
-      "bullets": [
-        "Shockproof protection for your device",
-        "Anti-yellowing design keeps it clear",
-        "Reliable daily drop defense"
-      ],
-      "created_at": "2026-12-09T12:01:30+00:00",
-      "badge": null,
-      "is_new": true,
       "featured": false
     },
     {
@@ -1221,62 +1179,6 @@
       "featured": false
     },
     {
-      "asin": "B0BBH56CQQ",
-      "en_title": "Plush Velvet Pleated Blackout Curtain, 25W x 96L, White",
-      "category": "Home",
-      "bullets": [
-        "Plush velvet pleated design",
-        "Effective blackout functionality",
-        "Measures 25 inches wide by 96 inches long"
-      ],
-      "created_at": "2026-12-09T12:01:30+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0BFBCKGP6",
-      "en_title": "L'ANZA Healing Curls Curly Hair Shampoo, 33.8 Fl Oz",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Specifically formulated for curly hair types",
-        "Large 33.8 fluid ounce salon-sized bottle",
-        "Helps hydrate and nourish curls for better definition"
-      ],
-      "created_at": "2026-12-09T12:01:30+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0BC27QVPM",
-      "en_title": "Wedderspoon Raw Monofloral Manuka Honey 12 Oz Pack of 6",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Raw monofloral Manuka honey from Wedderspoon",
-        "Non-GMO project verified for purity",
-        "Convenient pack of six 12 oz jars"
-      ],
-      "created_at": "2026-12-09T12:01:30+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "1938093577",
-      "en_title": "Messi, Superstar: His Records, His Life, His Epic Awesomeness",
-      "category": "Other",
-      "bullets": [
-        "Comprehensive look at Messi's record-breaking career",
-        "Engaging biography detailing his life and journey",
-        "Perfect for fans of the legendary superstar"
-      ],
-      "created_at": "2026-12-09T12:01:30+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B07H5QBV85",
       "en_title": "Luvable Friends Unisex Baby Sleep Bag, Owls, 12-18 Months",
       "category": "Fashion",
@@ -1286,6 +1188,20 @@
         "Sized for babies 12-18 months old"
       ],
       "created_at": "2026-12-08T21:01:25+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0000014J2",
+      "en_title": "Sound Sun Pleasure",
+      "category": "Outdoors",
+      "bullets": [
+        "Great outdoor item for your sunny days",
+        "Currently marked down on Amazon",
+        "Check today's price to save money"
+      ],
+      "created_at": "2026-12-09T12:01:30+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
@@ -1358,20 +1274,6 @@
       "created_at": "2026-12-09T03:01:34+00:00",
       "badge": "Price drop",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "1950508641",
-      "en_title": "Accelerate: The Science of Lean Software and DevOps",
-      "category": "Office",
-      "bullets": [
-        "Learn the science behind high-performing technology organizations.",
-        "Data-driven insights for improving software delivery performance.",
-        "Essential reading for developers and IT leadership teams."
-      ],
-      "created_at": "2026-12-09T12:01:30+00:00",
-      "badge": null,
-      "is_new": true,
       "featured": false
     },
     {
@@ -1487,20 +1389,6 @@
       "featured": false
     },
     {
-      "asin": "B07GNSKGHK",
-      "en_title": "They Live [Blu-ray]",
-      "category": "Tech",
-      "bullets": [
-        "High-definition Blu-ray release of the classic sci-fi thriller",
-        "Experience the iconic cult film in crisp visual quality",
-        "A must-have addition for any classic movie collection"
-      ],
-      "created_at": "2026-12-08T18:42:57+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B06VV1976Y",
       "en_title": "Alexander Hamilton, Revolutionary",
       "category": "Other",
@@ -1515,20 +1403,6 @@
       "featured": false
     },
     {
-      "asin": "1912326027",
-      "en_title": "Christmas Story",
-      "category": "Toys & Games",
-      "bullets": [
-        "Classic holiday story",
-        "Great addition to seasonal reads",
-        "Perfect for cozy family nights"
-      ],
-      "created_at": "2026-12-09T12:01:30+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B0D14YWHLD",
       "en_title": "Grey Poupon Dijon Mustard, 10 oz. Squeeze Bottle (Pack of 2)",
       "category": "Kitchen",
@@ -1540,34 +1414,6 @@
       "created_at": "2026-12-09T05:54:18+00:00",
       "badge": "Price drop",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0BF5RCZTJ",
-      "en_title": "Sharpie S-Gel Gel Pens, Black Ink, 8 Count",
-      "category": "Office",
-      "bullets": [
-        "Features intense black gel ink for bold writing",
-        "No-smear, no-bleed technology for professional results",
-        "Contoured rubber grip for comfortable writing sessions"
-      ],
-      "created_at": "2026-12-09T12:01:30+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0BCR82PTR",
-      "en_title": "Gamma Sports Photon Outdoor Pickleballs, 3-Pack",
-      "category": "Outdoors",
-      "bullets": [
-        "Pack of 3 outdoor pickleballs",
-        "Bright yellow color for high visibility",
-        "Designed for outdoor play"
-      ],
-      "created_at": "2026-12-09T12:01:30+00:00",
-      "badge": null,
-      "is_new": true,
       "featured": false
     },
     {
@@ -1599,6 +1445,20 @@
       "featured": false
     },
     {
+      "asin": "1943665338",
+      "en_title": "The Spark of Learning: Energizing Learning in Higher Education",
+      "category": "Office",
+      "bullets": [
+        "Explores innovative teaching strategies for higher education",
+        "Focuses on boosting student engagement and enthusiasm",
+        "Practical guide for modern academic environments"
+      ],
+      "created_at": "2026-12-09T12:01:30+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B09TWQ7CXM",
       "en_title": "Harry Potter Hufflepuff Dog Raglan Pet T-Shirt, Medium",
       "category": "Pets",
@@ -1608,20 +1468,6 @@
         "Size medium fit for dogs"
       ],
       "created_at": "2026-12-09T03:01:34+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0BWFTD1BY",
-      "en_title": "Sun Zero Soho 2-Pack Energy Curtains, Gold, 54\" x 96\"",
-      "category": "Home",
-      "bullets": [
-        "Includes 2 panels measuring 54 inches wide by 96 inches long",
-        "Energy efficient design in a stylish gold color",
-        "Made by trusted brand Sun Zero"
-      ],
-      "created_at": "2026-12-08T18:42:57+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
@@ -1678,6 +1524,20 @@
         "Comes in a handy 2 pack set"
       ],
       "created_at": "2026-12-09T00:01:30+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0BF18NBH6",
+      "en_title": "Mizuno Standard Crossed Clubs Meshback Hat, Pearl Blue",
+      "category": "Fashion",
+      "bullets": [
+        "Classic meshback design for breathability",
+        "Stylish Pearl Blue colorway",
+        "One size fits all for a comfortable, versatile fit"
+      ],
+      "created_at": "2026-12-09T12:01:30+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
@@ -1776,6 +1636,20 @@
         "Designed to keep beverages hot or cold for hours"
       ],
       "created_at": "2026-12-09T06:01:23+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0B99G45M4",
+      "en_title": "Case-Mate 3-in-1 Protection Case",
+      "category": "Tech",
+      "bullets": [
+        "Shockproof protection for your device",
+        "Anti-yellowing design keeps it clear",
+        "Reliable daily drop defense"
+      ],
+      "created_at": "2026-12-09T12:01:30+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -1893,6 +1767,20 @@
       "featured": false
     },
     {
+      "asin": "B0BBH56CQQ",
+      "en_title": "Plush Velvet Pleated Blackout Curtain, 25W x 96L, White",
+      "category": "Home",
+      "bullets": [
+        "Plush velvet pleated design",
+        "Effective blackout functionality",
+        "Measures 25 inches wide by 96 inches long"
+      ],
+      "created_at": "2026-12-09T12:01:30+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B0GGVD48L9",
       "en_title": "Pearhead My First Valentine's Baby Print Kit",
       "category": "Home",
@@ -1963,6 +1851,34 @@
       "featured": false
     },
     {
+      "asin": "B0BFBCKGP6",
+      "en_title": "L'ANZA Healing Curls Curly Hair Shampoo, 33.8 Fl Oz",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Specifically formulated for curly hair types",
+        "Large 33.8 fluid ounce salon-sized bottle",
+        "Helps hydrate and nourish curls for better definition"
+      ],
+      "created_at": "2026-12-09T12:01:30+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0BC27QVPM",
+      "en_title": "Wedderspoon Raw Monofloral Manuka Honey 12 Oz Pack of 6",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Raw monofloral Manuka honey from Wedderspoon",
+        "Non-GMO project verified for purity",
+        "Convenient pack of six 12 oz jars"
+      ],
+      "created_at": "2026-12-09T12:01:30+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B0C3VWYQS3",
       "en_title": "ROOMTEC Dog Crate Furniture",
       "category": "Pets",
@@ -1991,6 +1907,20 @@
       "featured": false
     },
     {
+      "asin": "1938093577",
+      "en_title": "Messi, Superstar: His Records, His Life, His Epic Awesomeness",
+      "category": "Other",
+      "bullets": [
+        "Comprehensive look at Messi's record-breaking career",
+        "Engaging biography detailing his life and journey",
+        "Perfect for fans of the legendary superstar"
+      ],
+      "created_at": "2026-12-09T12:01:30+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B01MR6NWDS",
       "en_title": "Safavieh Malon Oak and Brown Wood Coffee Table",
       "category": "Home",
@@ -2014,6 +1944,20 @@
         "Features advanced soothe technology"
       ],
       "created_at": "2026-12-09T00:01:30+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0C1KY7P73",
+      "en_title": "Pyle Bluetooth Portable PA System with USB AUX FM Radio",
+      "category": "Tech",
+      "bullets": [
+        "Bluetooth wireless audio streaming",
+        "Built-in FM radio and USB/AUX inputs",
+        "Convenient carry handle for portability"
+      ],
+      "created_at": "2026-12-08T21:01:25+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2057,6 +2001,20 @@
       ],
       "created_at": "2026-12-09T03:01:34+00:00",
       "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "1950508641",
+      "en_title": "Accelerate: The Science of Lean Software and DevOps",
+      "category": "Office",
+      "bullets": [
+        "Learn the science behind high-performing technology organizations.",
+        "Data-driven insights for improving software delivery performance.",
+        "Essential reading for developers and IT leadership teams."
+      ],
+      "created_at": "2026-12-09T12:01:30+00:00",
+      "badge": null,
       "is_new": false,
       "featured": false
     },
@@ -2397,6 +2355,20 @@
       "featured": false
     },
     {
+      "asin": "1912326027",
+      "en_title": "Christmas Story",
+      "category": "Toys & Games",
+      "bullets": [
+        "Classic holiday story",
+        "Great addition to seasonal reads",
+        "Perfect for cozy family nights"
+      ],
+      "created_at": "2026-12-09T12:01:30+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B09TH96XFC",
       "en_title": "Mercedes-Benz Woman Red EDP Spray 3 oz",
       "category": "Health & Beauty",
@@ -2406,6 +2378,34 @@
         "Classic scent profile"
       ],
       "created_at": "2026-12-09T03:01:34+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0BF5RCZTJ",
+      "en_title": "Sharpie S-Gel Gel Pens, Black Ink, 8 Count",
+      "category": "Office",
+      "bullets": [
+        "Features intense black gel ink for bold writing",
+        "No-smear, no-bleed technology for professional results",
+        "Contoured rubber grip for comfortable writing sessions"
+      ],
+      "created_at": "2026-12-09T12:01:30+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0BCR82PTR",
+      "en_title": "Gamma Sports Photon Outdoor Pickleballs, 3-Pack",
+      "category": "Outdoors",
+      "bullets": [
+        "Pack of 3 outdoor pickleballs",
+        "Bright yellow color for high visibility",
+        "Designed for outdoor play"
+      ],
+      "created_at": "2026-12-09T12:01:30+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2422,20 +2422,6 @@
       "created_at": "2026-12-09T03:01:34+00:00",
       "badge": null,
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0B8ZLPW9N",
-      "en_title": "Torchbeam 9005 LED Bulbs IP68 Waterproof 2-Pack",
-      "category": "Automotive",
-      "bullets": [
-        "Bright 90,000 lumen output for clear night driving",
-        "IP68 waterproof design for all-weather durability",
-        "Convenient pack of two replacement bulbs"
-      ],
-      "created_at": "2026-12-09T12:01:30+00:00",
-      "badge": null,
-      "is_new": true,
       "featured": false
     },
     {
@@ -2481,20 +2467,6 @@
       "featured": false
     },
     {
-      "asin": "8446021536",
-      "en_title": "The 120 Days of Sodom (Spanish Edition)",
-      "category": "Other",
-      "bullets": [
-        "Classic literary work in Spanish",
-        "Essential addition to your personal library",
-        "Available for a great deal on Amazon today"
-      ],
-      "created_at": "2026-12-09T12:01:30+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B01J91EO2U",
       "en_title": "FH Group Unique Fit Seat Cushion for Most Vehicles",
       "category": "Automotive",
@@ -2537,31 +2509,17 @@
       "featured": false
     },
     {
-      "asin": "B0BDXWBXZ4",
-      "en_title": "The Lioness of Leiden",
-      "category": "Other",
+      "asin": "B0B8ZLPW9N",
+      "en_title": "Torchbeam 9005 LED Bulbs IP68 Waterproof 2-Pack",
+      "category": "Automotive",
       "bullets": [
-        "Engaging read for book lovers",
-        "Available now on Amazon",
-        "Great addition to your library"
+        "Bright 90,000 lumen output for clear night driving",
+        "IP68 waterproof design for all-weather durability",
+        "Convenient pack of two replacement bulbs"
       ],
       "created_at": "2026-12-09T12:01:30+00:00",
       "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "1907436456",
-      "en_title": "The Didache: The Oldest Church Teaching of the Twelve Apostles",
-      "category": "Other",
-      "bullets": [
-        "Explore the oldest church teachings",
-        "Historic text on the Twelve Apostles",
-        "Available now on Amazon"
-      ],
-      "created_at": "2026-12-09T12:01:30+00:00",
-      "badge": null,
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -2607,17 +2565,17 @@
       "featured": false
     },
     {
-      "asin": "4115090014",
-      "en_title": "Golden Age of the Flutists Vol. 1",
+      "asin": "8446021536",
+      "en_title": "The 120 Days of Sodom (Spanish Edition)",
       "category": "Other",
       "bullets": [
-        "Expertly curated collection of flute performances.",
-        "Showcases historical and stylistic mastery.",
-        "A must-have addition for any classical music library."
+        "Classic literary work in Spanish",
+        "Essential addition to your personal library",
+        "Available for a great deal on Amazon today"
       ],
       "created_at": "2026-12-09T12:01:30+00:00",
-      "badge": null,
-      "is_new": true,
+      "badge": "Price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -2632,20 +2590,6 @@
       "created_at": "2026-12-09T09:01:30+00:00",
       "badge": "Price drop",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "1947237179",
-      "en_title": "Tucker Lake Chronicle: Thirteen Months in the North Woods",
-      "category": "Other",
-      "bullets": [
-        "Chronicles thirteen months in the North Woods",
-        "Engaging narrative for nature and outdoors lovers",
-        "Available now on Amazon"
-      ],
-      "created_at": "2026-12-09T12:01:30+00:00",
-      "badge": null,
-      "is_new": true,
       "featured": false
     },
     {
@@ -2705,6 +2649,34 @@
       "featured": false
     },
     {
+      "asin": "B0BDXWBXZ4",
+      "en_title": "The Lioness of Leiden",
+      "category": "Other",
+      "bullets": [
+        "Engaging read for book lovers",
+        "Available now on Amazon",
+        "Great addition to your library"
+      ],
+      "created_at": "2026-12-09T12:01:30+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "1907436456",
+      "en_title": "The Didache: The Oldest Church Teaching of the Twelve Apostles",
+      "category": "Other",
+      "bullets": [
+        "Explore the oldest church teachings",
+        "Historic text on the Twelve Apostles",
+        "Available now on Amazon"
+      ],
+      "created_at": "2026-12-09T12:01:30+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "0393937674",
       "en_title": "Families as They Really Are",
       "category": "Other",
@@ -2742,6 +2714,34 @@
         "Available now on Amazon"
       ],
       "created_at": "2026-12-09T06:01:23+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "4115090014",
+      "en_title": "Golden Age of the Flutists Vol. 1",
+      "category": "Other",
+      "bullets": [
+        "Expertly curated collection of flute performances.",
+        "Showcases historical and stylistic mastery.",
+        "A must-have addition for any classical music library."
+      ],
+      "created_at": "2026-12-09T12:01:30+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "1947237179",
+      "en_title": "Tucker Lake Chronicle: Thirteen Months in the North Woods",
+      "category": "Other",
+      "bullets": [
+        "Chronicles thirteen months in the North Woods",
+        "Engaging narrative for nature and outdoors lovers",
+        "Available now on Amazon"
+      ],
+      "created_at": "2026-12-09T12:01:30+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
