@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-09T22:01-05:00",
+  "updated_et": "2026-12-10T01:01-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
     {
@@ -14,20 +14,6 @@
       "created_at": "2026-12-08T15:01:46+00:00",
       "badge": "Big price drop",
       "is_new": false,
-      "featured": true
-    },
-    {
-      "asin": "B06Y135LKC",
-      "en_title": "Champion Authentic Originals Men's Sueded Fleece Sweatshirt",
-      "category": "Fashion",
-      "bullets": [
-        "Authentic Champion original design",
-        "Soft sueded fleece fabric for warmth",
-        "Classic men's sweatshirt style"
-      ],
-      "created_at": "2026-12-09T06:01:23+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
       "featured": true
     },
     {
@@ -54,6 +40,20 @@
         "Convenient 2.22 oz package size"
       ],
       "created_at": "2026-12-08T18:42:57+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": true
+    },
+    {
+      "asin": "B06Y135LKC",
+      "en_title": "Champion Authentic Originals Men's Sueded Fleece Sweatshirt",
+      "category": "Fashion",
+      "bullets": [
+        "Authentic Champion original design",
+        "Soft sueded fleece fabric for warmth",
+        "Classic men's sweatshirt style"
+      ],
+      "created_at": "2026-12-09T06:01:23+00:00",
       "badge": "Big price drop",
       "is_new": false,
       "featured": true
@@ -493,101 +493,17 @@
       "featured": false
     },
     {
-      "asin": "B0B9MTW1MH",
-      "en_title": "Merach Q1S Magnetic Indoor Rowing Machine",
-      "category": "Health & Beauty",
+      "asin": "B0B6D9FK1W",
+      "en_title": "It's Academic Locking Pencil Case, Light Weight Blue",
+      "category": "Office",
       "bullets": [
-        "Magnetic resistance for smooth indoor rowing workouts",
-        "Promo code ILEKCLJ2 available at checkout",
-        "Free shipping included with your order"
+        "Lightweight design for easy carrying",
+        "Secure locking mechanism to protect contents",
+        "Stylish blue color option"
       ],
-      "created_at": "2026-12-09T06:00:56+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0GMKR3PJ7",
-      "en_title": "Aura Digital HD Picture Frame 10 inch Carver Black Mat",
-      "category": "Tech",
-      "bullets": [
-        "Features a 10-inch display for your favorite memories",
-        "Carver Black Mat design fits nicely in any home decor",
-        "Makes a great digital photo frame for gifting"
-      ],
-      "created_at": "2026-12-09T05:54:47+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0D1VZ9SQ4",
-      "en_title": "Shark Steam & Scrub Steam Mop",
-      "category": "Home",
-      "bullets": [
-        "Features Steam Blaster Technology",
-        "Includes three distinct steam modes",
-        "Equipped with bright LED headlights"
-      ],
-      "created_at": "2026-12-09T05:54:47+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0F6723TF4",
-      "en_title": "Garmin Instinct 3 Tactical Solar 50mm Black",
-      "category": "Tech",
-      "bullets": [
-        "50mm rugged tactical design",
-        "Solar charging capability",
-        "Available in sleek black"
-      ],
-      "created_at": "2026-12-09T05:54:38+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0DD5ZZR6S",
-      "en_title": "Garmin fēnix 8 Solar Sapphire 47mm Titanium",
-      "category": "Tech",
-      "bullets": [
-        "Features a durable 47mm titanium design",
-        "Equipped with solar charging and sapphire lens",
-        "Striking Amp Yellow and Graphite colorway"
-      ],
-      "created_at": "2026-12-09T05:54:24+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0DJVQG5H8",
-      "en_title": "XPPen Artist 15.6 Pro V2 Drawing Tablet",
-      "category": "Tech",
-      "bullets": [
-        "Features a full-laminated anti-glare glass screen",
-        "Comes with an adjustable stand and 8 shortcut keys",
-        "Compatible with PC, Mac, Linux, and Android"
-      ],
-      "created_at": "2026-12-09T05:54:21+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0BRNWSVTV",
-      "en_title": "KitchenAid 7 Quart Bowl-Lift Stand Mixer with Accessories",
-      "category": "Kitchen",
-      "bullets": [
-        "Features a spacious 7 quart capacity for large batches",
-        "Bowl-lift design provides sturdy support for heavy mixing",
-        "Comes equipped with included accessories"
-      ],
-      "created_at": "2026-12-09T05:54:21+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
+      "created_at": "2026-12-09T03:01:34+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -602,6 +518,104 @@
       "created_at": "2026-12-09T09:01:30+00:00",
       "badge": "Big price drop",
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0B9MTW1MH",
+      "en_title": "Merach Q1S Magnetic Indoor Rowing Machine",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Magnetic resistance for smooth indoor rowing workouts",
+        "Promo code ILEKCLJ2 available at checkout",
+        "Free shipping included with your order"
+      ],
+      "created_at": "2026-12-09T06:00:56+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0GMKR3PJ7",
+      "en_title": "Aura Digital HD Picture Frame 10 inch Carver Black Mat",
+      "category": "Tech",
+      "bullets": [
+        "Features a 10-inch display for your favorite memories",
+        "Carver Black Mat design fits nicely in any home decor",
+        "Makes a great digital photo frame for gifting"
+      ],
+      "created_at": "2026-12-09T05:54:47+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0D1VZ9SQ4",
+      "en_title": "Shark Steam & Scrub Steam Mop",
+      "category": "Home",
+      "bullets": [
+        "Features Steam Blaster Technology",
+        "Includes three distinct steam modes",
+        "Equipped with bright LED headlights"
+      ],
+      "created_at": "2026-12-09T05:54:47+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0F6723TF4",
+      "en_title": "Garmin Instinct 3 Tactical Solar 50mm Black",
+      "category": "Tech",
+      "bullets": [
+        "50mm rugged tactical design",
+        "Solar charging capability",
+        "Available in sleek black"
+      ],
+      "created_at": "2026-12-09T05:54:38+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0DD5ZZR6S",
+      "en_title": "Garmin fēnix 8 Solar Sapphire 47mm Titanium",
+      "category": "Tech",
+      "bullets": [
+        "Features a durable 47mm titanium design",
+        "Equipped with solar charging and sapphire lens",
+        "Striking Amp Yellow and Graphite colorway"
+      ],
+      "created_at": "2026-12-09T05:54:24+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0DJVQG5H8",
+      "en_title": "XPPen Artist 15.6 Pro V2 Drawing Tablet",
+      "category": "Tech",
+      "bullets": [
+        "Features a full-laminated anti-glare glass screen",
+        "Comes with an adjustable stand and 8 shortcut keys",
+        "Compatible with PC, Mac, Linux, and Android"
+      ],
+      "created_at": "2026-12-09T05:54:21+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0BRNWSVTV",
+      "en_title": "KitchenAid 7 Quart Bowl-Lift Stand Mixer with Accessories",
+      "category": "Kitchen",
+      "bullets": [
+        "Features a spacious 7 quart capacity for large batches",
+        "Bowl-lift design provides sturdy support for heavy mixing",
+        "Comes equipped with included accessories"
+      ],
+      "created_at": "2026-12-09T05:54:21+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
       "featured": false
     },
     {
@@ -913,62 +927,6 @@
       "featured": false
     },
     {
-      "asin": "B0CP5RKPKH",
-      "en_title": "BTFBM Women Casual Striped Midi Dress",
-      "category": "Fashion",
-      "bullets": [
-        "Features a stylish striped midi design with decorative buttons",
-        "Made with a comfortable ribbed knit fabric for summer wear",
-        "Short sleeve style perfect for parties and casual outings"
-      ],
-      "created_at": "2026-12-08T04:29:05+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0F7SYV4YS",
-      "en_title": "Naturium Jumbo Multi-Peptide Advanced Face Serum, 2 oz",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Targets face, neck, and chest areas",
-        "Promotes smoother and firmer-looking skin",
-        "Formulated with Ferulic Acid and Shea Butter"
-      ],
-      "created_at": "2026-12-08T04:29:05+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0HNZPWJCX",
-      "en_title": "Ekouaer Women's Silk Pajama Set with Tie Knot Tank Top",
-      "category": "Fashion",
-      "bullets": [
-        "Soft silk pajama set featuring a stylish bow tie knot tank top.",
-        "Includes matching comfortable pajama pants for complete sleepwear.",
-        "Double savings available with clip coupon and promo code at checkout."
-      ],
-      "created_at": "2026-12-08T04:29:03+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0C69BVWGB",
-      "en_title": "llano V12 Gaming Laptop Cooling Pad",
-      "category": "Tech",
-      "bullets": [
-        "Equipped with a 5.5-inch turbofan for effective cooling",
-        "Features an airtight pressure chamber design",
-        "Fits laptops ranging from 15.6 to 19 inches"
-      ],
-      "created_at": "2026-12-08T04:28:57+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0C413LNCG",
       "en_title": "World War Z - 4K Ultra HD + Blu-ray",
       "category": "Tech",
@@ -1039,48 +997,6 @@
       "featured": false
     },
     {
-      "asin": "B0762N7QL4",
-      "en_title": "Baltimore Ravens NFL Mens Exclusive Beige Moccasin - Size M",
-      "category": "Fashion",
-      "bullets": [
-        "Officially licensed NFL team design",
-        "Exclusive beige moccasin style for men",
-        "Comfortable size medium footwear"
-      ],
-      "created_at": "2026-12-09T05:54:18+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0CS8FFC1W",
-      "en_title": "Leviton 50 Amp EV Charging Receptacle Outlet",
-      "category": "Tools",
-      "bullets": [
-        "Heavy duty 50 amp capacity",
-        "Designed for EV charging needs",
-        "Durable black finish"
-      ],
-      "created_at": "2026-12-09T03:01:58+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B01M0J3IBE",
-      "en_title": "Unique Loom Solo Collection Snowflake White Area Rug 2' 2 x 3' 0",
-      "category": "Home",
-      "bullets": [
-        "Snowflake white color brightens any space",
-        "Compact 2' 2 x 3' 0 size fits smaller areas",
-        "Part of the popular Unique Loom Solo Collection"
-      ],
-      "created_at": "2026-12-09T06:01:23+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B0G6GKB7WC",
       "en_title": "Bright And Shining",
       "category": "Home",
@@ -1090,20 +1006,6 @@
         "Check today's price on Amazon"
       ],
       "created_at": "2026-12-09T00:01:30+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B00OCYPNIO",
-      "en_title": "Blazing Needles Double-Corded Cushion 20x8 Forest Green",
-      "category": "Home",
-      "bullets": [
-        "Double-corded design for enhanced durability and style",
-        "Comes in a convenient set of two",
-        "Versatile 20\" x 8\" size in classic Forest Green"
-      ],
-      "created_at": "2026-12-08T15:01:46+00:00",
       "badge": "Big price drop",
       "is_new": false,
       "featured": false
@@ -1137,6 +1039,34 @@
       "featured": false
     },
     {
+      "asin": "B0762N7QL4",
+      "en_title": "Baltimore Ravens NFL Mens Exclusive Beige Moccasin - Size M",
+      "category": "Fashion",
+      "bullets": [
+        "Officially licensed NFL team design",
+        "Exclusive beige moccasin style for men",
+        "Comfortable size medium footwear"
+      ],
+      "created_at": "2026-12-09T05:54:18+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0CS8FFC1W",
+      "en_title": "Leviton 50 Amp EV Charging Receptacle Outlet",
+      "category": "Tools",
+      "bullets": [
+        "Heavy duty 50 amp capacity",
+        "Designed for EV charging needs",
+        "Durable black finish"
+      ],
+      "created_at": "2026-12-09T03:01:58+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B0GW864ZPY",
       "en_title": "Schwer Air-Skin A6 Ultra Lightweight Cut Resistant Work Gloves",
       "category": "Tools",
@@ -1165,73 +1095,17 @@
       "featured": false
     },
     {
-      "asin": "B0CRFS59BP",
-      "en_title": "MulWark 2 Pack Metric Tape Measure",
-      "category": "Tools",
-      "bullets": [
-        "Retractable measuring tape with easy-read 1/8 fractions",
-        "Both-side metal blade for convenient measuring",
-        "Features a magnetic hook and shockproof case"
-      ],
-      "created_at": "2026-12-08T04:29:03+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0GL89Y3ZM",
-      "en_title": "MulWark 63-Piece Impact Driver Bit Set with Magnetizer",
-      "category": "Tools",
-      "bullets": [
-        "Made from durable impact-rated S2 steel",
-        "Features convenient color-coded Torx bits",
-        "Includes a magnetizer for easy screw handling"
-      ],
-      "created_at": "2026-12-08T04:29:03+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B076DSR29N",
-      "en_title": "Unique Loom Sofia Collection Area Rug, 11 ft. Blue/Ivory",
+      "asin": "B01M0J3IBE",
+      "en_title": "Unique Loom Solo Collection Snowflake White Area Rug 2' 2 x 3' 0",
       "category": "Home",
       "bullets": [
-        "Generous 11-foot rectangular size",
-        "Beautiful blue and ivory design",
-        "Adds instant style to any room"
-      ],
-      "created_at": "2026-12-09T05:54:18+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B06XDH8T21",
-      "en_title": "Pyramex Safety Hi-Vis Safety Vest, Lime, Medium",
-      "category": "Tools",
-      "bullets": [
-        "Features reflective tape for enhanced visibility",
-        "High-visibility lime color stands out",
-        "Medium size designed for a comfortable fit"
+        "Snowflake white color brightens any space",
+        "Compact 2' 2 x 3' 0 size fits smaller areas",
+        "Part of the popular Unique Loom Solo Collection"
       ],
       "created_at": "2026-12-09T06:01:23+00:00",
       "badge": "Big price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B01KEOVNHA",
-      "en_title": "NFL Green Bay Packers 8-Piece Classic Mini Pennant Décor Set",
-      "category": "Home",
-      "bullets": [
-        "Features 8 classic mini pennants",
-        "Showcases Green Bay Packers team pride",
-        "Great decorative set for fans"
-      ],
-      "created_at": "2026-12-09T06:01:23+00:00",
-      "badge": "Price drop",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -1263,129 +1137,17 @@
       "featured": false
     },
     {
-      "asin": "B076DM6GB6",
-      "en_title": "Marilyn Monroe Opulence Shag Area Rug 5'1\" x 8' Lorelei",
+      "asin": "B076DSR29N",
+      "en_title": "Unique Loom Sofia Collection Area Rug, 11 ft. Blue/Ivory",
       "category": "Home",
       "bullets": [
-        "Features the stylish Lorelei design",
-        "Generous 5 feet 1 inch by 8 feet rectangle size",
-        "Plush shag style for a cozy feel"
-      ],
-      "created_at": "2026-12-09T05:54:18+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B075715HHD",
-      "en_title": "187 Killer Pads Re-Cap Lock-In Purple",
-      "category": "Outdoors",
-      "bullets": [
-        "Lock-in design for secure fit",
-        "Available in size small to extra-large",
-        "Stylish purple color"
-      ],
-      "created_at": "2026-12-09T05:54:18+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "0415367719",
-      "en_title": "Boxing, Masculinity and Identity",
-      "category": "Other",
-      "bullets": [
-        "Explore the complex relationship between boxing and masculinity",
-        "Engaging read for sports fans and cultural enthusiasts",
-        "Available now with a great 35 percent discount"
+        "Generous 11-foot rectangular size",
+        "Beautiful blue and ivory design",
+        "Adds instant style to any room"
       ],
       "created_at": "2026-12-09T05:54:18+00:00",
       "badge": "Big price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B06XJ65XJF",
-      "en_title": "Slippery Racer Grande XL Snow Disc",
-      "category": "Outdoors",
-      "bullets": [
-        "Designed for both adults and kids",
-        "Sleek green colorway for the slopes",
-        "Extra-large size for added fun"
-      ],
-      "created_at": "2026-12-09T06:01:23+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B073BK9RQF",
-      "en_title": "Alleson Athletic Men's Regular Grey X-Large",
-      "category": "Fashion",
-      "bullets": [
-        "Regular fit designed for comfort",
-        "Available in a versatile grey color",
-        "X-Large size option"
-      ],
-      "created_at": "2026-12-09T05:54:18+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B01MDMGKA0",
-      "en_title": "Dorman 977-035 Throttle Position Sensor",
-      "category": "Automotive",
-      "bullets": [
-        "Dorman quality replacement part",
-        "Single pack throttle position sensor",
-        "Designed for reliable vehicle performance"
-      ],
-      "created_at": "2026-12-09T05:54:18+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B06VV1976Y",
-      "en_title": "Alexander Hamilton, Revolutionary",
-      "category": "Other",
-      "bullets": [
-        "Explore the life and impact of Alexander Hamilton",
-        "Engaging and informative biographical read",
-        "Great addition to any history book collection"
-      ],
-      "created_at": "2026-12-09T05:54:18+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0D14YWHLD",
-      "en_title": "Grey Poupon Dijon Mustard, 10 oz. Squeeze Bottle (Pack of 2)",
-      "category": "Kitchen",
-      "bullets": [
-        "Convenient 10 oz squeeze bottle design",
-        "Comes in a handy pack of 2",
-        "Classic premium Dijon mustard flavor"
-      ],
-      "created_at": "2026-12-09T05:54:18+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B075C97RV1",
-      "en_title": "Primitives By Kathy Cotton Tree Skirt Truck, 36\"",
-      "category": "Home",
-      "bullets": [
-        "Features a charming holiday truck design",
-        "Generous 36-inch size for your tree",
-        "Made with quality cotton material"
-      ],
-      "created_at": "2026-12-09T05:54:18+00:00",
-      "badge": "Price drop",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -1459,31 +1221,31 @@
       "featured": false
     },
     {
-      "asin": "B01JZWA9ZY",
-      "en_title": "3dRose Flag of Denmark Scandinavian Cross Mug, 11 oz",
-      "category": "Kitchen",
+      "asin": "B06XDH8T21",
+      "en_title": "Pyramex Safety Hi-Vis Safety Vest, Lime, Medium",
+      "category": "Tools",
       "bullets": [
-        "Classic 11 oz capacity ceramic mug",
-        "Features the Danish Scandinavian cross flag design",
-        "Great gift idea for Denmark enthusiasts"
+        "Features reflective tape for enhanced visibility",
+        "High-visibility lime color stands out",
+        "Medium size designed for a comfortable fit"
       ],
       "created_at": "2026-12-09T06:01:23+00:00",
-      "badge": "Price drop",
-      "is_new": true,
+      "badge": "Big price drop",
+      "is_new": false,
       "featured": false
     },
     {
-      "asin": "B01MT7MQRH",
-      "en_title": "Hudson Baby Unisex Baby Cotton Sea Captain 5-Pack",
-      "category": "Fashion",
+      "asin": "B01KEOVNHA",
+      "en_title": "NFL Green Bay Packers 8-Piece Classic Mini Pennant Décor Set",
+      "category": "Home",
       "bullets": [
-        "Soft and breathable 100% cotton fabric",
-        "Convenient 5-pack for daily wear",
-        "Adorable sea captain theme"
+        "Features 8 classic mini pennants",
+        "Showcases Green Bay Packers team pride",
+        "Great decorative set for fans"
       ],
-      "created_at": "2026-12-09T05:54:18+00:00",
+      "created_at": "2026-12-09T06:01:23+00:00",
       "badge": "Price drop",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -1496,34 +1258,6 @@
         "One size fits all for a comfortable, versatile fit"
       ],
       "created_at": "2026-12-09T12:01:30+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B06Y2CVM5F",
-      "en_title": "Juvale Fairy Garden Accessories for Yard Decor",
-      "category": "Home",
-      "bullets": [
-        "Perfect for decorating fairy gardens",
-        "Great addition to outdoor yard decor",
-        "Charming accessories for miniature setups"
-      ],
-      "created_at": "2026-12-09T06:01:23+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B01N5E0OPF",
-      "en_title": "NFL Siskiyou Sports Womens Gem Necklace Set",
-      "category": "Fashion",
-      "bullets": [
-        "Features official team colors",
-        "Stylish women's necklace set",
-        "Great for game day outfits"
-      ],
-      "created_at": "2026-12-09T05:54:18+00:00",
       "badge": "Price drop",
       "is_new": true,
       "featured": false
@@ -1566,20 +1300,6 @@
         "Reliable Aspen Casebook series edition"
       ],
       "created_at": "2026-12-09T09:01:30+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0B3RWRMG4",
-      "en_title": "NCAA LSU Tigers 30oz Tumbler with Slider Lid",
-      "category": "Kitchen",
-      "bullets": [
-        "Features official NCAA LSU Tigers team logo",
-        "High lip slider lid prevents spills on the go",
-        "Designed to keep beverages hot or cold for hours"
-      ],
-      "created_at": "2026-12-09T06:01:23+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -1655,34 +1375,6 @@
       "featured": false
     },
     {
-      "asin": "B0777NKRWW",
-      "en_title": "GF Health Paper Infant Measure, 36 Inch Length",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Convenient 36-inch length",
-        "Pack of 1000 paper sheets",
-        "Ideal for infant measuring"
-      ],
-      "created_at": "2026-12-09T05:54:18+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B01IVUPLC2",
-      "en_title": "Speck Presidio Case for iPhone 7 Plus - Clear",
-      "category": "Tech",
-      "bullets": [
-        "Designed specifically for the iPhone 7 Plus",
-        "Clear finish shows off your phone design",
-        "Reliable protection from daily drops"
-      ],
-      "created_at": "2026-12-09T06:01:23+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B0GHSHSXH4",
       "en_title": "Tech21 Samsung Galaxy S26 Ultra Evoclear Case with Magnet",
       "category": "Tech",
@@ -1711,20 +1403,6 @@
       "featured": false
     },
     {
-      "asin": "B0DHSPZHBL",
-      "en_title": "Loloi Chris Loves Julia Henry Ivory Runner Rug",
-      "category": "Home",
-      "bullets": [
-        "Design by Chris Loves Julia and Loloi",
-        "Ivory runner rug size 2 feet 3 inches by 3 feet 9 inches",
-        "Great accent piece for hallways and entryways"
-      ],
-      "created_at": "2026-12-08T04:28:54+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0BBH56CQQ",
       "en_title": "Plush Velvet Pleated Blackout Curtain, 25W x 96L, White",
       "category": "Home",
@@ -1734,62 +1412,6 @@
         "Measures 25 inches wide by 96 inches long"
       ],
       "created_at": "2026-12-09T12:01:30+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B00X22C2IQ",
-      "en_title": "Hudson Baby Unisex Forest Animals Long Sleeve",
-      "category": "Fashion",
-      "bullets": [
-        "Cute forest animals design",
-        "Made for 12-18 month sizing",
-        "Soft and comfortable apparel"
-      ],
-      "created_at": "2026-12-08T15:01:46+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "0393919617",
-      "en_title": "The Norton Anthology of World Literature",
-      "category": "Office",
-      "bullets": [
-        "Comprehensive world literature collection",
-        "Essential reading for students and literature fans",
-        "Great addition to any personal bookshelf"
-      ],
-      "created_at": "2026-12-09T05:54:18+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B01HQKSXJG",
-      "en_title": "Champro Shoulder Pad T-Hooks 1 Inch",
-      "category": "Outdoors",
-      "bullets": [
-        "Designed for football shoulder pads",
-        "Standard 1 inch size in black",
-        "Reliable replacement equipment part"
-      ],
-      "created_at": "2026-12-09T06:01:23+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "0393602834",
-      "en_title": "The Norton Anthology of World Literature",
-      "category": "Office",
-      "bullets": [
-        "Comprehensive world literature collection",
-        "Essential reading for literature students",
-        "Available now on Amazon"
-      ],
-      "created_at": "2026-12-09T06:01:23+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -1837,20 +1459,6 @@
       "featured": false
     },
     {
-      "asin": "0387727418",
-      "en_title": "Convergence and Applications of Newton-type Iterations",
-      "category": "Office",
-      "bullets": [
-        "Covers convergence theories",
-        "Explores applications of iterations",
-        "Available now on Amazon"
-      ],
-      "created_at": "2026-12-09T05:54:18+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "1938093577",
       "en_title": "Messi, Superstar: His Records, His Life, His Epic Awesomeness",
       "category": "Other",
@@ -1865,15 +1473,29 @@
       "featured": false
     },
     {
-      "asin": "B00M3SNIQK",
-      "en_title": "Gibson Athletic Gymnastics Wristbands (Set of 2), Pink",
-      "category": "Outdoors",
+      "asin": "B09TCPPD29",
+      "en_title": "Emile Henry Ultime Baking Dish",
+      "category": "Kitchen",
       "bullets": [
-        "Set of two pink gymnastics wristbands",
-        "Designed for athletic and gymnastics use",
-        "Comes in a convenient two-pack"
+        "Durable ceramic construction",
+        "Generous dimensions for large meals",
+        "Easy to clean surface"
       ],
-      "created_at": "2026-12-08T15:01:46+00:00",
+      "created_at": "2026-12-09T03:01:34+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B076DM6GB6",
+      "en_title": "Marilyn Monroe Opulence Shag Area Rug 5'1\" x 8' Lorelei",
+      "category": "Home",
+      "bullets": [
+        "Features the stylish Lorelei design",
+        "Generous 5 feet 1 inch by 8 feet rectangle size",
+        "Plush shag style for a cozy feel"
+      ],
+      "created_at": "2026-12-09T05:54:18+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
@@ -1886,6 +1508,20 @@
         "Multicolor figurine accessory",
         "Compact 1.25 inch size",
         "Part of the Department 56 collection"
+      ],
+      "created_at": "2026-12-09T03:01:34+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B09XWS8YQ1",
+      "en_title": "adidas Girls' Club Tennis Pleated Skirt, White, XX-Small",
+      "category": "Fashion",
+      "bullets": [
+        "adidas brand quality",
+        "Stylish pleated design",
+        "Classic white tennis skirt"
       ],
       "created_at": "2026-12-09T03:01:34+00:00",
       "badge": "Price drop",
@@ -1907,45 +1543,17 @@
       "featured": false
     },
     {
-      "asin": "B01K6CK0QA",
-      "en_title": "Unique Loom Medici Collection Blue Area Rug (10' 6 x 16' 5)",
-      "category": "Home",
+      "asin": "B075715HHD",
+      "en_title": "187 Killer Pads Re-Cap Lock-In Purple",
+      "category": "Outdoors",
       "bullets": [
-        "Spacious 10' 6 x 16' 5 size for large living areas",
-        "Stunning Medici Collection blue design",
-        "Currently on sale on Amazon"
+        "Lock-in design for secure fit",
+        "Available in size small to extra-large",
+        "Stylish purple color"
       ],
-      "created_at": "2026-12-09T06:01:23+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B01K50C5UM",
-      "en_title": "Strictly Briks Translucent Building Bricks Pack of 1008",
-      "category": "Toys & Games",
-      "bullets": [
-        "Pack includes 1008 translucent building bricks",
-        "Dimensions measure 10 by 2.5 by 13 inches",
-        "Compatible with major building brick brands"
-      ],
-      "created_at": "2026-12-09T06:01:23+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "0471102695",
-      "en_title": "Janice VanCleave's Rocks and Minerals Science Projects",
-      "category": "Toys & Games",
-      "bullets": [
-        "Engaging science project ideas for kids",
-        "Explore rocks and minerals practically",
-        "Great educational resource for students"
-      ],
-      "created_at": "2026-12-09T06:01:23+00:00",
-      "badge": null,
-      "is_new": true,
+      "created_at": "2026-12-09T05:54:18+00:00",
+      "badge": "Price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -1963,17 +1571,45 @@
       "featured": false
     },
     {
-      "asin": "B072Y7H9LD",
-      "en_title": "Beistle Insta-Views PSI Lineup, 38\" x 62\", 2 Pieces",
-      "category": "Home",
+      "asin": "0415367719",
+      "en_title": "Boxing, Masculinity and Identity",
+      "category": "Other",
       "bullets": [
-        "Measures 38 inches by 62 inches for a great wall display",
-        "Includes 2 pieces in the set for easy decorating",
-        "Fun Insta-Views lineup design for events"
+        "Explore the complex relationship between boxing and masculinity",
+        "Engaging read for sports fans and cultural enthusiasts",
+        "Available now with a great 35 percent discount"
       ],
       "created_at": "2026-12-09T05:54:18+00:00",
-      "badge": null,
-      "is_new": true,
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B06XJ65XJF",
+      "en_title": "Slippery Racer Grande XL Snow Disc",
+      "category": "Outdoors",
+      "bullets": [
+        "Designed for both adults and kids",
+        "Sleek green colorway for the slopes",
+        "Extra-large size for added fun"
+      ],
+      "created_at": "2026-12-09T06:01:23+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B073BK9RQF",
+      "en_title": "Alleson Athletic Men's Regular Grey X-Large",
+      "category": "Fashion",
+      "bullets": [
+        "Regular fit designed for comfort",
+        "Available in a versatile grey color",
+        "X-Large size option"
+      ],
+      "created_at": "2026-12-09T05:54:18+00:00",
+      "badge": "Price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -1991,17 +1627,17 @@
       "featured": false
     },
     {
-      "asin": "0520296958",
-      "en_title": "How to Do Open Science",
-      "category": "Office",
+      "asin": "B01MDMGKA0",
+      "en_title": "Dorman 977-035 Throttle Position Sensor",
+      "category": "Automotive",
       "bullets": [
-        "Learn how to conduct transparent and reproducible research",
-        "Discover essential open science practices and methods",
-        "Available now on Amazon"
+        "Dorman quality replacement part",
+        "Single pack throttle position sensor",
+        "Designed for reliable vehicle performance"
       ],
-      "created_at": "2026-12-09T06:01:23+00:00",
-      "badge": null,
-      "is_new": true,
+      "created_at": "2026-12-09T05:54:18+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -2016,6 +1652,20 @@
       "created_at": "2026-12-09T09:01:30+00:00",
       "badge": null,
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B09V1THB7H",
+      "en_title": "PEZ Lightyear Candy Dispensers Pack of 12",
+      "category": "Toys & Games",
+      "bullets": [
+        "Pack of 12 PEZ candy dispensers",
+        "Lightyear themed design",
+        "Includes 0.58-ounce candy per dispenser"
+      ],
+      "created_at": "2026-12-09T03:01:34+00:00",
+      "badge": "Price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -2061,31 +1711,17 @@
       "featured": false
     },
     {
-      "asin": "0393420523",
-      "en_title": "The Norton Reader",
-      "category": "Office",
+      "asin": "B06VV1976Y",
+      "en_title": "Alexander Hamilton, Revolutionary",
+      "category": "Other",
       "bullets": [
-        "Comprehensive collection of readings",
-        "Trusted resource for students and readers",
-        "Essential anthology for literature and composition"
+        "Explore the life and impact of Alexander Hamilton",
+        "Engaging and informative biographical read",
+        "Great addition to any history book collection"
       ],
       "created_at": "2026-12-09T05:54:18+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B01M9J3UT0",
-      "en_title": "Cutter & Buck Men's UPF Polo Shirt Tour Blue",
-      "category": "Fashion",
-      "bullets": [
-        "Features 35+ UPF sun protection",
-        "Stylish Tour Blue color",
-        "Available in 3X-Large size"
-      ],
-      "created_at": "2026-12-09T05:54:18+00:00",
-      "badge": null,
-      "is_new": true,
+      "badge": "Big price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -2100,6 +1736,20 @@
       "created_at": "2026-12-09T12:01:30+00:00",
       "badge": null,
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0D14YWHLD",
+      "en_title": "Grey Poupon Dijon Mustard, 10 oz. Squeeze Bottle (Pack of 2)",
+      "category": "Kitchen",
+      "bullets": [
+        "Convenient 10 oz squeeze bottle design",
+        "Comes in a handy pack of 2",
+        "Classic premium Dijon mustard flavor"
+      ],
+      "created_at": "2026-12-09T05:54:18+00:00",
+      "badge": "Price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -2131,15 +1781,29 @@
       "featured": false
     },
     {
-      "asin": "B092RK8DXV",
-      "en_title": "Green Bay Packers Sherpa Colorblend Cup Sole Slippers - Womens Large",
-      "category": "Fashion",
+      "asin": "B075C97RV1",
+      "en_title": "Primitives By Kathy Cotton Tree Skirt Truck, 36\"",
+      "category": "Home",
       "bullets": [
-        "Features Green Bay Packers team colors and design",
-        "Cozy sherpa lining for ultimate warmth and comfort",
-        "Durable cup sole for indoor and outdoor wear"
+        "Features a charming holiday truck design",
+        "Generous 36-inch size for your tree",
+        "Made with quality cotton material"
       ],
-      "created_at": "2026-12-08T15:01:46+00:00",
+      "created_at": "2026-12-09T05:54:18+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B09TWQ7CXM",
+      "en_title": "Harry Potter Hufflepuff Dog Raglan Pet T-Shirt, Medium",
+      "category": "Pets",
+      "bullets": [
+        "Features official Harry Potter Hufflepuff house design",
+        "Comfortable raglan style pet t-shirt",
+        "Size medium fit for dogs"
+      ],
+      "created_at": "2026-12-09T03:01:34+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
@@ -2159,6 +1823,34 @@
       "featured": false
     },
     {
+      "asin": "B01JZWA9ZY",
+      "en_title": "3dRose Flag of Denmark Scandinavian Cross Mug, 11 oz",
+      "category": "Kitchen",
+      "bullets": [
+        "Classic 11 oz capacity ceramic mug",
+        "Features the Danish Scandinavian cross flag design",
+        "Great gift idea for Denmark enthusiasts"
+      ],
+      "created_at": "2026-12-09T06:01:23+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B01MT7MQRH",
+      "en_title": "Hudson Baby Unisex Baby Cotton Sea Captain 5-Pack",
+      "category": "Fashion",
+      "bullets": [
+        "Soft and breathable 100% cotton fabric",
+        "Convenient 5-pack for daily wear",
+        "Adorable sea captain theme"
+      ],
+      "created_at": "2026-12-09T05:54:18+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B0G2RDZH51",
       "en_title": "Nilight Modular Threshold Ramp 2 Pack",
       "category": "Home",
@@ -2168,6 +1860,34 @@
         "Comes in a handy 2 pack set"
       ],
       "created_at": "2026-12-09T00:01:30+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B06Y2CVM5F",
+      "en_title": "Juvale Fairy Garden Accessories for Yard Decor",
+      "category": "Home",
+      "bullets": [
+        "Perfect for decorating fairy gardens",
+        "Great addition to outdoor yard decor",
+        "Charming accessories for miniature setups"
+      ],
+      "created_at": "2026-12-09T06:01:23+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B01N5E0OPF",
+      "en_title": "NFL Siskiyou Sports Womens Gem Necklace Set",
+      "category": "Fashion",
+      "bullets": [
+        "Features official team colors",
+        "Stylish women's necklace set",
+        "Great for game day outfits"
+      ],
+      "created_at": "2026-12-09T05:54:18+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
@@ -2201,15 +1921,15 @@
       "featured": false
     },
     {
-      "asin": "B0CSG5YMJN",
-      "en_title": "14 Inch Laptop Sleeve Red for Chromebook and Notebook",
-      "category": "Tech",
+      "asin": "B0B3RWRMG4",
+      "en_title": "NCAA LSU Tigers 30oz Tumbler with Slider Lid",
+      "category": "Kitchen",
       "bullets": [
-        "Designed to fit 14 inch laptops and Chromebooks",
-        "Upgraded protection for everyday computer transport",
-        "Vibrant red color stands out while on the go"
+        "Features official NCAA LSU Tigers team logo",
+        "High lip slider lid prevents spills on the go",
+        "Designed to keep beverages hot or cold for hours"
       ],
-      "created_at": "2026-12-08T04:28:54+00:00",
+      "created_at": "2026-12-09T06:01:23+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2229,17 +1949,31 @@
       "featured": false
     },
     {
-      "asin": "B0758YXBS9",
-      "en_title": "OccuNomix High Visibility Class Safety Vest",
-      "category": "Tools",
+      "asin": "B0777NKRWW",
+      "en_title": "GF Health Paper Infant Measure, 36 Inch Length",
+      "category": "Health & Beauty",
       "bullets": [
-        "High visibility design for enhanced safety",
-        "Comfortable OS size fit",
-        "Great value on Amazon today"
+        "Convenient 36-inch length",
+        "Pack of 1000 paper sheets",
+        "Ideal for infant measuring"
       ],
       "created_at": "2026-12-09T05:54:18+00:00",
-      "badge": "Price drop",
-      "is_new": true,
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B01IVUPLC2",
+      "en_title": "Speck Presidio Case for iPhone 7 Plus - Clear",
+      "category": "Tech",
+      "bullets": [
+        "Designed specifically for the iPhone 7 Plus",
+        "Clear finish shows off your phone design",
+        "Reliable protection from daily drops"
+      ],
+      "created_at": "2026-12-09T06:01:23+00:00",
+      "badge": null,
+      "is_new": false,
       "featured": false
     },
     {
@@ -2252,6 +1986,34 @@
         "Features a matte sky blue finish"
       ],
       "created_at": "2026-12-09T00:01:30+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "0393919617",
+      "en_title": "The Norton Anthology of World Literature",
+      "category": "Office",
+      "bullets": [
+        "Comprehensive world literature collection",
+        "Essential reading for students and literature fans",
+        "Great addition to any personal bookshelf"
+      ],
+      "created_at": "2026-12-09T05:54:18+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B01HQKSXJG",
+      "en_title": "Champro Shoulder Pad T-Hooks 1 Inch",
+      "category": "Outdoors",
+      "bullets": [
+        "Designed for football shoulder pads",
+        "Standard 1 inch size in black",
+        "Reliable replacement equipment part"
+      ],
+      "created_at": "2026-12-09T06:01:23+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2271,6 +2033,34 @@
       "featured": false
     },
     {
+      "asin": "0393602834",
+      "en_title": "The Norton Anthology of World Literature",
+      "category": "Office",
+      "bullets": [
+        "Comprehensive world literature collection",
+        "Essential reading for literature students",
+        "Available now on Amazon"
+      ],
+      "created_at": "2026-12-09T06:01:23+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0F2HXKBQJ",
+      "en_title": "Tribesigns 63-Inch Farmhouse TV Stand",
+      "category": "Home",
+      "bullets": [
+        "Fits TVs from 55 up to 65 inches",
+        "Charming farmhouse style design",
+        "Currently on sale for a limited time"
+      ],
+      "created_at": "2026-12-09T03:01:34+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B0C3VWYQS3",
       "en_title": "ROOMTEC Dog Crate Furniture",
       "category": "Pets",
@@ -2280,6 +2070,20 @@
         "Functional dog crate offers a secure space for your pet"
       ],
       "created_at": "2026-12-08T21:01:25+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "0387727418",
+      "en_title": "Convergence and Applications of Newton-type Iterations",
+      "category": "Office",
+      "bullets": [
+        "Covers convergence theories",
+        "Explores applications of iterations",
+        "Available now on Amazon"
+      ],
+      "created_at": "2026-12-09T05:54:18+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2313,6 +2117,48 @@
       "featured": false
     },
     {
+      "asin": "B09VH59MY8",
+      "en_title": "FOCO NFL Mens Gameday Ready Lounge Pants",
+      "category": "Fashion",
+      "bullets": [
+        "Officially licensed NFL team apparel",
+        "Designed for ultimate comfort on gameday",
+        "Relaxed lounge pants style in size L"
+      ],
+      "created_at": "2026-12-09T03:01:34+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0B89WC1GN",
+      "en_title": "Cummins Installation Control Cables with Ring Terminals",
+      "category": "Automotive",
+      "bullets": [
+        "Includes ring terminals for easy setup",
+        "Designed for Cummins installation needs",
+        "Currently marked down on Amazon"
+      ],
+      "created_at": "2026-12-09T03:01:34+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B01K6CK0QA",
+      "en_title": "Unique Loom Medici Collection Blue Area Rug (10' 6 x 16' 5)",
+      "category": "Home",
+      "bullets": [
+        "Spacious 10' 6 x 16' 5 size for large living areas",
+        "Stunning Medici Collection blue design",
+        "Currently on sale on Amazon"
+      ],
+      "created_at": "2026-12-09T06:01:23+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B009NKZEF4",
       "en_title": "Crayola Classic Broad Line Markers 10 Count Case of 24",
       "category": "Toys & Games",
@@ -2322,6 +2168,20 @@
         "Each pack includes 10 classic colors"
       ],
       "created_at": "2026-12-08T18:01:32+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B01K50C5UM",
+      "en_title": "Strictly Briks Translucent Building Bricks Pack of 1008",
+      "category": "Toys & Games",
+      "bullets": [
+        "Pack includes 1008 translucent building bricks",
+        "Dimensions measure 10 by 2.5 by 13 inches",
+        "Compatible with major building brick brands"
+      ],
+      "created_at": "2026-12-09T06:01:23+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2355,6 +2215,20 @@
       "featured": false
     },
     {
+      "asin": "0471102695",
+      "en_title": "Janice VanCleave's Rocks and Minerals Science Projects",
+      "category": "Toys & Games",
+      "bullets": [
+        "Engaging science project ideas for kids",
+        "Explore rocks and minerals practically",
+        "Great educational resource for students"
+      ],
+      "created_at": "2026-12-09T06:01:23+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B06XD7QZPX",
       "en_title": "Safavieh Grims Large Bowed Round Coffee Table",
       "category": "Home",
@@ -2378,6 +2252,20 @@
         "Great for home decor or lounging"
       ],
       "created_at": "2026-12-08T21:01:25+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B072Y7H9LD",
+      "en_title": "Beistle Insta-Views PSI Lineup, 38\" x 62\", 2 Pieces",
+      "category": "Home",
+      "bullets": [
+        "Measures 38 inches by 62 inches for a great wall display",
+        "Includes 2 pieces in the set for easy decorating",
+        "Fun Insta-Views lineup design for events"
+      ],
+      "created_at": "2026-12-09T05:54:18+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2411,17 +2299,31 @@
       "featured": false
     },
     {
-      "asin": "B01J91EO2U",
-      "en_title": "FH Group Unique Fit Seat Cushion for Most Vehicles",
-      "category": "Automotive",
+      "asin": "B0B72KHRPG",
+      "en_title": "Team Effort Arkansas Razorbacks Tee Pack",
+      "category": "Outdoors",
       "bullets": [
-        "Designed to fit most cars, trucks, SUVs, and vans",
-        "Provides added comfort for your daily drive",
-        "Easy to install and maintain"
+        "Features Arkansas Razorbacks team branding",
+        "Great for golf fans and supporters",
+        "Convenient tee pack for the course"
+      ],
+      "created_at": "2026-12-09T03:01:34+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "0520296958",
+      "en_title": "How to Do Open Science",
+      "category": "Office",
+      "bullets": [
+        "Learn how to conduct transparent and reproducible research",
+        "Discover essential open science practices and methods",
+        "Available now on Amazon"
       ],
       "created_at": "2026-12-09T06:01:23+00:00",
       "badge": null,
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -2467,6 +2369,48 @@
       "featured": false
     },
     {
+      "asin": "0393420523",
+      "en_title": "The Norton Reader",
+      "category": "Office",
+      "bullets": [
+        "Comprehensive collection of readings",
+        "Trusted resource for students and readers",
+        "Essential anthology for literature and composition"
+      ],
+      "created_at": "2026-12-09T05:54:18+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B01M9J3UT0",
+      "en_title": "Cutter & Buck Men's UPF Polo Shirt Tour Blue",
+      "category": "Fashion",
+      "bullets": [
+        "Features 35+ UPF sun protection",
+        "Stylish Tour Blue color",
+        "Available in 3X-Large size"
+      ],
+      "created_at": "2026-12-09T05:54:18+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B09TH96XFC",
+      "en_title": "Mercedes-Benz Woman Red EDP Spray 3 oz",
+      "category": "Health & Beauty",
+      "bullets": [
+        "3 oz Eau de Parfum spray",
+        "Fragrance for women",
+        "Classic scent profile"
+      ],
+      "created_at": "2026-12-09T03:01:34+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B0B722TCWZ",
       "en_title": "Primitives by Kathy Collectible Critter Bat Mouse",
       "category": "Home",
@@ -2495,17 +2439,17 @@
       "featured": false
     },
     {
-      "asin": "0521276764",
-      "en_title": "A Guide to Marx's Capital",
-      "category": "Other",
+      "asin": "B0758YXBS9",
+      "en_title": "OccuNomix High Visibility Class Safety Vest",
+      "category": "Tools",
       "bullets": [
-        "Explore essential economic theory",
-        "Comprehensive guide to Marx's work",
-        "Currently on sale with a price drop"
+        "High visibility design for enhanced safety",
+        "Comfortable OS size fit",
+        "Great value on Amazon today"
       ],
-      "created_at": "2026-12-09T06:01:23+00:00",
+      "created_at": "2026-12-09T05:54:18+00:00",
       "badge": "Price drop",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -2565,6 +2509,20 @@
       "featured": false
     },
     {
+      "asin": "B01J91EO2U",
+      "en_title": "FH Group Unique Fit Seat Cushion for Most Vehicles",
+      "category": "Automotive",
+      "bullets": [
+        "Designed to fit most cars, trucks, SUVs, and vans",
+        "Provides added comfort for your daily drive",
+        "Easy to install and maintain"
+      ],
+      "created_at": "2026-12-09T06:01:23+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "1451497067",
       "en_title": "The Anointed Church: Toward a Third Article Ecclesiology",
       "category": "Other",
@@ -2579,17 +2537,17 @@
       "featured": false
     },
     {
-      "asin": "0393640256",
-      "en_title": "Intimate Relationships: A Guide to Building Connection",
+      "asin": "B0GHBWQRMZ",
+      "en_title": "In My Element: Tales of Magic, Mystery, and Transformation",
       "category": "Other",
       "bullets": [
-        "Practical advice for enhancing personal connections",
-        "Easy-to-follow guidance for relationship growth",
-        "Valuable insights for building lasting intimacy"
+        "Explores tales of magic and mystery",
+        "Features stories of transformation",
+        "Engaging reading experience"
       ],
-      "created_at": "2026-12-09T06:01:23+00:00",
-      "badge": null,
-      "is_new": true,
+      "created_at": "2026-12-09T00:01:30+00:00",
+      "badge": "Price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -2604,20 +2562,6 @@
       "created_at": "2026-12-08T18:01:32+00:00",
       "badge": null,
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "0520293304",
-      "en_title": "How May I Help You?: An Immigrant's Journey from MBA to Minimum Wage",
-      "category": "Other",
-      "bullets": [
-        "Inspiring memoir of an immigrant's journey",
-        "Chronicles the transition from an MBA to minimum wage",
-        "Available now on Amazon"
-      ],
-      "created_at": "2026-12-09T06:01:23+00:00",
-      "badge": null,
-      "is_new": true,
       "featured": false
     },
     {
@@ -2663,17 +2607,17 @@
       "featured": false
     },
     {
-      "asin": "0393937674",
-      "en_title": "Families as They Really Are",
-      "category": "Other",
+      "asin": "B09VCT7VH6",
+      "en_title": "Globe Glass Graduated Cylinder ASTM E1272",
+      "category": "Tools",
       "bullets": [
-        "Insightful read on modern family dynamics",
-        "Explore real sociological perspectives",
-        "Great addition to your bookshelf"
+        "Durable silicate glass construction",
+        "Conforms to ASTM E1272 standards",
+        "Comes in a convenient 1-box package"
       ],
-      "created_at": "2026-12-09T05:54:18+00:00",
+      "created_at": "2026-12-09T03:01:34+00:00",
       "badge": null,
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -2691,17 +2635,17 @@
       "featured": false
     },
     {
-      "asin": "0520215583",
-      "en_title": "Theatrical Shows and Ascetic L...",
+      "asin": "0521276764",
+      "en_title": "A Guide to Marx's Capital",
       "category": "Other",
       "bullets": [
-        "Explore unique insights on spiritual marriage and theatrical shows",
-        "Currently marked down from its original price",
-        "Available now on Amazon"
+        "Explore essential economic theory",
+        "Comprehensive guide to Marx's work",
+        "Currently on sale with a price drop"
       ],
       "created_at": "2026-12-09T06:01:23+00:00",
-      "badge": null,
-      "is_new": true,
+      "badge": "Price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -2761,6 +2705,48 @@
       "featured": false
     },
     {
+      "asin": "0393640256",
+      "en_title": "Intimate Relationships: A Guide to Building Connection",
+      "category": "Other",
+      "bullets": [
+        "Practical advice for enhancing personal connections",
+        "Easy-to-follow guidance for relationship growth",
+        "Valuable insights for building lasting intimacy"
+      ],
+      "created_at": "2026-12-09T06:01:23+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "0520293304",
+      "en_title": "How May I Help You?: An Immigrant's Journey from MBA to Minimum Wage",
+      "category": "Other",
+      "bullets": [
+        "Inspiring memoir of an immigrant's journey",
+        "Chronicles the transition from an MBA to minimum wage",
+        "Available now on Amazon"
+      ],
+      "created_at": "2026-12-09T06:01:23+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "0393937674",
+      "en_title": "Families as They Really Are",
+      "category": "Other",
+      "bullets": [
+        "Insightful read on modern family dynamics",
+        "Explore real sociological perspectives",
+        "Great addition to your bookshelf"
+      ],
+      "created_at": "2026-12-09T05:54:18+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B00DCUTQZ0",
       "en_title": "Crashing Through Danger",
       "category": "Other",
@@ -2770,6 +2756,20 @@
         "Available now on Amazon"
       ],
       "created_at": "2026-12-08T18:01:32+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "0520215583",
+      "en_title": "Theatrical Shows and Ascetic L...",
+      "category": "Other",
+      "bullets": [
+        "Explore unique insights on spiritual marriage and theatrical shows",
+        "Currently marked down from its original price",
+        "Available now on Amazon"
+      ],
+      "created_at": "2026-12-09T06:01:23+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
