@@ -53,7 +53,7 @@ def _rank(d, now_utc):
         d["badge"] = None
     cat = d.get("category") or "Other"
     cat_boost = 10 if cat in _TOP_CONSUMER_CATEGORIES else (-12 if cat == "Other" else 0)
-    d["_score"] = (40 if hot else 0) + drop + (8 if d["is_new"] else 0) + cat_boost
+    d["_score"] = (120 if hot else 0) + drop + (8 if d["is_new"] else 0) + cat_boost
     return d
 
 TEMPLATE = """<!DOCTYPE html>

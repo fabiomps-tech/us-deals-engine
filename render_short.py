@@ -113,7 +113,7 @@ def logo_badge(draw, cx, cy, r):
 def clean_narration(text):
     text = PRICE_RE.sub("today's price", text or "")
     text = re.sub(r"#\w+", "", text)                      # hashtags não são lidas
-    text = re.sub(r"\blink in (?:bio|description)\b", "link below", text, flags=re.I)
+    text = re.sub(r"\blink (?:in (?:bio|description)|below)\b", "link in our channel profile", text, flags=re.I)
     return re.sub(r"\s{2,}", " ", text).strip()
 
 
@@ -401,7 +401,7 @@ def cta_frame():
     d.text((W / 2, 860), BRAND_NAME, font=font(76), fill=WHITE, anchor="ma")
     d.text((W / 2, 980), "More useful Amazon finds daily", font=font(46, False), fill=GREY, anchor="ma")
     d.rounded_rectangle([90, 1120, W - 90, 1300], radius=50, fill=AMBER)
-    d.text((W / 2, 1150), "See today's deals", font=font(54), fill=BG, anchor="ma")
+    d.text((W / 2, 1150), "Tap link in channel profile", font=font(48), fill=BG, anchor="ma")
     d.text((W / 2, 1222), SITE_SHORT, font=font(36), fill=BG, anchor="ma")
     d.text((W / 2, 1420), "#ad · As an Amazon Associate I earn", font=font(34, False), fill=GREY, anchor="ma")
     d.text((W / 2, 1468), "from qualifying purchases.", font=font(34, False), fill=GREY, anchor="ma")
@@ -503,8 +503,8 @@ def render_pin(item, dest):
 
 # ---------------------------------------------------------------- orquestração
 def youtube_description(item):
-    return (f"{clean_narration(item['script'])}\n\n"
-            f"See today's deals: {SITE_URL}/?asin={item['asin']}\n\n"
+    return (f"Deal link is in our channel profile (clickable): {SITE_URL}/?asin={item['asin']}\n\n"
+            f"{clean_narration(item['script'])}\n\n"
             "#ad #AmazonFinds #shorts\n"
             "As an Amazon Associate I earn from qualifying purchases. Prices and availability change; "
             "check the current price on Amazon.")

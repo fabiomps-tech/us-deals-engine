@@ -38,6 +38,7 @@ def publish():
             continue  # mantém só o que ainda vai sair (ou saiu nas últimas 24h)
         queue.append({
             "asin": d["asin"],
+            "source": d.get("source") or "",
             "scheduled_us_iso": d["scheduled_us_iso"],
             "affiliate_url": d["affiliate_url"],
             "youtube_short": {"title": f"{d['en_title']} #shorts #ad"[:100], "script": d["short_script"],
@@ -45,7 +46,8 @@ def publish():
             "pinterest": {"title": d["pin_title"], "description": d["pin_desc"], "link": d["affiliate_url"]},
             "social_post": d["social_post"],
         })
-    queue.sort(key=lambda x: x["scheduled_us_iso"])
+    # Prioriza ofertas do Slickdeals antes de itens antigos do CamelCamelCamel na fila de Shorts
+    queue.sort(key=lambda x: (0 if str(x.get("source") or "").startswith("slickdeals") else 1, x["scheduled_us_iso"]))
     QUEUE_FILE.write_text(json.dumps(queue, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"[publish] {len(queue)} itens em {QUEUE_FILE.name}")
     return len(queue)

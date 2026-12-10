@@ -1,49 +1,7 @@
 {
-  "updated_et": "2026-12-10T04:50-05:00",
+  "updated_et": "2026-12-10T05:34-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
-    {
-      "asin": "B0BGV6RBQF",
-      "en_title": "Under Armour Men's Rival Fleece Hoodie, Black/White, X-Large",
-      "category": "Fashion",
-      "bullets": [
-        "Soft, warm fleece material for all-day comfort",
-        "Durable construction perfect for layering",
-        "Classic athletic design with a comfortable fit"
-      ],
-      "created_at": "2026-12-09T12:01:30+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": true
-    },
-    {
-      "asin": "B06Y135LKC",
-      "en_title": "Champion Authentic Originals Men's Sueded Fleece Sweatshirt",
-      "category": "Fashion",
-      "bullets": [
-        "Authentic Champion original design",
-        "Soft sueded fleece fabric for warmth",
-        "Classic men's sweatshirt style"
-      ],
-      "created_at": "2026-12-09T06:01:23+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": true
-    },
-    {
-      "asin": "B09S328ZWV",
-      "en_title": "Riddell Men's Integrated Football Pants, Black, Medium",
-      "category": "Outdoors",
-      "bullets": [
-        "Men's integrated football pants in black",
-        "Medium size for a comfortable athletic fit",
-        "Features built-in pads for convenience"
-      ],
-      "created_at": "2026-12-09T03:01:34+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": true
-    },
     {
       "asin": "B0G12HGHGM",
       "en_title": "Logitech G PRO X2 Wireless Gaming Mouse",
@@ -98,7 +56,7 @@
       "created_at": "2026-12-10T03:01:15+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": false
+      "featured": true
     },
     {
       "asin": "B0HC1N34RG",
@@ -112,7 +70,7 @@
       "created_at": "2026-12-10T03:01:15+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": false
+      "featured": true
     },
     {
       "asin": "B0C9T3PYQN",
@@ -126,7 +84,7 @@
       "created_at": "2026-12-10T00:01:41+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": false
+      "featured": true
     },
     {
       "asin": "B0CD21WF4B",
@@ -451,20 +409,6 @@
       "featured": false
     },
     {
-      "asin": "B0B6D9FK1W",
-      "en_title": "It's Academic Locking Pencil Case, Light Weight Blue",
-      "category": "Office",
-      "bullets": [
-        "Lightweight design for easy carrying",
-        "Secure locking mechanism to protect contents",
-        "Stylish blue color option"
-      ],
-      "created_at": "2026-12-09T03:01:34+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0C8KJJPKF",
       "en_title": "Oakley Thermonuclear Protection Shell Jacket",
       "category": "Fashion",
@@ -615,20 +559,6 @@
       ],
       "created_at": "2026-12-09T03:01:37+00:00",
       "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0GB5W1BGW",
-      "en_title": "STANLEY Quick Flip GO Bottle, 24 oz, Daffodil",
-      "category": "Kitchen",
-      "bullets": [
-        "Holds 24 oz of your favorite beverage",
-        "Convenient Quick Flip GO design",
-        "Bright and cheerful Daffodil color"
-      ],
-      "created_at": "2026-12-09T00:01:30+00:00",
-      "badge": "Big price drop",
       "is_new": false,
       "featured": false
     },
@@ -801,34 +731,6 @@
       "featured": false
     },
     {
-      "asin": "B0C413LNCG",
-      "en_title": "World War Z - 4K Ultra HD + Blu-ray",
-      "category": "Tech",
-      "bullets": [
-        "Experience the thriller in stunning 4K Ultra HD quality",
-        "Includes both 4K UHD and Blu-ray discs for versatility",
-        "Currently on sale with a notable discount available"
-      ],
-      "created_at": "2026-12-08T21:01:25+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B08S3TX4LV",
-      "en_title": "Sooyee 3-Tier Bead Organizer and Storage Box, Pink",
-      "category": "Home",
-      "bullets": [
-        "Features a convenient 3-tier design",
-        "Great for organizing craft supplies and fishing tackle",
-        "Comes in a stylish pink color"
-      ],
-      "created_at": "2026-12-09T00:01:30+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0HMD11GQD",
       "en_title": "1080p HD Dash Cam with Night Vision & 170° Wide Angle",
       "category": "Automotive",
@@ -882,6 +784,146 @@
       "created_at": "2026-12-09T18:02:00+00:00",
       "badge": "Hot deal",
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0CS8FFC1W",
+      "en_title": "Leviton 50 Amp EV Charging Receptacle Outlet",
+      "category": "Tools",
+      "bullets": [
+        "Heavy duty 50 amp capacity",
+        "Designed for EV charging needs",
+        "Durable black finish"
+      ],
+      "created_at": "2026-12-09T03:01:58+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0GW864ZPY",
+      "en_title": "Schwer Air-Skin A6 Ultra Lightweight Cut Resistant Work Gloves",
+      "category": "Tools",
+      "bullets": [
+        "A6 cut resistance with ultra lightweight design",
+        "Sandy nitrile coating provides secure wet and oil grip",
+        "Features touchscreen compatibility and reinforced thumb"
+      ],
+      "created_at": "2026-12-08T21:01:50+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0GHRPBH7Z",
+      "en_title": "Focemta Circuit Breaker Finder & Outlet Tester",
+      "category": "Tools",
+      "bullets": [
+        "Locates breakers fast for safe home electrical work",
+        "Features NCV detection 90-135V AC and tests GFCI outlets",
+        "Comes with a convenient case and adapters"
+      ],
+      "created_at": "2026-12-08T21:01:33+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0BGV6RBQF",
+      "en_title": "Under Armour Men's Rival Fleece Hoodie, Black/White, X-Large",
+      "category": "Fashion",
+      "bullets": [
+        "Soft, warm fleece material for all-day comfort",
+        "Durable construction perfect for layering",
+        "Classic athletic design with a comfortable fit"
+      ],
+      "created_at": "2026-12-09T12:01:30+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B06Y135LKC",
+      "en_title": "Champion Authentic Originals Men's Sueded Fleece Sweatshirt",
+      "category": "Fashion",
+      "bullets": [
+        "Authentic Champion original design",
+        "Soft sueded fleece fabric for warmth",
+        "Classic men's sweatshirt style"
+      ],
+      "created_at": "2026-12-09T06:01:23+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B09S328ZWV",
+      "en_title": "Riddell Men's Integrated Football Pants, Black, Medium",
+      "category": "Outdoors",
+      "bullets": [
+        "Men's integrated football pants in black",
+        "Medium size for a comfortable athletic fit",
+        "Features built-in pads for convenience"
+      ],
+      "created_at": "2026-12-09T03:01:34+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0B6D9FK1W",
+      "en_title": "It's Academic Locking Pencil Case, Light Weight Blue",
+      "category": "Office",
+      "bullets": [
+        "Lightweight design for easy carrying",
+        "Secure locking mechanism to protect contents",
+        "Stylish blue color option"
+      ],
+      "created_at": "2026-12-09T03:01:34+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0GB5W1BGW",
+      "en_title": "STANLEY Quick Flip GO Bottle, 24 oz, Daffodil",
+      "category": "Kitchen",
+      "bullets": [
+        "Holds 24 oz of your favorite beverage",
+        "Convenient Quick Flip GO design",
+        "Bright and cheerful Daffodil color"
+      ],
+      "created_at": "2026-12-09T00:01:30+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0C413LNCG",
+      "en_title": "World War Z - 4K Ultra HD + Blu-ray",
+      "category": "Tech",
+      "bullets": [
+        "Experience the thriller in stunning 4K Ultra HD quality",
+        "Includes both 4K UHD and Blu-ray discs for versatility",
+        "Currently on sale with a notable discount available"
+      ],
+      "created_at": "2026-12-08T21:01:25+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B08S3TX4LV",
+      "en_title": "Sooyee 3-Tier Bead Organizer and Storage Box, Pink",
+      "category": "Home",
+      "bullets": [
+        "Features a convenient 3-tier design",
+        "Great for organizing craft supplies and fishing tackle",
+        "Comes in a stylish pink color"
+      ],
+      "created_at": "2026-12-09T00:01:30+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -965,48 +1007,6 @@
       ],
       "created_at": "2026-12-09T05:54:18+00:00",
       "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0CS8FFC1W",
-      "en_title": "Leviton 50 Amp EV Charging Receptacle Outlet",
-      "category": "Tools",
-      "bullets": [
-        "Heavy duty 50 amp capacity",
-        "Designed for EV charging needs",
-        "Durable black finish"
-      ],
-      "created_at": "2026-12-09T03:01:58+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0GW864ZPY",
-      "en_title": "Schwer Air-Skin A6 Ultra Lightweight Cut Resistant Work Gloves",
-      "category": "Tools",
-      "bullets": [
-        "A6 cut resistance with ultra lightweight design",
-        "Sandy nitrile coating provides secure wet and oil grip",
-        "Features touchscreen compatibility and reinforced thumb"
-      ],
-      "created_at": "2026-12-08T21:01:50+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0GHRPBH7Z",
-      "en_title": "Focemta Circuit Breaker Finder & Outlet Tester",
-      "category": "Tools",
-      "bullets": [
-        "Locates breakers fast for safe home electrical work",
-        "Features NCV detection 90-135V AC and tests GFCI outlets",
-        "Comes with a convenient case and adapters"
-      ],
-      "created_at": "2026-12-08T21:01:33+00:00",
-      "badge": "Hot deal",
       "is_new": false,
       "featured": false
     },
