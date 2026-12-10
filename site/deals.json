@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-10T04:02-05:00",
+  "updated_et": "2026-12-10T04:50-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
     {
@@ -14,20 +14,6 @@
       "created_at": "2026-12-09T12:01:30+00:00",
       "badge": "Big price drop",
       "is_new": true,
-      "featured": true
-    },
-    {
-      "asin": "B07G7JLRRN",
-      "en_title": "Werther's Original Soft Caramels 2.22 oz",
-      "category": "Kitchen",
-      "bullets": [
-        "Classic Werther's Original flavor",
-        "Deliciously soft caramel texture",
-        "Convenient 2.22 oz package size"
-      ],
-      "created_at": "2026-12-08T18:42:57+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
       "featured": true
     },
     {
@@ -98,7 +84,7 @@
       "created_at": "2026-12-10T03:01:21+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": false
+      "featured": true
     },
     {
       "asin": "B0BCKJBX2H",
@@ -815,62 +801,6 @@
       "featured": false
     },
     {
-      "asin": "B0CGLMQNS9",
-      "en_title": "BABORUI Money Surprise Box with Confetti Explosion",
-      "category": "Toys & Games",
-      "bullets": [
-        "Features an exciting confetti explosion for cash gifts",
-        "Ideal Christmas gift box choice for friends and family",
-        "Apply eCoupon 30BABORUI at checkout for savings"
-      ],
-      "created_at": "2026-12-08T18:02:05+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0995PV4W4",
-      "en_title": "Dazzle Bright 360 LED Christmas Net Lights",
-      "category": "Home",
-      "bullets": [
-        "Generous 12 feet by 5 feet net light size",
-        "Features 8 lighting modes for custom displays",
-        "Waterproof design with clear wire"
-      ],
-      "created_at": "2026-12-08T18:02:03+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B002HX5JOU",
-      "en_title": "ROCKY Outback GORE-TEX Waterproof Hiker Boots",
-      "category": "Outdoors",
-      "bullets": [
-        "Durable leather construction for hiking or work",
-        "GORE-TEX waterproof membrane keeps feet dry",
-        "Reliable fit that runs true to size"
-      ],
-      "created_at": "2026-12-08T18:01:53+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0HS7NWH99",
-      "en_title": "MAOKOT 4FT Prelit Artificial Christmas Tree with 70 LED Lights",
-      "category": "Home",
-      "bullets": [
-        "Features 70 LED multicolor warm white lights with remote",
-        "Includes 216 PVC branches and a foldable base",
-        "Great for home, office, party, and holiday decor"
-      ],
-      "created_at": "2026-12-08T18:01:39+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0C413LNCG",
       "en_title": "World War Z - 4K Ultra HD + Blu-ray",
       "category": "Tech",
@@ -952,6 +882,20 @@
       "created_at": "2026-12-09T18:02:00+00:00",
       "badge": "Hot deal",
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B07HPTTRV8",
+      "en_title": "Dorman Transmission Oil Cooler Line for Select Chevy/GMC",
+      "category": "Automotive",
+      "bullets": [
+        "Fits select Chevrolet and GMC models",
+        "Reliable replacement part for transmission cooling",
+        "Discounted by over 47 percent on Amazon"
+      ],
+      "created_at": "2026-12-08T21:01:25+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -1095,6 +1039,34 @@
       "featured": false
     },
     {
+      "asin": "B07HF37BSM",
+      "en_title": "Vintage Silver Crown Cake Topper",
+      "category": "Kitchen",
+      "bullets": [
+        "Measures 3.97 inches in height and 2.28 inches wide",
+        "Vintage silver crown design adds an elegant touch",
+        "Perfect for decorating cakes for special celebrations"
+      ],
+      "created_at": "2026-12-08T21:01:25+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B07HDFKW7G",
+      "en_title": "Iron Age Brown Steel Toe Chelsea Boot",
+      "category": "Fashion",
+      "bullets": [
+        "Durable brown leather upper",
+        "Equipped with steel toe protection",
+        "Convenient pull-on Chelsea style"
+      ],
+      "created_at": "2026-12-08T21:01:25+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B076DSR29N",
       "en_title": "Unique Loom Sofia Collection Area Rug, 11 ft. Blue/Ivory",
       "category": "Home",
@@ -1104,6 +1076,20 @@
         "Adds instant style to any room"
       ],
       "created_at": "2026-12-09T05:54:18+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0FDH5V2ZK",
+      "en_title": "Brinsea Maxi 24 EX Connect Smart Egg Incubator",
+      "category": "Home",
+      "bullets": [
+        "Features smart app connectivity for remote monitoring",
+        "Designed for efficient and reliable hatching",
+        "Currently marked down from its original price"
+      ],
+      "created_at": "2026-12-08T21:01:25+00:00",
       "badge": "Big price drop",
       "is_new": false,
       "featured": false
@@ -1193,6 +1179,20 @@
       "featured": false
     },
     {
+      "asin": "B0BWPFK61D",
+      "en_title": "Kansas State Wildcats 62\" WindSheer Lite Umbrella",
+      "category": "Outdoors",
+      "bullets": [
+        "Features official Kansas State Wildcats team branding",
+        "Large 62 inch canopy size for optimal coverage",
+        "WindSheer Lite design helps prevent inversion in strong winds"
+      ],
+      "created_at": "2026-12-08T21:01:25+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B0GBXYLYSL",
       "en_title": "L. Ultra Thin Pads with Wings, 32 Count",
       "category": "Health & Beauty",
@@ -1263,20 +1263,6 @@
       "featured": false
     },
     {
-      "asin": "B07G7T9RW3",
-      "en_title": "Pulverize Weed Brush and Vine Concentrate - 32 oz.",
-      "category": "Outdoors",
-      "bullets": [
-        "32 oz. weed and vine concentrate",
-        "Effective formula for tough weeds",
-        "Easy to mix and apply"
-      ],
-      "created_at": "2026-12-08T18:42:57+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "1938093577",
       "en_title": "Messi, Superstar: His Records, His Life, His Epic Awesomeness",
       "category": "Other",
@@ -1288,6 +1274,34 @@
       "created_at": "2026-12-09T12:01:30+00:00",
       "badge": "Big price drop",
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B07H5QBV85",
+      "en_title": "Luvable Friends Unisex Baby Sleep Bag, Owls, 12-18 Months",
+      "category": "Fashion",
+      "bullets": [
+        "Made with comfortable jersey fabric",
+        "Features a cute owl design suitable for unisex babies",
+        "Sized for babies 12-18 months old"
+      ],
+      "created_at": "2026-12-08T21:01:25+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0BBGWLPVM",
+      "en_title": "Grommet Velvet Blackout Curtain 50W x 108L Rosey Dawn Grey",
+      "category": "Home",
+      "bullets": [
+        "Dimensions: 50 inches wide by 108 inches long",
+        "Features a convenient grommet top design",
+        "Styled in a lovely rosey dawn grey color"
+      ],
+      "created_at": "2026-12-08T21:01:25+00:00",
+      "badge": "Price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -1441,6 +1455,20 @@
       ],
       "created_at": "2026-12-09T05:54:18+00:00",
       "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B07HHDVWZT",
+      "en_title": "Florsheim Work Bayside Steel Toe Lace-Up Shoes Brown 15",
+      "category": "Fashion",
+      "bullets": [
+        "Protective steel toe design for work safety",
+        "Classic lace-up brown style in size 15",
+        "Currently available at a 13% discount"
+      ],
+      "created_at": "2026-12-08T21:01:25+00:00",
+      "badge": "Price drop",
       "is_new": false,
       "featured": false
     },
@@ -1907,20 +1935,6 @@
       "featured": false
     },
     {
-      "asin": "B016X5I85O",
-      "en_title": "MiR Adjustable Weighted Vest, 40 lb",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Adds resistance to your workouts for better results",
-        "Fully adjustable weight for customized training",
-        "Durable design built for intense fitness routines"
-      ],
-      "created_at": "2026-12-08T18:42:57+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "0393602834",
       "en_title": "The Norton Anthology of World Literature",
       "category": "Office",
@@ -2005,6 +2019,20 @@
       "featured": false
     },
     {
+      "asin": "B0FDVML1C1",
+      "en_title": "Kuromi Kids Bedding 7 Piece Comforter and Sheet Set",
+      "category": "Home",
+      "bullets": [
+        "Complete 7 piece bedding set featuring Kuromi",
+        "Includes both comforter and sheet set by Franco",
+        "Fun character design perfect for kids' rooms"
+      ],
+      "created_at": "2026-12-08T21:01:25+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B09VH59MY8",
       "en_title": "FOCO NFL Mens Gameday Ready Lounge Pants",
       "category": "Fashion",
@@ -2042,20 +2070,6 @@
         "Currently on sale on Amazon"
       ],
       "created_at": "2026-12-09T06:01:23+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B009NKZEF4",
-      "en_title": "Crayola Classic Broad Line Markers 10 Count Case of 24",
-      "category": "Toys & Games",
-      "bullets": [
-        "Classic broad line markers by Crayola",
-        "Comes in a convenient case of 24 packs",
-        "Each pack includes 10 classic colors"
-      ],
-      "created_at": "2026-12-08T18:01:32+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2141,6 +2155,20 @@
       ],
       "created_at": "2026-12-08T21:01:25+00:00",
       "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0BFBHSTTV",
+      "en_title": "The Ultimate Christmas Collection White LP",
+      "category": "Other",
+      "bullets": [
+        "Classic holiday music collection",
+        "Pressed on white vinyl LP",
+        "Great addition to your seasonal playlist"
+      ],
+      "created_at": "2026-12-08T21:01:25+00:00",
+      "badge": "Big price drop",
       "is_new": false,
       "featured": false
     },
@@ -2439,6 +2467,20 @@
       "featured": false
     },
     {
+      "asin": "B07LCHW1HZ",
+      "en_title": "TUFFIOM Portable Manual Tire Changer Tool",
+      "category": "Automotive",
+      "bullets": [
+        "Designed for car or motorcycle tires",
+        "Portable manual operation for convenience",
+        "Currently on sale with a discount"
+      ],
+      "created_at": "2026-12-08T21:01:25+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "8446021536",
       "en_title": "The 120 Days of Sodom (Spanish Edition)",
       "category": "Other",
@@ -2450,20 +2492,6 @@
       "created_at": "2026-12-09T12:01:30+00:00",
       "badge": "Price drop",
       "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B016XAOWNQ",
-      "en_title": "R1 Concepts Front Brake Kit for Acura MDX & RLX",
-      "category": "Automotive",
-      "bullets": [
-        "Fits 2014-2020 Acura MDX and RLX models",
-        "Front brake kit replacement",
-        "Currently down 8.10% on Amazon"
-      ],
-      "created_at": "2026-12-08T18:42:57+00:00",
-      "badge": null,
-      "is_new": false,
       "featured": false
     },
     {
@@ -2505,20 +2533,6 @@
       ],
       "created_at": "2026-12-09T00:01:30+00:00",
       "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0CX1ZTZZF",
-      "en_title": "K&N Cold Air Intake System for Toyota Sequoia and Tundra",
-      "category": "Automotive",
-      "bullets": [
-        "Designed for Toyota Sequoia and Tundra models",
-        "Reliable K&N cold air intake system",
-        "Current price down from original list"
-      ],
-      "created_at": "2026-12-08T18:01:32+00:00",
-      "badge": null,
       "is_new": false,
       "featured": false
     },
@@ -2565,20 +2579,6 @@
       "featured": false
     },
     {
-      "asin": "B0CXY8Z3C5",
-      "en_title": "About Time",
-      "category": "Other",
-      "bullets": [
-        "Currently on sale with a notable price drop",
-        "Conveniently available to order on Amazon",
-        "Great addition to your routine"
-      ],
-      "created_at": "2026-12-08T18:01:32+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "0521276764",
       "en_title": "A Guide to Marx's Capital",
       "category": "Other",
@@ -2588,6 +2588,20 @@
         "Currently on sale with a price drop"
       ],
       "created_at": "2026-12-09T06:01:23+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B07GT7HY8L",
+      "en_title": "Darco Acoustic Strings 92/8 6-String Medium",
+      "category": "Other",
+      "bullets": [
+        "92/8 phosphor bronze acoustic guitar strings",
+        "6-string medium gauge for a rich tone",
+        "Quality replacement strings for your acoustic guitar"
+      ],
+      "created_at": "2026-12-08T21:01:25+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
@@ -2700,20 +2714,6 @@
         "Great addition to your bookshelf"
       ],
       "created_at": "2026-12-09T05:54:18+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B00DCUTQZ0",
-      "en_title": "Crashing Through Danger",
-      "category": "Other",
-      "bullets": [
-        "Engaging read for adventure lovers",
-        "Great addition to your bookshelf",
-        "Available now on Amazon"
-      ],
-      "created_at": "2026-12-08T18:01:32+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
