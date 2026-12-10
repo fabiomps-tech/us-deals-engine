@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-09T19:02-05:00",
+  "updated_et": "2026-12-09T22:01-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
     {
@@ -26,20 +26,6 @@
         "Classic men's sweatshirt style"
       ],
       "created_at": "2026-12-09T06:01:23+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
-      "featured": true
-    },
-    {
-      "asin": "B09S328ZWV",
-      "en_title": "Riddell Men's Integrated Football Pants, Black, Medium",
-      "category": "Outdoors",
-      "bullets": [
-        "Men's integrated football pants in black",
-        "Medium size for a comfortable athletic fit",
-        "Features built-in pads for convenience"
-      ],
-      "created_at": "2026-12-09T03:01:34+00:00",
       "badge": "Big price drop",
       "is_new": true,
       "featured": true
@@ -73,6 +59,76 @@
       "featured": true
     },
     {
+      "asin": "B09S328ZWV",
+      "en_title": "Riddell Men's Integrated Football Pants, Black, Medium",
+      "category": "Outdoors",
+      "bullets": [
+        "Men's integrated football pants in black",
+        "Medium size for a comfortable athletic fit",
+        "Features built-in pads for convenience"
+      ],
+      "created_at": "2026-12-09T03:01:34+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": true
+    },
+    {
+      "asin": "B0HGQG81SZ",
+      "en_title": "QMKGEC Cordless Heating Pad Shoulder Brace",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Equipped with a 5000 mAh rechargeable battery for cordless use",
+        "Features 4 heat levels and 4 vibration modes for customized comfort",
+        "Includes auto-off function and portable design for easy travel"
+      ],
+      "created_at": "2026-12-10T03:01:22+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B00E1Z14SM",
+      "en_title": "Badia Five Spice Asian Seasoning 16 oz",
+      "category": "Kitchen",
+      "bullets": [
+        "Sweet aromatic flavor profile",
+        "Asian fusion blend of anise, cloves, cinnamon, fennel, and ginger",
+        "Contains no salt"
+      ],
+      "created_at": "2026-12-10T03:01:21+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0BCKJBX2H",
+      "en_title": "Pudolla Men's Water-Resistant Fleece Lined Joggers",
+      "category": "Fashion",
+      "bullets": [
+        "Water-resistant and fleece-lined for warmth",
+        "Equipped with secure zipper pockets",
+        "Features 4-way stretch and an elastic waistband"
+      ],
+      "created_at": "2026-12-10T03:01:15+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0HC1N34RG",
+      "en_title": "Vilanva Women's Winter Fur Lined Ankle Booties",
+      "category": "Fashion",
+      "bullets": [
+        "Warm fur lined interior for cold days",
+        "Water-resistant upper keeps feet dry",
+        "Flexible adjustable lace-up for a secure fit"
+      ],
+      "created_at": "2026-12-10T03:01:15+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0C9T3PYQN",
       "en_title": "ATERCEL Waterproof 3M Thinsulate Ski Gloves",
       "category": "Outdoors",
@@ -84,7 +140,7 @@
       "created_at": "2026-12-10T00:01:41+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0CD21WF4B",
@@ -535,6 +591,20 @@
       "featured": false
     },
     {
+      "asin": "1433300184",
+      "en_title": "El dinero cuenta: Grades 1-2 Reader's Theater",
+      "category": "Office",
+      "bullets": [
+        "Designed for grades 1-2 students",
+        "Focuses on fluency through reader's theater",
+        "Great educational resource for young learners"
+      ],
+      "created_at": "2026-12-09T09:01:30+00:00",
+      "badge": "Big price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0FL2YK8SR",
       "en_title": "Converse Unisex Adult Chuck Relaxed Cap",
       "category": "Fashion",
@@ -545,7 +615,7 @@
       ],
       "created_at": "2026-12-09T03:01:39+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -559,35 +629,7 @@
       ],
       "created_at": "2026-12-09T03:01:37+00:00",
       "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B019K72UME",
-      "en_title": "Blazing Needles Patterned Jacquard Cushion, 48\" x 24\", Kaleidoscope",
-      "category": "Home",
-      "bullets": [
-        "Measures 48 inches by 24 inches",
-        "Features a vibrant Kaleidoscope pattern",
-        "Made with durable patterned jacquard fabric"
-      ],
-      "created_at": "2026-12-08T04:28:54+00:00",
-      "badge": "Big price drop",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "1433300184",
-      "en_title": "El dinero cuenta: Grades 1-2 Reader's Theater",
-      "category": "Office",
-      "bullets": [
-        "Designed for grades 1-2 students",
-        "Focuses on fluency through reader's theater",
-        "Great educational resource for young learners"
-      ],
-      "created_at": "2026-12-09T09:01:30+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
       "featured": false
     },
     {
@@ -927,118 +969,6 @@
       "featured": false
     },
     {
-      "asin": "B0G62KNNXM",
-      "en_title": "YETI Roadie 48 Wheeled Cooler in Venom",
-      "category": "Outdoors",
-      "bullets": [
-        "Equipped with a retractable periscope handle for easy transport",
-        "Spacious 48 size designed to hold plenty of drinks and food",
-        "Features a striking Venom colorway for standout style"
-      ],
-      "created_at": "2026-12-07T13:44:43+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0GLHZV5H2",
-      "en_title": "PDRN Marshmallow Whip Cleanser",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Deep cleansing foam for pore care",
-        "Helps manage excess oil and uneven skin tone",
-        "Low pH hydrating and nourishing face wash"
-      ],
-      "created_at": "2026-12-07T13:44:39+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0HF4P3HYT",
-      "en_title": "Avidlove Women's Lace Open-Front Babydoll Lingerie Set",
-      "category": "Fashion",
-      "bullets": [
-        "Sheer heart-pattern mesh with lovely scalloped lace cups",
-        "Flattering open-front closure and playful ruffled hem",
-        "Comes complete with a matching thong"
-      ],
-      "created_at": "2026-12-07T13:44:35+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0GQSGMZRX",
-      "en_title": "Solati All-Metal Cordless Beard Trimmer & Hair Clipper",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Features a durable all-metal body and smart LED display",
-        "Convenient Type-C rechargeable design for easy power-ups",
-        "Includes 4 guide combs for versatile grooming options"
-      ],
-      "created_at": "2026-12-07T13:44:28+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0GQXJNFY7",
-      "en_title": "Vitamin D3 K2 Supplement 10000 IU + K2 MK7 120ct",
-      "category": "Health & Beauty",
-      "bullets": [
-        "10000 IU Vitamin D3 with K2 MK7 200mcg",
-        "Formulated with coconut oil",
-        "Contains 120 count per bottle"
-      ],
-      "created_at": "2026-12-07T13:44:28+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0H7HTT475",
-      "en_title": "Soft Chenille Non Slip Stair Treads 12-Pack",
-      "category": "Home",
-      "bullets": [
-        "Made with soft chenille material",
-        "Designed for wooden steps",
-        "Non-slip design for safety"
-      ],
-      "created_at": "2026-12-07T13:44:28+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0HCZDPJMF",
-      "en_title": "Stelle Women's Fleece Lined Wide Leg Sweatpants",
-      "category": "Fashion",
-      "bullets": [
-        "Cozy fleece-lined interior",
-        "Convenient side pockets",
-        "Comfortable high-waisted fit"
-      ],
-      "created_at": "2026-12-07T13:44:28+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0H9MBDDL8",
-      "en_title": "Belle Poque Women's Cropped Lightweight Wool Cardigan",
-      "category": "Fashion",
-      "bullets": [
-        "Lightweight wool material for comfortable wear",
-        "Stylish cropped silhouette perfect for layering",
-        "Special discount available with promo code 4VGSG1OU"
-      ],
-      "created_at": "2026-12-07T13:44:28+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0C413LNCG",
       "en_title": "World War Z - 4K Ultra HD + Blu-ray",
       "category": "Tech",
@@ -1064,6 +994,20 @@
       "created_at": "2026-12-09T00:01:30+00:00",
       "badge": "Big price drop",
       "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B07PJ2ZX6R",
+      "en_title": "Uniden R7 Extreme Long-Range Laser/Radar Detector",
+      "category": "Automotive",
+      "bullets": [
+        "Extreme long-range laser and radar detection",
+        "Free shipping available for all customers",
+        "Hard to find on sale recently"
+      ],
+      "created_at": "2026-12-10T03:01:00+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
       "featured": false
     },
     {
@@ -1263,20 +1207,6 @@
       "featured": false
     },
     {
-      "asin": "B0BBT3NCF8",
-      "en_title": "Belkin TemperedGlass iPhone 14 with Easy Align Tray",
-      "category": "Tech",
-      "bullets": [
-        "Precision engineered 9H hardness tested glass",
-        "Includes Easy Align tray for smooth, bubble-free application",
-        "Retains crystal clear display clarity and touch sensitivity"
-      ],
-      "created_at": "2026-12-09T03:01:34+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B06XDH8T21",
       "en_title": "Pyramex Safety Hi-Vis Safety Vest, Lime, Medium",
       "category": "Tools",
@@ -1347,15 +1277,15 @@
       "featured": false
     },
     {
-      "asin": "B09QLB1MDK",
-      "en_title": "Department 56 Accessories Figurine",
-      "category": "Home",
+      "asin": "B075715HHD",
+      "en_title": "187 Killer Pads Re-Cap Lock-In Purple",
+      "category": "Outdoors",
       "bullets": [
-        "Multicolor figurine accessory",
-        "Compact 1.25 inch size",
-        "Part of the Department 56 collection"
+        "Lock-in design for secure fit",
+        "Available in size small to extra-large",
+        "Stylish purple color"
       ],
-      "created_at": "2026-12-09T03:01:34+00:00",
+      "created_at": "2026-12-09T05:54:18+00:00",
       "badge": "Price drop",
       "is_new": true,
       "featured": false
@@ -1389,6 +1319,20 @@
       "featured": false
     },
     {
+      "asin": "B073BK9RQF",
+      "en_title": "Alleson Athletic Men's Regular Grey X-Large",
+      "category": "Fashion",
+      "bullets": [
+        "Regular fit designed for comfort",
+        "Available in a versatile grey color",
+        "X-Large size option"
+      ],
+      "created_at": "2026-12-09T05:54:18+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B01MDMGKA0",
       "en_title": "Dorman 977-035 Throttle Position Sensor",
       "category": "Automotive",
@@ -1403,17 +1347,45 @@
       "featured": false
     },
     {
-      "asin": "B0CZMBT5ZL",
-      "en_title": "Oxford Hardcover Lined Journal, Blush, 7.25\"",
-      "category": "Office",
+      "asin": "B06VV1976Y",
+      "en_title": "Alexander Hamilton, Revolutionary",
+      "category": "Other",
       "bullets": [
-        "Durable hardcover design in a stylish blush color",
-        "Lined writing pages ideal for daily journaling and notes",
-        "Compact 7.25-inch size is easy to carry on the go"
+        "Explore the life and impact of Alexander Hamilton",
+        "Engaging and informative biographical read",
+        "Great addition to any history book collection"
       ],
-      "created_at": "2026-12-08T04:28:54+00:00",
+      "created_at": "2026-12-09T05:54:18+00:00",
       "badge": "Big price drop",
-      "is_new": false,
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0D14YWHLD",
+      "en_title": "Grey Poupon Dijon Mustard, 10 oz. Squeeze Bottle (Pack of 2)",
+      "category": "Kitchen",
+      "bullets": [
+        "Convenient 10 oz squeeze bottle design",
+        "Comes in a handy pack of 2",
+        "Classic premium Dijon mustard flavor"
+      ],
+      "created_at": "2026-12-09T05:54:18+00:00",
+      "badge": "Price drop",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B075C97RV1",
+      "en_title": "Primitives By Kathy Cotton Tree Skirt Truck, 36\"",
+      "category": "Home",
+      "bullets": [
+        "Features a charming holiday truck design",
+        "Generous 36-inch size for your tree",
+        "Made with quality cotton material"
+      ],
+      "created_at": "2026-12-09T05:54:18+00:00",
+      "badge": "Price drop",
+      "is_new": true,
       "featured": false
     },
     {
@@ -1470,6 +1442,20 @@
       "created_at": "2026-12-09T09:01:30+00:00",
       "badge": "Price drop",
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0BBT3NCF8",
+      "en_title": "Belkin TemperedGlass iPhone 14 with Easy Align Tray",
+      "category": "Tech",
+      "bullets": [
+        "Precision engineered 9H hardness tested glass",
+        "Includes Easy Align tray for smooth, bubble-free application",
+        "Retains crystal clear display clarity and touch sensitivity"
+      ],
+      "created_at": "2026-12-09T03:01:34+00:00",
+      "badge": "Price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -1627,20 +1613,6 @@
       "featured": false
     },
     {
-      "asin": "B09RTJ958D",
-      "en_title": "PUMA teamRise Jersey White Black Large",
-      "category": "Fashion",
-      "bullets": [
-        "Authentic PUMA teamRise design",
-        "Clean white and black colorway",
-        "Comfortable Large fit for sports"
-      ],
-      "created_at": "2026-12-09T03:01:34+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B0GD4JWJK4",
       "en_title": "Cambridge 2026-2027 Planner, Sketched Floral",
       "category": "Office",
@@ -1781,6 +1753,20 @@
       "featured": false
     },
     {
+      "asin": "0393919617",
+      "en_title": "The Norton Anthology of World Literature",
+      "category": "Office",
+      "bullets": [
+        "Comprehensive world literature collection",
+        "Essential reading for students and literature fans",
+        "Great addition to any personal bookshelf"
+      ],
+      "created_at": "2026-12-09T05:54:18+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B01HQKSXJG",
       "en_title": "Champro Shoulder Pad T-Hooks 1 Inch",
       "category": "Outdoors",
@@ -1851,6 +1837,20 @@
       "featured": false
     },
     {
+      "asin": "0387727418",
+      "en_title": "Convergence and Applications of Newton-type Iterations",
+      "category": "Office",
+      "bullets": [
+        "Covers convergence theories",
+        "Explores applications of iterations",
+        "Available now on Amazon"
+      ],
+      "created_at": "2026-12-09T05:54:18+00:00",
+      "badge": null,
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "1938093577",
       "en_title": "Messi, Superstar: His Records, His Life, His Epic Awesomeness",
       "category": "Other",
@@ -1865,20 +1865,6 @@
       "featured": false
     },
     {
-      "asin": "B019K6ZH2K",
-      "en_title": "Blazing Needles Solid Microsuede Pillows, Set of 2, Berry Berry",
-      "category": "Home",
-      "bullets": [
-        "Set of two comfortable 16-inch pillows",
-        "Soft solid microsuede fabric material",
-        "Vibrant Berry Berry color option"
-      ],
-      "created_at": "2026-12-08T04:28:54+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B00M3SNIQK",
       "en_title": "Gibson Athletic Gymnastics Wristbands (Set of 2), Pink",
       "category": "Outdoors",
@@ -1888,6 +1874,20 @@
         "Comes in a convenient two-pack"
       ],
       "created_at": "2026-12-08T15:01:46+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B09QLB1MDK",
+      "en_title": "Department 56 Accessories Figurine",
+      "category": "Home",
+      "bullets": [
+        "Multicolor figurine accessory",
+        "Compact 1.25 inch size",
+        "Part of the Department 56 collection"
+      ],
+      "created_at": "2026-12-09T03:01:34+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
@@ -1935,20 +1935,6 @@
       "featured": false
     },
     {
-      "asin": "B09RLQG1LZ",
-      "en_title": "Applaws Natural Wet Cat Food Crab in Broth 24-Pack",
-      "category": "Pets",
-      "bullets": [
-        "Includes twenty-four 5.5oz cans",
-        "Made with natural ingredients",
-        "Crab in broth recipe"
-      ],
-      "created_at": "2026-12-09T03:01:34+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "0471102695",
       "en_title": "Janice VanCleave's Rocks and Minerals Science Projects",
       "category": "Toys & Games",
@@ -1991,34 +1977,6 @@
       "featured": false
     },
     {
-      "asin": "B0B7Z4SWQS",
-      "en_title": "Fruit of the Loom Men's Eversoft Sweatpants, Maroon, X-Large",
-      "category": "Fashion",
-      "bullets": [
-        "Comfortable men's sweatpants",
-        "Rich maroon color",
-        "X-Large size"
-      ],
-      "created_at": "2026-12-09T03:01:34+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B09QV48L5L",
-      "en_title": "Case-Mate BLOX Square Case for 6.8 Inch in Black Gold Marble",
-      "category": "Tech",
-      "bullets": [
-        "Modern square case design",
-        "Fits 6.8 inch device sizes",
-        "Stylish black gold marble finish"
-      ],
-      "created_at": "2026-12-09T03:01:34+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B0CZ7NLLQ9",
       "en_title": "Ideal Security Heavy Screen Door Latch",
       "category": "Home",
@@ -2056,20 +2014,6 @@
         "Charming cottage style"
       ],
       "created_at": "2026-12-09T09:01:30+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B09V9R3QX7",
-      "en_title": "Junk Food Unisex Adult NFL Team Lightweight T-Shirt",
-      "category": "Fashion",
-      "bullets": [
-        "Unisex adult sizing for a comfortable fit",
-        "Lightweight t-shirt design for everyday wear",
-        "Features NFL team graphics in black"
-      ],
-      "created_at": "2026-12-09T03:01:34+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -2187,20 +2131,6 @@
       "featured": false
     },
     {
-      "asin": "B0B722TCWZ",
-      "en_title": "Primitives by Kathy Collectible Critter Bat Mouse",
-      "category": "Home",
-      "bullets": [
-        "Adorable Halloween collectible design",
-        "Features a charming bat mouse look",
-        "Fun seasonal decor addition"
-      ],
-      "created_at": "2026-12-09T03:01:34+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B092RK8DXV",
       "en_title": "Green Bay Packers Sherpa Colorblend Cup Sole Slippers - Womens Large",
       "category": "Fashion",
@@ -2280,6 +2210,20 @@
         "Vibrant red color stands out while on the go"
       ],
       "created_at": "2026-12-08T04:28:54+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B09RTJ958D",
+      "en_title": "PUMA teamRise Jersey White Black Large",
+      "category": "Fashion",
+      "bullets": [
+        "Authentic PUMA teamRise design",
+        "Clean white and black colorway",
+        "Comfortable Large fit for sports"
+      ],
+      "created_at": "2026-12-09T03:01:34+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2383,6 +2327,20 @@
       "featured": false
     },
     {
+      "asin": "B09RLQG1LZ",
+      "en_title": "Applaws Natural Wet Cat Food Crab in Broth 24-Pack",
+      "category": "Pets",
+      "bullets": [
+        "Includes twenty-four 5.5oz cans",
+        "Made with natural ingredients",
+        "Crab in broth recipe"
+      ],
+      "created_at": "2026-12-09T03:01:34+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B0GFGCHG1Q",
       "en_title": "Cholula Cremosa Sauce, Cotija and More, 8 fl oz (Pack of 6)",
       "category": "Kitchen",
@@ -2425,6 +2383,34 @@
       "featured": false
     },
     {
+      "asin": "B0B7Z4SWQS",
+      "en_title": "Fruit of the Loom Men's Eversoft Sweatpants, Maroon, X-Large",
+      "category": "Fashion",
+      "bullets": [
+        "Comfortable men's sweatpants",
+        "Rich maroon color",
+        "X-Large size"
+      ],
+      "created_at": "2026-12-09T03:01:34+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B09QV48L5L",
+      "en_title": "Case-Mate BLOX Square Case for 6.8 Inch in Black Gold Marble",
+      "category": "Tech",
+      "bullets": [
+        "Modern square case design",
+        "Fits 6.8 inch device sizes",
+        "Stylish black gold marble finish"
+      ],
+      "created_at": "2026-12-09T03:01:34+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B01J91EO2U",
       "en_title": "FH Group Unique Fit Seat Cushion for Most Vehicles",
       "category": "Automotive",
@@ -2436,6 +2422,20 @@
       "created_at": "2026-12-09T06:01:23+00:00",
       "badge": null,
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B09V9R3QX7",
+      "en_title": "Junk Food Unisex Adult NFL Team Lightweight T-Shirt",
+      "category": "Fashion",
+      "bullets": [
+        "Unisex adult sizing for a comfortable fit",
+        "Lightweight t-shirt design for everyday wear",
+        "Features NFL team graphics in black"
+      ],
+      "created_at": "2026-12-09T03:01:34+00:00",
+      "badge": null,
+      "is_new": false,
       "featured": false
     },
     {
@@ -2462,6 +2462,20 @@
         "Great addition to any sports memorabilia display"
       ],
       "created_at": "2026-12-09T00:01:30+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0B722TCWZ",
+      "en_title": "Primitives by Kathy Collectible Critter Bat Mouse",
+      "category": "Home",
+      "bullets": [
+        "Adorable Halloween collectible design",
+        "Features a charming bat mouse look",
+        "Fun seasonal decor addition"
+      ],
+      "created_at": "2026-12-09T03:01:34+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2756,20 +2770,6 @@
         "Available now on Amazon"
       ],
       "created_at": "2026-12-08T18:01:32+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0CKY2B32K",
-      "en_title": "Bottles in the Basement: Surviving an Alcoholic - A Memoir",
-      "category": "Other",
-      "bullets": [
-        "A powerful personal memoir",
-        "Explores surviving an alcoholic",
-        "Available now on Amazon"
-      ],
-      "created_at": "2026-12-08T04:28:54+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
