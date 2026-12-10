@@ -1,7 +1,35 @@
 {
-  "updated_et": "2026-12-10T07:04-05:00",
+  "updated_et": "2026-12-10T10:04-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
+    {
+      "asin": "B08DL7SHHR",
+      "en_title": "BirdRock Home Oversized Memory Foam Lap Desk",
+      "category": "Home",
+      "bullets": [
+        "Features a comfortable memory foam cushion for your lap",
+        "Includes a convenient USB light and built-in wrist rest",
+        "Sleek matte black finish for a modern look"
+      ],
+      "created_at": "2026-12-10T15:01:21+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0HJ56SMKL",
+      "en_title": "Hand Massager with Heat and Compression",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Combines gentle compression and soothing heat therapy",
+        "Helps relax tired hands and relieve daily tension",
+        "Save extra at checkout using promo code 5AZ4VHZ8"
+      ],
+      "created_at": "2026-12-10T15:01:18+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
     {
       "asin": "B0DVRJGX6T",
       "en_title": "PowerA Advantage Plus Wired Controller for Xbox - Night Blossom",
@@ -70,7 +98,7 @@
       "created_at": "2026-12-10T03:01:21+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0BCKJBX2H",
@@ -84,7 +112,7 @@
       "created_at": "2026-12-10T03:01:15+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0HC1N34RG",
@@ -335,7 +363,7 @@
       ],
       "created_at": "2026-12-09T15:02:22+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -349,7 +377,7 @@
       ],
       "created_at": "2026-12-09T15:02:20+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -363,7 +391,7 @@
       ],
       "created_at": "2026-12-09T15:02:20+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -377,7 +405,7 @@
       ],
       "created_at": "2026-12-09T15:02:14+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -391,7 +419,7 @@
       ],
       "created_at": "2026-12-09T15:02:03+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -405,7 +433,7 @@
       ],
       "created_at": "2026-12-09T15:01:49+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -419,7 +447,7 @@
       ],
       "created_at": "2026-12-09T15:01:08+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -717,45 +745,17 @@
       "featured": false
     },
     {
-      "asin": "B0H4V5B3Z1",
-      "en_title": "Totatuit Velour Velvet 2-Piece V-Neck Sweatsuit",
-      "category": "Fashion",
+      "asin": "B0HFT1CSWK",
+      "en_title": "ANYTITI 12V Dimmable 60W 5-in-1 LED Driver Power Supply",
+      "category": "Tools",
       "bullets": [
-        "95% polyester and 5% spandex blend",
-        "Soft everyday wear relaxed fit jogger outfit",
-        "Includes a V-neck long sleeve pullover and pants"
+        "60W 5-in-1 dimmable LED driver",
+        "Converts AC 100-277V to 12V supply power",
+        "ETL listed for safe and reliable use"
       ],
-      "created_at": "2026-12-08T18:43:11+00:00",
+      "created_at": "2026-12-10T15:01:18+00:00",
       "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0B768Z27Z",
-      "en_title": "HASAGEI Thermal Running Hat Men's Skull Cap",
-      "category": "Fashion",
-      "bullets": [
-        "Ideal thermal running hat for men",
-        "Works great as a cycling cap under a helmet",
-        "Classic black skull cap design"
-      ],
-      "created_at": "2026-12-08T18:43:02+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0H9RSNF6Z",
-      "en_title": "Soundcore by Anker Q31i Adaptive Noise Cancelling Headphones",
-      "category": "Tech",
-      "bullets": [
-        "Adaptive noise cancelling technology filters out distractions",
-        "Enjoy up to 50 hours of playtime with ANC enabled",
-        "High-resolution wireless audio with LDAC support"
-      ],
-      "created_at": "2026-12-08T18:43:00+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
+      "is_new": true,
       "featured": false
     },
     {
