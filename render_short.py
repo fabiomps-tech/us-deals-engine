@@ -335,7 +335,33 @@ def _pixabay_query(requests, key, query, seed):
     return None, None, None
 
 
+BRAND_KIT_DIR = BASE_DIR / "brand_kit"
+_BRAND_KIT_MAP = {
+    "Tech": "bg_tech.jpg",
+    "Electronics": "bg_tech.jpg",
+    "Office": "bg_tech.jpg",
+    "Home": "bg_home_kitchen.jpg",
+    "Kitchen": "bg_home_kitchen.jpg",
+    "Tools": "bg_home_kitchen.jpg",
+    "Health & Beauty": "bg_beauty.jpg",
+    "Fashion": "bg_beauty.jpg",
+    "Baby": "bg_beauty.jpg",
+}
+
+
+def brand_kit_background(category):
+    """Fundo ilustrativo 9:16 do brand_kit/ (gerado com Nano Banana, custo zero no Actions)."""
+    fname = _BRAND_KIT_MAP.get(category or "", "bg_deals_gifts.jpg")
+    path = BRAND_KIT_DIR / fname
+    if path.exists() and path.stat().st_size > 10_000:
+        return path, "photo", "Illustrative studio background"
+    return None, None, None
+
+
 def stock_background(category, seed, product_q=""):
+    bk = brand_kit_background(category)
+    if bk[0]:
+        return bk
     for fn in (pexels_background, pixabay_background):
         res = fn(category, seed, product_q)
         if res[0]:
@@ -395,16 +421,26 @@ def caption_frame(base, text):
 
 
 def cta_frame():
-    img = Image.new("RGBA", (W, H), BG + (255,))
+    mascot = BRAND_KIT_DIR / "mascot_intro.jpg"
+    if mascot.exists():
+        img = Image.open(mascot).convert("RGBA").resize((W, H), Image.Resampling.LANCZOS)
+        shade = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        sd = ImageDraw.Draw(shade)
+        sd.rectangle([0, 0, W, H], fill=(10, 15, 28, 95))
+        sd.rectangle([0, 820, W, H], fill=(10, 15, 28, 175))
+        img = Image.alpha_composite(img, shade)
+    else:
+        img = Image.new("RGBA", (W, H), BG + (255,))
     d = ImageDraw.Draw(img)
-    logo_badge(d, W // 2, 620, 170)
+    if not mascot.exists():
+        logo_badge(d, W // 2, 620, 170)
     d.text((W / 2, 860), BRAND_NAME, font=font(76), fill=WHITE, anchor="ma")
     d.text((W / 2, 980), "More useful Amazon finds daily", font=font(46, False), fill=GREY, anchor="ma")
     d.rounded_rectangle([90, 1120, W - 90, 1300], radius=50, fill=AMBER)
     d.text((W / 2, 1150), "Tap link in channel profile", font=font(48), fill=BG, anchor="ma")
     d.text((W / 2, 1222), SITE_SHORT, font=font(36), fill=BG, anchor="ma")
-    d.text((W / 2, 1420), "#ad · As an Amazon Associate I earn", font=font(34, False), fill=GREY, anchor="ma")
-    d.text((W / 2, 1468), "from qualifying purchases.", font=font(34, False), fill=GREY, anchor="ma")
+    d.text((W / 2, 1420), "#ad · Illustrative · As an Amazon Associate", font=font(32, False), fill=GREY, anchor="ma")
+    d.text((W / 2, 1468), "I earn from qualifying purchases.", font=font(32, False), fill=GREY, anchor="ma")
     return img
 
 
@@ -471,7 +507,14 @@ def render_short(item, dest):
 
 # ---------------------------------------------------------------- Pin
 def render_pin(item, dest):
-    img = Image.new("RGB", (PIN_W, PIN_H), BG)
+    bk_path, _, _ = brand_kit_background(item.get("category"))
+    if bk_path and bk_path.exists():
+        from PIL import ImageOps
+        base = ImageOps.fit(Image.open(bk_path).convert("RGBA"), (PIN_W, PIN_H), method=Image.Resampling.LANCZOS)
+        overlay = Image.new("RGBA", (PIN_W, PIN_H), (10, 15, 28, 165))
+        img = Image.alpha_composite(base, overlay).convert("RGB")
+    else:
+        img = Image.new("RGB", (PIN_W, PIN_H), BG)
     d = ImageDraw.Draw(img)
     cx = PIN_W / 2
     logo_badge(d, 110, 110, 50)
