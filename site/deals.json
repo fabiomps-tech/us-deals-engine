@@ -1,21 +1,7 @@
 {
-  "updated_et": "2026-12-10T01:01-05:00",
+  "updated_et": "2026-12-10T04:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
-    {
-      "asin": "B00P00O7TK",
-      "en_title": "Hireko Golf Club Counterweight for Steel Shafts (12 Grams)",
-      "category": "Outdoors",
-      "bullets": [
-        "Designed specifically for golf club steel shafts",
-        "Features a 12-gram weight for balancing",
-        "Currently on sale at over 64% off"
-      ],
-      "created_at": "2026-12-08T15:01:46+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": true
-    },
     {
       "asin": "B0BGV6RBQF",
       "en_title": "Under Armour Men's Rival Fleece Hoodie, Black/White, X-Large",
@@ -70,6 +56,20 @@
       "created_at": "2026-12-09T03:01:34+00:00",
       "badge": "Big price drop",
       "is_new": false,
+      "featured": true
+    },
+    {
+      "asin": "B0G12HGHGM",
+      "en_title": "Logitech G PRO X2 Wireless Gaming Mouse",
+      "category": "Tech",
+      "bullets": [
+        "Customizable rapid trigger magnetic analog switches",
+        "Features adjustable click haptics for precision",
+        "Lightweight 61g design with USB-C connectivity"
+      ],
+      "created_at": "2026-12-10T09:01:36+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
       "featured": true
     },
     {
@@ -465,34 +465,6 @@
       "featured": false
     },
     {
-      "asin": "B0C8KJJPKF",
-      "en_title": "Oakley Thermonuclear Protection Shell Jacket",
-      "category": "Fashion",
-      "bullets": [
-        "Amber Yellow and Blackout colorway",
-        "Medium size available at this price",
-        "Iconic throwback Thursday design"
-      ],
-      "created_at": "2026-12-09T09:02:15+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0FYK376DT",
-      "en_title": "LEGO Minifigures 100-Piece Puzzle Set 6-Pack",
-      "category": "Toys & Games",
-      "bullets": [
-        "Includes six build and swap character puzzles",
-        "Designed for puzzle fans ages 6 and up",
-        "Eligible for free shipping with Amazon Prime"
-      ],
-      "created_at": "2026-12-09T09:00:58+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B0B6D9FK1W",
       "en_title": "It's Academic Locking Pencil Case, Light Weight Blue",
       "category": "Office",
@@ -507,17 +479,31 @@
       "featured": false
     },
     {
-      "asin": "1433300184",
-      "en_title": "El dinero cuenta: Grades 1-2 Reader's Theater",
-      "category": "Office",
+      "asin": "B0C8KJJPKF",
+      "en_title": "Oakley Thermonuclear Protection Shell Jacket",
+      "category": "Fashion",
       "bullets": [
-        "Designed for grades 1-2 students",
-        "Focuses on fluency through reader's theater",
-        "Great educational resource for young learners"
+        "Amber Yellow and Blackout colorway",
+        "Medium size available at this price",
+        "Iconic throwback Thursday design"
       ],
-      "created_at": "2026-12-09T09:01:30+00:00",
-      "badge": "Big price drop",
-      "is_new": true,
+      "created_at": "2026-12-09T09:02:15+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0FYK376DT",
+      "en_title": "LEGO Minifigures 100-Piece Puzzle Set 6-Pack",
+      "category": "Toys & Games",
+      "bullets": [
+        "Includes six build and swap character puzzles",
+        "Designed for puzzle fans ages 6 and up",
+        "Eligible for free shipping with Amazon Prime"
+      ],
+      "created_at": "2026-12-09T09:00:58+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
       "featured": false
     },
     {
@@ -642,6 +628,48 @@
         "Great option if you are tired of waiting for streaming"
       ],
       "created_at": "2026-12-09T03:01:37+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0GB5W1BGW",
+      "en_title": "STANLEY Quick Flip GO Bottle, 24 oz, Daffodil",
+      "category": "Kitchen",
+      "bullets": [
+        "Holds 24 oz of your favorite beverage",
+        "Convenient Quick Flip GO design",
+        "Bright and cheerful Daffodil color"
+      ],
+      "created_at": "2026-12-09T00:01:30+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0GY61ZPM2",
+      "en_title": "Gold Bond Cherry Crush Hydrating Gel Cream Body Lotion 14 oz",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Juicy Cherry Crush Scent",
+        "24-hour hydrating body lotion",
+        "Generous 14 oz bottle size"
+      ],
+      "created_at": "2026-12-09T00:01:16+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0GGPBR4YP",
+      "en_title": "2-Pk Smile Station MagSafe 25W Wireless Charger for Apple",
+      "category": "Tech",
+      "bullets": [
+        "Comes in a convenient 2-pack for travel and bedside use",
+        "Magnetic fast charging pad compatible with various iPhone models",
+        "Slim and portable design for easy on-the-go charging"
+      ],
+      "created_at": "2026-12-09T00:01:08+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false
@@ -843,90 +871,6 @@
       "featured": false
     },
     {
-      "asin": "B0DD2WLP66",
-      "en_title": "GRACE KARIN Women's Hooded Warm Winter Fleece Lined Parka",
-      "category": "Fashion",
-      "bullets": [
-        "Fleece-lined design provides maximum warmth in winter",
-        "Fixed hood with stylish faux fur trim keeps out the cold",
-        "Long length parka style offers extra coverage"
-      ],
-      "created_at": "2026-12-08T15:02:13+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0FP5R9BDZ",
-      "en_title": "GoPro LIT Hero Lightweight 4K60 Waterproof Action Camera",
-      "category": "Tech",
-      "bullets": [
-        "Ultra HD 4K60 video and crisp 12MP photos",
-        "Lightweight and compact waterproof design",
-        "Built-in light for versatile shooting"
-      ],
-      "created_at": "2026-12-08T15:02:10+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0HMX3GPZJ",
-      "en_title": "Blue Corset Mini Dress with Tie-Shoulder Bows",
-      "category": "Fashion",
-      "bullets": [
-        "Corset-inspired silhouette for a flattering look",
-        "Cute tie-shoulder bows and ruched detailing",
-        "Perfect summer graduation sundress in blue XXL"
-      ],
-      "created_at": "2026-12-08T15:01:59+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0HPBDM8C1",
-      "en_title": "Vesgantti 142\" 7-Seater Large Boneless Modular Couch",
-      "category": "Home",
-      "bullets": [
-        "Spacious 142-inch 7-seater modular design",
-        "Comfy boneless style seating for living rooms",
-        "Save 56% off with promo code BK00HNOL"
-      ],
-      "created_at": "2026-12-08T15:01:52+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0HTJ8R71W",
-      "en_title": "Vesgantti 118\" Boneless Corduroy Sofa",
-      "category": "Home",
-      "bullets": [
-        "Features a spacious 26-inch deep seat for ultimate comfort",
-        "Measures 80 inches wide with a stylish camel corduroy design",
-        "Save 50 percent off using the promo code at checkout"
-      ],
-      "created_at": "2026-12-08T15:01:49+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B09Q59321N",
-      "en_title": "Tribit StormBox Micro 2 Portable Speaker",
-      "category": "Tech",
-      "bullets": [
-        "Best-bang-for-the-buck portable speaker",
-        "Great for bikes and outdoor activities",
-        "Popular choice featured across Reddit"
-      ],
-      "created_at": "2026-12-08T15:01:47+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0C413LNCG",
       "en_title": "World War Z - 4K Ultra HD + Blu-ray",
       "category": "Tech",
@@ -952,6 +896,20 @@
       "created_at": "2026-12-09T00:01:30+00:00",
       "badge": "Big price drop",
       "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0HMD11GQD",
+      "en_title": "1080p HD Dash Cam with Night Vision & 170° Wide Angle",
+      "category": "Automotive",
+      "bullets": [
+        "1080p HD video with super night vision and a 170° wide-angle view",
+        "24-hour recording capability with G-sensor parking monitoring",
+        "Features continuous loop video recording and motion detection"
+      ],
+      "created_at": "2026-12-10T09:01:36+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
       "featured": false
     },
     {
@@ -994,6 +952,20 @@
       "created_at": "2026-12-09T18:02:00+00:00",
       "badge": "Hot deal",
       "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "1433300184",
+      "en_title": "El dinero cuenta: Grades 1-2 Reader's Theater",
+      "category": "Office",
+      "bullets": [
+        "Designed for grades 1-2 students",
+        "Focuses on fluency through reader's theater",
+        "Great educational resource for young learners"
+      ],
+      "created_at": "2026-12-09T09:01:30+00:00",
+      "badge": "Big price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -1109,20 +1081,6 @@
       "featured": false
     },
     {
-      "asin": "B08S6122GX",
-      "en_title": "Sun Zero Easton Energy Saving Curtain Panel, Denim Blue",
-      "category": "Home",
-      "bullets": [
-        "Energy saving design helps keep your room comfortable",
-        "Stylish denim blue color complements any decor",
-        "Compact 40 x 54 inch size fits standard windows"
-      ],
-      "created_at": "2026-12-08T15:01:46+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0000014J2",
       "en_title": "Sound Sun Pleasure",
       "category": "Outdoors",
@@ -1151,20 +1109,6 @@
       "featured": false
     },
     {
-      "asin": "B0GBWX8HRJ",
-      "en_title": "VEVOR Commercial Slushie Machine 6L Black",
-      "category": "Kitchen",
-      "bullets": [
-        "1.6 gallon capacity for commercial use",
-        "Sleek black finish matches any setting",
-        "Reliable slushy maker for frozen drinks"
-      ],
-      "created_at": "2026-12-09T09:01:30+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "1943665338",
       "en_title": "The Spark of Learning: Energizing Learning in Higher Education",
       "category": "Office",
@@ -1174,34 +1118,6 @@
         "Practical guide for modern academic environments"
       ],
       "created_at": "2026-12-09T12:01:30+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0CZ7T71MX",
-      "en_title": "Kante 24 Inch Tall Concrete Planter",
-      "category": "Home",
-      "bullets": [
-        "Textured charcoal finish",
-        "24 inches tall",
-        "Great for patio or porch"
-      ],
-      "created_at": "2026-12-08T18:01:32+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0HC31JMQD",
-      "en_title": "DUMOS Wood Lift Top Coffee Table",
-      "category": "Home",
-      "bullets": [
-        "Features a convenient wood lift top design",
-        "Great addition for your living room space",
-        "Stylish and functional home furniture"
-      ],
-      "created_at": "2026-12-09T09:01:30+00:00",
       "badge": "Price drop",
       "is_new": true,
       "featured": false
@@ -1263,48 +1179,6 @@
       "featured": false
     },
     {
-      "asin": "B0GGR59TGP",
-      "en_title": "AKLOT 24-Fret Electric Guitar Violet Venom",
-      "category": "Toys & Games",
-      "bullets": [
-        "Features 24 frets for extended playing range",
-        "Comes with essential accessories included",
-        "Striking Violet Venom finish"
-      ],
-      "created_at": "2026-12-09T09:01:30+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0GK56N2R1",
-      "en_title": "Coast Modern Outdoor Bar Stool - Sand",
-      "category": "Outdoors",
-      "bullets": [
-        "Modern outdoor bar stool design",
-        "Waterproof outdoor chair construction",
-        "Features a stylish sand color"
-      ],
-      "created_at": "2026-12-09T09:01:30+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "1454824808",
-      "en_title": "Federal Income Taxation of Corporations and Partnerships Casebook",
-      "category": "Office",
-      "bullets": [
-        "Comprehensive guide for tax law studies",
-        "Essential resource for students and practitioners",
-        "Reliable Aspen Casebook series edition"
-      ],
-      "created_at": "2026-12-09T09:01:30+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B0B99G45M4",
       "en_title": "Case-Mate 3-in-1 Protection Case",
       "category": "Tech",
@@ -1314,34 +1188,6 @@
         "Reliable daily drop defense"
       ],
       "created_at": "2026-12-09T12:01:30+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "1107585724",
-      "en_title": "Think Starter Student's Book",
-      "category": "Office",
-      "bullets": [
-        "Ideal for students starting out",
-        "Engaging learning materials",
-        "Current price reduction available"
-      ],
-      "created_at": "2026-12-09T09:01:30+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0GD4JWJK4",
-      "en_title": "Cambridge 2026-2027 Planner, Sketched Floral",
-      "category": "Office",
-      "bullets": [
-        "Sketched Floral design",
-        "Covers years 2026 and 2027",
-        "Helps keep you organized"
-      ],
-      "created_at": "2026-12-09T09:01:30+00:00",
       "badge": null,
       "is_new": true,
       "featured": false
@@ -1358,34 +1204,6 @@
       "created_at": "2026-12-09T00:01:30+00:00",
       "badge": "Price drop",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0GGXJR28G",
-      "en_title": "Little Tikes Cape Cottage Playhouse - Red",
-      "category": "Toys & Games",
-      "bullets": [
-        "Features working doors and windows",
-        "Designed for boys and girls ages 3 and up",
-        "Classic red cottage design for outdoor or indoor play"
-      ],
-      "created_at": "2026-12-09T09:01:30+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "B0GHSHSXH4",
-      "en_title": "Tech21 Samsung Galaxy S26 Ultra Evoclear Case with Magnet",
-      "category": "Tech",
-      "bullets": [
-        "Designed specifically for the Samsung Galaxy S26 Ultra",
-        "Clear finish showcases the original design of your phone",
-        "Built-in magnet for seamless compatibility"
-      ],
-      "created_at": "2026-12-09T09:01:30+00:00",
-      "badge": null,
-      "is_new": true,
       "featured": false
     },
     {
@@ -1613,20 +1431,6 @@
       "featured": false
     },
     {
-      "asin": "B0CZ7NLLQ9",
-      "en_title": "Ideal Security Heavy Screen Door Latch",
-      "category": "Home",
-      "bullets": [
-        "Heavy-duty screen door latch",
-        "Compact dimensions for easy fit",
-        "Reliable security hardware"
-      ],
-      "created_at": "2026-12-08T18:01:32+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B01MDMGKA0",
       "en_title": "Dorman 977-035 Throttle Position Sensor",
       "category": "Automotive",
@@ -1638,20 +1442,6 @@
       "created_at": "2026-12-09T05:54:18+00:00",
       "badge": "Big price drop",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "142366261X",
-      "en_title": "French Country Cottage Seasons Decorating and Entertaining Ideas",
-      "category": "Home",
-      "bullets": [
-        "Inspirations for home decorating",
-        "Seasonal entertaining ideas",
-        "Charming cottage style"
-      ],
-      "created_at": "2026-12-09T09:01:30+00:00",
-      "badge": null,
-      "is_new": true,
       "featured": false
     },
     {
@@ -1669,20 +1459,6 @@
       "featured": false
     },
     {
-      "asin": "1450505287",
-      "en_title": "The Market Timing Guide",
-      "category": "Office",
-      "bullets": [
-        "Learn the 5 building blocks of price development",
-        "Essential guide for understanding market timing",
-        "Improve your financial knowledge and strategy"
-      ],
-      "created_at": "2026-12-09T09:01:30+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B07GNSKGHK",
       "en_title": "They Live [Blu-ray]",
       "category": "Tech",
@@ -1694,20 +1470,6 @@
       "created_at": "2026-12-08T18:42:57+00:00",
       "badge": "Price drop",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0GCPMH22C",
-      "en_title": "Bella Sleep + Spa Quilted Hair...",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Features a stylish Blue Stripes and Red Lobsters design",
-        "Quilted construction for added comfort",
-        "Great addition to your daily beauty routine"
-      ],
-      "created_at": "2026-12-09T09:01:30+00:00",
-      "badge": null,
-      "is_new": true,
       "featured": false
     },
     {
@@ -1795,6 +1557,20 @@
       "featured": false
     },
     {
+      "asin": "B0GBWX8HRJ",
+      "en_title": "VEVOR Commercial Slushie Machine 6L Black",
+      "category": "Kitchen",
+      "bullets": [
+        "1.6 gallon capacity for commercial use",
+        "Sleek black finish matches any setting",
+        "Reliable slushy maker for frozen drinks"
+      ],
+      "created_at": "2026-12-09T09:01:30+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B09TWQ7CXM",
       "en_title": "Harry Potter Hufflepuff Dog Raglan Pet T-Shirt, Medium",
       "category": "Pets",
@@ -1818,6 +1594,20 @@
         "Made by trusted brand Sun Zero"
       ],
       "created_at": "2026-12-08T18:42:57+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0HC31JMQD",
+      "en_title": "DUMOS Wood Lift Top Coffee Table",
+      "category": "Home",
+      "bullets": [
+        "Features a convenient wood lift top design",
+        "Great addition for your living room space",
+        "Stylish and functional home furniture"
+      ],
+      "created_at": "2026-12-09T09:01:30+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
@@ -1893,6 +1683,34 @@
       "featured": false
     },
     {
+      "asin": "B0GGR59TGP",
+      "en_title": "AKLOT 24-Fret Electric Guitar Violet Venom",
+      "category": "Toys & Games",
+      "bullets": [
+        "Features 24 frets for extended playing range",
+        "Comes with essential accessories included",
+        "Striking Violet Venom finish"
+      ],
+      "created_at": "2026-12-09T09:01:30+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0GK56N2R1",
+      "en_title": "Coast Modern Outdoor Bar Stool - Sand",
+      "category": "Outdoors",
+      "bullets": [
+        "Modern outdoor bar stool design",
+        "Waterproof outdoor chair construction",
+        "Features a stylish sand color"
+      ],
+      "created_at": "2026-12-09T09:01:30+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B0G6GRF4B2",
       "en_title": "Avian-X LCD Feeder Hen Turkey",
       "category": "Outdoors",
@@ -1907,16 +1725,16 @@
       "featured": false
     },
     {
-      "asin": "B0DDLFVXG2",
-      "en_title": "Junk Food NBA Los Angeles Lakers Fleece Hoodie",
-      "category": "Fashion",
+      "asin": "1454824808",
+      "en_title": "Federal Income Taxation of Corporations and Partnerships Casebook",
+      "category": "Office",
       "bullets": [
-        "Officially licensed NBA merchandise",
-        "Soft fleece material for warmth",
-        "Great for boys and girls"
+        "Comprehensive guide for tax law studies",
+        "Essential resource for students and practitioners",
+        "Reliable Aspen Casebook series edition"
       ],
-      "created_at": "2026-12-08T18:01:32+00:00",
-      "badge": "Price drop",
+      "created_at": "2026-12-09T09:01:30+00:00",
+      "badge": null,
       "is_new": false,
       "featured": false
     },
@@ -1935,6 +1753,20 @@
       "featured": false
     },
     {
+      "asin": "1107585724",
+      "en_title": "Think Starter Student's Book",
+      "category": "Office",
+      "bullets": [
+        "Ideal for students starting out",
+        "Engaging learning materials",
+        "Current price reduction available"
+      ],
+      "created_at": "2026-12-09T09:01:30+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B09RTJ958D",
       "en_title": "PUMA teamRise Jersey White Black Large",
       "category": "Fashion",
@@ -1944,6 +1776,34 @@
         "Comfortable Large fit for sports"
       ],
       "created_at": "2026-12-09T03:01:34+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0GD4JWJK4",
+      "en_title": "Cambridge 2026-2027 Planner, Sketched Floral",
+      "category": "Office",
+      "bullets": [
+        "Sketched Floral design",
+        "Covers years 2026 and 2027",
+        "Helps keep you organized"
+      ],
+      "created_at": "2026-12-09T09:01:30+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0GGXJR28G",
+      "en_title": "Little Tikes Cape Cottage Playhouse - Red",
+      "category": "Toys & Games",
+      "bullets": [
+        "Features working doors and windows",
+        "Designed for boys and girls ages 3 and up",
+        "Classic red cottage design for outdoor or indoor play"
+      ],
+      "created_at": "2026-12-09T09:01:30+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -1984,6 +1844,34 @@
         "Equipped with the MIPS safety system",
         "Designed specifically for women",
         "Features a matte sky blue finish"
+      ],
+      "created_at": "2026-12-09T00:01:30+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0GHSHSXH4",
+      "en_title": "Tech21 Samsung Galaxy S26 Ultra Evoclear Case with Magnet",
+      "category": "Tech",
+      "bullets": [
+        "Designed specifically for the Samsung Galaxy S26 Ultra",
+        "Clear finish showcases the original design of your phone",
+        "Built-in magnet for seamless compatibility"
+      ],
+      "created_at": "2026-12-09T09:01:30+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0GGVD48L9",
+      "en_title": "Pearhead My First Valentine's Baby Print Kit",
+      "category": "Home",
+      "bullets": [
+        "Includes white paint for baby's prints",
+        "Commemorate baby's first Valentine's Day",
+        "Creates a lasting keepsake memory"
       ],
       "created_at": "2026-12-09T00:01:30+00:00",
       "badge": null,
@@ -2103,15 +1991,15 @@
       "featured": false
     },
     {
-      "asin": "B0CZG5LB81",
-      "en_title": "Rhode Island Novelty 8\" Rainbow Splatter Spider",
-      "category": "Toys & Games",
+      "asin": "B0CXCX65FD",
+      "en_title": "SwaddleMe by Ingenuity DreamCentre",
+      "category": "Home",
       "bullets": [
-        "Fun 8-inch plush toy design",
-        "Eye-catching rainbow splatter pattern",
-        "Currently on sale on Amazon"
+        "Designed for babies aged 0 to 5 months",
+        "Supports weight up to 20 lbs",
+        "Features advanced soothe technology"
       ],
-      "created_at": "2026-12-08T18:01:32+00:00",
+      "created_at": "2026-12-09T00:01:30+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2257,6 +2145,20 @@
       "featured": false
     },
     {
+      "asin": "B0GH29DC6C",
+      "en_title": "Gamegenic Magic: The Gathering Card Binder",
+      "category": "Toys & Games",
+      "bullets": [
+        "Designed for sleeved trading cards",
+        "Features convenient side-loading pages",
+        "Great for organizing your collection"
+      ],
+      "created_at": "2026-12-09T00:01:30+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B072Y7H9LD",
       "en_title": "Beistle Insta-Views PSI Lineup, 38\" x 62\", 2 Pieces",
       "category": "Home",
@@ -2313,6 +2215,20 @@
       "featured": false
     },
     {
+      "asin": "B0G45MKV3N",
+      "en_title": "New Heights Classic Logo Dad Hat",
+      "category": "Fashion",
+      "bullets": [
+        "Classic dad hat design",
+        "Features New Heights logo",
+        "Comfortable everyday wear"
+      ],
+      "created_at": "2026-12-09T00:01:30+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "0520296958",
       "en_title": "How to Do Open Science",
       "category": "Office",
@@ -2327,6 +2243,20 @@
       "featured": false
     },
     {
+      "asin": "142366261X",
+      "en_title": "French Country Cottage Seasons Decorating and Entertaining Ideas",
+      "category": "Home",
+      "bullets": [
+        "Inspirations for home decorating",
+        "Seasonal entertaining ideas",
+        "Charming cottage style"
+      ],
+      "created_at": "2026-12-09T09:01:30+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "B09V9R3QX7",
       "en_title": "Junk Food Unisex Adult NFL Team Lightweight T-Shirt",
       "category": "Fashion",
@@ -2336,6 +2266,20 @@
         "Features NFL team graphics in black"
       ],
       "created_at": "2026-12-09T03:01:34+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "1450505287",
+      "en_title": "The Market Timing Guide",
+      "category": "Office",
+      "bullets": [
+        "Learn the 5 building blocks of price development",
+        "Essential guide for understanding market timing",
+        "Improve your financial knowledge and strategy"
+      ],
+      "created_at": "2026-12-09T09:01:30+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2364,6 +2308,34 @@
         "Great addition to any sports memorabilia display"
       ],
       "created_at": "2026-12-09T00:01:30+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0GJ6ZC6GL",
+      "en_title": "Armor3 Nuplay Wireless Gamepad for PS3 - Light Blue",
+      "category": "Tech",
+      "bullets": [
+        "Wireless gamepad for PlayStation 3",
+        "Light blue color option",
+        "Reliable third-party controller"
+      ],
+      "created_at": "2026-12-09T00:01:30+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "B0GCPMH22C",
+      "en_title": "Bella Sleep + Spa Quilted Hair...",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Features a stylish Blue Stripes and Red Lobsters design",
+        "Quilted construction for added comfort",
+        "Great addition to your daily beauty routine"
+      ],
+      "created_at": "2026-12-09T09:01:30+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2481,20 +2453,6 @@
       "featured": false
     },
     {
-      "asin": "099898406X",
-      "en_title": "Loving Completely: Creating Great Relationships",
-      "category": "Other",
-      "bullets": [
-        "Guide for creating great relationships",
-        "Focuses on loving completely",
-        "Great resource for personal growth"
-      ],
-      "created_at": "2026-12-09T09:01:30+00:00",
-      "badge": "Price drop",
-      "is_new": true,
-      "featured": false
-    },
-    {
       "asin": "B016XAOWNQ",
       "en_title": "R1 Concepts Front Brake Kit for Acura MDX & RLX",
       "category": "Automotive",
@@ -2523,17 +2481,17 @@
       "featured": false
     },
     {
-      "asin": "1451497067",
-      "en_title": "The Anointed Church: Toward a Third Article Ecclesiology",
-      "category": "Other",
+      "asin": "B07H9CMGLD",
+      "en_title": "United Pacific Headlight Bracket - Wrangler - Left/Driver Side",
+      "category": "Automotive",
       "bullets": [
-        "Explores third article ecclesiology in depth",
-        "Engaging theological insights and perspectives",
-        "Currently marked down on Amazon"
+        "Designed for Jeep Wrangler models",
+        "Left hand and driver side fitment",
+        "Quality United Pacific construction"
       ],
-      "created_at": "2026-12-09T09:01:30+00:00",
-      "badge": "Price drop",
-      "is_new": true,
+      "created_at": "2026-12-08T21:01:25+00:00",
+      "badge": null,
+      "is_new": false,
       "featured": false
     },
     {
@@ -2562,20 +2520,6 @@
       "created_at": "2026-12-08T18:01:32+00:00",
       "badge": null,
       "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "1433590336",
-      "en_title": "God's Great Story: A Daily Devotional for Teens",
-      "category": "Other",
-      "bullets": [
-        "Engaging daily devotional designed specifically for teens",
-        "Helps teenagers dive deeper into God's great story",
-        "Great option for daily reading and reflection"
-      ],
-      "created_at": "2026-12-09T09:01:30+00:00",
-      "badge": null,
-      "is_new": true,
       "featured": false
     },
     {
@@ -2663,6 +2607,20 @@
       "featured": false
     },
     {
+      "asin": "099898406X",
+      "en_title": "Loving Completely: Creating Great Relationships",
+      "category": "Other",
+      "bullets": [
+        "Guide for creating great relationships",
+        "Focuses on loving completely",
+        "Great resource for personal growth"
+      ],
+      "created_at": "2026-12-09T09:01:30+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "1947237179",
       "en_title": "Tucker Lake Chronicle: Thirteen Months in the North Woods",
       "category": "Other",
@@ -2677,31 +2635,17 @@
       "featured": false
     },
     {
-      "asin": "0998972894",
-      "en_title": "If Only I Knew Then What I Know Now",
+      "asin": "1451497067",
+      "en_title": "The Anointed Church: Toward a Third Article Ecclesiology",
       "category": "Other",
       "bullets": [
-        "Inspiring stories in women's own words",
-        "Engaging Volume 1 collection",
-        "Great addition to your reading list"
+        "Explores third article ecclesiology in depth",
+        "Engaging theological insights and perspectives",
+        "Currently marked down on Amazon"
       ],
       "created_at": "2026-12-09T09:01:30+00:00",
-      "badge": null,
-      "is_new": true,
-      "featured": false
-    },
-    {
-      "asin": "1137338830",
-      "en_title": "The Politics of Social Cohesion",
-      "category": "Other",
-      "bullets": [
-        "Explores identity and citizenship",
-        "Part of a dedicated series",
-        "Available now on Amazon"
-      ],
-      "created_at": "2026-12-09T09:01:30+00:00",
-      "badge": null,
-      "is_new": true,
+      "badge": "Price drop",
+      "is_new": false,
       "featured": false
     },
     {
@@ -2728,6 +2672,20 @@
         "Available now on Amazon"
       ],
       "created_at": "2026-12-09T06:01:23+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "1433590336",
+      "en_title": "God's Great Story: A Daily Devotional for Teens",
+      "category": "Other",
+      "bullets": [
+        "Engaging daily devotional designed specifically for teens",
+        "Helps teenagers dive deeper into God's great story",
+        "Great option for daily reading and reflection"
+      ],
+      "created_at": "2026-12-09T09:01:30+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2761,6 +2719,20 @@
       "featured": false
     },
     {
+      "asin": "B0DHPHPLD4",
+      "en_title": "The Princess Diaries Original Soundtrack Clear/Blue Splatter LP",
+      "category": "Other",
+      "bullets": [
+        "Original soundtrack from The Princess Diaries",
+        "Stunning clear and blue splatter vinyl LP design",
+        "Limited edition collectible soundtrack pressing"
+      ],
+      "created_at": "2026-12-09T00:01:30+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
       "asin": "0520215583",
       "en_title": "Theatrical Shows and Ascetic L...",
       "category": "Other",
@@ -2770,6 +2742,34 @@
         "Available now on Amazon"
       ],
       "created_at": "2026-12-09T06:01:23+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "0998972894",
+      "en_title": "If Only I Knew Then What I Know Now",
+      "category": "Other",
+      "bullets": [
+        "Inspiring stories in women's own words",
+        "Engaging Volume 1 collection",
+        "Great addition to your reading list"
+      ],
+      "created_at": "2026-12-09T09:01:30+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "asin": "1137338830",
+      "en_title": "The Politics of Social Cohesion",
+      "category": "Other",
+      "bullets": [
+        "Explores identity and citizenship",
+        "Part of a dedicated series",
+        "Available now on Amazon"
+      ],
+      "created_at": "2026-12-09T09:01:30+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
