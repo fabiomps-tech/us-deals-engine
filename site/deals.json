@@ -1,7 +1,147 @@
 {
-  "updated_et": "2026-12-10T13:03-05:00",
+  "updated_et": "2026-12-10T16:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
+    {
+      "asin": "B0FJXSV1QS",
+      "en_title": "MOVA Z60 Ultra Roller Robot Vacuum and Mop with Self-Cleaning",
+      "category": "Home",
+      "bullets": [
+        "Combined vacuum and mop functionality for deep floor cleaning.",
+        "Features a convenient self-cleaning roller mop system.",
+        "Advanced robotic navigation for automated home maintenance."
+      ],
+      "created_at": "2026-12-10T21:01:27+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0FQ9TNF8B",
+      "en_title": "Ivicoer Women's 3/4 Sleeve Polo Top Basic Tee",
+      "category": "Fashion",
+      "bullets": [
+        "Made with a soft and breathable blend of 60% polyester, 35% rayon, and 5% spandex",
+        "Features a comfortable loose fit for easy daily wear",
+        "Versatile dressy casual style with 3/4 length sleeves"
+      ],
+      "created_at": "2026-12-10T21:01:27+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0GDJXCYCL",
+      "en_title": "NULAS 10-Inch Serrated Bread Knife with Sheath",
+      "category": "Kitchen",
+      "bullets": [
+        "10-inch 1.4116 German stainless steel sharp blade",
+        "Professional restaurant grade for artisan loaves",
+        "Includes protective cover and dishwasher safe design"
+      ],
+      "created_at": "2026-12-10T21:01:27+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0FD3V47BH",
+      "en_title": "GNCC 2-Pack 1080p Indoor Wi-Fi Security Cameras",
+      "category": "Tech",
+      "bullets": [
+        "High-definition 1080p video clarity",
+        "Two-pack set for better home coverage",
+        "Easy Wi-Fi setup for indoor monitoring"
+      ],
+      "created_at": "2026-12-10T21:01:27+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0G7FHFCNQ",
+      "en_title": "YOOPAI High Speed PETG 3D Printer Filament 1.75mm Yellow",
+      "category": "Tech",
+      "bullets": [
+        "High speed PETG filament in yellow",
+        "Standard 1.75mm diameter size",
+        "Free shipping with Prime"
+      ],
+      "created_at": "2026-12-10T21:01:27+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0FMR9V5TD",
+      "en_title": "Kistore Striped Button-Down Collared Women Long Sleeve",
+      "category": "Fashion",
+      "bullets": [
+        "Classic collared design with two chest pockets",
+        "Soft drape and easy care cotton fabric",
+        "Oversized loose fit for comfortable wear"
+      ],
+      "created_at": "2026-12-10T21:01:22+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0H4TVF56J",
+      "en_title": "LOMON Womens Crew Neck Long Sleeve Pullover Sweater",
+      "category": "Fashion",
+      "bullets": [
+        "Cozy knit pullover sweater design",
+        "Made from a blend of viscose, nylon, and polyester",
+        "Machine washable in a laundry bag with air dry"
+      ],
+      "created_at": "2026-12-10T21:01:19+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0D87QJPQ4",
+      "en_title": "Charmin Ultra Strong Toilet Paper 6 Mega XL Rolls",
+      "category": "Home",
+      "bullets": [
+        "Includes 6 Mega XL Rolls with 330 sheets per roll",
+        "Equals 36 regular rolls for long-lasting use",
+        "Clip the on-page price coupon for extra savings"
+      ],
+      "created_at": "2026-12-10T21:01:18+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0H7QX81MK",
+      "en_title": "LOMON Women's High Waisted Wide Leg Denim Jeans",
+      "category": "Fashion",
+      "bullets": [
+        "Stretchy denim with a boyfriend fit",
+        "High waisted design for comfort",
+        "Stylish front vertical center seam detail"
+      ],
+      "created_at": "2026-12-10T21:01:18+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B07FT5RYGF",
+      "en_title": "Zep Air and Fabric Odor Eliminator, 32 oz",
+      "category": "Home",
+      "bullets": [
+        "32 ounce bottle size",
+        "Works on both air and fabric",
+        "Freshens your space effectively"
+      ],
+      "created_at": "2026-12-10T21:01:18+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
     {
       "asin": "B09X1JBJ3C",
       "en_title": "G Gradual Women's Joggers Pants with Zipper Pockets",
@@ -14,7 +154,7 @@
       "created_at": "2026-12-10T18:01:51+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0CHSL7SLR",
@@ -28,7 +168,7 @@
       "created_at": "2026-12-10T18:01:48+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0F1DV217B",
@@ -42,7 +182,7 @@
       "created_at": "2026-12-10T18:01:47+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0H832WGF9",
@@ -56,7 +196,7 @@
       "created_at": "2026-12-10T18:01:45+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0FJRZRKDF",
@@ -70,7 +210,7 @@
       "created_at": "2026-12-10T18:01:45+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0FV5NV72Y",
@@ -84,7 +224,7 @@
       "created_at": "2026-12-10T18:01:43+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0HRQ1L2CR",
@@ -335,7 +475,7 @@
       ],
       "created_at": "2026-12-09T21:01:27+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -349,7 +489,7 @@
       ],
       "created_at": "2026-12-09T21:01:24+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -363,7 +503,7 @@
       ],
       "created_at": "2026-12-09T21:01:14+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -377,7 +517,7 @@
       ],
       "created_at": "2026-12-09T21:01:05+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -843,6 +983,34 @@
       "featured": false
     },
     {
+      "asin": "B0HHN9SY2W",
+      "en_title": "VOLTASK 24V 13-Inch Brushless Electric Snow Shovel",
+      "category": "Tools",
+      "bullets": [
+        "Powerful 24V brushless motor for efficient snow clearing",
+        "Compact 13-inch clearing width perfect for walkways and decks",
+        "Lightweight cordless design for easy maneuverability"
+      ],
+      "created_at": "2026-12-10T21:01:27+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0HDT46HCM",
+      "en_title": "WORX Trivac 40V Cordless Leaf Blower & Vacuum Kit",
+      "category": "Tools",
+      "bullets": [
+        "3-in-1 design functions as a leaf blower, vacuum, and mulcher",
+        "Includes two 4.0Ah batteries and a charger",
+        "Cordless convenience for easy yard cleanup"
+      ],
+      "created_at": "2026-12-10T21:01:22+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0HFT1CSWK",
       "en_title": "ANYTITI 12V Dimmable 60W 5-in-1 LED Driver Power Supply",
       "category": "Tools",
@@ -1025,20 +1193,6 @@
       "featured": false
     },
     {
-      "asin": "B0C413LNCG",
-      "en_title": "World War Z - 4K Ultra HD + Blu-ray",
-      "category": "Tech",
-      "bullets": [
-        "Experience the thriller in stunning 4K Ultra HD quality",
-        "Includes both 4K UHD and Blu-ray discs for versatility",
-        "Currently on sale with a notable discount available"
-      ],
-      "created_at": "2026-12-08T21:01:25+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B08S3TX4LV",
       "en_title": "Sooyee 3-Tier Bead Organizer and Storage Box, Pink",
       "category": "Home",
@@ -1123,20 +1277,6 @@
       "featured": false
     },
     {
-      "asin": "B07HDFKW7G",
-      "en_title": "Iron Age Brown Steel Toe Chelsea Boot",
-      "category": "Fashion",
-      "bullets": [
-        "Durable brown leather upper",
-        "Equipped with steel toe protection",
-        "Convenient pull-on Chelsea style"
-      ],
-      "created_at": "2026-12-08T21:01:25+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B076DSR29N",
       "en_title": "Unique Loom Sofia Collection Area Rug, 11 ft. Blue/Ivory",
       "category": "Home",
@@ -1193,20 +1333,6 @@
       "featured": false
     },
     {
-      "asin": "B0BWPFK61D",
-      "en_title": "Kansas State Wildcats 62\" WindSheer Lite Umbrella",
-      "category": "Outdoors",
-      "bullets": [
-        "Features official Kansas State Wildcats team branding",
-        "Large 62 inch canopy size for optimal coverage",
-        "WindSheer Lite design helps prevent inversion in strong winds"
-      ],
-      "created_at": "2026-12-08T21:01:25+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0GBXYLYSL",
       "en_title": "L. Ultra Thin Pads with Wings, 32 Count",
       "category": "Health & Beauty",
@@ -1221,20 +1347,6 @@
       "featured": false
     },
     {
-      "asin": "B07HQZN19K",
-      "en_title": "Unique Loom Chromatic Collection Area Rug, Light Blue, 7' x 10'",
-      "category": "Home",
-      "bullets": [
-        "Generous 7 by 10 foot size for living spaces",
-        "Beautiful light blue chromatic collection style",
-        "Adds a stylish accent to your home decor"
-      ],
-      "created_at": "2026-12-08T21:01:25+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0000014J2",
       "en_title": "Sound Sun Pleasure",
       "category": "Outdoors",
@@ -1244,20 +1356,6 @@
         "Check today's price to save money"
       ],
       "created_at": "2026-12-09T12:01:30+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0BBGWLPVM",
-      "en_title": "Grommet Velvet Blackout Curtain 50W x 108L Rosey Dawn Grey",
-      "category": "Home",
-      "bullets": [
-        "Dimensions: 50 inches wide by 108 inches long",
-        "Features a convenient grommet top design",
-        "Styled in a lovely rosey dawn grey color"
-      ],
-      "created_at": "2026-12-08T21:01:25+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
@@ -1907,20 +2005,6 @@
       "featured": false
     },
     {
-      "asin": "B0C3VWYQS3",
-      "en_title": "ROOMTEC Dog Crate Furniture",
-      "category": "Pets",
-      "bullets": [
-        "Dimensions measure 46 inches wide by 29 inches deep by 35.5 inches high",
-        "Stylish furniture design blends seamlessly with home decor",
-        "Functional dog crate offers a secure space for your pet"
-      ],
-      "created_at": "2026-12-08T21:01:25+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "0387727418",
       "en_title": "Convergence and Applications of Newton-type Iterations",
       "category": "Office",
@@ -1972,20 +2056,6 @@
         "Features advanced soothe technology"
       ],
       "created_at": "2026-12-09T00:01:30+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0FDVML1C1",
-      "en_title": "Kuromi Kids Bedding 7 Piece Comforter and Sheet Set",
-      "category": "Home",
-      "bullets": [
-        "Complete 7 piece bedding set featuring Kuromi",
-        "Includes both comforter and sheet set by Franco",
-        "Fun character design perfect for kids' rooms"
-      ],
-      "created_at": "2026-12-08T21:01:25+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2112,20 +2182,6 @@
         "Classic Safavieh Home Collection piece"
       ],
       "created_at": "2026-12-09T00:01:30+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B07FTZ1BDF",
-      "en_title": "Northwest Friday The 13th Woven Tapestry Blanket",
-      "category": "Home",
-      "bullets": [
-        "Measures 48 by 60 inches",
-        "Features Friday The 13th design",
-        "Great for home decor or lounging"
-      ],
-      "created_at": "2026-12-08T21:01:25+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2266,20 +2322,6 @@
         "Improve your financial knowledge and strategy"
       ],
       "created_at": "2026-12-09T09:01:30+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B07GP61PG9",
-      "en_title": "Sweet Home Collection 2 Pack Window Curtains White 84x50",
-      "category": "Home",
-      "bullets": [
-        "Includes a convenient 2 pack of window curtains",
-        "Classic white color to match any room decor",
-        "Measures 84 inches by 50 inches in size"
-      ],
-      "created_at": "2026-12-08T21:01:25+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2453,20 +2495,6 @@
       "featured": false
     },
     {
-      "asin": "B07LCHW1HZ",
-      "en_title": "TUFFIOM Portable Manual Tire Changer Tool",
-      "category": "Automotive",
-      "bullets": [
-        "Designed for car or motorcycle tires",
-        "Portable manual operation for convenience",
-        "Currently on sale with a discount"
-      ],
-      "created_at": "2026-12-08T21:01:25+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B01J91EO2U",
       "en_title": "FH Group Unique Fit Seat Cushion for Most Vehicles",
       "category": "Automotive",
@@ -2476,20 +2504,6 @@
         "Easy to install and maintain"
       ],
       "created_at": "2026-12-09T06:01:23+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B07H9CMGLD",
-      "en_title": "United Pacific Headlight Bracket - Wrangler - Left/Driver Side",
-      "category": "Automotive",
-      "bullets": [
-        "Designed for Jeep Wrangler models",
-        "Left hand and driver side fitment",
-        "Quality United Pacific construction"
-      ],
-      "created_at": "2026-12-08T21:01:25+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2546,20 +2560,6 @@
         "Currently on sale with a price drop"
       ],
       "created_at": "2026-12-09T06:01:23+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B07GT7HY8L",
-      "en_title": "Darco Acoustic Strings 92/8 6-String Medium",
-      "category": "Other",
-      "bullets": [
-        "92/8 phosphor bronze acoustic guitar strings",
-        "6-string medium gauge for a rich tone",
-        "Quality replacement strings for your acoustic guitar"
-      ],
-      "created_at": "2026-12-08T21:01:25+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
