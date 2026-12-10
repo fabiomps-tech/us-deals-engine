@@ -1,7 +1,133 @@
 {
-  "updated_et": "2026-12-10T10:04-05:00",
+  "updated_et": "2026-12-10T13:03-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
+    {
+      "asin": "B09X1JBJ3C",
+      "en_title": "G Gradual Women's Joggers Pants with Zipper Pockets",
+      "category": "Fashion",
+      "bullets": [
+        "Features convenient zipper pockets for secure storage",
+        "Tapered design ideal for running, jogging, and lounging",
+        "Available for a deal on Amazon using the checkout code"
+      ],
+      "created_at": "2026-12-10T18:01:51+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0CHSL7SLR",
+      "en_title": "Juncox 12-Pack 3.15-Inch Rustic Christmas Ball Ornaments",
+      "category": "Home",
+      "bullets": [
+        "12-pack of rustic white and gold ornaments",
+        "Each ornament measures 3.15 inches",
+        "Use promo code AO82OAVF at checkout"
+      ],
+      "created_at": "2026-12-10T18:01:48+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0F1DV217B",
+      "en_title": "Hisense 65\" U8 Series Mini-LED 4K Smart Google TV",
+      "category": "Tech",
+      "bullets": [
+        "65\" ULED Mini-LED 4K UHD smart display",
+        "Stunning brightness up to 5000 Nits and native 165Hz",
+        "Immersive IMAX Enhanced and 4.1.2 channel audio"
+      ],
+      "created_at": "2026-12-10T18:01:47+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0H832WGF9",
+      "en_title": "Google Pixel 11 Pro 512GB Obsidian Unlocked",
+      "category": "Tech",
+      "bullets": [
+        "Equipped with Gemini AI features",
+        "Spacious 512 GB storage capacity",
+        "Unlocked smartphone in Obsidian color"
+      ],
+      "created_at": "2026-12-10T18:01:45+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0FJRZRKDF",
+      "en_title": "ELEMARA 4 Seater All-Terrain Foldable Wagon Stroller",
+      "category": "Outdoors",
+      "bullets": [
+        "Spacious seating for 4 kids with durable oxford cloth",
+        "All-terrain design featuring adjustable push and pull handles",
+        "Includes a built-in organizer and a protective canopy"
+      ],
+      "created_at": "2026-12-10T18:01:45+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0FV5NV72Y",
+      "en_title": "Renewed Apple iPhone Air 256GB eSIM Light Gold AT&T",
+      "category": "Tech",
+      "bullets": [
+        "256GB of storage for your apps and media",
+        "Light Gold finish designed for AT&T",
+        "Renewed US Version with eSIM capability"
+      ],
+      "created_at": "2026-12-10T18:01:43+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0HRQ1L2CR",
+      "en_title": "SOLARBABY 6 FT Pre-Lit Artificial Christmas Tree",
+      "category": "Home",
+      "bullets": [
+        "Features 150 multicolor and warm white LED string lights",
+        "Includes remote control with 8 different lighting modes",
+        "Built with 560 hard needle and PVC mixed hinged tips"
+      ],
+      "created_at": "2026-12-10T18:01:42+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0H87WVRZY",
+      "en_title": "G-GRADUAL Men's Fleece Quarter Zip Pullover",
+      "category": "Fashion",
+      "bullets": [
+        "Soft, warm, and thermal fleece material",
+        "Comfortable lightweight design with mock neck",
+        "Ideal for athletic workouts, golf, and the gym"
+      ],
+      "created_at": "2026-12-10T18:01:33+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0F1CKD1SG",
+      "en_title": "72\" 8-Shelf Over the Door Hanging Organizer",
+      "category": "Home",
+      "bullets": [
+        "Features 8 spacious shelves and 16 side pockets",
+        "Measures 72 inches long for ample vertical storage",
+        "Ideal for closets, bathrooms, bedrooms, and nurseries"
+      ],
+      "created_at": "2026-12-10T18:00:54+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
     {
       "asin": "B08DL7SHHR",
       "en_title": "BirdRock Home Oversized Memory Foam Lap Desk",
@@ -14,7 +140,7 @@
       "created_at": "2026-12-10T15:01:21+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0HJ56SMKL",
@@ -28,7 +154,7 @@
       "created_at": "2026-12-10T15:01:18+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0DVRJGX6T",
@@ -42,7 +168,7 @@
       "created_at": "2026-12-10T12:01:43+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0D79G8K7K",
@@ -56,7 +182,7 @@
       "created_at": "2026-12-10T12:01:42+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0G12HGHGM",
@@ -70,7 +196,7 @@
       "created_at": "2026-12-10T09:01:36+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0HGQG81SZ",
@@ -84,7 +210,7 @@
       "created_at": "2026-12-10T03:01:22+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B00E1Z14SM",
@@ -265,7 +391,7 @@
       ],
       "created_at": "2026-12-09T18:02:13+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -279,7 +405,7 @@
       ],
       "created_at": "2026-12-09T18:02:13+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -293,7 +419,7 @@
       ],
       "created_at": "2026-12-09T18:02:00+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -307,7 +433,7 @@
       ],
       "created_at": "2026-12-09T18:01:57+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -321,7 +447,7 @@
       ],
       "created_at": "2026-12-09T18:01:51+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -335,7 +461,7 @@
       ],
       "created_at": "2026-12-09T18:01:50+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -349,7 +475,7 @@
       ],
       "created_at": "2026-12-09T18:01:50+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -717,34 +843,6 @@
       "featured": false
     },
     {
-      "asin": "B0FKS3XVC2",
-      "en_title": "Yaniky Fleece Lined Thick Knit Winter Beanie",
-      "category": "Fashion",
-      "bullets": [
-        "Supersoft and itch-free fabric for sensitive skin",
-        "Thick knit windproof design built for adventure",
-        "Suitable for both men and women"
-      ],
-      "created_at": "2026-12-08T21:01:09+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0HGRC7QPL",
-      "en_title": "Frcdaunrs Cozy Long Sleeve Matching Christmas Pajama Set for Couples",
-      "category": "Fashion",
-      "bullets": [
-        "Soft blend of 95% polyester and 5% spandex for comfort",
-        "Complete matching top and bottom set for couples",
-        "Convenient elastic waistband and chest for a perfect fit"
-      ],
-      "created_at": "2026-12-08T18:43:18+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0HFT1CSWK",
       "en_title": "ANYTITI 12V Dimmable 60W 5-in-1 LED Driver Power Supply",
       "category": "Tools",
@@ -797,7 +895,7 @@
       ],
       "created_at": "2026-12-09T18:02:11+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -811,7 +909,7 @@
       ],
       "created_at": "2026-12-09T18:02:00+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -955,20 +1053,6 @@
       "featured": false
     },
     {
-      "asin": "B07HPTTRV8",
-      "en_title": "Dorman Transmission Oil Cooler Line for Select Chevy/GMC",
-      "category": "Automotive",
-      "bullets": [
-        "Fits select Chevrolet and GMC models",
-        "Reliable replacement part for transmission cooling",
-        "Discounted by over 47 percent on Amazon"
-      ],
-      "created_at": "2026-12-08T21:01:25+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "1433300184",
       "en_title": "El dinero cuenta: Grades 1-2 Reader's Theater",
       "category": "Office",
@@ -1039,20 +1123,6 @@
       "featured": false
     },
     {
-      "asin": "B07HF37BSM",
-      "en_title": "Vintage Silver Crown Cake Topper",
-      "category": "Kitchen",
-      "bullets": [
-        "Measures 3.97 inches in height and 2.28 inches wide",
-        "Vintage silver crown design adds an elegant touch",
-        "Perfect for decorating cakes for special celebrations"
-      ],
-      "created_at": "2026-12-08T21:01:25+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B07HDFKW7G",
       "en_title": "Iron Age Brown Steel Toe Chelsea Boot",
       "category": "Fashion",
@@ -1076,20 +1146,6 @@
         "Adds instant style to any room"
       ],
       "created_at": "2026-12-09T05:54:18+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0FDH5V2ZK",
-      "en_title": "Brinsea Maxi 24 EX Connect Smart Egg Incubator",
-      "category": "Home",
-      "bullets": [
-        "Features smart app connectivity for remote monitoring",
-        "Designed for efficient and reliable hatching",
-        "Currently marked down from its original price"
-      ],
-      "created_at": "2026-12-08T21:01:25+00:00",
       "badge": "Big price drop",
       "is_new": false,
       "featured": false
@@ -1172,20 +1228,6 @@
         "Generous 7 by 10 foot size for living spaces",
         "Beautiful light blue chromatic collection style",
         "Adds a stylish accent to your home decor"
-      ],
-      "created_at": "2026-12-08T21:01:25+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B07H5QBV85",
-      "en_title": "Luvable Friends Unisex Baby Sleep Bag, Owls, 12-18 Months",
-      "category": "Fashion",
-      "bullets": [
-        "Made with comfortable jersey fabric",
-        "Features a cute owl design suitable for unisex babies",
-        "Sized for babies 12-18 months old"
       ],
       "created_at": "2026-12-08T21:01:25+00:00",
       "badge": "Price drop",
@@ -1357,20 +1399,6 @@
       ],
       "created_at": "2026-12-09T05:54:18+00:00",
       "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B07HHDVWZT",
-      "en_title": "Florsheim Work Bayside Steel Toe Lace-Up Shoes Brown 15",
-      "category": "Fashion",
-      "bullets": [
-        "Protective steel toe design for work safety",
-        "Classic lace-up brown style in size 15",
-        "Currently available at a 13% discount"
-      ],
-      "created_at": "2026-12-08T21:01:25+00:00",
-      "badge": "Price drop",
       "is_new": false,
       "featured": false
     },
@@ -1949,20 +1977,6 @@
       "featured": false
     },
     {
-      "asin": "B0C1KY7P73",
-      "en_title": "Pyle Bluetooth Portable PA System with USB AUX FM Radio",
-      "category": "Tech",
-      "bullets": [
-        "Bluetooth wireless audio streaming",
-        "Built-in FM radio and USB/AUX inputs",
-        "Convenient carry handle for portability"
-      ],
-      "created_at": "2026-12-08T21:01:25+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0FDVML1C1",
       "en_title": "Kuromi Kids Bedding 7 Piece Comforter and Sheet Set",
       "category": "Home",
@@ -2113,20 +2127,6 @@
       ],
       "created_at": "2026-12-08T21:01:25+00:00",
       "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0BFBHSTTV",
-      "en_title": "The Ultimate Christmas Collection White LP",
-      "category": "Other",
-      "bullets": [
-        "Classic holiday music collection",
-        "Pressed on white vinyl LP",
-        "Great addition to your seasonal playlist"
-      ],
-      "created_at": "2026-12-08T21:01:25+00:00",
-      "badge": "Big price drop",
       "is_new": false,
       "featured": false
     },
