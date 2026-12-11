@@ -1,7 +1,119 @@
 {
-  "updated_et": "2026-12-11T10:03-05:00",
+  "updated_et": "2026-12-11T13:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
+    {
+      "asin": "B0HJ23DVQ6",
+      "en_title": "Lenovo ThinkCentre M70C SFF Desktop Core i3 32GB RAM 1TB SSD",
+      "category": "Tech",
+      "bullets": [
+        "Equipped with an Intel Core i3 processor reaching up to 4.3 GHz",
+        "Massive 32GB RAM and speedy 1TB SSD storage included",
+        "Features a built-in DVD-RW drive and three video output types"
+      ],
+      "created_at": "2026-12-11T18:01:33+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0DFM6DDFW",
+      "en_title": "YANIKY Winter Balaclava Ski Mask for Men and Women",
+      "category": "Outdoors",
+      "bullets": [
+        "Breathable fabric keeps you comfortable",
+        "Provides essential warmth for winter activities",
+        "Versatile design fits both men and women"
+      ],
+      "created_at": "2026-12-11T18:01:33+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0HGDJBW7H",
+      "en_title": "Lenovo ThinkCentre M70C SFF Desktop, i3, 16GB RAM, 512GB SSD",
+      "category": "Tech",
+      "bullets": [
+        "Powerful performance with an Intel Core i3 processor up to 4.3GHz",
+        "Multitask easily with 16GB of RAM and a fast 512GB SSD",
+        "Versatile connectivity featuring HDMI, VGA, and DisplayPort outputs"
+      ],
+      "created_at": "2026-12-11T18:01:33+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0FPG1XX7M",
+      "en_title": "FIT KING Cordless Air Compression Leg Massager",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Cordless design for convenient recovery anywhere",
+        "Air compression technology for leg relief",
+        "FSA and HSA eligible for added savings"
+      ],
+      "created_at": "2026-12-11T18:01:32+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0BDKRR7GL",
+      "en_title": "FEIERDUN 2\" Color Olympic Bumper Plate Weight Plate",
+      "category": "Outdoors",
+      "bullets": [
+        "Made with 100% virgin rubber for durability",
+        "2-inch Olympic weight plates designed for strength training",
+        "Available in multiple weights from 10LB to 370LB"
+      ],
+      "created_at": "2026-12-11T18:01:29+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0CFPNV5KM",
+      "en_title": "Kindle Paperwhite Kids 16GB (2024, Cyber City)",
+      "category": "Tech",
+      "bullets": [
+        "7-inch glare-free display",
+        "Weeks of battery life",
+        "Includes 16GB of storage"
+      ],
+      "created_at": "2026-12-11T18:01:28+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0CV3ZJ2PN",
+      "en_title": "Ulike Air 10 IPL Laser Hair Removal Device",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Features ice cool technology",
+        "Designed for permanent hair reduction",
+        "Available via Amazon"
+      ],
+      "created_at": "2026-12-11T18:01:27+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0GVN19YW4",
+      "en_title": "Vitamin D3 K2 Gummies 120 Count",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Contains 120 count of gummies",
+        "Features 5,000 IU or 10,000 IU D3",
+        "Includes 200 mcg MK-7"
+      ],
+      "created_at": "2026-12-11T18:01:26+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
     {
       "asin": "B000A7NN4I",
       "en_title": "Zojirushi Neuro Fuzzy 10-Cup Rice Cooker",
@@ -14,7 +126,7 @@
       "created_at": "2026-12-11T15:01:27+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0H959TYGC",
@@ -28,7 +140,7 @@
       "created_at": "2026-12-11T15:01:27+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0G47QCKH3",
@@ -42,7 +154,7 @@
       "created_at": "2026-12-11T15:01:26+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0FLGHHZFG",
@@ -56,7 +168,7 @@
       "created_at": "2026-12-11T15:01:13+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B000FZX93K",
@@ -70,7 +182,7 @@
       "created_at": "2026-12-11T15:01:13+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0CDG5HCCH",
@@ -84,7 +196,7 @@
       "created_at": "2026-12-11T15:00:50+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0G2TB51WV",
@@ -503,7 +615,7 @@
       ],
       "created_at": "2026-12-10T18:01:51+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -517,7 +629,7 @@
       ],
       "created_at": "2026-12-10T18:01:48+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -531,7 +643,7 @@
       ],
       "created_at": "2026-12-10T18:01:47+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -545,7 +657,7 @@
       ],
       "created_at": "2026-12-10T18:01:45+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -559,7 +671,7 @@
       ],
       "created_at": "2026-12-10T18:01:45+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -573,7 +685,7 @@
       ],
       "created_at": "2026-12-10T18:01:43+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -587,7 +699,7 @@
       ],
       "created_at": "2026-12-10T18:01:42+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -601,7 +713,7 @@
       ],
       "created_at": "2026-12-10T18:01:33+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -615,7 +727,7 @@
       ],
       "created_at": "2026-12-10T18:00:54+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -1403,20 +1515,6 @@
       "featured": false
     },
     {
-      "asin": "B0B6D9FK1W",
-      "en_title": "It's Academic Locking Pencil Case, Light Weight Blue",
-      "category": "Office",
-      "bullets": [
-        "Lightweight design for easy carrying",
-        "Secure locking mechanism to protect contents",
-        "Stylish blue color option"
-      ],
-      "created_at": "2026-12-09T03:01:34+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "1433300184",
       "en_title": "El dinero cuenta: Grades 1-2 Reader's Theater",
       "category": "Office",
@@ -1578,20 +1676,6 @@
         "Multicolor figurine accessory",
         "Compact 1.25 inch size",
         "Part of the Department 56 collection"
-      ],
-      "created_at": "2026-12-09T03:01:34+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B09XWS8YQ1",
-      "en_title": "adidas Girls' Club Tennis Pleated Skirt, White, XX-Small",
-      "category": "Fashion",
-      "bullets": [
-        "adidas brand quality",
-        "Stylish pleated design",
-        "Classic white tennis skirt"
       ],
       "created_at": "2026-12-09T03:01:34+00:00",
       "badge": "Price drop",
@@ -2145,34 +2229,6 @@
       "featured": false
     },
     {
-      "asin": "B09VH59MY8",
-      "en_title": "FOCO NFL Mens Gameday Ready Lounge Pants",
-      "category": "Fashion",
-      "bullets": [
-        "Officially licensed NFL team apparel",
-        "Designed for ultimate comfort on gameday",
-        "Relaxed lounge pants style in size L"
-      ],
-      "created_at": "2026-12-09T03:01:34+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0B89WC1GN",
-      "en_title": "Cummins Installation Control Cables with Ring Terminals",
-      "category": "Automotive",
-      "bullets": [
-        "Includes ring terminals for easy setup",
-        "Designed for Cummins installation needs",
-        "Currently marked down on Amazon"
-      ],
-      "created_at": "2026-12-09T03:01:34+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "1950508641",
       "en_title": "Accelerate: The Science of Lean Software and DevOps",
       "category": "Office",
@@ -2229,20 +2285,6 @@
       "featured": false
     },
     {
-      "asin": "B0GFGCHG1Q",
-      "en_title": "Cholula Cremosa Sauce, Cotija and More, 8 fl oz (Pack of 6)",
-      "category": "Kitchen",
-      "bullets": [
-        "Pack of 6 bottles for your pantry",
-        "Features delicious Cotija and more",
-        "Convenient 8 fl oz size per bottle"
-      ],
-      "created_at": "2026-12-09T00:01:30+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "0471102695",
       "en_title": "Janice VanCleave's Rocks and Minerals Science Projects",
       "category": "Toys & Games",
@@ -2252,20 +2294,6 @@
         "Great educational resource for students"
       ],
       "created_at": "2026-12-09T06:01:23+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B06XD7QZPX",
-      "en_title": "Safavieh Grims Large Bowed Round Coffee Table",
-      "category": "Home",
-      "bullets": [
-        "Large bowed round coffee table design",
-        "Stylish addition to your living room",
-        "Classic Safavieh Home Collection piece"
-      ],
-      "created_at": "2026-12-09T00:01:30+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2378,20 +2406,6 @@
         "Improve your financial knowledge and strategy"
       ],
       "created_at": "2026-12-09T09:01:30+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0G5QD25FG",
-      "en_title": "HONAV FIFA World Cup 2022 Commemorative Soccer Ball",
-      "category": "Toys & Games",
-      "bullets": [
-        "Perfect collectible for dedicated soccer fans",
-        "High-quality design celebrating the 2022 FIFA World Cup",
-        "Great addition to any sports memorabilia display"
-      ],
-      "created_at": "2026-12-09T00:01:30+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2546,20 +2560,6 @@
         "Convenient pack of two replacement bulbs"
       ],
       "created_at": "2026-12-09T12:01:30+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B09VCT7VH6",
-      "en_title": "Globe Glass Graduated Cylinder ASTM E1272",
-      "category": "Tools",
-      "bullets": [
-        "Durable silicate glass construction",
-        "Conforms to ASTM E1272 standards",
-        "Comes in a convenient 1-box package"
-      ],
-      "created_at": "2026-12-09T03:01:34+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
