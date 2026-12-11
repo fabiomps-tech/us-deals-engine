@@ -1,7 +1,105 @@
 {
-  "updated_et": "2026-12-11T07:02-05:00",
+  "updated_et": "2026-12-11T10:03-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
+    {
+      "asin": "B000A7NN4I",
+      "en_title": "Zojirushi Neuro Fuzzy 10-Cup Rice Cooker",
+      "category": "Kitchen",
+      "bullets": [
+        "Neuro Fuzzy logic technology",
+        "Automatic keep-warm feature",
+        "10-cup capacity in premium white"
+      ],
+      "created_at": "2026-12-11T15:01:27+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0H959TYGC",
+      "en_title": "GENTSVIP 2-Pack Rechargeable Hand Warmers with Dual-Sided Heat",
+      "category": "Outdoors",
+      "bullets": [
+        "Dual-sided heating for consistent warmth",
+        "Rechargeable design for repeated use",
+        "Includes two units for better coverage"
+      ],
+      "created_at": "2026-12-11T15:01:27+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0G47QCKH3",
+      "en_title": "3-Pack Girls’ Cotton Plaid Pajama & Lounge Pants",
+      "category": "Fashion",
+      "bullets": [
+        "Made with comfortable cotton plaid fabric",
+        "Convenient built-in pockets for small items",
+        "Comes in a handy 3-pack with various colors and sizes"
+      ],
+      "created_at": "2026-12-11T15:01:26+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0FLGHHZFG",
+      "en_title": "JanSport 26L All Around Pack with 15-inch Laptop Sleeve, Navy",
+      "category": "Fashion",
+      "bullets": [
+        "Spacious 26L capacity for daily essentials",
+        "Dedicated sleeve fits a 15-inch laptop",
+        "Classic navy design for everyday wear"
+      ],
+      "created_at": "2026-12-11T15:01:13+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B000FZX93K",
+      "en_title": "Stanley Heritage Classic Vacuum Insulated Bottle, 1.1 qt",
+      "category": "Outdoors",
+      "bullets": [
+        "Vacuum insulation keeps drinks hot or cold for hours",
+        "Durable stainless steel construction with hammertone finish",
+        "Convenient integrated handle for easy carrying"
+      ],
+      "created_at": "2026-12-11T15:01:13+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0CDG5HCCH",
+      "en_title": "8Bitdo Micro Bluetooth Gamepad Pocket-sized Mini Controller",
+      "category": "Tech",
+      "bullets": [
+        "Pocket-sized mini design for extreme portability",
+        "Compatible with Switch and Switch 2 systems",
+        "Convenient wireless Bluetooth connectivity"
+      ],
+      "created_at": "2026-12-11T15:00:50+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0G2TB51WV",
+      "en_title": "Invincible VS - PlayStation 5 Standard Edition",
+      "category": "Tech",
+      "bullets": [
+        "Standard Edition for PlayStation 5",
+        "Experience intense combat action",
+        "Eligible for Prime free shipping"
+      ],
+      "created_at": "2026-12-11T15:00:44+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
     {
       "asin": "B0FRLCF5NH",
       "en_title": "Beet Root Gummies with L-Theanine, 60-Count",
@@ -14,7 +112,7 @@
       "created_at": "2026-12-11T12:01:32+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0C4G7FHR8",
@@ -28,7 +126,7 @@
       "created_at": "2026-12-11T12:01:32+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0D49BZFZB",
@@ -42,7 +140,7 @@
       "created_at": "2026-12-11T12:01:29+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0GV1YHQRP",
@@ -56,7 +154,7 @@
       "created_at": "2026-12-11T12:01:29+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0H27DR9SY",
@@ -70,7 +168,7 @@
       "created_at": "2026-12-11T12:00:51+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0DD7T8H2Q",
@@ -84,7 +182,7 @@
       "created_at": "2026-12-11T09:01:22+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0CXPR5412",
@@ -531,7 +629,7 @@
       ],
       "created_at": "2026-12-10T15:01:21+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -545,7 +643,7 @@
       ],
       "created_at": "2026-12-10T15:01:18+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -1175,7 +1273,7 @@
       ],
       "created_at": "2026-12-10T15:01:18+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -1249,6 +1347,20 @@
       "featured": false
     },
     {
+      "asin": "B0FNBPXN72",
+      "en_title": "Hard Boiled: Deluxe Limited Edition (4K Ultra HD + Blu-ray)",
+      "category": "Other",
+      "bullets": [
+        "Stunning 4K Ultra HD picture quality",
+        "Includes both 4K and Blu-ray discs",
+        "Special Deluxe Limited Edition packaging"
+      ],
+      "created_at": "2026-12-11T15:00:59+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B06Y135LKC",
       "en_title": "Champion Authentic Originals Men's Sueded Fleece Sweatshirt",
       "category": "Fashion",
@@ -1305,20 +1417,6 @@
       "featured": false
     },
     {
-      "asin": "B08S3TX4LV",
-      "en_title": "Sooyee 3-Tier Bead Organizer and Storage Box, Pink",
-      "category": "Home",
-      "bullets": [
-        "Features a convenient 3-tier design",
-        "Great for organizing craft supplies and fishing tackle",
-        "Comes in a stylish pink color"
-      ],
-      "created_at": "2026-12-09T00:01:30+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "1433300184",
       "en_title": "El dinero cuenta: Grades 1-2 Reader's Theater",
       "category": "Office",
@@ -1328,20 +1426,6 @@
         "Great educational resource for young learners"
       ],
       "created_at": "2026-12-09T09:01:30+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0G6GKB7WC",
-      "en_title": "Bright And Shining",
-      "category": "Home",
-      "bullets": [
-        "Bright and shining design",
-        "Great addition to your space",
-        "Check today's price on Amazon"
-      ],
-      "created_at": "2026-12-09T00:01:30+00:00",
       "badge": "Big price drop",
       "is_new": false,
       "featured": false
@@ -1524,20 +1608,6 @@
         "Stylish purple color"
       ],
       "created_at": "2026-12-09T05:54:18+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0G2SZ4XZ2",
-      "en_title": "LEGO Pokemon Gengar's Spooky Showdown 72166",
-      "category": "Toys & Games",
-      "bullets": [
-        "Features Cubone and Gengar",
-        "Exciting spooky showdown theme",
-        "Fun building set for fans"
-      ],
-      "created_at": "2026-12-09T00:01:30+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
@@ -1739,20 +1809,6 @@
       "featured": false
     },
     {
-      "asin": "B0G2RDZH51",
-      "en_title": "Nilight Modular Threshold Ramp 2 Pack",
-      "category": "Home",
-      "bullets": [
-        "Suitable for both indoor and outdoor entry use",
-        "Convenient modular threshold ramp design",
-        "Comes in a handy 2 pack set"
-      ],
-      "created_at": "2026-12-09T00:01:30+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0BF18NBH6",
       "en_title": "Mizuno Standard Crossed Clubs Meshback Hat, Pearl Blue",
       "category": "Fashion",
@@ -1818,20 +1874,6 @@
         "Features a stylish sand color"
       ],
       "created_at": "2026-12-09T09:01:30+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0G6GRF4B2",
-      "en_title": "Avian-X LCD Feeder Hen Turkey",
-      "category": "Outdoors",
-      "bullets": [
-        "Collapsible stake design for easy transport",
-        "Realistic feeder hen turkey posture",
-        "Durable construction for hunting use"
-      ],
-      "created_at": "2026-12-09T00:01:30+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
@@ -1958,20 +2000,6 @@
         "Reliable protection from daily drops"
       ],
       "created_at": "2026-12-09T06:01:23+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0GGDMV45X",
-      "en_title": "Giro Register MIPS II Women's Helmet",
-      "category": "Outdoors",
-      "bullets": [
-        "Equipped with the MIPS safety system",
-        "Designed specifically for women",
-        "Features a matte sky blue finish"
-      ],
-      "created_at": "2026-12-09T00:01:30+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2113,20 +2141,6 @@
       ],
       "created_at": "2026-12-09T12:01:30+00:00",
       "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B01MR6NWDS",
-      "en_title": "Safavieh Malon Oak and Brown Wood Coffee Table",
-      "category": "Home",
-      "bullets": [
-        "Features a stylish oak and brown wood finish",
-        "Part of the Safavieh Home Collection",
-        "Functional addition to your living room space"
-      ],
-      "created_at": "2026-12-09T00:01:30+00:00",
-      "badge": null,
       "is_new": false,
       "featured": false
     },
@@ -2504,20 +2518,6 @@
         "Great value on Amazon today"
       ],
       "created_at": "2026-12-09T05:54:18+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0DQQT35S1",
-      "en_title": "Havoline 10W-30 Motor Oil, 6 Quarts",
-      "category": "Automotive",
-      "bullets": [
-        "Reliable protection for your engine",
-        "Convenient 6-quart pack size",
-        "Essential maintenance for your vehicle"
-      ],
-      "created_at": "2026-12-09T00:01:30+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
