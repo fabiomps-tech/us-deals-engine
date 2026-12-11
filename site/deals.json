@@ -1,7 +1,35 @@
 {
-  "updated_et": "2026-12-11T16:02-05:00",
+  "updated_et": "2026-12-11T18:42-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
+    {
+      "asin": "B0H5C7775X",
+      "en_title": "MAELREG Men's UPF50+ Quarter Zip Golf Pullover",
+      "category": "Fashion",
+      "bullets": [
+        "UPF 50+ sun protection",
+        "Moisture-wicking dry fit material",
+        "Lightweight quick-drying mid-layer"
+      ],
+      "created_at": "2026-12-11T23:41:51+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B01MXFBNS2",
+      "en_title": "Mentos Pure Spearmint Gum 2-Pack 240 Pieces",
+      "category": "Kitchen",
+      "bullets": [
+        "Includes two packs with 240 total pieces",
+        "Refreshing pure spearmint flavor",
+        "Eligible for Subscribe and Save discounts"
+      ],
+      "created_at": "2026-12-11T23:41:40+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
     {
       "asin": "B0FQTQ1M98",
       "en_title": "Yarbo Y40 Core Robot Lawn Mower Pro",
@@ -70,7 +98,7 @@
       "created_at": "2026-12-11T21:01:42+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0F2937DQQ",
@@ -84,7 +112,7 @@
       "created_at": "2026-12-11T21:01:38+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0BF193WQG",
@@ -2327,20 +2355,6 @@
       "featured": false
     },
     {
-      "asin": "B09RLQG1LZ",
-      "en_title": "Applaws Natural Wet Cat Food Crab in Broth 24-Pack",
-      "category": "Pets",
-      "bullets": [
-        "Includes twenty-four 5.5oz cans",
-        "Made with natural ingredients",
-        "Crab in broth recipe"
-      ],
-      "created_at": "2026-12-09T03:01:34+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "0471102695",
       "en_title": "Janice VanCleave's Rocks and Minerals Science Projects",
       "category": "Toys & Games",
@@ -2364,20 +2378,6 @@
         "Fun Insta-Views lineup design for events"
       ],
       "created_at": "2026-12-09T05:54:18+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0B7Z4SWQS",
-      "en_title": "Fruit of the Loom Men's Eversoft Sweatpants, Maroon, X-Large",
-      "category": "Fashion",
-      "bullets": [
-        "Comfortable men's sweatpants",
-        "Rich maroon color",
-        "X-Large size"
-      ],
-      "created_at": "2026-12-09T03:01:34+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
