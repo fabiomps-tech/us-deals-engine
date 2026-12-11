@@ -1,7 +1,147 @@
 {
-  "updated_et": "2026-12-11T13:02-05:00",
+  "updated_et": "2026-12-11T16:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
+    {
+      "asin": "B0FQTQ1M98",
+      "en_title": "Yarbo Y40 Core Robot Lawn Mower Pro",
+      "category": "Outdoors",
+      "bullets": [
+        "Wire-free design covers up to 6 acres",
+        "Handles up to 70% slopes with dual 300W motors",
+        "Offers four-season care with AI vision and NetRTK"
+      ],
+      "created_at": "2026-12-11T21:01:45+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0H338LWXM",
+      "en_title": "Zeagoo Women's Cable Knit Long Sleeve Crewneck Pullover",
+      "category": "Fashion",
+      "bullets": [
+        "Classic cable knit design",
+        "Long sleeve crewneck pullover style",
+        "Available on Amazon"
+      ],
+      "created_at": "2026-12-11T21:01:45+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0GRFR7TX2",
+      "en_title": "BOSGAME E2 Mini PC Ryzen 5 3500U 16GB DDR4 256GB SSD",
+      "category": "Tech",
+      "bullets": [
+        "Equipped with AMD Ryzen 5 3500U processor",
+        "Includes 16GB DDR4 memory for multitasking",
+        "Features a 256GB SSD for fast storage"
+      ],
+      "created_at": "2026-12-11T21:01:45+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0HDPQQP37",
+      "en_title": "Tengsen 32GB MP3 Player with Bluetooth 5.3, Touch Screen & Speaker",
+      "category": "Tech",
+      "bullets": [
+        "Features advanced Bluetooth 5.3 for stable wireless connections.",
+        "Equipped with a responsive touch screen for easy navigation.",
+        "Built-in speaker allows for convenient playback without headphones."
+      ],
+      "created_at": "2026-12-11T21:01:42+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B08H4RXFQ6",
+      "en_title": "HASAGEI Thermal Fleece Skull Cap with Glasses Holes",
+      "category": "Outdoors",
+      "bullets": [
+        "Thermal fleece liner with wind-resistant surface",
+        "Convenient glasses holes and ear flaps for comfort",
+        "Great helmet liner for cold weather outdoor activities"
+      ],
+      "created_at": "2026-12-11T21:01:42+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0F2937DQQ",
+      "en_title": "Astercook 21 Pcs Nonstick Ceramic Cookware Set",
+      "category": "Kitchen",
+      "bullets": [
+        "Complete 21-piece set for all your cooking needs",
+        "Non-stick ceramic coating for easy food release",
+        "Features a convenient detachable handle design"
+      ],
+      "created_at": "2026-12-11T21:01:38+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0BF193WQG",
+      "en_title": "Thai Kitchen Premium Fish Sauce 23.66 fl oz Pack of 6",
+      "category": "Kitchen",
+      "bullets": [
+        "Includes six 23.66 fluid ounce bottles",
+        "Premium quality Thai fish sauce",
+        "Eligible for Subscribe and Save discounts"
+      ],
+      "created_at": "2026-12-11T21:01:38+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0FCSSN4MW",
+      "en_title": "Peanuts Snoopy 12-Day Jewelry Advent Calendar",
+      "category": "Toys & Games",
+      "bullets": [
+        "Features 12 doors to open",
+        "A different piece of jewelry behind each door",
+        "Officially licensed Peanuts product"
+      ],
+      "created_at": "2026-12-11T21:01:37+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0DCSFS6CM",
+      "en_title": "G Gradual Men's Fleece Lined Winter Pants",
+      "category": "Fashion",
+      "bullets": [
+        "Fleece lined interior for warmth",
+        "Equipped with 3 zipper pockets",
+        "Designed for winter weather"
+      ],
+      "created_at": "2026-12-11T21:01:33+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0FJ2L67HJ",
+      "en_title": "DJI Osmo Mobile 8 Gimbal Stabilizer",
+      "category": "Tech",
+      "bullets": [
+        "3-axis stabilization for smooth footage",
+        "AI native tracking with audio and lighting",
+        "Built-in extension rod and tripod"
+      ],
+      "created_at": "2026-12-11T21:01:28+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
     {
       "asin": "B0HJ23DVQ6",
       "en_title": "Lenovo ThinkCentre M70C SFF Desktop Core i3 32GB RAM 1TB SSD",
@@ -14,7 +154,7 @@
       "created_at": "2026-12-11T18:01:33+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0DFM6DDFW",
@@ -28,7 +168,7 @@
       "created_at": "2026-12-11T18:01:33+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0HGDJBW7H",
@@ -42,7 +182,7 @@
       "created_at": "2026-12-11T18:01:33+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0FPG1XX7M",
@@ -56,7 +196,7 @@
       "created_at": "2026-12-11T18:01:32+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0BDKRR7GL",
@@ -70,7 +210,7 @@
       "created_at": "2026-12-11T18:01:29+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0CFPNV5KM",
@@ -84,7 +224,7 @@
       "created_at": "2026-12-11T18:01:28+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0CV3ZJ2PN",
@@ -447,7 +587,7 @@
       ],
       "created_at": "2026-12-10T21:01:27+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -461,7 +601,7 @@
       ],
       "created_at": "2026-12-10T21:01:27+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -475,7 +615,7 @@
       ],
       "created_at": "2026-12-10T21:01:27+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -489,7 +629,7 @@
       ],
       "created_at": "2026-12-10T21:01:27+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -503,7 +643,7 @@
       ],
       "created_at": "2026-12-10T21:01:27+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -517,7 +657,7 @@
       ],
       "created_at": "2026-12-10T21:01:22+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -531,7 +671,7 @@
       ],
       "created_at": "2026-12-10T21:01:19+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -545,7 +685,7 @@
       ],
       "created_at": "2026-12-10T21:01:18+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -559,7 +699,7 @@
       ],
       "created_at": "2026-12-10T21:01:18+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -573,7 +713,7 @@
       ],
       "created_at": "2026-12-10T21:01:18+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -587,7 +727,7 @@
       ],
       "created_at": "2026-12-10T21:01:18+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -601,7 +741,7 @@
       ],
       "created_at": "2026-12-10T21:00:58+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -1347,6 +1487,20 @@
       "featured": false
     },
     {
+      "asin": "B0H3NK13LQ",
+      "en_title": "karmiero 8 Inch Mini Bolt and Wire Cutters",
+      "category": "Tools",
+      "bullets": [
+        "Compact 8 inch size for easy handling",
+        "Equipped with a secure non slip handle",
+        "Handy for cutting wire and cables"
+      ],
+      "created_at": "2026-12-11T21:01:42+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0HHN9SY2W",
       "en_title": "VOLTASK 24V 13-Inch Brushless Electric Snow Shovel",
       "category": "Tools",
@@ -1357,7 +1511,7 @@
       ],
       "created_at": "2026-12-10T21:01:27+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -1371,7 +1525,7 @@
       ],
       "created_at": "2026-12-10T21:01:22+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -1487,20 +1641,6 @@
       "featured": false
     },
     {
-      "asin": "B09S328ZWV",
-      "en_title": "Riddell Men's Integrated Football Pants, Black, Medium",
-      "category": "Outdoors",
-      "bullets": [
-        "Men's integrated football pants in black",
-        "Medium size for a comfortable athletic fit",
-        "Features built-in pads for convenience"
-      ],
-      "created_at": "2026-12-09T03:01:34+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0BGV6RBQF",
       "en_title": "Under Armour Men's Rival Fleece Hoodie, Black/White, X-Large",
       "category": "Fashion",
@@ -1585,20 +1725,6 @@
       "featured": false
     },
     {
-      "asin": "B0BBT3NCF8",
-      "en_title": "Belkin TemperedGlass iPhone 14 with Easy Align Tray",
-      "category": "Tech",
-      "bullets": [
-        "Precision engineered 9H hardness tested glass",
-        "Includes Easy Align tray for smooth, bubble-free application",
-        "Retains crystal clear display clarity and touch sensitivity"
-      ],
-      "created_at": "2026-12-09T03:01:34+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B06XDH8T21",
       "en_title": "Pyramex Safety Hi-Vis Safety Vest, Lime, Medium",
       "category": "Tools",
@@ -1641,20 +1767,6 @@
       "featured": false
     },
     {
-      "asin": "B09TCPPD29",
-      "en_title": "Emile Henry Ultime Baking Dish",
-      "category": "Kitchen",
-      "bullets": [
-        "Durable ceramic construction",
-        "Generous dimensions for large meals",
-        "Easy to clean surface"
-      ],
-      "created_at": "2026-12-09T03:01:34+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B076DM6GB6",
       "en_title": "Marilyn Monroe Opulence Shag Area Rug 5'1\" x 8' Lorelei",
       "category": "Home",
@@ -1664,20 +1776,6 @@
         "Plush shag style for a cozy feel"
       ],
       "created_at": "2026-12-09T05:54:18+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B09QLB1MDK",
-      "en_title": "Department 56 Accessories Figurine",
-      "category": "Home",
-      "bullets": [
-        "Multicolor figurine accessory",
-        "Compact 1.25 inch size",
-        "Part of the Department 56 collection"
-      ],
-      "created_at": "2026-12-09T03:01:34+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
@@ -1753,20 +1851,6 @@
       "featured": false
     },
     {
-      "asin": "B09V1THB7H",
-      "en_title": "PEZ Lightyear Candy Dispensers Pack of 12",
-      "category": "Toys & Games",
-      "bullets": [
-        "Pack of 12 PEZ candy dispensers",
-        "Lightyear themed design",
-        "Includes 0.58-ounce candy per dispenser"
-      ],
-      "created_at": "2026-12-09T03:01:34+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B06VV1976Y",
       "en_title": "Alexander Hamilton, Revolutionary",
       "category": "Other",
@@ -1832,20 +1916,6 @@
         "Practical guide for modern academic environments"
       ],
       "created_at": "2026-12-09T12:01:30+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B09TWQ7CXM",
-      "en_title": "Harry Potter Hufflepuff Dog Raglan Pet T-Shirt, Medium",
-      "category": "Pets",
-      "bullets": [
-        "Features official Harry Potter Hufflepuff house design",
-        "Comfortable raglan style pet t-shirt",
-        "Size medium fit for dogs"
-      ],
-      "created_at": "2026-12-09T03:01:34+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
@@ -2159,20 +2229,6 @@
       "featured": false
     },
     {
-      "asin": "B0F2HXKBQJ",
-      "en_title": "Tribesigns 63-Inch Farmhouse TV Stand",
-      "category": "Home",
-      "bullets": [
-        "Fits TVs from 55 up to 65 inches",
-        "Charming farmhouse style design",
-        "Currently on sale for a limited time"
-      ],
-      "created_at": "2026-12-09T03:01:34+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0BFBCKGP6",
       "en_title": "L'ANZA Healing Curls Curly Hair Shampoo, 33.8 Fl Oz",
       "category": "Health & Beauty",
@@ -2341,20 +2397,6 @@
       "featured": false
     },
     {
-      "asin": "B0B72KHRPG",
-      "en_title": "Team Effort Arkansas Razorbacks Tee Pack",
-      "category": "Outdoors",
-      "bullets": [
-        "Features Arkansas Razorbacks team branding",
-        "Great for golf fans and supporters",
-        "Convenient tee pack for the course"
-      ],
-      "created_at": "2026-12-09T03:01:34+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "0520296958",
       "en_title": "How to Do Open Science",
       "category": "Office",
@@ -2378,20 +2420,6 @@
         "Charming cottage style"
       ],
       "created_at": "2026-12-09T09:01:30+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B09V9R3QX7",
-      "en_title": "Junk Food Unisex Adult NFL Team Lightweight T-Shirt",
-      "category": "Fashion",
-      "bullets": [
-        "Unisex adult sizing for a comfortable fit",
-        "Lightweight t-shirt design for everyday wear",
-        "Features NFL team graphics in black"
-      ],
-      "created_at": "2026-12-09T03:01:34+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2467,20 +2495,6 @@
       "featured": false
     },
     {
-      "asin": "B09TH96XFC",
-      "en_title": "Mercedes-Benz Woman Red EDP Spray 3 oz",
-      "category": "Health & Beauty",
-      "bullets": [
-        "3 oz Eau de Parfum spray",
-        "Fragrance for women",
-        "Classic scent profile"
-      ],
-      "created_at": "2026-12-09T03:01:34+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0BF5RCZTJ",
       "en_title": "Sharpie S-Gel Gel Pens, Black Ink, 8 Count",
       "category": "Office",
@@ -2504,20 +2518,6 @@
         "Designed for outdoor play"
       ],
       "created_at": "2026-12-09T12:01:30+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0B722TCWZ",
-      "en_title": "Primitives by Kathy Collectible Critter Bat Mouse",
-      "category": "Home",
-      "bullets": [
-        "Adorable Halloween collectible design",
-        "Features a charming bat mouse look",
-        "Fun seasonal decor addition"
-      ],
-      "created_at": "2026-12-09T03:01:34+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
