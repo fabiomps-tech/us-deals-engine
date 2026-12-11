@@ -1,7 +1,21 @@
 {
-  "updated_et": "2026-12-11T00:58-05:00",
+  "updated_et": "2026-12-11T01:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
+    {
+      "asin": "B0HMF9G5PC",
+      "en_title": "Dreamust 4D Cloud Memory Foam Insoles",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Features 4D cloud memory foam for extra cushioning",
+        "Designed with built-in arch support",
+        "Helps provide relief for plantar fasciitis"
+      ],
+      "created_at": "2026-12-11T06:00:48+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
     {
       "asin": "B0G6157JKW",
       "en_title": "Marvel's Wolverine for PS5",
@@ -84,7 +98,7 @@
       "created_at": "2026-12-10T21:01:27+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0FQ9TNF8B",
@@ -992,20 +1006,6 @@
         "Generous 14 oz bottle size"
       ],
       "created_at": "2026-12-09T00:01:16+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0GGPBR4YP",
-      "en_title": "2-Pk Smile Station MagSafe 25W Wireless Charger for Apple",
-      "category": "Tech",
-      "bullets": [
-        "Comes in a convenient 2-pack for travel and bedside use",
-        "Magnetic fast charging pad compatible with various iPhone models",
-        "Slim and portable design for easy on-the-go charging"
-      ],
-      "created_at": "2026-12-09T00:01:08+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false
