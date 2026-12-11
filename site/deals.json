@@ -1,7 +1,49 @@
 {
-  "updated_et": "2026-12-10T16:02-05:00",
+  "updated_et": "2026-12-10T19:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
+    {
+      "asin": "B01HGM33HG",
+      "en_title": "AKASO EK7000 4K 20MP WiFi Action Camera",
+      "category": "Tech",
+      "bullets": [
+        "Shoots in 4K30FPS video and 20MP photos",
+        "Waterproof up to 131 feet for underwater use",
+        "Includes remote control and helmet accessories"
+      ],
+      "created_at": "2026-12-11T00:01:39+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0DZ34KKLT",
+      "en_title": "USDA Choice Bone-In Beef Ribeye Roast",
+      "category": "Kitchen",
+      "bullets": [
+        "USDA Choice quality beef ribeye roast",
+        "Available in convenient bone-in options",
+        "Great choice for a delicious homemade meal"
+      ],
+      "created_at": "2026-12-11T00:01:39+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B07WFX1WD2",
+      "en_title": "Oral-B Glide Dental Floss 2 x 6-Packs",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Includes two 6-packs of 40m dental floss",
+        "Clip the coupon on Amazon for extra savings",
+        "Eligible for additional subscription discount"
+      ],
+      "created_at": "2026-12-11T00:01:37+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
     {
       "asin": "B0FJXSV1QS",
       "en_title": "MOVA Z60 Ultra Roller Robot Vacuum and Mop with Self-Cleaning",
@@ -56,7 +98,7 @@
       "created_at": "2026-12-10T21:01:27+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0G7FHFCNQ",
@@ -70,7 +112,7 @@
       "created_at": "2026-12-10T21:01:27+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0FMR9V5TD",
@@ -84,7 +126,7 @@
       "created_at": "2026-12-10T21:01:22+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0H4TVF56J",
@@ -138,6 +180,34 @@
         "Freshens your space effectively"
       ],
       "created_at": "2026-12-10T21:01:18+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0DFCYZKJM",
+      "en_title": "Clorox Fraganzia Booster Crystals Cedarwood Sage 18 Oz 2-Pack",
+      "category": "Home",
+      "bullets": [
+        "Cedarwood Sage scent",
+        "18 oz bottles, 2-pack",
+        "In-wash booster crystals"
+      ],
+      "created_at": "2026-12-10T21:01:18+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B005OJ4X32",
+      "en_title": "Lavazza Espresso Barista Gran Crema Whole Bean Coffee 2.2-Lb",
+      "category": "Kitchen",
+      "bullets": [
+        "2.2-pound bag of whole bean coffee",
+        "Medium roast espresso blend",
+        "Available with Subscribe and Save options"
+      ],
+      "created_at": "2026-12-10T21:00:58+00:00",
       "badge": "Hot deal",
       "is_new": true,
       "featured": false
@@ -405,7 +475,7 @@
       ],
       "created_at": "2026-12-10T00:01:41+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -419,7 +489,7 @@
       ],
       "created_at": "2026-12-10T00:01:41+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -433,7 +503,7 @@
       ],
       "created_at": "2026-12-10T00:01:06+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -447,7 +517,7 @@
       ],
       "created_at": "2026-12-10T00:01:04+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -461,7 +531,7 @@
       ],
       "created_at": "2026-12-10T00:00:49+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -927,62 +997,6 @@
       "featured": false
     },
     {
-      "asin": "B0HDRWMXD4",
-      "en_title": "Soothfeel Men's Straight Leg Lounge Cotton Sweatpants",
-      "category": "Fashion",
-      "bullets": [
-        "Features convenient zipper pockets for secure storage",
-        "Soft cotton material ideal for lounging, yoga, and athletics",
-        "Includes an adjustable drawstring for a comfortable fit"
-      ],
-      "created_at": "2026-12-08T21:01:47+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0F79PMNBR",
-      "en_title": "OLLY Calm Body Wash Eucalyptus Amber 17oz",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Infused with soothing eucalyptus and amber scent",
-        "Formulated with hydrating hyaluronic acid",
-        "Generous 17oz size for daily use"
-      ],
-      "created_at": "2026-12-08T21:01:31+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0BW2923K7",
-      "en_title": "Melissa & Doug Race Around the World Floor Puzzle",
-      "category": "Toys & Games",
-      "bullets": [
-        "48-piece educational floor puzzle",
-        "Features a colorful race around the world design",
-        "Engaging activity for kids"
-      ],
-      "created_at": "2026-12-08T21:01:30+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0GYW192NR",
-      "en_title": "JOYROOM Magnetic Fast Charging Desk Dock Stand for Apple Watch",
-      "category": "Tech",
-      "bullets": [
-        "Compatible with a wide range of Apple Watch models",
-        "Magnetic fast charging desk dock design",
-        "Sleek black finish for any desk or nightstand"
-      ],
-      "created_at": "2026-12-08T21:01:28+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0HHN9SY2W",
       "en_title": "VOLTASK 24V 13-Inch Brushless Electric Snow Shovel",
       "category": "Tools",
@@ -1104,20 +1118,6 @@
         "Features touchscreen compatibility and reinforced thumb"
       ],
       "created_at": "2026-12-08T21:01:50+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0GHRPBH7Z",
-      "en_title": "Focemta Circuit Breaker Finder & Outlet Tester",
-      "category": "Tools",
-      "bullets": [
-        "Locates breakers fast for safe home electrical work",
-        "Features NCV detection 90-135V AC and tests GFCI outlets",
-        "Comes with a convenient case and adapters"
-      ],
-      "created_at": "2026-12-08T21:01:33+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false
