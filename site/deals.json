@@ -1,7 +1,21 @@
 {
-  "updated_et": "2026-12-10T22:02-05:00",
+  "updated_et": "2026-12-11T00:58-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
+    {
+      "asin": "B0G6157JKW",
+      "en_title": "Marvel's Wolverine for PS5",
+      "category": "Toys & Games",
+      "bullets": [
+        "Available for PlayStation 5",
+        "Special 24-hour deal for Prime members",
+        "Free shipping included"
+      ],
+      "created_at": "2026-12-11T05:57:23+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
     {
       "asin": "B0FS1S67DP",
       "en_title": "Espera Slim Minimalist RFID-Blocking Front Pocket Wallet",
@@ -84,7 +98,7 @@
       "created_at": "2026-12-10T21:01:27+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0GDJXCYCL",
@@ -992,20 +1006,6 @@
         "Slim and portable design for easy on-the-go charging"
       ],
       "created_at": "2026-12-09T00:01:08+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0HG1KC6Q8",
-      "en_title": "Loovoo Women's Lightweight Moisture Wicking Athletic Jacket",
-      "category": "Fashion",
-      "bullets": [
-        "Lightweight, moisture-wicking fabric for comfort",
-        "Features a zip-up stand collar and practical side pockets",
-        "Designed for workouts, hiking, and outdoor sun protection"
-      ],
-      "created_at": "2026-12-08T21:01:54+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false
