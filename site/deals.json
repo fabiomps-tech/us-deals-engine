@@ -1,7 +1,77 @@
 {
-  "updated_et": "2026-12-11T04:01-05:00",
+  "updated_et": "2026-12-11T07:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
+    {
+      "asin": "B0FRLCF5NH",
+      "en_title": "Beet Root Gummies with L-Theanine, 60-Count",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Contains 60 vegan chewable gummies per bottle",
+        "Formulated with beet root powder and L-theanine",
+        "Includes grape seed extract and vitamin C"
+      ],
+      "created_at": "2026-12-11T12:01:32+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0C4G7FHR8",
+      "en_title": "HITMAN: World of Assassination - PlayStation 5",
+      "category": "Toys & Games",
+      "bullets": [
+        "Available for PlayStation 5",
+        "Free shipping with Prime or on orders of $35 or more",
+        "Offers immersive stealth gameplay"
+      ],
+      "created_at": "2026-12-11T12:01:32+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0D49BZFZB",
+      "en_title": "SCUF Envision Pro Wireless V2 Gaming Controller",
+      "category": "Tech",
+      "bullets": [
+        "Equipped with anti-drift thumbsticks for precise control",
+        "Features five remapable G-keys and back paddles",
+        "Designed with instant triggers for PC gaming"
+      ],
+      "created_at": "2026-12-11T12:01:29+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0GV1YHQRP",
+      "en_title": "Farming Simulator 26: Nintendo Switch Edition",
+      "category": "Toys & Games",
+      "bullets": [
+        "Farming Simulator 26 for Nintendo Switch",
+        "Free shipping available from Amazon",
+        "Standard and fast delivery options offered"
+      ],
+      "created_at": "2026-12-11T12:01:29+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0H27DR9SY",
+      "en_title": "Gears of War: E-Day Standard Edition (Xbox Series X)",
+      "category": "Tech",
+      "bullets": [
+        "Available for Xbox Series X",
+        "Physical copy of the game",
+        "On sale with 30% off at Amazon"
+      ],
+      "created_at": "2026-12-11T12:00:51+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
     {
       "asin": "B0DD7T8H2Q",
       "en_title": "Marshall Willen II Portable Bluetooth Waterproof Speaker",
@@ -28,7 +98,7 @@
       "created_at": "2026-12-11T09:01:19+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0FLKC5JN4",
@@ -42,7 +112,7 @@
       "created_at": "2026-12-11T09:01:17+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0H97W3QL8",
@@ -56,7 +126,7 @@
       "created_at": "2026-12-11T09:01:13+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0BBYF2SXX",
@@ -70,7 +140,7 @@
       "created_at": "2026-12-11T09:01:11+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0HMF9G5PC",
@@ -84,7 +154,7 @@
       "created_at": "2026-12-11T06:00:48+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0G6157JKW",
@@ -489,7 +559,7 @@
       ],
       "created_at": "2026-12-10T12:01:43+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -503,7 +573,7 @@
       ],
       "created_at": "2026-12-10T12:01:42+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -1375,20 +1445,6 @@
       "featured": false
     },
     {
-      "asin": "B0GBXYLYSL",
-      "en_title": "L. Ultra Thin Pads with Wings, 32 Count",
-      "category": "Health & Beauty",
-      "bullets": [
-        "32 count ultra thin pads",
-        "Equipped with wings for secure fit",
-        "Designed for women"
-      ],
-      "created_at": "2026-12-09T00:01:30+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0000014J2",
       "en_title": "Sound Sun Pleasure",
       "category": "Outdoors",
@@ -2201,20 +2257,6 @@
       "featured": false
     },
     {
-      "asin": "B0GH29DC6C",
-      "en_title": "Gamegenic Magic: The Gathering Card Binder",
-      "category": "Toys & Games",
-      "bullets": [
-        "Designed for sleeved trading cards",
-        "Features convenient side-loading pages",
-        "Great for organizing your collection"
-      ],
-      "created_at": "2026-12-09T00:01:30+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B072Y7H9LD",
       "en_title": "Beistle Insta-Views PSI Lineup, 38\" x 62\", 2 Pieces",
       "category": "Home",
@@ -2266,20 +2308,6 @@
         "Convenient tee pack for the course"
       ],
       "created_at": "2026-12-09T03:01:34+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0G45MKV3N",
-      "en_title": "New Heights Classic Logo Dad Hat",
-      "category": "Fashion",
-      "bullets": [
-        "Classic dad hat design",
-        "Features New Heights logo",
-        "Comfortable everyday wear"
-      ],
-      "created_at": "2026-12-09T00:01:30+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2348,20 +2376,6 @@
         "Perfect collectible for dedicated soccer fans",
         "High-quality design celebrating the 2022 FIFA World Cup",
         "Great addition to any sports memorabilia display"
-      ],
-      "created_at": "2026-12-09T00:01:30+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0GJ6ZC6GL",
-      "en_title": "Armor3 Nuplay Wireless Gamepad for PS3 - Light Blue",
-      "category": "Tech",
-      "bullets": [
-        "Wireless gamepad for PlayStation 3",
-        "Light blue color option",
-        "Reliable third-party controller"
       ],
       "created_at": "2026-12-09T00:01:30+00:00",
       "badge": null,
@@ -2519,20 +2533,6 @@
       ],
       "created_at": "2026-12-09T06:01:23+00:00",
       "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0GHBWQRMZ",
-      "en_title": "In My Element: Tales of Magic, Mystery, and Transformation",
-      "category": "Other",
-      "bullets": [
-        "Explores tales of magic and mystery",
-        "Features stories of transformation",
-        "Engaging reading experience"
-      ],
-      "created_at": "2026-12-09T00:01:30+00:00",
-      "badge": "Price drop",
       "is_new": false,
       "featured": false
     },
