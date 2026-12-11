@@ -1,7 +1,77 @@
 {
-  "updated_et": "2026-12-11T01:02-05:00",
+  "updated_et": "2026-12-11T04:01-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
+    {
+      "asin": "B0DD7T8H2Q",
+      "en_title": "Marshall Willen II Portable Bluetooth Waterproof Speaker",
+      "category": "Tech",
+      "bullets": [
+        "Portable Bluetooth speaker design",
+        "Waterproof construction for outdoor use",
+        "Available in Black or Cream color options"
+      ],
+      "created_at": "2026-12-11T09:01:22+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0CXPR5412",
+      "en_title": "Nothing Ear (a) Wireless Earbuds",
+      "category": "Tech",
+      "bullets": [
+        "45dB Hybrid Noise Cancelling Earbuds",
+        "Available in Black, Yellow, and White",
+        "Includes free shipping at Amazon"
+      ],
+      "created_at": "2026-12-11T09:01:19+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0FLKC5JN4",
+      "en_title": "CMF BY Nothing Headphone Pro ANC Wireless Headphones",
+      "category": "Tech",
+      "bullets": [
+        "Features active noise cancellation",
+        "Wireless connectivity for easy listening",
+        "Available in multiple colors at Amazon"
+      ],
+      "created_at": "2026-12-11T09:01:17+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0H97W3QL8",
+      "en_title": "Nothing Headphone (1) Pro Noise Cancelling Headphone",
+      "category": "Tech",
+      "bullets": [
+        "Triple driver audio system",
+        "Hi-Res sound quality",
+        "Noise cancelling technology"
+      ],
+      "created_at": "2026-12-11T09:01:13+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0BBYF2SXX",
+      "en_title": "Marshall Acton III Bluetooth Home Speaker",
+      "category": "Tech",
+      "bullets": [
+        "Delivers loud stereo sound with bass and treble controls",
+        "Convenient plug-in powered design for continuous listening",
+        "Includes a 3.5mm aux input for versatile wired connections"
+      ],
+      "created_at": "2026-12-11T09:01:11+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
     {
       "asin": "B0HMF9G5PC",
       "en_title": "Dreamust 4D Cloud Memory Foam Insoles",
@@ -28,7 +98,7 @@
       "created_at": "2026-12-11T05:57:23+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0FS1S67DP",
@@ -42,7 +112,7 @@
       "created_at": "2026-12-11T03:01:43+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B01HGM33HG",
@@ -56,7 +126,7 @@
       "created_at": "2026-12-11T00:01:39+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0DZ34KKLT",
@@ -70,7 +140,7 @@
       "created_at": "2026-12-11T00:01:39+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B07WFX1WD2",
@@ -84,7 +154,7 @@
       "created_at": "2026-12-11T00:01:37+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0FJXSV1QS",
@@ -447,7 +517,7 @@
       ],
       "created_at": "2026-12-10T09:01:36+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -997,20 +1067,6 @@
       "featured": false
     },
     {
-      "asin": "B0GY61ZPM2",
-      "en_title": "Gold Bond Cherry Crush Hydrating Gel Cream Body Lotion 14 oz",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Juicy Cherry Crush Scent",
-        "24-hour hydrating body lotion",
-        "Generous 14 oz bottle size"
-      ],
-      "created_at": "2026-12-09T00:01:16+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0HHN9SY2W",
       "en_title": "VOLTASK 24V 13-Inch Brushless Electric Snow Shovel",
       "category": "Tools",
@@ -1063,7 +1119,7 @@
       ],
       "created_at": "2026-12-10T09:01:36+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -1174,20 +1230,6 @@
         "Stylish blue color option"
       ],
       "created_at": "2026-12-09T03:01:34+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0GB5W1BGW",
-      "en_title": "STANLEY Quick Flip GO Bottle, 24 oz, Daffodil",
-      "category": "Kitchen",
-      "bullets": [
-        "Holds 24 oz of your favorite beverage",
-        "Convenient Quick Flip GO design",
-        "Bright and cheerful Daffodil color"
-      ],
-      "created_at": "2026-12-09T00:01:30+00:00",
       "badge": "Big price drop",
       "is_new": false,
       "featured": false
@@ -1907,20 +1949,6 @@
       "featured": false
     },
     {
-      "asin": "B0GGVD48L9",
-      "en_title": "Pearhead My First Valentine's Baby Print Kit",
-      "category": "Home",
-      "bullets": [
-        "Includes white paint for baby's prints",
-        "Commemorate baby's first Valentine's Day",
-        "Creates a lasting keepsake memory"
-      ],
-      "created_at": "2026-12-09T00:01:30+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "0393919617",
       "en_title": "The Norton Anthology of World Literature",
       "category": "Office",
@@ -2040,20 +2068,6 @@
         "Features a stylish oak and brown wood finish",
         "Part of the Safavieh Home Collection",
         "Functional addition to your living room space"
-      ],
-      "created_at": "2026-12-09T00:01:30+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0CXCX65FD",
-      "en_title": "SwaddleMe by Ingenuity DreamCentre",
-      "category": "Home",
-      "bullets": [
-        "Designed for babies aged 0 to 5 months",
-        "Supports weight up to 20 lbs",
-        "Features advanced soothe technology"
       ],
       "created_at": "2026-12-09T00:01:30+00:00",
       "badge": null,
@@ -2686,20 +2700,6 @@
         "Great addition to your bookshelf"
       ],
       "created_at": "2026-12-09T05:54:18+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0DHPHPLD4",
-      "en_title": "The Princess Diaries Original Soundtrack Clear/Blue Splatter LP",
-      "category": "Other",
-      "bullets": [
-        "Original soundtrack from The Princess Diaries",
-        "Stunning clear and blue splatter vinyl LP design",
-        "Limited edition collectible soundtrack pressing"
-      ],
-      "created_at": "2026-12-09T00:01:30+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
