@@ -1,7 +1,63 @@
 {
-  "updated_et": "2026-12-12T04:01-05:00",
+  "updated_et": "2026-12-12T07:01-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
+    {
+      "asin": "B0CV9G1GX4",
+      "en_title": "Samsung 50W Duo 2-Port Wall Charger with Cable",
+      "category": "Tech",
+      "bullets": [
+        "Charge two devices at once",
+        "Includes charging cable",
+        "Super Fast charging capability"
+      ],
+      "created_at": "2026-12-12T12:01:28+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0BL5WZ6HF",
+      "en_title": "Amazon Fire HD 10 Tablet 32GB Lilac",
+      "category": "Tech",
+      "bullets": [
+        "10.1 inch 1080p Full HD display",
+        "Powered by an octa-core processor with 3GB RAM",
+        "Includes 32GB of storage capacity"
+      ],
+      "created_at": "2026-12-12T12:01:07+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0B81RM16F",
+      "en_title": "8-Pack 16.3-Oz Campbell’s Chunky Sirloin Burger Soup",
+      "category": "Kitchen",
+      "bullets": [
+        "Pack of eight 16.3-ounce cans",
+        "Hearty Sirloin Burger flavor",
+        "Convenient Subscribe and Save option"
+      ],
+      "created_at": "2026-12-12T12:01:04+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0DK7XW2HN",
+      "en_title": "Squishmallows Care Bears Funshine Bear Plush",
+      "category": "Toys & Games",
+      "bullets": [
+        "Official 12-inch Squishmallows plush",
+        "Features the lovable Care Bears Funshine Bear design",
+        "Made with ultra-soft, marshmallow-like material"
+      ],
+      "created_at": "2026-12-12T12:00:50+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
     {
       "asin": "B0GF9TL8BQ",
       "en_title": "Predator: Badlands - 4K + Blu-ray + Digital",
@@ -42,7 +98,7 @@
       "created_at": "2026-12-12T09:01:07+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0DNT9FCX5",
@@ -56,7 +112,7 @@
       "created_at": "2026-12-12T09:01:05+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0DDS1368S",
@@ -70,7 +126,7 @@
       "created_at": "2026-12-12T09:01:05+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B09NLW5HMX",
@@ -84,7 +140,7 @@
       "created_at": "2026-12-12T06:01:31+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0FD6Y1LVP",
@@ -657,7 +713,7 @@
       ],
       "created_at": "2026-12-11T12:01:32+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -671,7 +727,7 @@
       ],
       "created_at": "2026-12-11T12:01:32+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -685,7 +741,7 @@
       ],
       "created_at": "2026-12-11T12:01:29+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -699,7 +755,7 @@
       ],
       "created_at": "2026-12-11T12:01:29+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -713,7 +769,7 @@
       ],
       "created_at": "2026-12-11T12:00:51+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -1739,17 +1795,17 @@
       "featured": false
     },
     {
-      "asin": "B0BRNWSVTV",
-      "en_title": "KitchenAid 7 Quart Bowl-Lift Stand Mixer with Accessories",
-      "category": "Kitchen",
+      "asin": "B07QXWG93C",
+      "en_title": "CRAFTSMAN 2.5 Gallon 2.5 Peak HP Wet/Dry Shop Vacuum",
+      "category": "Tools",
       "bullets": [
-        "Features a spacious 7 quart capacity for large batches",
-        "Bowl-lift design provides sturdy support for heavy mixing",
-        "Comes equipped with included accessories"
+        "Powerful 2.5 peak HP motor for quick cleanup",
+        "Compact 2.5-gallon size for easy portability",
+        "Includes essential hose, filter, and attachments"
       ],
-      "created_at": "2026-12-09T05:54:21+00:00",
+      "created_at": "2026-12-12T12:01:28+00:00",
       "badge": "Hot deal",
-      "is_new": false,
+      "is_new": true,
       "featured": false
     },
     {
@@ -2019,20 +2075,6 @@
       "featured": false
     },
     {
-      "asin": "B076DM6GB6",
-      "en_title": "Marilyn Monroe Opulence Shag Area Rug 5'1\" x 8' Lorelei",
-      "category": "Home",
-      "bullets": [
-        "Features the stylish Lorelei design",
-        "Generous 5 feet 1 inch by 8 feet rectangle size",
-        "Plush shag style for a cozy feel"
-      ],
-      "created_at": "2026-12-09T05:54:18+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B06XJ65XJF",
       "en_title": "Slippery Racer Grande XL Snow Disc",
       "category": "Outdoors",
@@ -2043,20 +2085,6 @@
       ],
       "created_at": "2026-12-09T06:01:23+00:00",
       "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B01MDMGKA0",
-      "en_title": "Dorman 977-035 Throttle Position Sensor",
-      "category": "Automotive",
-      "bullets": [
-        "Dorman quality replacement part",
-        "Single pack throttle position sensor",
-        "Designed for reliable vehicle performance"
-      ],
-      "created_at": "2026-12-09T05:54:18+00:00",
-      "badge": "Big price drop",
       "is_new": false,
       "featured": false
     },
@@ -2481,20 +2509,6 @@
       "featured": false
     },
     {
-      "asin": "B01M9J3UT0",
-      "en_title": "Cutter & Buck Men's UPF Polo Shirt Tour Blue",
-      "category": "Fashion",
-      "bullets": [
-        "Features 35+ UPF sun protection",
-        "Stylish Tour Blue color",
-        "Available in 3X-Large size"
-      ],
-      "created_at": "2026-12-09T05:54:18+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "1912326027",
       "en_title": "Christmas Story",
       "category": "Toys & Games",
@@ -2533,20 +2547,6 @@
       ],
       "created_at": "2026-12-09T12:01:30+00:00",
       "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0758YXBS9",
-      "en_title": "OccuNomix High Visibility Class Safety Vest",
-      "category": "Tools",
-      "bullets": [
-        "High visibility design for enhanced safety",
-        "Comfortable OS size fit",
-        "Great value on Amazon today"
-      ],
-      "created_at": "2026-12-09T05:54:18+00:00",
-      "badge": "Price drop",
       "is_new": false,
       "featured": false
     },
