@@ -1,7 +1,21 @@
 {
-  "updated_et": "2026-12-12T09:54-05:00",
+  "updated_et": "2026-12-12T10:01-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
+    {
+      "asin": "B0HCX14GWF",
+      "en_title": "The Walking Dead: Streets of Survival Deluxe Edition - PS5",
+      "category": "Toys & Games",
+      "bullets": [
+        "Deluxe Edition for PlayStation 5",
+        "Free shipping with Prime or on $35+ orders",
+        "Available now on Amazon"
+      ],
+      "created_at": "2026-12-12T15:01:11+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
     {
       "asin": "B0CTR5X8L1",
       "en_title": "KitchenAid Go Cordless Hand Mixer with Battery",
@@ -84,7 +98,7 @@
       "created_at": "2026-12-12T14:54:20+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0GW1CNMD1",
@@ -124,6 +138,62 @@
         "Ships free with Amazon"
       ],
       "created_at": "2026-12-12T14:54:15+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0CVSDK499",
+      "en_title": "Warhammer 40,000: Space Marine 2 - Xbox Series X",
+      "category": "Toys & Games",
+      "bullets": [
+        "Available for Xbox Series X at Amazon",
+        "Free shipping with Prime or on orders of $35 or more",
+        "Action-packed gaming experience"
+      ],
+      "created_at": "2026-12-12T14:54:13+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0CGVSKR1G",
+      "en_title": "Amazon Kindle Colorsoft Signature Edition 16GB",
+      "category": "Tech",
+      "bullets": [
+        "16GB storage capacity for your entire library",
+        "Colorsoft eReader design in sleek black",
+        "Free shipping included with your order"
+      ],
+      "created_at": "2026-12-12T14:54:03+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B00EB4ADQW",
+      "en_title": "Fujifilm Instax Mini Instant Film 20-Sheet Pack",
+      "category": "Tech",
+      "bullets": [
+        "20 sheets of white border instant film",
+        "Only 69 cents per print value",
+        "Compatible with Fujifilm Instax Mini cameras"
+      ],
+      "created_at": "2026-12-12T14:53:49+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B00MNV8E0C",
+      "en_title": "Amazon Basics 48-Pack AA Alkaline Batteries",
+      "category": "Tech",
+      "bullets": [
+        "48-pack of high-performance AA alkaline batteries",
+        "Eligible for Subscribe and Save discounts",
+        "Part of select multi-item Prime promotional savings"
+      ],
+      "created_at": "2026-12-12T14:53:48+00:00",
       "badge": "Hot deal",
       "is_new": true,
       "featured": false
@@ -741,7 +811,7 @@
       ],
       "created_at": "2026-12-11T15:01:27+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -755,7 +825,7 @@
       ],
       "created_at": "2026-12-11T15:01:27+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -769,7 +839,7 @@
       ],
       "created_at": "2026-12-11T15:01:26+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -783,7 +853,7 @@
       ],
       "created_at": "2026-12-11T15:01:13+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -797,7 +867,7 @@
       ],
       "created_at": "2026-12-11T15:01:13+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -811,7 +881,7 @@
       ],
       "created_at": "2026-12-11T15:00:50+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -825,7 +895,7 @@
       ],
       "created_at": "2026-12-11T15:00:44+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -2043,7 +2113,7 @@
       ],
       "created_at": "2026-12-11T15:00:59+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -2341,20 +2411,6 @@
       "featured": false
     },
     {
-      "asin": "B01IVUPLC2",
-      "en_title": "Speck Presidio Case for iPhone 7 Plus - Clear",
-      "category": "Tech",
-      "bullets": [
-        "Designed specifically for the iPhone 7 Plus",
-        "Clear finish shows off your phone design",
-        "Reliable protection from daily drops"
-      ],
-      "created_at": "2026-12-09T06:01:23+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0GHSHSXH4",
       "en_title": "Tech21 Samsung Galaxy S26 Ultra Evoclear Case with Magnet",
       "category": "Tech",
@@ -2390,20 +2446,6 @@
         "Designed for football shoulder pads",
         "Standard 1 inch size in black",
         "Reliable replacement equipment part"
-      ],
-      "created_at": "2026-12-09T06:01:23+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "0393602834",
-      "en_title": "The Norton Anthology of World Literature",
-      "category": "Office",
-      "bullets": [
-        "Comprehensive world literature collection",
-        "Essential reading for literature students",
-        "Available now on Amazon"
       ],
       "created_at": "2026-12-09T06:01:23+00:00",
       "badge": null,
@@ -2462,20 +2504,6 @@
         "Essential reading for developers and IT leadership teams."
       ],
       "created_at": "2026-12-09T12:01:30+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "0520296958",
-      "en_title": "How to Do Open Science",
-      "category": "Office",
-      "bullets": [
-        "Learn how to conduct transparent and reproducible research",
-        "Discover essential open science practices and methods",
-        "Available now on Amazon"
-      ],
-      "created_at": "2026-12-09T06:01:23+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
@@ -2631,34 +2659,6 @@
       ],
       "created_at": "2026-12-09T09:01:30+00:00",
       "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "0393640256",
-      "en_title": "Intimate Relationships: A Guide to Building Connection",
-      "category": "Other",
-      "bullets": [
-        "Practical advice for enhancing personal connections",
-        "Easy-to-follow guidance for relationship growth",
-        "Valuable insights for building lasting intimacy"
-      ],
-      "created_at": "2026-12-09T06:01:23+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "0520293304",
-      "en_title": "How May I Help You?: An Immigrant's Journey from MBA to Minimum Wage",
-      "category": "Other",
-      "bullets": [
-        "Inspiring memoir of an immigrant's journey",
-        "Chronicles the transition from an MBA to minimum wage",
-        "Available now on Amazon"
-      ],
-      "created_at": "2026-12-09T06:01:23+00:00",
-      "badge": null,
       "is_new": false,
       "featured": false
     },
