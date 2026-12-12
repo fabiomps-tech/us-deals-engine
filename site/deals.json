@@ -1,7 +1,77 @@
 {
-  "updated_et": "2026-12-12T01:02-05:00",
+  "updated_et": "2026-12-12T04:01-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
+    {
+      "asin": "B0GF9TL8BQ",
+      "en_title": "Predator: Badlands - 4K + Blu-ray + Digital",
+      "category": "Tech",
+      "bullets": [
+        "Includes 4K Ultra HD format",
+        "Comes with Blu-ray disc included",
+        "Digital copy included with purchase"
+      ],
+      "created_at": "2026-12-12T09:01:12+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0BL3R3L45",
+      "en_title": "DJI Mini 3 Fly More Combo With DJI RC",
+      "category": "Tech",
+      "bullets": [
+        "Includes DJI RC remote controller",
+        "Comes with 3 batteries for extended flight time",
+        "On sale now at Amazon"
+      ],
+      "created_at": "2026-12-12T09:01:08+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0CM7JC6CN",
+      "en_title": "Kindle Paperwhite & Colorsoft Premium Leather Case (Ruby)",
+      "category": "Tech",
+      "bullets": [
+        "Compatible with Kindle Paperwhite and Colorsoft",
+        "Made with premium leather in a vibrant Ruby color",
+        "Eligible for free shipping with Prime or on orders of $35 or more"
+      ],
+      "created_at": "2026-12-12T09:01:07+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0DNT9FCX5",
+      "en_title": "AGM Global Vision ObservIR LRF 25-256 Fusion Thermal Binoculars",
+      "category": "Outdoors",
+      "bullets": [
+        "Features a 256x192 12um thermal sensor and 25mm lens",
+        "Equipped with a 4K optical channel for clear viewing",
+        "Includes a built-in laser rangefinder"
+      ],
+      "created_at": "2026-12-12T09:01:05+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0DDS1368S",
+      "en_title": "DJI Neo Three-Battery Combo Mini Drone",
+      "category": "Tech",
+      "bullets": [
+        "Comes with a 4K UHD camera for stunning aerial footage",
+        "Controller-free design for effortless operation",
+        "Includes a convenient three-battery combo for extended flight time"
+      ],
+      "created_at": "2026-12-12T09:01:05+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
     {
       "asin": "B09NLW5HMX",
       "en_title": "Flemoon Large Outdoor Electrical Box Weatherproof Cover",
@@ -28,7 +98,7 @@
       "created_at": "2026-12-12T06:01:31+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0D2KNQBK2",
@@ -42,7 +112,7 @@
       "created_at": "2026-12-12T06:01:28+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0F2QBH8SB",
@@ -56,7 +126,7 @@
       "created_at": "2026-12-12T06:01:26+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0DP78XZRX",
@@ -70,7 +140,7 @@
       "created_at": "2026-12-12T06:01:19+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0DK7X7SQL",
@@ -84,7 +154,7 @@
       "created_at": "2026-12-12T06:00:43+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0083QZ8IM",
@@ -657,7 +727,7 @@
       ],
       "created_at": "2026-12-11T09:01:22+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -671,7 +741,7 @@
       ],
       "created_at": "2026-12-11T09:01:19+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -685,7 +755,7 @@
       ],
       "created_at": "2026-12-11T09:01:17+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -699,7 +769,7 @@
       ],
       "created_at": "2026-12-11T09:01:13+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -713,7 +783,7 @@
       ],
       "created_at": "2026-12-11T09:01:11+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -1683,6 +1753,20 @@
       "featured": false
     },
     {
+      "asin": "B0CPZH9MBJ",
+      "en_title": "CRAFTSMAN VERSASTACK 20-Piece Metric and SAE Mechanics Tool Set",
+      "category": "Tools",
+      "bullets": [
+        "Includes both metric and standard SAE tools",
+        "Comes with a durable hard storage case",
+        "Model number CMMT12108 for easy reference"
+      ],
+      "created_at": "2026-12-12T09:01:04+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
       "asin": "B0H8RNLJWJ",
       "en_title": "Stud Finder Wall Scanner with HD LCD Display",
       "category": "Tools",
@@ -1865,20 +1949,6 @@
       "featured": false
     },
     {
-      "asin": "B0762N7QL4",
-      "en_title": "Baltimore Ravens NFL Mens Exclusive Beige Moccasin - Size M",
-      "category": "Fashion",
-      "bullets": [
-        "Officially licensed NFL team design",
-        "Exclusive beige moccasin style for men",
-        "Comfortable size medium footwear"
-      ],
-      "created_at": "2026-12-09T05:54:18+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B01M0J3IBE",
       "en_title": "Unique Loom Solo Collection Snowflake White Area Rug 2' 2 x 3' 0",
       "category": "Home",
@@ -1902,20 +1972,6 @@
         "Removable wallpaper for accent walls"
       ],
       "created_at": "2026-12-09T12:01:30+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B076DSR29N",
-      "en_title": "Unique Loom Sofia Collection Area Rug, 11 ft. Blue/Ivory",
-      "category": "Home",
-      "bullets": [
-        "Generous 11-foot rectangular size",
-        "Beautiful blue and ivory design",
-        "Adds instant style to any room"
-      ],
-      "created_at": "2026-12-09T05:54:18+00:00",
       "badge": "Big price drop",
       "is_new": false,
       "featured": false
@@ -1973,20 +2029,6 @@
       ],
       "created_at": "2026-12-09T05:54:18+00:00",
       "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "0415367719",
-      "en_title": "Boxing, Masculinity and Identity",
-      "category": "Other",
-      "bullets": [
-        "Explore the complex relationship between boxing and masculinity",
-        "Engaging read for sports fans and cultural enthusiasts",
-        "Available now with a great 35 percent discount"
-      ],
-      "created_at": "2026-12-09T05:54:18+00:00",
-      "badge": "Big price drop",
       "is_new": false,
       "featured": false
     },
@@ -2075,20 +2117,6 @@
       "featured": false
     },
     {
-      "asin": "B01MT7MQRH",
-      "en_title": "Hudson Baby Unisex Baby Cotton Sea Captain 5-Pack",
-      "category": "Fashion",
-      "bullets": [
-        "Soft and breathable 100% cotton fabric",
-        "Convenient 5-pack for daily wear",
-        "Adorable sea captain theme"
-      ],
-      "created_at": "2026-12-09T05:54:18+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0BF18NBH6",
       "en_title": "Mizuno Standard Crossed Clubs Meshback Hat, Pearl Blue",
       "category": "Fashion",
@@ -2112,20 +2140,6 @@
         "Charming accessories for miniature setups"
       ],
       "created_at": "2026-12-09T06:01:23+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B01N5E0OPF",
-      "en_title": "NFL Siskiyou Sports Womens Gem Necklace Set",
-      "category": "Fashion",
-      "bullets": [
-        "Features official team colors",
-        "Stylish women's necklace set",
-        "Great for game day outfits"
-      ],
-      "created_at": "2026-12-09T05:54:18+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
@@ -2238,20 +2252,6 @@
         "Classic red cottage design for outdoor or indoor play"
       ],
       "created_at": "2026-12-09T09:01:30+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0777NKRWW",
-      "en_title": "GF Health Paper Infant Measure, 36 Inch Length",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Convenient 36-inch length",
-        "Pack of 1000 paper sheets",
-        "Ideal for infant measuring"
-      ],
-      "created_at": "2026-12-09T05:54:18+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
