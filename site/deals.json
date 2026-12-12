@@ -1,7 +1,63 @@
 {
-  "updated_et": "2026-12-11T19:01-05:00",
+  "updated_et": "2026-12-11T22:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
+    {
+      "asin": "B0083QZ8IM",
+      "en_title": "CAP Barbell Doorway Situp Bar",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Convenient doorway design for home workouts",
+        "Great for core strengthening and situps",
+        "Free shipping available with Prime"
+      ],
+      "created_at": "2026-12-12T03:01:35+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0FY9BBRJS",
+      "en_title": "Resident Evil Requiem Amazon Edition Xbox Series X",
+      "category": "Toys & Games",
+      "bullets": [
+        "Amazon exclusive edition for Xbox Series X",
+        "Special edition packaging and content",
+        "Free shipping available for Prime members"
+      ],
+      "created_at": "2026-12-12T03:00:55+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0H6G1NLY7",
+      "en_title": "Avidlove Women's Embroidered Mesh Bra & Panties Set",
+      "category": "Fashion",
+      "bullets": [
+        "Features embroidered mesh design",
+        "Includes matching bra and thong set",
+        "Use promo code DJOH7XJS at checkout"
+      ],
+      "created_at": "2026-12-12T03:00:48+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0GYNZW356",
+      "en_title": "ADOME Women's Off-Shoulder Babydoll Lingerie Set",
+      "category": "Fashion",
+      "bullets": [
+        "2-piece off-shoulder bra and panty set",
+        "Available in various options",
+        "Use promo code at checkout"
+      ],
+      "created_at": "2026-12-12T03:00:43+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
     {
       "asin": "B0CPLC8GTF",
       "en_title": "Hot Wheels Monster Trucks Charge & Chase Challenge Playset",
@@ -42,7 +98,7 @@
       "created_at": "2026-12-12T00:01:14+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0F3YXTMPF",
@@ -56,7 +112,7 @@
       "created_at": "2026-12-12T00:00:45+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0H5C7775X",
@@ -70,7 +126,7 @@
       "created_at": "2026-12-11T23:41:51+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B01MXFBNS2",
@@ -84,7 +140,7 @@
       "created_at": "2026-12-11T23:41:40+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0FQTQ1M98",
@@ -615,7 +671,7 @@
       ],
       "created_at": "2026-12-11T03:01:43+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -1655,20 +1711,6 @@
       "featured": false
     },
     {
-      "asin": "B0CS8FFC1W",
-      "en_title": "Leviton 50 Amp EV Charging Receptacle Outlet",
-      "category": "Tools",
-      "bullets": [
-        "Heavy duty 50 amp capacity",
-        "Designed for EV charging needs",
-        "Durable black finish"
-      ],
-      "created_at": "2026-12-09T03:01:58+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0FNBPXN72",
       "en_title": "Hard Boiled: Deluxe Limited Edition (4K Ultra HD + Blu-ray)",
       "category": "Other",
@@ -1879,20 +1921,6 @@
       "featured": false
     },
     {
-      "asin": "B073BK9RQF",
-      "en_title": "Alleson Athletic Men's Regular Grey X-Large",
-      "category": "Fashion",
-      "bullets": [
-        "Regular fit designed for comfort",
-        "Available in a versatile grey color",
-        "X-Large size option"
-      ],
-      "created_at": "2026-12-09T05:54:18+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B01MDMGKA0",
       "en_title": "Dorman 977-035 Throttle Position Sensor",
       "category": "Automotive",
@@ -1900,20 +1928,6 @@
         "Dorman quality replacement part",
         "Single pack throttle position sensor",
         "Designed for reliable vehicle performance"
-      ],
-      "created_at": "2026-12-09T05:54:18+00:00",
-      "badge": "Big price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B06VV1976Y",
-      "en_title": "Alexander Hamilton, Revolutionary",
-      "category": "Other",
-      "bullets": [
-        "Explore the life and impact of Alexander Hamilton",
-        "Engaging and informative biographical read",
-        "Great addition to any history book collection"
       ],
       "created_at": "2026-12-09T05:54:18+00:00",
       "badge": "Big price drop",
@@ -2224,20 +2238,6 @@
         "Measures 25 inches wide by 96 inches long"
       ],
       "created_at": "2026-12-09T12:01:30+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "0393919617",
-      "en_title": "The Norton Anthology of World Literature",
-      "category": "Office",
-      "bullets": [
-        "Comprehensive world literature collection",
-        "Essential reading for students and literature fans",
-        "Great addition to any personal bookshelf"
-      ],
-      "created_at": "2026-12-09T05:54:18+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
