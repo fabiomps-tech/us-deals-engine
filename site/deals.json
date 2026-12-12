@@ -1,13 +1,104 @@
 {
-  "updated_et": "2026-12-12T13:02-05:00",
+  "updated_et": "2026-12-12T16:01-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    120,
     100,
     91,
     90,
     87
   ],
   "deals": [
+    {
+      "n": 1539,
+      "asin": "B0GXLLC1W7",
+      "en_title": "Meta Adventurer Glasses with Amazon Gift Card",
+      "category": "Tech",
+      "bullets": [
+        "Includes a fifty dollar Amazon gift card with purchase",
+        "Priced at one hundred ninety-nine dollars total",
+        "Order securely directly through Amazon"
+      ],
+      "created_at": "2026-12-12T21:01:27+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1540,
+      "asin": "B004MAI074",
+      "en_title": "De'Longhi Double Walled Thermo Latte Glasses Set of 2",
+      "category": "Kitchen",
+      "bullets": [
+        "Double wall thermo glasses keep drinks hot or cold",
+        "Condensation free design for a clean grip",
+        "Dishwasher safe for easy cleaning"
+      ],
+      "created_at": "2026-12-12T21:01:27+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1541,
+      "asin": "B0CTR49RS1",
+      "en_title": "KitchenAid Go Cordless Hand Blender with Battery",
+      "category": "Kitchen",
+      "bullets": [
+        "Cordless design for convenient blending anywhere in the kitchen",
+        "Includes a 12V MAX battery with up to 30 minutes of runtime",
+        "Features a stylish matte black finish"
+      ],
+      "created_at": "2026-12-12T21:01:27+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1538,
+      "asin": "B0F31VWCC7",
+      "en_title": "Weightless: A Doctor's Guide to GLP-1 Medications",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Authored by Rocio Salas-Whalen MD",
+        "Focuses on sustainable weight loss",
+        "Guides readers on GLP-1 medications"
+      ],
+      "created_at": "2026-12-12T21:01:20+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1537,
+      "asin": "B004W2UBYW",
+      "en_title": "Steve Jobs by Walter Isaacson Kindle Edition",
+      "category": "Tech",
+      "bullets": [
+        "Enthralling worldwide bestselling biography",
+        "Written by acclaimed author Walter Isaacson",
+        "Instant access on your Kindle device"
+      ],
+      "created_at": "2026-12-12T21:01:19+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1536,
+      "asin": "B00JH98GR4",
+      "en_title": "Shark NV360 Navigator Lift-Away Vacuum with Credit",
+      "category": "Home",
+      "bullets": [
+        "Includes a $15 Amazon credit with purchase",
+        "Features Lift-Away technology for portable cleaning",
+        "Versatile upright vacuum for deep home cleaning"
+      ],
+      "created_at": "2026-12-12T21:01:16+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
     {
       "n": 1532,
       "asin": "B0HKR8FP97",
@@ -21,7 +112,7 @@
       "created_at": "2026-12-12T18:01:31+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1533,
@@ -36,7 +127,7 @@
       "created_at": "2026-12-12T18:01:31+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1531,
@@ -51,7 +142,7 @@
       "created_at": "2026-12-12T18:01:29+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1530,
@@ -66,7 +157,7 @@
       "created_at": "2026-12-12T18:01:26+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1527,
@@ -81,7 +172,7 @@
       "created_at": "2026-12-12T18:01:25+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1528,
@@ -96,7 +187,7 @@
       "created_at": "2026-12-12T18:01:25+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1529,
@@ -890,7 +981,7 @@
       ],
       "created_at": "2026-12-11T21:01:45+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -905,7 +996,7 @@
       ],
       "created_at": "2026-12-11T21:01:45+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -920,7 +1011,7 @@
       ],
       "created_at": "2026-12-11T21:01:45+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -935,7 +1026,7 @@
       ],
       "created_at": "2026-12-11T21:01:42+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -950,7 +1041,7 @@
       ],
       "created_at": "2026-12-11T21:01:42+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -965,7 +1056,7 @@
       ],
       "created_at": "2026-12-11T21:01:38+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -980,7 +1071,7 @@
       ],
       "created_at": "2026-12-11T21:01:38+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -995,7 +1086,7 @@
       ],
       "created_at": "2026-12-11T21:01:37+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -1010,7 +1101,7 @@
       ],
       "created_at": "2026-12-11T21:01:33+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -1025,7 +1116,7 @@
       ],
       "created_at": "2026-12-11T21:01:28+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -2914,96 +3005,6 @@
         "Convenient pockets and classic plaid pattern"
       ],
       "created_at": "2026-12-08T04:28:53+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1053,
-      "asin": "B0GR1493ZV",
-      "en_title": "13.6\" Apple MacBook Air (2026): M5 Chip, 16GB RAM, 512GB SSD",
-      "category": "Tech",
-      "bullets": [
-        "Powered by the M5 10-core chip for smooth performance",
-        "Equipped with 16GB RAM and a fast 512GB SSD",
-        "Available in Sky Blue and Starlight colors"
-      ],
-      "created_at": "2026-12-08T04:28:21+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1052,
-      "asin": "B0G62KNNXM",
-      "en_title": "YETI Roadie 48 Wheeled Cooler in Venom",
-      "category": "Outdoors",
-      "bullets": [
-        "Equipped with a retractable periscope handle for easy transport",
-        "Spacious 48 size designed to hold plenty of drinks and food",
-        "Features a striking Venom colorway for standout style"
-      ],
-      "created_at": "2026-12-07T13:44:43+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1051,
-      "asin": "B0GLHZV5H2",
-      "en_title": "PDRN Marshmallow Whip Cleanser",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Deep cleansing foam for pore care",
-        "Helps manage excess oil and uneven skin tone",
-        "Low pH hydrating and nourishing face wash"
-      ],
-      "created_at": "2026-12-07T13:44:39+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1050,
-      "asin": "B0HF4P3HYT",
-      "en_title": "Avidlove Women's Lace Open-Front Babydoll Lingerie Set",
-      "category": "Fashion",
-      "bullets": [
-        "Sheer heart-pattern mesh with lovely scalloped lace cups",
-        "Flattering open-front closure and playful ruffled hem",
-        "Comes complete with a matching thong"
-      ],
-      "created_at": "2026-12-07T13:44:35+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1045,
-      "asin": "B0GQSGMZRX",
-      "en_title": "Solati All-Metal Cordless Beard Trimmer & Hair Clipper",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Features a durable all-metal body and smart LED display",
-        "Convenient Type-C rechargeable design for easy power-ups",
-        "Includes 4 guide combs for versatile grooming options"
-      ],
-      "created_at": "2026-12-07T13:44:28+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1046,
-      "asin": "B0GQXJNFY7",
-      "en_title": "Vitamin D3 K2 Supplement 10000 IU + K2 MK7 120ct",
-      "category": "Health & Beauty",
-      "bullets": [
-        "10000 IU Vitamin D3 with K2 MK7 200mcg",
-        "Formulated with coconut oil",
-        "Contains 120 count per bottle"
-      ],
-      "created_at": "2026-12-07T13:44:28+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false
