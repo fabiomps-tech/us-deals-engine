@@ -30,6 +30,7 @@ MANIFEST = OUT / "manifest.json"
 PUBLISHED = BASE_DIR / "data" / "published.json"
 LOG = BASE_DIR / "data" / "social_log.json"
 BOARD_NAME = "Amazon Finds - Daily Deals"
+MIN_RENDER_VERSION = 2
 TIMEOUT = 60
 
 
@@ -129,14 +130,16 @@ def pinterest_pin(token, board_id, png_path, title, description, link):
 
 
 # ------------------------------------------------------------------ orquestração
-def publish_slot(iso_hint, used):
-    """Horário de publicação no futuro (>= 30 min), num horário nobre dos EUA ainda não usado."""
+def publish_slot(iso_hint, used, now=None):
+    """Próximo horário nobre dos EUA livre, a partir de agora + 30 min.
+
+    A data da fila (iso_hint) é ignorada: a fila tem centenas de itens e as datas dela chegam a meses
+    no futuro, o que agendava Shorts para semanas depois e deixava dias sem vídeo."""
     tz = ZoneInfo(US_TZ)
-    floor = datetime.now(tz) + timedelta(minutes=30)
-    t = datetime.fromisoformat(iso_hint).astimezone(tz) if iso_hint else floor
-    if t < floor:
-        t = next_peak_slot(floor)
-    while t.isoformat() in used:
+    floor = (now or datetime.now(tz)).astimezone(tz) + timedelta(minutes=30)
+    used_dt = {datetime.fromisoformat(u).astimezone(tz) for u in used if u}
+    t = next_peak_slot(floor)
+    while t in used_dt:
         t = next_peak_slot(t)
     used.add(t.isoformat())
     return t
@@ -156,7 +159,9 @@ def publish(limit=3):
         print(f"[social] já foram enviados {done_today} itens hoje (limite {limit}); nada a fazer")
         return 0
     limit -= done_today
-    todo = [(a, m) for a, m in manifest.items() if a not in published][:limit]
+    # só o formato atual (com #N); renders antigos ficam no ramo media, mas não são enviados
+    todo = [(a, m) for a, m in manifest.items()
+            if a not in published and m.get("v", 1) >= MIN_RENDER_VERSION][:limit]
     if not todo:
         print("[social] nada novo para publicar")
         return 0
@@ -198,6 +203,8 @@ def publish(limit=3):
                 else:
                     entry["youtube_id"] = vid
                     entry["youtube_publish_at"] = when.isoformat()
+                    entry["n"] = m.get("n")
+                    entry["voice"] = m.get("voice")
                     entry["uploaded_at"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
                     print(f"[social] {asin}: YouTube {vid} agendado {when:%Y-%m-%d %H:%M} ET")
             if pt and not entry.get("pin_id"):

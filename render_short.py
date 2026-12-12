@@ -1,7 +1,10 @@
 """Gera YouTube Shorts (1080x1920 MP4) e Pins (1000x1500 PNG) a partir de queue/shorts_queue.json.
 
-- Narração: edge-tts (voz en-US-AndrewNeural), legendas grandes centralizadas sincronizadas por palavra.
-- Sem imagens raspadas da Amazon e sem preço fixo em dólar.
+- Narração: edge-tts, teste A/B fixo por oferta (#N par = GuyNeural, ímpar = JennyNeural), roteiro de ~15 s
+  montado aqui: gancho (nome curto) → 1 benefício → "Prices can change anytime" → "Find #N … link in bio".
+- Quadro 0 já mostra o nome curto do produto e o número #N; faixa fixa "#N • LINK IN BIO" + site o vídeo todo;
+  chamada final grande e pulsante.
+- Sem imagens raspadas da Amazon e sem preço em dólar (preço/foto só via API oficial da Amazon).
 - Saída: output/shorts/{asin}.mp4, output/pins/{asin}.png e output/manifest.json (metadados para upload).
 """
 import asyncio
@@ -18,7 +21,10 @@ from PIL import Image, ImageDraw, ImageFont
 
 from config import BASE_DIR, BRAND_NAME, QUEUE_FILE, SITE_URL
 
-VOICE = "en-US-AndrewNeural"
+VOICES = ("en-US-GuyNeural", "en-US-JennyNeural")   # A/B fixo por oferta: n par = Guy, ímpar = Jenny
+TTS_RATE = "+6%"
+RENDER_VERSION = 2          # renders antigos (sem #N) são refeitos e não são publicados
+HOOK_SECONDS = 1.4
 OUT_DIR = BASE_DIR / "output"
 SHORTS_DIR = OUT_DIR / "shorts"
 PINS_DIR = OUT_DIR / "pins"
@@ -32,7 +38,7 @@ PANEL = (30, 41, 59)
 AMBER = (251, 191, 36)
 WHITE = (248, 250, 252)
 GREY = (148, 163, 184)
-CTA_SECONDS = 2.8
+CTA_SECONDS = 3.0
 SITE_SHORT = SITE_URL.replace("https://", "").replace("http://", "")
 PRICE_RE = re.compile(r"(?:US)?\$\s?\d[\d,]*(?:\.\d{1,2})?|\b\d[\d,]*(?:\.\d{1,2})?\s?(?:dollars|bucks|USD)\b", re.I)
 
@@ -153,16 +159,29 @@ def enrich_from_db(items):
             it["bullets"] = it["bullets"] or d.get("bullets") or []
             it["title"] = d.get("en_title") or it["title"]
             it["stock_query"] = d.get("stock_query") or ""
+            it["n"] = d.get("id")
     return items
 
 
+def prepare(it):
+    """Campos derivados do formato atual: #N, nome curto, voz A/B e roteiro."""
+    it["short"] = short_name(it["title"]) or it["title"][:40]
+    it["voice"] = voice_for(it["n"])
+    it["script"] = build_script(it)
+    return it
+
+
 # ---------------------------------------------------------------- TTS
-async def _tts(text, mp3_path):
+def voice_for(n):
+    return VOICES[int(n) % 2]
+
+
+async def _tts(text, mp3_path, voice):
     import edge_tts
     try:
-        comm = edge_tts.Communicate(text, VOICE, boundary="WordBoundary")
+        comm = edge_tts.Communicate(text, voice, rate=TTS_RATE, boundary="WordBoundary")
     except TypeError:                                     # versões antigas não têm `boundary`
-        comm = edge_tts.Communicate(text, VOICE)
+        comm = edge_tts.Communicate(text, voice, rate=TTS_RATE)
     words = []
     with open(mp3_path, "wb") as f:
         async for chunk in comm.stream():
@@ -173,8 +192,43 @@ async def _tts(text, mp3_path):
     return words
 
 
-def synthesize(text, mp3_path):
-    return asyncio.run(_tts(text, mp3_path))
+def synthesize(text, mp3_path, voice):
+    if os.getenv("TTS_OFFLINE") == "1":                    # só para teste local: áudio mudo com tempos estimados
+        toks = text.split()
+        step = 0.38
+        subprocess.run([ffmpeg_exe(), "-y", "-loglevel", "error", "-f", "lavfi", "-i",
+                        "anullsrc=r=24000:cl=mono", "-t", f"{len(toks) * step + 0.3:.2f}", str(mp3_path)], check=True)
+        return [(0.15 + i * step, step, w) for i, w in enumerate(toks)]
+    return asyncio.run(_tts(text, mp3_path, voice))
+
+
+# ---------------------------------------------------------------- roteiro
+_CUT_RE = re.compile(r"\s+(?:[-–—|(:,/]|with\b|for\b|w/)\s*", re.I)
+
+
+def short_name(title, max_words=6):
+    """Nome curto do produto para gancho/capa: 1º trecho do título, no máximo 6 palavras."""
+    t = re.sub(r"\s+", " ", (title or "").replace(",", " ,")).strip()
+    head = _CUT_RE.split(t, maxsplit=1)[0].strip(" ,.-") or t
+    words = head.split()
+    return " ".join(words[:max_words]).strip(" ,.-")
+
+
+def benefit_sentence(item, max_words=12):
+    for b in item.get("bullets") or []:
+        b = re.sub(r"\s+", " ", PRICE_RE.sub("", b)).strip(" .;:-")
+        if len(b.split()) >= 3:
+            words = b.split()[:max_words]
+            return " ".join(words).rstrip(",;:") + "."
+    return "A smart pick a lot of shoppers are grabbing right now."
+
+
+def build_script(item):
+    """Roteiro de ~15 s: gancho → benefício → aviso de preço → onde achar (#N)."""
+    n = item["n"]
+    return (f"{item['short']}. {benefit_sentence(item)} "
+            f"Prices can change anytime, so check today's price on Amazon. "
+            f"Find number {n} on our deals page. Link in bio.")
 
 
 def caption_chunks(words, text, total, per=3):
@@ -373,33 +427,64 @@ def stock_background(category, seed, product_q=""):
 SHADE = (0, 0, 0, 165)
 
 
+def fit_font(draw, text, max_w, start, minimum, max_lines=2):
+    """Maior fonte (de start até minimum) em que o texto cabe em max_lines linhas."""
+    size = start
+    while size > minimum:
+        f = font(size)
+        if len(wrap_lines(draw, text, f, max_w)) <= max_lines:
+            return f
+        size -= 6
+    return font(minimum)
+
+
+def link_band(d, item):
+    """Faixa fixa do vídeo inteiro: '#N • LINK IN BIO' + endereço do site + aviso #ad."""
+    d.rounded_rectangle([50, 1585, W - 50, 1800], radius=44, fill=AMBER + (255,))
+    d.text((W / 2, 1608), f"#{item['n']} • LINK IN BIO", font=font(78), fill=BG, anchor="ma")
+    d.text((W / 2, 1712), SITE_SHORT, font=font(34), fill=BG, anchor="ma")
+    d.text((W / 2, 1832), "#ad · Amazon affiliate · Illustrative background", font=font(28, False),
+           fill=(235, 238, 245, 220), anchor="ma")
+
+
 def short_base(item, with_bg):
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0) if with_bg else BG + (255,))
     d = ImageDraw.Draw(img)
-    d.rectangle([0, 0, W, 240], fill=(0, 0, 0, 140))
-    logo_badge(d, 140, 120, 60)
-    d.text((225, 88), BRAND_NAME, font=font(46), fill=WHITE)
-    d.text((227, 142), "#ad · Amazon affiliate", font=font(30, False), fill=(220, 226, 235))
-    f_title = font(64)
-    lines = wrap_lines(d, item["title"], f_title, W - 180)[:4]
-    lh = int(f_title.size * 1.18)
-    top = 300
+    d.rectangle([0, 0, W, 170], fill=(0, 0, 0, 140))
+    logo_badge(d, 105, 85, 48)
+    d.text((175, 58), BRAND_NAME, font=font(42), fill=WHITE)
+    d.text((W - 40, 62), f"#{item['n']}", font=font(46), fill=AMBER, anchor="ra")
+    top = 230
     if item["category"]:
         cat = item["category"].upper()
         f = font(34)
         tw = d.textlength(cat, font=f)
         d.rounded_rectangle([W / 2 - tw / 2 - 30, top, W / 2 + tw / 2 + 30, top + 70], radius=35, fill=(15, 23, 42, 220))
         d.text((W / 2, top + 14), cat, font=f, fill=AMBER, anchor="ma")
-        top += 110
+        top += 105
+    f_title = fit_font(d, item["short"], W - 160, 80, 52)
+    lines = wrap_lines(d, item["short"], f_title, W - 160)[:2]
+    lh = int(f_title.size * 1.15)
     d.rounded_rectangle([50, top - 25, W - 50, top + len(lines) * lh + 20], radius=36, fill=SHADE)
     for i, ln in enumerate(lines):
         d.text((W / 2, top + i * lh), ln, font=f_title, fill=WHITE, anchor="ma")
-    d.rounded_rectangle([60, 1640, W - 60, 1800], radius=40, fill=(15, 23, 42, 230))
-    d.text((W / 2, 1668), "Check today's price at", font=font(36, False), fill=GREY, anchor="ma")
-    d.text((W / 2, 1720), SITE_SHORT, font=font(38), fill=AMBER, anchor="ma")
-    if with_bg:
-        d.text((W - 30, 1855), "Illustrative background", font=font(24, False),
-               fill=(255, 255, 255, 170), anchor="ra")
+    link_band(d, item)
+    return img
+
+
+def hook_frame(base, item):
+    """Quadro 0 (capa): '#N' enorme + nome curto, legível já no primeiro segundo."""
+    img = base.copy()
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle([70, 640, W - 70, 1470], radius=56, fill=(0, 0, 0, 215))
+    d.text((W / 2, 690), "TODAY'S AMAZON FIND", font=font(46), fill=GREY, anchor="ma")
+    d.text((W / 2, 770), f"#{item['n']}", font=font(230), fill=AMBER, anchor="ma",
+           stroke_width=6, stroke_fill=(0, 0, 0))
+    f = fit_font(d, item["short"].upper(), W - 220, 92, 56, max_lines=3)
+    y = 1070
+    for ln in wrap_lines(d, item["short"].upper(), f, W - 220)[:3]:
+        d.text((W / 2, y), ln, font=f, fill=WHITE, anchor="ma")
+        y += int(f.size * 1.15)
     return img
 
 
@@ -409,7 +494,7 @@ def caption_frame(base, text):
     f = font(96)
     lines = wrap_lines(d, text.upper(), f, W - 160)
     lh = int(f.size * 1.15)
-    y0 = 1150 - (len(lines) * lh) // 2
+    y0 = 1080 - (len(lines) * lh) // 2
     pad = 36
     box_w = max(d.textlength(ln, font=f) for ln in lines) + pad * 2
     d.rounded_rectangle([W / 2 - box_w / 2, y0 - pad, W / 2 + box_w / 2, y0 + len(lines) * lh + pad - 18],
@@ -420,32 +505,55 @@ def caption_frame(base, text):
     return img
 
 
-def cta_frame():
+CTA_FRAMES = 24
+
+
+def pulse_scales(n=CTA_FRAMES, cycles=3, amp=0.10):
+    import math
+    return [1 + amp * math.sin(2 * math.pi * cycles * i / n) for i in range(n)]
+
+
+def _cta_background():
     mascot = BRAND_KIT_DIR / "mascot_intro.jpg"
     if mascot.exists():
         img = Image.open(mascot).convert("RGBA").resize((W, H), Image.Resampling.LANCZOS)
         shade = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         sd = ImageDraw.Draw(shade)
         sd.rectangle([0, 0, W, H], fill=(10, 15, 28, 95))
-        sd.rectangle([0, 820, W, H], fill=(10, 15, 28, 175))
-        img = Image.alpha_composite(img, shade)
-    else:
-        img = Image.new("RGBA", (W, H), BG + (255,))
+        sd.rectangle([0, 760, W, H], fill=(10, 15, 28, 190))
+        return Image.alpha_composite(img, shade)
+    img = Image.new("RGBA", (W, H), BG + (255,))
+    logo_badge(ImageDraw.Draw(img), W // 2, 520, 170)
+    return img
+
+
+_CTA_BG = None
+
+
+def cta_frame(item, scale=1.0):
+    """Chamada final: '#N ON OUR DEALS PAGE' + 'LINK IN BIO' num botão que pulsa (scale varia por quadro)."""
+    global _CTA_BG
+    if _CTA_BG is None:
+        _CTA_BG = _cta_background()
+    img = _CTA_BG.copy()
     d = ImageDraw.Draw(img)
-    if not mascot.exists():
-        logo_badge(d, W // 2, 620, 170)
-    d.text((W / 2, 860), BRAND_NAME, font=font(76), fill=WHITE, anchor="ma")
-    d.text((W / 2, 980), "More useful Amazon finds daily", font=font(46, False), fill=GREY, anchor="ma")
-    d.rounded_rectangle([90, 1120, W - 90, 1300], radius=50, fill=AMBER)
-    d.text((W / 2, 1150), "Tap link in channel profile", font=font(48), fill=BG, anchor="ma")
-    d.text((W / 2, 1222), SITE_SHORT, font=font(36), fill=BG, anchor="ma")
-    d.text((W / 2, 1420), "#ad · Illustrative · As an Amazon Associate", font=font(32, False), fill=GREY, anchor="ma")
-    d.text((W / 2, 1468), "I earn from qualifying purchases.", font=font(32, False), fill=GREY, anchor="ma")
+    d.text((W / 2, 800), f"#{item['n']} ON OUR", font=font(96), fill=WHITE, anchor="ma",
+           stroke_width=4, stroke_fill=(0, 0, 0))
+    d.text((W / 2, 915), "DEALS PAGE", font=font(96), fill=AMBER, anchor="ma",
+           stroke_width=4, stroke_fill=(0, 0, 0))
+    bw, bh = 860 * scale, 230 * scale
+    cy = 1215
+    d.rounded_rectangle([W / 2 - bw / 2, cy - bh / 2, W / 2 + bw / 2, cy + bh / 2], radius=int(60 * scale), fill=AMBER)
+    d.text((W / 2, cy - 78 * scale), "LINK IN BIO", font=font(int(96 * scale)), fill=BG, anchor="ma")
+    d.text((W / 2, cy + 40 * scale), SITE_SHORT, font=font(int(34 * scale)), fill=BG, anchor="ma")
+    d.text((W / 2, 1440), "Prices can change anytime · check Amazon", font=font(36, False), fill=WHITE, anchor="ma")
+    d.text((W / 2, 1520), "#ad · As an Amazon Associate", font=font(32, False), fill=GREY, anchor="ma")
+    d.text((W / 2, 1566), "I earn from qualifying purchases.", font=font(32, False), fill=GREY, anchor="ma")
     return img
 
 
 def render_short(item, dest):
-    narration = clean_narration(item["script"])
+    narration = item["script"]
     if not narration:
         raise ValueError("roteiro vazio")
     ff = ffmpeg_exe()
@@ -454,13 +562,19 @@ def render_short(item, dest):
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         mp3 = tmp / "voice.mp3"
-        words = synthesize(narration, mp3)
+        words = synthesize(narration, mp3, item["voice"])
         voice_len = media_duration(mp3)
         chunks = caption_chunks(words, narration, voice_len)
         base = short_base(item, bool(bg_path))
         listing = []
-        t = 0.0
+        hook = tmp / "hook.png"
+        hook_frame(base, item).save(hook)
+        listing.append((hook, HOOK_SECONDS))              # quadro 0: nome curto + #N (o gancho falado é o mesmo nome)
+        t = HOOK_SECONDS
         for i, (start, end, text) in enumerate(chunks):
+            if end <= t:
+                continue
+            start = max(start, t)
             if start > t + 0.05:                           # pausa antes da fala: frame sem legenda
                 p = tmp / f"gap{i:03d}.png"
                 base.save(p)
@@ -470,9 +584,10 @@ def render_short(item, dest):
             caption_frame(base, text).save(p)
             listing.append((p, end - t))
             t = end
-        cta = tmp / "cta.png"
-        cta_frame().save(cta)
-        listing.append((cta, CTA_SECONDS))
+        for j, scale in enumerate(pulse_scales()):
+            p = tmp / f"cta{j:02d}.png"
+            cta_frame(item, scale).save(p)
+            listing.append((p, CTA_SECONDS / CTA_FRAMES))
         concat = tmp / "frames.txt"
         lines = []
         for p, dur in listing:
@@ -537,7 +652,7 @@ def render_pin(item, dest):
             y += int(fb.size * 1.3)
         y += 26
     d.rectangle([0, PIN_H - 190, PIN_W, PIN_H], fill=AMBER)
-    d.text((cx, PIN_H - 160), "Check today's price at", font=font(34, False), fill=BG, anchor="ma")
+    d.text((cx, PIN_H - 172), f"Find #{item['n']} at", font=font(40), fill=BG, anchor="ma")
     d.text((cx, PIN_H - 112), SITE_SHORT, font=font(36), fill=BG, anchor="ma")
     d.text((cx, PIN_H - 58), "#ad · Amazon affiliate link", font=font(28, False), fill=BG, anchor="ma")
     dest.parent.mkdir(parents=True, exist_ok=True)
@@ -545,9 +660,13 @@ def render_pin(item, dest):
 
 
 # ---------------------------------------------------------------- orquestração
+def youtube_title(item):
+    return f"{item['short']} · Deal #{item['n']} #shorts #ad"[:100]
+
+
 def youtube_description(item):
-    return (f"Deal link is in our channel profile (clickable): {SITE_URL}/?asin={item['asin']}\n\n"
-            f"{clean_narration(item['script'])}\n\n"
+    return (f"Find #{item['n']} on our deals page (link in bio): {SITE_URL}/?n={item['n']}\n\n"
+            f"{item['title']}\n{benefit_sentence(item)} Prices can change anytime; check today's price on Amazon.\n\n"
             "#ad #AmazonFinds #shorts\n"
             "As an Amazon Associate I earn from qualifying purchases. Prices and availability change; "
             "check the current price on Amazon.")
@@ -557,31 +676,37 @@ def render(limit=3):
     items = enrich_from_db(queue_items())
     manifest = json.loads(MANIFEST.read_text(encoding="utf-8")) if MANIFEST.exists() else {}
     published = set(json.loads(PUBLISHED.read_text(encoding="utf-8"))) if PUBLISHED.exists() else set()
-    items = [it for it in items if it["asin"] not in published]
-    todo = [it for it in items if not (SHORTS_DIR / f"{it['asin']}.mp4").exists()
-            or not (PINS_DIR / f"{it['asin']}.png").exists()][:limit]
+    items = [prepare(it) for it in items if it["asin"] not in published and it.get("n")]
+
+    def current(it):
+        return (manifest.get(it["asin"], {}).get("v", 1) >= RENDER_VERSION
+                and (SHORTS_DIR / f"{it['asin']}.mp4").exists() and (PINS_DIR / f"{it['asin']}.png").exists())
+
+    todo = [it for it in items if not current(it)][:limit]
     done = 0
     for it in todo:
         mp4 = SHORTS_DIR / f"{it['asin']}.mp4"
         png = PINS_DIR / f"{it['asin']}.png"
+        mp4.unlink(missing_ok=True)                      # render antigo (sem #N) é refeito
+        png.unlink(missing_ok=True)
         try:
-            if not png.exists():
-                render_pin(it, png)
-            secs = render_short(it, mp4) if not mp4.exists() else media_duration(mp4)
+            render_pin(it, png)
+            secs = render_short(it, mp4)
         except Exception as e:
             print(f"[render] {it['asin']}: erro {str(e)[:200]}")
             continue
         manifest[it["asin"]] = {
+            "v": RENDER_VERSION, "n": it["n"], "voice": it["voice"], "script": it["script"],
             "short": str(mp4.relative_to(BASE_DIR)), "pin": str(png.relative_to(BASE_DIR)),
             "seconds": round(secs, 1), "publish_at_us_iso": it["publish_at_us_iso"],
-            "youtube_title": f"{it['title']} #shorts #ad"[:100],
+            "youtube_title": youtube_title(it),
             "youtube_description": youtube_description(it) + (f"\n{it['bg_credit']} (illustrative)." if it.get("bg_credit") else ""),
-            "pinterest_title": it["pinterest_title"][:100], "pinterest_desc": it["pinterest_desc"],
-            "link": f"{SITE_URL}/?asin={it['asin']}", "uploaded_youtube": manifest.get(it["asin"], {}).get("uploaded_youtube", False),
-            "uploaded_pinterest": manifest.get(it["asin"], {}).get("uploaded_pinterest", False),
+            "pinterest_title": f"#{it['n']} {it['pinterest_title'] or it['title']}"[:100],
+            "pinterest_desc": it["pinterest_desc"],
+            "link": f"{SITE_URL}/?n={it['n']}",
         }
         done += 1
-        print(f"[render] {it['asin']}: {mp4.name} ({secs:.1f}s) + {png.name}")
+        print(f"[render] {it['asin']} #{it['n']}: {mp4.name} ({secs:.1f}s, {it['voice']}) + {png.name}")
     OUT_DIR.mkdir(exist_ok=True)
     MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"[render] {done} itens gerados em {OUT_DIR}")

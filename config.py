@@ -21,6 +21,8 @@ GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
 GEMINI_MODEL = os.getenv("GEMINI_MODEL") or "gemini-3.5-flash-lite"
 SITE_URL = (os.getenv("SITE_URL") or "https://fabiomps-tech.github.io/us-deals-engine").rstrip("/")
 BRAND_NAME = os.getenv("BRAND_NAME", "Daily Smart Finds US")
+# Código do GoatCounter (contador de visitas sem cookies). Vazio = sem contador no site.
+GOATCOUNTER_CODE = (os.getenv("GOATCOUNTER_CODE") or "").strip()
 
 US_TZ = "America/New_York"
 PEAK_HOURS_US = [10, 14, 18, 21]

@@ -5,10 +5,15 @@ Verifica, nas últimas 24 h:
   - Shorts enviados ao YouTube hoje (meta: 3) e se os que já passaram do horário estão públicos;
   - se o envio ao YouTube está pausado (data/youtube_paused.json);
   - ofertas novas no banco e atualização da vitrine;
-  - Pinterest (pins de hoje, quando configurado).
+  - Pinterest (pins de hoje, quando configurado);
+  - views de cada Short (YouTube Data API, só leitura com chave) e o teste A/B de voz;
+  - visitas do site, origem e cliques em "View on Amazon" (GoatCounter API), quando configurado.
 
-Saída: abre uma issue no repositório (o GitHub avisa por e-mail/app). Título com ⚠️ se algo falhou.
-Env: GITHUB_TOKEN, GITHUB_REPOSITORY.
+Histórico dia a dia: data/report_history.json (o workflow grava na main).
+Saída: uma issue por dia no repositório (o GitHub avisa por e-mail/app). Rodar de novo no mesmo dia ATUALIZA a
+issue do dia. Título com ⚠️ se algo falhou.
+Env: GITHUB_TOKEN, GITHUB_REPOSITORY; opcionais YT_API_KEY, GOATCOUNTER_CODE + GOATCOUNTER_TOKEN.
+Vendas e comissões da Amazon não têm API: ficam fora (o relatório diz isso).
 """
 import json
 import os
@@ -26,6 +31,55 @@ H = {"Authorization": f"Bearer {TOKEN}", "Accept": "application/vnd.github+json"
 BRT = timezone(timedelta(hours=-3))
 SHORTS_PER_DAY = 3
 OWNER = REPO.split("/")[0]
+HISTORY = BASE / "data" / "report_history.json"
+YT_API_KEY = os.getenv("YT_API_KEY", "").strip()
+GC_CODE = os.getenv("GOATCOUNTER_CODE", "").strip()
+GC_TOKEN = os.getenv("GOATCOUNTER_TOKEN", "").strip()
+AMAZON_NOTE = ("Vendas e comissões da Amazon não têm API: confira no painel do Amazon Associates "
+               "(Reports). O relatório mede cliques em \"View on Amazon\" como sinal mais próximo.")
+
+
+def youtube_stats(ids):
+    """{video_id: views} via YouTube Data API v3 (videos.list, só leitura com chave). None sem chave/erro."""
+    if not YT_API_KEY or not ids:
+        return None
+    out = {}
+    try:
+        for i in range(0, len(ids), 50):
+            r = requests.get("https://www.googleapis.com/youtube/v3/videos", timeout=30,
+                             params={"part": "statistics", "id": ",".join(ids[i:i + 50]), "key": YT_API_KEY})
+            r.raise_for_status()
+            for it in r.json().get("items", []):
+                out[it["id"]] = int(it.get("statistics", {}).get("viewCount", 0))
+    except (requests.RequestException, ValueError, KeyError) as e:
+        print(f"YouTube Data API: {e}")
+        return None
+    return out
+
+
+def goatcounter(day):
+    """Visitas, origens e cliques no botão da Amazon no dia (GoatCounter API v0). None sem configuração/erro."""
+    if not (GC_CODE and GC_TOKEN):
+        return None
+    base = f"https://{GC_CODE}.goatcounter.com/api/v0"
+    h = {"Authorization": f"Bearer {GC_TOKEN}", "Content-Type": "application/json"}
+    p = {"start": day.isoformat(), "end": day.isoformat()}
+    try:
+        tot = requests.get(f"{base}/stats/total", headers=h, params=p, timeout=30)
+        tot.raise_for_status()
+        refs = requests.get(f"{base}/stats/toprefs", headers=h, params={**p, "limit": 5}, timeout=30)
+        refs.raise_for_status()
+        hits = requests.get(f"{base}/stats/hits", headers=h, params={**p, "limit": 100}, timeout=30)
+        hits.raise_for_status()
+    except requests.RequestException as e:
+        print(f"GoatCounter: {e}")
+        return None
+    t = tot.json()
+    clicks = sum(x.get("count", 0) for x in hits.json().get("hits", [])
+                 if str(x.get("path", "")).startswith("amazon-click"))
+    return {"visits": t.get("total", 0) - t.get("total_events", 0) if "total_events" in t else t.get("total", 0),
+            "amazon_clicks": clicks,
+            "refs": [(x.get("name") or "(direct)", x.get("count", 0)) for x in refs.json().get("stats", [])][:5]}
 
 
 def runs_since(workflow, since):
@@ -98,6 +152,7 @@ def main():
                  else f"- Pins publicados hoje: {pins}")
 
     # 4) Ofertas e vitrine
+    new = None
     try:
         with sqlite3.connect(BASE / "data/deals.db") as c:
             new = c.execute("SELECT COUNT(*) FROM deals WHERE created_at >= ?",
@@ -107,7 +162,8 @@ def main():
                                (since.isoformat(timespec="seconds"),)).fetchone()[0]
         lines.append(f"- Ofertas novas nas últimas 24 h: {new} · total na vitrine: {ready} · erros de texto (IA): {errors}")
         if new == 0:
-            problems.append("Nenhuma oferta nova em 24 h (feeds ou Gemini podem estar com problema)")
+            problems.insert(0, "🚨 0 ofertas novas em 24 h — a coleta parou (feeds do Slickdeals ou Gemini). "
+                               "Veja os logs de \"Update deals\".")
         if errors >= 5:
             problems.append(f"{errors} ofertas com erro de texto (cota ou chave do Gemini?)")
     except sqlite3.Error as e:
@@ -121,6 +177,64 @@ def main():
             problems.append(f"Vitrine sem atualização há {age_h:.0f} h")
     except (OSError, KeyError, ValueError) as e:
         problems.append(f"Não consegui ler site/deals.json: {e}")
+
+    # 5) Views dos Shorts, teste A/B de voz e histórico dia a dia
+    history = json.loads(HISTORY.read_text(encoding="utf-8")) if HISTORY.exists() else {}
+    today_key = today_brt.isoformat()
+    prev_key = max((k for k in history if k < today_key), default=None)
+    prev_views = (history.get(prev_key) or {}).get("views", {}) if prev_key else {}
+    vids = {v["youtube_id"]: (a, v) for a, v in log.items() if v.get("youtube_id")}
+    views = youtube_stats(sorted(vids))
+    snap = {"deals_new_24h": new, "shorts_sent": len(sent_today)}
+    lines += ["", "### YouTube (views por Short)"]
+    if views is None:
+        lines.append("- Views indisponíveis: crie a chave da YouTube Data API e salve como secret `YT_API_KEY`.")
+    else:
+        snap["views"] = views
+        total, total_prev = sum(views.values()), sum(prev_views.values())
+        lines.append(f"- Total: {total} views" + (f" (+{total - total_prev} desde {prev_key})" if prev_key else ""))
+        rows = sorted(vids.items(), key=lambda kv: kv[1][1].get("youtube_publish_at", ""), reverse=True)[:12]
+        lines += ["", "| Short | # | Voz | Publicado (BRT) | Views | Δ dia |", "|---|---|---|---|---|---|"]
+        for vid, (asin, v) in rows:
+            pub = v.get("youtube_publish_at")
+            when = datetime.fromisoformat(pub).astimezone(BRT).strftime("%d/%m %H:%M") if pub else "-"
+            cur = views.get(vid)
+            delta = (cur - prev_views[vid]) if cur is not None and vid in prev_views else None
+            voice = (v.get("voice") or "antiga").replace("en-US-", "").replace("Neural", "")
+            lines.append(f"| [{vid}](https://youtube.com/shorts/{vid}) | {v.get('n') or '-'} | {voice} | {when} | "
+                         f"{cur if cur is not None else '-'} | {'' if delta is None else f'+{delta}'} |")
+        ab = {}
+        for vid, (asin, v) in vids.items():
+            if v.get("voice") and vid in views:
+                ab.setdefault(v["voice"], []).append(views[vid])
+        if ab:
+            lines += ["", "**Teste A/B de voz** (média de views por Short): " + " · ".join(
+                f"{k.replace('en-US-', '').replace('Neural', '')}: {sum(x) / len(x):.0f} ({len(x)} vídeos)"
+                for k, x in sorted(ab.items()))]
+            if min(len(x) for x in ab.values()) < 10:
+                lines.append("_Ainda pouca amostra (menos de 10 vídeos por voz); não tire conclusão._")
+
+    # 6) Site (GoatCounter)
+    lines += ["", "### Site (visitas de ontem e hoje)"]
+    gc_any = False
+    for day in (today_brt - timedelta(days=1), today_brt):
+        gc = goatcounter(day)
+        if gc is None:
+            continue
+        gc_any = True
+        refs = ", ".join(f"{n} ({c})" for n, c in gc["refs"]) or "-"
+        lines.append(f"- {day:%d/%m}: {gc['visits']} visitas · {gc['amazon_clicks']} cliques em \"View on Amazon\" · "
+                     f"origem: {refs}")
+        snap.setdefault("site", {})[day.isoformat()] = gc
+    if not gc_any:
+        lines.append("- Visitas indisponíveis: configure o GoatCounter (variável `GOATCOUNTER_CODE` + secret "
+                     "`GOATCOUNTER_TOKEN`).")
+    lines += ["", "### Vendas", f"- {AMAZON_NOTE}"]
+
+    history[today_key] = snap
+    keep = sorted(history)[-120:]
+    HISTORY.parent.mkdir(exist_ok=True)
+    HISTORY.write_text(json.dumps({k: history[k] for k in keep}, ensure_ascii=False, indent=1), encoding="utf-8")
 
     ok = not problems
     date_label = now.astimezone(BRT).strftime("%d/%m/%Y")
@@ -138,8 +252,14 @@ def main():
         return
     existing = requests.get(f"{API}/issues", headers=H, timeout=30,
                             params={"labels": "relatorio", "state": "all", "per_page": 5}).json()
-    if isinstance(existing, list) and any(date_label in (i.get("title") or "") for i in existing):
-        print("Relatório de hoje já existe; nada a fazer")
+    same_day = [i for i in existing if date_label in (i.get("title") or "")] if isinstance(existing, list) else []
+    if same_day:                                   # rodou de novo hoje: atualiza a issue do dia
+        num = same_day[0]["number"]
+        r = requests.patch(f"{API}/issues/{num}", headers=H, timeout=30,
+                           json={"title": title, "body": body + f"\n\n_Atualizado {now.astimezone(BRT):%H:%M} BRT._",
+                                 "state": "open"})
+        r.raise_for_status()
+        print("issue atualizada:", r.json().get("html_url"))
         return
     requests.post(f"{API}/labels", headers=H, timeout=30,
                   json={"name": "relatorio", "color": "fbbf24", "description": "Relatório diário automático"})

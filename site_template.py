@@ -1,0 +1,133 @@
+"""Modelo da vitrine (celular primeiro): vídeos de hoje em 2 colunas, busca pelo # do vídeo, botão "View on Amazon".
+
+Marcadores trocados por site_builder.build(): __BRAND__, __SITE_URL__, __ANALYTICS__, __DISCLOSURE__, __UPDATED__,
+__YEAR__, __AMZ_TAG__, __DATA__ ({"deals": [...], "today": [#N, ...]}).
+"""
+
+TEMPLATE = r"""<!DOCTYPE html>
+<html lang="en" class="bg-slate-950">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__BRAND__ — Today's Amazon Deals</title>
+<meta name="description" content="Amazon US finds from our daily Shorts. Type the # from the video to find it. Check current prices on Amazon.">
+<link rel="canonical" href="__SITE_URL__/">
+<script src="https://cdn.tailwindcss.com"></script>
+__ANALYTICS__
+</head>
+<body class="min-h-screen bg-slate-950 text-slate-100 antialiased">
+<div class="bg-amber-400 text-slate-950 text-[12px] sm:text-sm px-3 py-1.5 text-center font-semibold">
+  #ad · As an Amazon Associate I earn from qualifying purchases. <a href="#disclosure" class="underline">Details</a>
+</div>
+<header class="sticky top-0 z-10 bg-slate-950/95 backdrop-blur border-b border-slate-800">
+  <div class="max-w-6xl mx-auto px-3 pt-3 pb-3">
+    <div class="flex items-baseline justify-between gap-2">
+      <h1 class="text-lg sm:text-2xl font-extrabold tracking-tight">__BRAND__</h1>
+      <span class="text-[11px] sm:text-xs text-slate-400">Updated __UPDATED__ ET</span>
+    </div>
+    <input id="q" type="search" inputmode="search" placeholder="Type the # from the video (e.g. 231)" autocomplete="off"
+      class="mt-2 w-full rounded-xl bg-slate-900 border-2 border-amber-400/70 px-4 py-3 text-base focus:outline-none focus:ring-2 focus:ring-amber-400">
+  </div>
+</header>
+<main class="max-w-6xl mx-auto px-3 pb-16">
+  <section id="pick" class="hidden mt-4">
+    <h2 class="text-lg font-extrabold text-amber-300 mb-2">🎯 Deal <span id="pick-n"></span></h2>
+    <div id="pick-card" class="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4"></div>
+  </section>
+  <section id="today" class="mt-4">
+    <h2 class="text-lg sm:text-xl font-extrabold mb-2">📺 From today's videos</h2>
+    <div id="today-grid" class="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4"></div>
+  </section>
+  <section class="mt-8">
+    <div class="flex items-center justify-between gap-2 mb-2">
+      <h2 class="text-lg sm:text-xl font-extrabold">More deals</h2>
+      <select id="cat" class="rounded-lg bg-slate-900 border border-slate-700 px-2 py-1.5 text-sm">
+        <option value="">All categories</option>
+      </select>
+    </div>
+    <p id="count" class="text-slate-500 text-xs mb-2"></p>
+    <div id="grid" class="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4"></div>
+    <p id="empty" class="hidden text-center text-slate-500 py-12">No deals match your search.</p>
+    <button id="more" type="button" class="hidden mt-5 w-full rounded-xl border border-slate-700 py-3 text-slate-300">Show more deals</button>
+  </section>
+</main>
+<footer id="disclosure" class="border-t border-slate-800 text-slate-400 text-xs sm:text-sm px-4 py-8">
+  <div class="max-w-6xl mx-auto space-y-2">
+    <p><strong>Affiliate disclosure (#ad):</strong> __DISCLOSURE__</p>
+    <p>Prices are not shown here because they change often; the current price is the one on Amazon at the time of purchase.</p>
+    <p>Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates.</p>
+    <p><a class="underline" href="privacy.html">Privacy Policy</a> · <a class="underline" href="terms.html">Terms of Service</a></p>
+    <p>© __YEAR__ __BRAND__</p>
+  </div>
+</footer>
+<script id="deals-data" type="application/json">__DATA__</script>
+<script>
+const {deals, today} = JSON.parse(document.getElementById('deals-data').textContent);
+const AMZ_TAG = "__AMZ_TAG__";
+const PAGE = 24;
+let shown = PAGE;
+function track(name) { try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({path: name, event: true}); } catch (e) {} }
+function openDeal(asin, n, where) {
+  if (!asin) return;
+  track('amazon-click-' + where + (n ? '-n' + n : ''));
+  const u = "https://www.amazon.com/dp/" + encodeURIComponent(asin) + "?tag=" + encodeURIComponent(AMZ_TAG);
+  window.open(u, "_blank", "noopener,noreferrer");
+}
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const byN = Object.fromEntries(deals.map(d => [String(d.n), d]));
+const ICONS = {'Home':'🏠','Kitchen':'🍳','Tech':'💻','Electronics':'🔌','Toys & Games':'🧸','Office':'🖇️',
+  'Health & Beauty':'💄','Pets':'🐾','Outdoors':'⛺','Fashion':'👟','Tools':'🛠️','Automotive':'🚗','Sports':'🏀','Baby':'🍼','Other':'🛍️'};
+[...new Set(deals.map(d => d.category).filter(Boolean))].sort().forEach(c => {
+  const o = document.createElement('option'); o.value = c; o.textContent = c; $('cat').appendChild(o);
+});
+function card(d, where, hi) {
+  const b = (d.bullets || [])[0];
+  return `<article class="flex flex-col rounded-2xl p-3 ${hi ? 'bg-amber-400/10 border-2 border-amber-400' : 'bg-slate-900 border border-slate-800'}">
+    <div class="flex items-center justify-between gap-1">
+      <span class="text-sm font-extrabold text-amber-300">#${esc(d.n)}</span>
+      <span class="text-xl leading-none" aria-hidden="true">${ICONS[d.category] || '🛍️'}</span>
+    </div>
+    <span class="mt-1 text-[10px] uppercase tracking-wide text-slate-400">${esc(d.category || '')}${d.is_new ? ' · <b class="text-sky-300">New</b>' : ''}</span>
+    <h3 class="mt-1 text-sm font-semibold leading-snug line-clamp-3">${esc(d.en_title)}</h3>
+    ${b ? `<p class="mt-1 text-xs text-slate-400 line-clamp-2">${esc(b)}</p>` : ''}
+    <div class="flex-1"></div>
+    <button type="button" data-asin="${esc(d.asin)}" data-n="${esc(d.n)}" onclick="openDeal(this.dataset.asin, this.dataset.n, '${where}')"
+      class="mt-3 w-full rounded-xl bg-amber-400 text-slate-950 font-bold text-sm px-2 py-2.5 active:bg-amber-300">View on Amazon</button>
+    <span class="mt-1 text-[10px] text-slate-500 text-center">#ad · paid link</span>
+  </article>`;
+}
+function wanted() {
+  const raw = $('q').value.trim().replace(/^#/, '');
+  return {num: /^\d+$/.test(raw) ? raw : null, term: raw.toLowerCase(), c: $('cat').value};
+}
+function render() {
+  const {num, term, c} = wanted();
+  const pick = num ? byN[num] : null;
+  $('pick').classList.toggle('hidden', !num);
+  $('pick-n').textContent = num ? '#' + num : '';
+  $('pick-card').innerHTML = pick ? card(pick, 'search', true)
+    : (num ? '<p class="col-span-2 text-slate-400 text-sm">No deal with that number right now. It may have expired; browse the deals below.</p>' : '');
+  const todays = today.map(n => byN[String(n)]).filter(Boolean);
+  $('today').classList.toggle('hidden', !!term || todays.length === 0);
+  $('today-grid').innerHTML = todays.map(d => card(d, 'today', false)).join('');
+  const list = deals.filter(d => (!c || d.category === c) &&
+    (num || !term || (d.en_title + ' ' + (d.bullets || []).join(' ') + ' ' + d.category).toLowerCase().includes(term)));
+  $('grid').innerHTML = list.slice(0, shown).map(d => card(d, 'list', false)).join('');
+  $('count').textContent = `${list.length} deal${list.length === 1 ? '' : 's'}`;
+  $('empty').classList.toggle('hidden', list.length > 0);
+  $('more').classList.toggle('hidden', list.length <= shown);
+}
+$('more').addEventListener('click', () => { shown += PAGE; render(); });
+$('q').addEventListener('input', () => { shown = PAGE; render(); });
+$('cat').addEventListener('change', () => { shown = PAGE; render(); });
+const params = new URLSearchParams(window.location.search);
+let start = (params.get('n') || '').replace(/\D/g, '');
+const asin = (params.get('asin') || '').trim().toUpperCase();
+if (!start && asin) { const m = deals.find(d => String(d.asin).toUpperCase() === asin); if (m) start = String(m.n); }
+if (start) { $('q').value = start; track('arrived-n' + start); }
+render();
+</script>
+</body>
+</html>
+"""

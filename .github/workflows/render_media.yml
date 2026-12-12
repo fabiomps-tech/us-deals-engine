@@ -2,8 +2,8 @@ name: Render Shorts and Pins
 
 on:
   schedule:
-    - cron: "37 12 * * *"   # diário 12:37 UTC (09:37 BRT)
-    - cron: "23 15 * * *"   # reserva 15:23 UTC: se o das 12:37 não rodar (o publish não repete o que já saiu no dia)
+    - cron: "41 14 * * *"   # reserva 14:41 UTC; o tick dispara às 13 e 16 UTC
+    - cron: "41 18 * * *"   # reserva 18:41 UTC (a cota diária impede envio repetido)
   workflow_dispatch:
     inputs:
       limit:
@@ -11,10 +11,34 @@ on:
         default: "3"
 
 permissions:
+  actions: read
   contents: write
 
 jobs:
+  guard:
+    # Reserva: o "schedule" só trabalha se o despertador (tick) não tiver rodado este workflow com sucesso há pouco
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    outputs:
+      run: ${{ steps.g.outputs.run }}
+    steps:
+      - id: g
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          since=$(date -u -d "-3 hours" +%FT%TZ)
+          n=$(gh api "repos/${{ github.repository }}/actions/workflows/render_media.yml/runs?status=success&created=>=$since&per_page=20" \
+                --jq '[.workflow_runs[] | select(.id != ${{ github.run_id }})] | length') || n=0
+          echo "execuções com sucesso desde $since: $n"
+          if [ "$n" -gt 0 ]; then echo "run=false" >> "$GITHUB_OUTPUT"; echo "despertador já cobriu; reserva não roda"; else echo "run=true" >> "$GITHUB_OUTPUT"; fi
+
   render:
+    needs: [guard]
+    if: needs.guard.outputs.run == 'true'
+    concurrency:
+      group: deals-pages          # mesmo grupo do update_deals: os dois gravam dados na main
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
