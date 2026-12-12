@@ -1,7 +1,63 @@
 {
-  "updated_et": "2026-12-11T18:42-05:00",
+  "updated_et": "2026-12-11T19:01-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
+    {
+      "asin": "B0CPLC8GTF",
+      "en_title": "Hot Wheels Monster Trucks Charge & Chase Challenge Playset",
+      "category": "Toys & Games",
+      "bullets": [
+        "Includes a 1:24 scale Skelesaurus truck",
+        "Comes with a 1:64 scale Bone Shaker truck",
+        "Features 2 crushed cars and launch switch"
+      ],
+      "created_at": "2026-12-12T00:01:30+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0HCY57ND2",
+      "en_title": "LOMON Womens Striped 3/4 Ruffle Sleeve V Neck Lightweight Knit Sweater",
+      "category": "Fashion",
+      "bullets": [
+        "Features trendy striped design with 3/4 ruffle sleeves",
+        "Lightweight knit fabric ideal for summer and spring",
+        "Versatile V neck style great for dressy casual wear"
+      ],
+      "created_at": "2026-12-12T00:01:17+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0HGR33RQS",
+      "en_title": "LOMON Women's Cotton Linen Embroidered Tunic Top",
+      "category": "Fashion",
+      "bullets": [
+        "Made with breathable textured fabric",
+        "Features delicate embroidery and openwork neckline",
+        "Designed with a relaxed fit for easy everyday styling"
+      ],
+      "created_at": "2026-12-12T00:01:14+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0F3YXTMPF",
+      "en_title": "RDS Game Traveler Deluxe Travel Case for Nintendo Switch",
+      "category": "Tech",
+      "bullets": [
+        "Officially licensed travel case for Nintendo Switch systems",
+        "Compatible with original Switch, Switch 2, and OLED models",
+        "Secure storage and protection for gaming on the go"
+      ],
+      "created_at": "2026-12-12T00:00:45+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
     {
       "asin": "B0H5C7775X",
       "en_title": "MAELREG Men's UPF50+ Quarter Zip Golf Pullover",
@@ -42,7 +98,7 @@
       "created_at": "2026-12-11T21:01:45+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0H338LWXM",
@@ -56,7 +112,7 @@
       "created_at": "2026-12-11T21:01:45+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0GRFR7TX2",
@@ -70,7 +126,7 @@
       "created_at": "2026-12-11T21:01:45+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0HDPQQP37",
@@ -84,7 +140,7 @@
       "created_at": "2026-12-11T21:01:42+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B08H4RXFQ6",
@@ -573,7 +629,7 @@
       ],
       "created_at": "2026-12-11T00:01:39+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -587,7 +643,7 @@
       ],
       "created_at": "2026-12-11T00:01:39+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -601,7 +657,7 @@
       ],
       "created_at": "2026-12-11T00:01:37+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -1487,34 +1543,6 @@
       "featured": false
     },
     {
-      "asin": "B0FL2YK8SR",
-      "en_title": "Converse Unisex Adult Chuck Relaxed Cap",
-      "category": "Fashion",
-      "bullets": [
-        "Classic Converse branding detail",
-        "Relaxed, comfortable fit",
-        "Versatile everyday style"
-      ],
-      "created_at": "2026-12-09T03:01:39+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B07TKNGMJW",
-      "en_title": "The Addams Family / Addams Family Values Blu-ray Collection",
-      "category": "Toys & Games",
-      "bullets": [
-        "Includes two classic Addams Family movies",
-        "Brand new Blu-ray movie collection",
-        "Great option if you are tired of waiting for streaming"
-      ],
-      "created_at": "2026-12-09T03:01:37+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0H3NK13LQ",
       "en_title": "karmiero 8 Inch Mini Bolt and Wire Cutters",
       "category": "Tools",
@@ -2117,20 +2145,6 @@
       "featured": false
     },
     {
-      "asin": "B09RTJ958D",
-      "en_title": "PUMA teamRise Jersey White Black Large",
-      "category": "Fashion",
-      "bullets": [
-        "Authentic PUMA teamRise design",
-        "Clean white and black colorway",
-        "Comfortable Large fit for sports"
-      ],
-      "created_at": "2026-12-09T03:01:34+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0GD4JWJK4",
       "en_title": "Cambridge 2026-2027 Planner, Sketched Floral",
       "category": "Office",
@@ -2378,20 +2392,6 @@
         "Fun Insta-Views lineup design for events"
       ],
       "created_at": "2026-12-09T05:54:18+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B09QV48L5L",
-      "en_title": "Case-Mate BLOX Square Case for 6.8 Inch in Black Gold Marble",
-      "category": "Tech",
-      "bullets": [
-        "Modern square case design",
-        "Fits 6.8 inch device sizes",
-        "Stylish black gold marble finish"
-      ],
-      "created_at": "2026-12-09T03:01:34+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
