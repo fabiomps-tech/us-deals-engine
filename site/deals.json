@@ -1,7 +1,133 @@
 {
-  "updated_et": "2026-12-12T07:01-05:00",
+  "updated_et": "2026-12-12T09:54-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "deals": [
+    {
+      "asin": "B0CTR5X8L1",
+      "en_title": "KitchenAid Go Cordless Hand Mixer with Battery",
+      "category": "Kitchen",
+      "bullets": [
+        "Comes with a 12V MAX battery for up to 60 minutes of runtime",
+        "7 speeds to easily mix up all your favorite recipes",
+        "Convenient cordless design lets you bake anywhere in the kitchen"
+      ],
+      "created_at": "2026-12-12T14:54:26+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0FSGSYF79",
+      "en_title": "Ninja BlendBOSS Personal Blender with 26oz Tumbler",
+      "category": "Kitchen",
+      "bullets": [
+        "1200-peak-watt motor base crushes ice easily",
+        "Includes a convenient 26oz tumbler",
+        "Blend your favorite drinks right in the cup"
+      ],
+      "created_at": "2026-12-12T14:54:24+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0D426H394",
+      "en_title": "Funko POP! Movies: Pretty in Pink - Andie Walsh",
+      "category": "Toys & Games",
+      "bullets": [
+        "Collectible vinyl figure from Pretty in Pink",
+        "Features fan-favorite character Andie Walsh",
+        "Great addition for 80s movie fans and Pop collectors"
+      ],
+      "created_at": "2026-12-12T14:54:23+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0H5T51M4M",
+      "en_title": "Maestro for Nintendo Switch",
+      "category": "Toys & Games",
+      "bullets": [
+        "Available for Nintendo Switch",
+        "Eligible for free shipping with Prime",
+        "Qualifies for free shipping on orders of thirty five dollars or more"
+      ],
+      "created_at": "2026-12-12T14:54:21+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0FPSP47W9",
+      "en_title": "Peanuts Snoopy Crystal Keychain Bag Charm",
+      "category": "Fashion",
+      "bullets": [
+        "Officially licensed Peanuts merchandise",
+        "Features a full-body crystal Snoopy charm",
+        "Attached to a silvery keychain and bag charm"
+      ],
+      "created_at": "2026-12-12T14:54:20+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B08N88GWNR",
+      "en_title": "Strideline Athletic Crew Socks 16-Pair Pack",
+      "category": "Fashion",
+      "bullets": [
+        "Includes 2 packs of 8-pair athletic crew socks for a total of 16 pairs",
+        "Buy one get one free promotional offer available at Amazon",
+        "Qualifies for free shipping with Amazon Prime"
+      ],
+      "created_at": "2026-12-12T14:54:20+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "asin": "B0GW1CNMD1",
+      "en_title": "Goat Simulator 3: GOAT Overload Edition - PlayStation 5",
+      "category": "Toys & Games",
+      "bullets": [
+        "Includes Goat Simulator 3 for PlayStation 5",
+        "Get the GOAT Overload Edition",
+        "Free shipping available with Prime or on $35+ orders"
+      ],
+      "created_at": "2026-12-12T14:54:18+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0GWNC9QSL",
+      "en_title": "Resonance: A Plague Tale Legacy - PS5 / Xbox Series X",
+      "category": "Toys & Games",
+      "bullets": [
+        "Available for PlayStation 5 and Xbox Series X",
+        "Enjoy free shipping from Amazon",
+        "Add this title to your console gaming library"
+      ],
+      "created_at": "2026-12-12T14:54:15+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "asin": "B0FXBTD2LX",
+      "en_title": "RoboCop: Rogue City Collection - PlayStation 5",
+      "category": "Toys & Games",
+      "bullets": [
+        "Available for PlayStation 5",
+        "Includes the RoboCop: Rogue City Collection",
+        "Ships free with Amazon"
+      ],
+      "created_at": "2026-12-12T14:54:15+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
     {
       "asin": "B0CV9G1GX4",
       "en_title": "Samsung 50W Duo 2-Port Wall Charger with Cable",
@@ -14,7 +140,7 @@
       "created_at": "2026-12-12T12:01:28+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0BL5WZ6HF",
@@ -28,7 +154,7 @@
       "created_at": "2026-12-12T12:01:07+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0B81RM16F",
@@ -42,7 +168,7 @@
       "created_at": "2026-12-12T12:01:04+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0DK7XW2HN",
@@ -56,7 +182,7 @@
       "created_at": "2026-12-12T12:00:50+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0GF9TL8BQ",
@@ -70,7 +196,7 @@
       "created_at": "2026-12-12T09:01:12+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0BL3R3L45",
@@ -84,7 +210,7 @@
       "created_at": "2026-12-12T09:01:08+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "asin": "B0CM7JC6CN",
@@ -1711,87 +1837,45 @@
       "featured": false
     },
     {
-      "asin": "B0B9MTW1MH",
-      "en_title": "Merach Q1S Magnetic Indoor Rowing Machine",
-      "category": "Health & Beauty",
+      "asin": "B0HC7DJ1Z2",
+      "en_title": "Joujou 5-Tier Garage Storage Shelving",
+      "category": "Tools",
       "bullets": [
-        "Magnetic resistance for smooth indoor rowing workouts",
-        "Promo code ILEKCLJ2 available at checkout",
-        "Free shipping included with your order"
+        "Measures 71 inches high by 35 inches wide by 16 inches deep",
+        "Sturdy 5-tier design for heavy storage needs",
+        "Ideal for garages, workshops, and basements"
       ],
-      "created_at": "2026-12-09T06:00:56+00:00",
+      "created_at": "2026-12-12T14:54:18+00:00",
       "badge": "Hot deal",
-      "is_new": false,
+      "is_new": true,
       "featured": false
     },
     {
-      "asin": "B0GMKR3PJ7",
-      "en_title": "Aura Digital HD Picture Frame 10 inch Carver Black Mat",
-      "category": "Tech",
+      "asin": "B09NQ34S4Q",
+      "en_title": "WORKPRO 35-Piece Pink Household Tool Set with Toolbox",
+      "category": "Tools",
       "bullets": [
-        "Features a 10-inch display for your favorite memories",
-        "Carver Black Mat design fits nicely in any home decor",
-        "Makes a great digital photo frame for gifting"
+        "Includes essential tools like a claw hammer and tape measure",
+        "Comes with a convenient storage toolbox for organization",
+        "Features a stylish pink ribbon design"
       ],
-      "created_at": "2026-12-09T05:54:47+00:00",
+      "created_at": "2026-12-12T14:54:15+00:00",
       "badge": "Hot deal",
-      "is_new": false,
+      "is_new": true,
       "featured": false
     },
     {
-      "asin": "B0D1VZ9SQ4",
-      "en_title": "Shark Steam & Scrub Steam Mop",
-      "category": "Home",
+      "asin": "B07KHD8VXN",
+      "en_title": "CRAFTSMAN Phillips Screwdriver Bit Set, 2-Inch, 15-Piece",
+      "category": "Tools",
       "bullets": [
-        "Features Steam Blaster Technology",
-        "Includes three distinct steam modes",
-        "Equipped with bright LED headlights"
+        "15-piece 2-inch Phillips screwdriver bit set",
+        "Available for purchase on Amazon",
+        "Free shipping with Prime or on orders of $35 or more"
       ],
-      "created_at": "2026-12-09T05:54:47+00:00",
+      "created_at": "2026-12-12T14:54:15+00:00",
       "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0F6723TF4",
-      "en_title": "Garmin Instinct 3 Tactical Solar 50mm Black",
-      "category": "Tech",
-      "bullets": [
-        "50mm rugged tactical design",
-        "Solar charging capability",
-        "Available in sleek black"
-      ],
-      "created_at": "2026-12-09T05:54:38+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0DD5ZZR6S",
-      "en_title": "Garmin fēnix 8 Solar Sapphire 47mm Titanium",
-      "category": "Tech",
-      "bullets": [
-        "Features a durable 47mm titanium design",
-        "Equipped with solar charging and sapphire lens",
-        "Striking Amp Yellow and Graphite colorway"
-      ],
-      "created_at": "2026-12-09T05:54:24+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B0DJVQG5H8",
-      "en_title": "XPPen Artist 15.6 Pro V2 Drawing Tablet",
-      "category": "Tech",
-      "bullets": [
-        "Features a full-laminated anti-glare glass screen",
-        "Comes with an adjustable stand and 8 shortcut keys",
-        "Compatible with PC, Mac, Linux, and Android"
-      ],
-      "created_at": "2026-12-09T05:54:21+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
+      "is_new": true,
       "featured": false
     },
     {
@@ -2047,20 +2131,6 @@
       "featured": false
     },
     {
-      "asin": "B01KEOVNHA",
-      "en_title": "NFL Green Bay Packers 8-Piece Classic Mini Pennant Décor Set",
-      "category": "Home",
-      "bullets": [
-        "Features 8 classic mini pennants",
-        "Showcases Green Bay Packers team pride",
-        "Great decorative set for fans"
-      ],
-      "created_at": "2026-12-09T06:01:23+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "B0000014J2",
       "en_title": "Sound Sun Pleasure",
       "category": "Outdoors",
@@ -2126,20 +2196,6 @@
         "Stylish and functional home furniture"
       ],
       "created_at": "2026-12-09T09:01:30+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B01JZWA9ZY",
-      "en_title": "3dRose Flag of Denmark Scandinavian Cross Mug, 11 oz",
-      "category": "Kitchen",
-      "bullets": [
-        "Classic 11 oz capacity ceramic mug",
-        "Features the Danish Scandinavian cross flag design",
-        "Great gift idea for Denmark enthusiasts"
-      ],
-      "created_at": "2026-12-09T06:01:23+00:00",
       "badge": "Price drop",
       "is_new": false,
       "featured": false
@@ -2411,48 +2467,6 @@
       "featured": false
     },
     {
-      "asin": "B01K6CK0QA",
-      "en_title": "Unique Loom Medici Collection Blue Area Rug (10' 6 x 16' 5)",
-      "category": "Home",
-      "bullets": [
-        "Spacious 10' 6 x 16' 5 size for large living areas",
-        "Stunning Medici Collection blue design",
-        "Currently on sale on Amazon"
-      ],
-      "created_at": "2026-12-09T06:01:23+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B01K50C5UM",
-      "en_title": "Strictly Briks Translucent Building Bricks Pack of 1008",
-      "category": "Toys & Games",
-      "bullets": [
-        "Pack includes 1008 translucent building bricks",
-        "Dimensions measure 10 by 2.5 by 13 inches",
-        "Compatible with major building brick brands"
-      ],
-      "created_at": "2026-12-09T06:01:23+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "0471102695",
-      "en_title": "Janice VanCleave's Rocks and Minerals Science Projects",
-      "category": "Toys & Games",
-      "bullets": [
-        "Engaging science project ideas for kids",
-        "Explore rocks and minerals practically",
-        "Great educational resource for students"
-      ],
-      "created_at": "2026-12-09T06:01:23+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
       "asin": "0520296958",
       "en_title": "How to Do Open Science",
       "category": "Office",
@@ -2546,20 +2560,6 @@
         "Designed for outdoor play"
       ],
       "created_at": "2026-12-09T12:01:30+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "asin": "B01J91EO2U",
-      "en_title": "FH Group Unique Fit Seat Cushion for Most Vehicles",
-      "category": "Automotive",
-      "bullets": [
-        "Designed to fit most cars, trucks, SUVs, and vans",
-        "Provides added comfort for your daily drive",
-        "Easy to install and maintain"
-      ],
-      "created_at": "2026-12-09T06:01:23+00:00",
       "badge": null,
       "is_new": false,
       "featured": false
