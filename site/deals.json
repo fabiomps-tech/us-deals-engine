@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-12T11:00-05:00",
+  "updated_et": "2026-12-12T13:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     100,
@@ -8,6 +8,186 @@
     87
   ],
   "deals": [
+    {
+      "n": 1532,
+      "asin": "B0HKR8FP97",
+      "en_title": "7.5 ft Prelit Snow Flocked Christmas Tree",
+      "category": "Home",
+      "bullets": [
+        "Stunning 7.5 foot prelit design",
+        "Beautiful snow flocked branches",
+        "On sale for a limited time"
+      ],
+      "created_at": "2026-12-12T18:01:31+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1533,
+      "asin": "B0HGRK7ZF4",
+      "en_title": "Marvmys Women's 2-Piece Ribbed Knit Button Down Lounge Set",
+      "category": "Fashion",
+      "bullets": [
+        "Cozy two-piece ribbed knit lounge set",
+        "Stylish button-down top design",
+        "Perfect for relaxing or sleeping"
+      ],
+      "created_at": "2026-12-12T18:01:31+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1531,
+      "asin": "B0HL5YGFN2",
+      "en_title": "Side Sleeper Pillow with Arm Hole for Neck & Shoulder Pain",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Features a special arm hole designed for side sleepers",
+        "Helps improve breathing and relieve neck and shoulder pain",
+        "Can also be used to help relieve knee pain"
+      ],
+      "created_at": "2026-12-12T18:01:29+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1530,
+      "asin": "B0DPMY4G37",
+      "en_title": "GRACE KARIN Women's Summer Floral Boho Dress",
+      "category": "Fashion",
+      "bullets": [
+        "Features a beautiful summer floral boho design",
+        "Available for a special discount with promo code at checkout",
+        "Perfect addition to your warm-weather wardrobe"
+      ],
+      "created_at": "2026-12-12T18:01:26+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1527,
+      "asin": "B0GKZDGNV8",
+      "en_title": "Scarlet Darkness Floral Corset Midi Dress with Pockets",
+      "category": "Fashion",
+      "bullets": [
+        "Features a flattering corset waist and split floral design",
+        "Includes convenient pockets for everyday wear",
+        "Use promo code TNM9BWNC at checkout for the deal"
+      ],
+      "created_at": "2026-12-12T18:01:25+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1528,
+      "asin": "B0BGWTVG8T",
+      "en_title": "Jousen Men's Lace-Up Oxford Dress Sneakers",
+      "category": "Fashion",
+      "bullets": [
+        "Available in sizes 8 through 14",
+        "Choice of various colors",
+        "Free shipping options available"
+      ],
+      "created_at": "2026-12-12T18:01:25+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1529,
+      "asin": "B0FXGM3B9B",
+      "en_title": "GRACE KARIN Womens Wrap Top Dressy Casual Fall Lace Top",
+      "category": "Fashion",
+      "bullets": [
+        "Features a stylish wrap design and delicate lace details",
+        "Versatile piece great for dressy casual fall outfits",
+        "Use the provided code at Amazon checkout for savings"
+      ],
+      "created_at": "2026-12-12T18:01:25+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "n": 1524,
+      "asin": "B0H36ZV7YP",
+      "en_title": "COCOMARTS Women's No Underwire Full Coverage Push Up Jelly Bra",
+      "category": "Fashion",
+      "bullets": [
+        "Wireless design for all-day comfort",
+        "Full coverage fit with push-up support",
+        "Soft jelly material for a smooth feel"
+      ],
+      "created_at": "2026-12-12T18:01:24+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "n": 1525,
+      "asin": "B0GRTVZX23",
+      "en_title": "COCOMARTS Seamless Push Up Jelly Bra",
+      "category": "Fashion",
+      "bullets": [
+        "No underwire design for all-day comfort",
+        "Seamless push-up support",
+        "Available at a special discount with code"
+      ],
+      "created_at": "2026-12-12T18:01:24+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "n": 1526,
+      "asin": "B0G3XKRM9N",
+      "en_title": "GRACE KARIN Women Business Casual Peplum Work Top",
+      "category": "Fashion",
+      "bullets": [
+        "Business casual peplum style",
+        "Great for work outfits",
+        "Available on Amazon"
+      ],
+      "created_at": "2026-12-12T18:01:24+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "n": 1522,
+      "asin": "B0DGJ736JM",
+      "en_title": "Apple Watch SE 2nd Gen GPS 40mm Smartwatch",
+      "category": "Tech",
+      "bullets": [
+        "Features a 40mm Midnight Case with a matching Sport Band",
+        "Built-in GPS for tracking distance, pace, and route",
+        "Essential fitness and health tracking capabilities"
+      ],
+      "created_at": "2026-12-12T18:01:14+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "n": 1521,
+      "asin": "B0GTXG8CSR",
+      "en_title": "OKD 70 Inch Modern Farmhouse TV Stand for TVs up to 80 Inch",
+      "category": "Home",
+      "bullets": [
+        "Fits televisions up to 80 inches",
+        "Modern farmhouse style in white",
+        "Free shipping included"
+      ],
+      "created_at": "2026-12-12T18:01:13+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
     {
       "n": 1519,
       "asin": "B0H1N16F15",
@@ -21,7 +201,7 @@
       "created_at": "2026-12-12T16:00:29+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1520,
@@ -36,7 +216,7 @@
       "created_at": "2026-12-12T16:00:29+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1518,
@@ -51,7 +231,7 @@
       "created_at": "2026-12-12T16:00:28+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1516,
@@ -66,7 +246,7 @@
       "created_at": "2026-12-12T16:00:24+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1514,
@@ -81,7 +261,7 @@
       "created_at": "2026-12-12T16:00:20+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1515,
@@ -96,7 +276,7 @@
       "created_at": "2026-12-12T16:00:20+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1513,
@@ -860,7 +1040,7 @@
       ],
       "created_at": "2026-12-11T18:01:33+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -875,7 +1055,7 @@
       ],
       "created_at": "2026-12-11T18:01:33+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -890,7 +1070,7 @@
       ],
       "created_at": "2026-12-11T18:01:33+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -905,7 +1085,7 @@
       ],
       "created_at": "2026-12-11T18:01:32+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -920,7 +1100,7 @@
       ],
       "created_at": "2026-12-11T18:01:29+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -935,7 +1115,7 @@
       ],
       "created_at": "2026-12-11T18:01:28+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -950,7 +1130,7 @@
       ],
       "created_at": "2026-12-11T18:01:27+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -965,7 +1145,7 @@
       ],
       "created_at": "2026-12-11T18:01:26+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -2824,186 +3004,6 @@
         "Contains 120 count per bottle"
       ],
       "created_at": "2026-12-07T13:44:28+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1047,
-      "asin": "B0H7HTT475",
-      "en_title": "Soft Chenille Non Slip Stair Treads 12-Pack",
-      "category": "Home",
-      "bullets": [
-        "Made with soft chenille material",
-        "Designed for wooden steps",
-        "Non-slip design for safety"
-      ],
-      "created_at": "2026-12-07T13:44:28+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1048,
-      "asin": "B0HCZDPJMF",
-      "en_title": "Stelle Women's Fleece Lined Wide Leg Sweatpants",
-      "category": "Fashion",
-      "bullets": [
-        "Cozy fleece-lined interior",
-        "Convenient side pockets",
-        "Comfortable high-waisted fit"
-      ],
-      "created_at": "2026-12-07T13:44:28+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1049,
-      "asin": "B0H9MBDDL8",
-      "en_title": "Belle Poque Women's Cropped Lightweight Wool Cardigan",
-      "category": "Fashion",
-      "bullets": [
-        "Lightweight wool material for comfortable wear",
-        "Stylish cropped silhouette perfect for layering",
-        "Special discount available with promo code 4VGSG1OU"
-      ],
-      "created_at": "2026-12-07T13:44:28+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1043,
-      "asin": "B0HD6T8XP8",
-      "en_title": "Rechargeable Magnetic Hand Warmers 2-Pack",
-      "category": "Outdoors",
-      "bullets": [
-        "Magnetic 2-pack design with 3 adjustable heat levels",
-        "Clear digital screen display with 6000mAh battery life",
-        "Portable pocket heaters perfect for camping and outdoor gifts"
-      ],
-      "created_at": "2026-12-07T13:44:26+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1022,
-      "asin": "B0DCZG33ZJ",
-      "en_title": "Amazon Basics 65W Fast Charging USB-C Nano GaN Wall Charger",
-      "category": "Tech",
-      "bullets": [
-        "Powerful 65W output for laptops, tablets, and phones",
-        "Compact Nano GaN technology for portable charging",
-        "Single-port PD 3.1 fast charging capability"
-      ],
-      "created_at": "2026-12-07T13:44:00+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1021,
-      "asin": "B0GFD9ZR7H",
-      "en_title": "PITAKA Ultra-Slim Edge Case for Samsung Galaxy S26 Ultra",
-      "category": "Tech",
-      "bullets": [
-        "Ultra-slim profile keeps your phone feeling lightweight",
-        "Precision-engineered fit for the Galaxy S26 Ultra",
-        "Sleek and stylish black and grey design"
-      ],
-      "created_at": "2026-12-07T13:43:45+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1019,
-      "asin": "B0C6SS643H",
-      "en_title": "SONGMICS 50-Pack Velvet Pants Hangers with Clips",
-      "category": "Home",
-      "bullets": [
-        "50-pack of velvet hangers with adjustable clips",
-        "Shipped and sold by Amazon with free shipping",
-        "About 52 cents per hanger for great value"
-      ],
-      "created_at": "2026-12-07T02:39:35+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 998,
-      "asin": "B01LZNGPY3",
-      "en_title": "Nintendo eShop Gift Card 10",
-      "category": "Toys & Games",
-      "bullets": [
-        "Digital code for fast email delivery",
-        "Redeemable on the Nintendo eShop",
-        "Great gift for gamers of all ages"
-      ],
-      "created_at": "2026-12-07T02:38:43+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 997,
-      "asin": "B0GVJDMDN6",
-      "en_title": "GIDEON 3-Outlet Voltage Protector Surge Protector",
-      "category": "Home",
-      "bullets": [
-        "3-outlet plug-in surge protector for appliances",
-        "120V 15A 1875W wall outlet capacity",
-        "Over and under voltage protection with delay timer"
-      ],
-      "created_at": "2026-12-06T20:41:24+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 996,
-      "asin": "B0CDRDK6MR",
-      "en_title": "Candle Warmer Lamp with Timer",
-      "category": "Home",
-      "bullets": [
-        "Features a built-in timer for convenience",
-        "Great Christmas gift option for women",
-        "Safely warms candles without an open flame"
-      ],
-      "created_at": "2026-12-06T20:41:20+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 975,
-      "asin": "B0GYPD639L",
-      "en_title": "AIRTOK AP2801 Air Purifier",
-      "category": "Home",
-      "bullets": [
-        "Covers rooms up to 2240 sq. ft in one hour",
-        "Equipped with a True HEPA filter",
-        "Includes a convenient AQI display"
-      ],
-      "created_at": "2026-12-06T20:40:48+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 973,
-      "asin": "B0GVYYS286",
-      "en_title": "Eraser 4K Ultra HD + Digital",
-      "category": "Tech",
-      "bullets": [
-        "Includes 4K Ultra HD and digital formats",
-        "Shipped free by Amazon",
-        "Sold by GRUV via Amazon"
-      ],
-      "created_at": "2026-12-06T12:08:29+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false
