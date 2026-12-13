@@ -1,12 +1,103 @@
 {
-  "updated_et": "2026-12-13T13:02-05:00",
+  "updated_et": "2026-12-13T16:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    231,
     210,
     120,
     100
   ],
   "deals": [
+    {
+      "n": 1599,
+      "asin": "B0DJX2HFZD",
+      "en_title": "Gaialoop Down Puffy Blanket 53x78 Light Gray",
+      "category": "Outdoors",
+      "bullets": [
+        "Filled with soft duck down for cozy warmth",
+        "Lightweight and portable for travel and camping",
+        "Generous 53 by 78 inch size in light gray"
+      ],
+      "created_at": "2026-12-13T21:01:33+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1598,
+      "asin": "B0GYP5F5VL",
+      "en_title": "XGIMI Elfin Flip 4K Portable Projector with Google TV",
+      "category": "Tech",
+      "bullets": [
+        "Stunning 4K visuals with 1600 ISO Lumens and RGB triple laser technology.",
+        "Immersive Harman Kardon sound for a complete cinematic experience.",
+        "Built-in Google TV with Wi-Fi and Bluetooth for seamless streaming."
+      ],
+      "created_at": "2026-12-13T21:01:32+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1597,
+      "asin": "B0GQBG2487",
+      "en_title": "Nathan QuickStart 15L Black",
+      "category": "Outdoors",
+      "bullets": [
+        "15L capacity for your gear",
+        "Sleek black design",
+        "Great outdoor deal available now"
+      ],
+      "created_at": "2026-12-13T21:01:25+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1595,
+      "asin": "B0CD15C641",
+      "en_title": "Meta Quest Elite Strap for Quest 3/3S",
+      "category": "Tech",
+      "bullets": [
+        "Compatible with Meta Quest 3 and Quest 3S",
+        "Version without a built-in battery",
+        "Eligible for free shipping on Amazon"
+      ],
+      "created_at": "2026-12-13T21:01:24+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1596,
+      "asin": "B0GQBP15DM",
+      "en_title": "Nathan QuickStart 15L Hydration Pack",
+      "category": "Outdoors",
+      "bullets": [
+        "15L capacity for gear and hydration",
+        "Indigo and reflective silver design",
+        "One size fits most comfortable fit"
+      ],
+      "created_at": "2026-12-13T21:01:24+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1594,
+      "asin": "B0FYHRBRG3",
+      "en_title": "Animal Crossing: New Horizons Nintendo Switch 2 Edition",
+      "category": "Tech",
+      "bullets": [
+        "Available for the Nintendo Switch 2 system",
+        "Popular life simulation gameplay",
+        "Free shipping included with Amazon"
+      ],
+      "created_at": "2026-12-13T21:01:00+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
     {
       "n": 1591,
       "asin": "B07B4P8DT8",
@@ -20,7 +111,7 @@
       "created_at": "2026-12-13T18:01:51+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1590,
@@ -35,7 +126,7 @@
       "created_at": "2026-12-13T18:01:47+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1589,
@@ -50,7 +141,7 @@
       "created_at": "2026-12-13T18:01:46+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1582,
@@ -65,7 +156,7 @@
       "created_at": "2026-12-13T18:01:44+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1583,
@@ -80,7 +171,7 @@
       "created_at": "2026-12-13T18:01:44+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1584,
@@ -95,7 +186,7 @@
       "created_at": "2026-12-13T18:01:44+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1587,
@@ -634,7 +725,7 @@
       ],
       "created_at": "2026-12-12T21:01:27+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -649,7 +740,7 @@
       ],
       "created_at": "2026-12-12T21:01:27+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -664,7 +755,7 @@
       ],
       "created_at": "2026-12-12T21:01:27+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -679,7 +770,7 @@
       ],
       "created_at": "2026-12-12T21:01:20+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -694,7 +785,7 @@
       ],
       "created_at": "2026-12-12T21:01:19+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -709,7 +800,7 @@
       ],
       "created_at": "2026-12-12T21:01:16+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -2913,96 +3004,6 @@
         "Features a protective hood for hiking"
       ],
       "created_at": "2026-12-09T15:02:20+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1337,
-      "asin": "B0FM1RXRMJ",
-      "en_title": "NAPRE S40 Cordless Percussion Massage Gun, 3 Angles, 6 Heads",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Features three adjustable angles for targeted muscle relief.",
-        "Includes six interchangeable massage heads for customized therapy.",
-        "Cordless design provides convenient, portable recovery anywhere."
-      ],
-      "created_at": "2026-12-09T15:02:20+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1335,
-      "asin": "B0HB9HC2MW",
-      "en_title": "Soothfeel Men's Fleece Lined Water-Resistant Winter Golf Pants",
-      "category": "Fashion",
-      "bullets": [
-        "Cozy fleece-lined thermal fabric for extra warmth",
-        "Water-resistant design keeps you dry in light rain",
-        "Perfect for golf or outdoor activities in cold weather"
-      ],
-      "created_at": "2026-12-09T15:02:14+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1334,
-      "asin": "B0HF8G8ZZV",
-      "en_title": "Men's Fleece Lined Crewneck Pullover Sweatshirt",
-      "category": "Fashion",
-      "bullets": [
-        "Soft fleece lining for ultimate warmth",
-        "Classic crewneck design for a timeless look",
-        "Comfortable regular fit perfect for layering"
-      ],
-      "created_at": "2026-12-09T15:02:03+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1333,
-      "asin": "B0FPZPB2LT",
-      "en_title": "12-Day Assorted Hot Cocoa Advent Calendar Gift Box",
-      "category": "Kitchen",
-      "bullets": [
-        "Features 12 days of delicious assorted hot cocoa flavors",
-        "Beautifully packaged in a premium Christmas gift box",
-        "Perfect way to count down the holidays with a cozy treat"
-      ],
-      "created_at": "2026-12-09T15:01:49+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1332,
-      "asin": "B0G2STSGW3",
-      "en_title": "LEGO Star Wars Gingerbread AT-AT Walker Building Set",
-      "category": "Toys & Games",
-      "bullets": [
-        "Festive holiday-themed Star Wars building set",
-        "Features a fun gingerbread-style AT-AT design",
-        "Includes 697 pieces for an engaging build experience"
-      ],
-      "created_at": "2026-12-09T15:01:08+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1331,
-      "asin": "B0DM5ZMT2T",
-      "en_title": "Zak Designs Sanrio Hello Kitty 19oz Stainless Steel Kids Water Bottle",
-      "category": "Kitchen",
-      "bullets": [
-        "Durable 19oz stainless steel construction",
-        "Features iconic Hello Kitty design",
-        "Perfect size for kids on the go"
-      ],
-      "created_at": "2026-12-09T12:01:31+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false
