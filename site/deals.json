@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-12T22:02-05:00",
+  "updated_et": "2026-12-13T01:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     120,
@@ -8,6 +8,51 @@
     90
   ],
   "deals": [
+    {
+      "n": 1559,
+      "asin": "B09R2CB61M",
+      "en_title": "Disney Little Mermaid Ariel Silver Plated Necklace",
+      "category": "Fashion",
+      "bullets": [
+        "Features Disney's beloved Ariel design",
+        "Silver plated finish for a classic look",
+        "Suitable for girls and women"
+      ],
+      "created_at": "2026-12-13T06:01:40+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1560,
+      "asin": "B0HTNBL1P1",
+      "en_title": "Ergonomic Memory Foam Wedge Body Pillow",
+      "category": "Home",
+      "bullets": [
+        "Features a 27-degree angle for the perfect supported position",
+        "Ergonomic contoured memory foam provides comfortable back support",
+        "Multi-functional design ideal for sleeping, reading, and massage"
+      ],
+      "created_at": "2026-12-13T06:01:40+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1558,
+      "asin": "B093CKHPKK",
+      "en_title": "Scott 1000 Trusted Clean Toilet Paper, 32 Rolls",
+      "category": "Home",
+      "bullets": [
+        "32 rolls with 1000 sheets per roll",
+        "Eligible for Subscribe & Save discounts",
+        "Clip the 25% off coupon for extra savings"
+      ],
+      "created_at": "2026-12-13T06:01:33+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
     {
       "n": 1555,
       "asin": "B06XK2M3H3",
@@ -66,7 +111,7 @@
       "created_at": "2026-12-13T03:01:04+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1549,
@@ -81,7 +126,7 @@
       "created_at": "2026-12-13T00:01:34+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1550,
@@ -96,7 +141,7 @@
       "created_at": "2026-12-13T00:01:34+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1548,
@@ -920,7 +965,7 @@
       ],
       "created_at": "2026-12-12T06:01:31+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -935,7 +980,7 @@
       ],
       "created_at": "2026-12-12T06:01:31+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -950,7 +995,7 @@
       ],
       "created_at": "2026-12-12T06:01:28+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -965,7 +1010,7 @@
       ],
       "created_at": "2026-12-12T06:01:26+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -980,7 +1025,7 @@
       ],
       "created_at": "2026-12-12T06:01:19+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -995,7 +1040,7 @@
       ],
       "created_at": "2026-12-12T06:00:43+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -2959,51 +3004,6 @@
         "Apply eCoupon 30BABORUI at checkout for savings"
       ],
       "created_at": "2026-12-08T18:02:05+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1130,
-      "asin": "B0995PV4W4",
-      "en_title": "Dazzle Bright 360 LED Christmas Net Lights",
-      "category": "Home",
-      "bullets": [
-        "Generous 12 feet by 5 feet net light size",
-        "Features 8 lighting modes for custom displays",
-        "Waterproof design with clear wire"
-      ],
-      "created_at": "2026-12-08T18:02:03+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1129,
-      "asin": "B002HX5JOU",
-      "en_title": "ROCKY Outback GORE-TEX Waterproof Hiker Boots",
-      "category": "Outdoors",
-      "bullets": [
-        "Durable leather construction for hiking or work",
-        "GORE-TEX waterproof membrane keeps feet dry",
-        "Reliable fit that runs true to size"
-      ],
-      "created_at": "2026-12-08T18:01:53+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1128,
-      "asin": "B0HS7NWH99",
-      "en_title": "MAOKOT 4FT Prelit Artificial Christmas Tree with 70 LED Lights",
-      "category": "Home",
-      "bullets": [
-        "Features 70 LED multicolor warm white lights with remote",
-        "Includes 216 PVC branches and a foldable base",
-        "Great for home, office, party, and holiday decor"
-      ],
-      "created_at": "2026-12-08T18:01:39+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false
