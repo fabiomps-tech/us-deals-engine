@@ -1,12 +1,101 @@
 {
-  "updated_et": "2026-12-13T04:02-05:00",
+  "updated_et": "2026-12-13T07:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     120,
-    100,
-    91
+    100
   ],
   "deals": [
+    {
+      "n": 1566,
+      "asin": "B0GZ4Z6QWM",
+      "en_title": "ACE COMBAT 8: WINGS OF THEVE for PS5 and Xbox Series X",
+      "category": "Toys & Games",
+      "bullets": [
+        "Available for PlayStation 5 and Xbox Series X",
+        "Comes with free shipping from Amazon",
+        "Experience thrilling flight combat action"
+      ],
+      "created_at": "2026-12-13T12:01:14+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1567,
+      "asin": "B0FFTKYKZC",
+      "en_title": "Turok Trilogy Bundle for PlayStation 5 or Nintendo Switch",
+      "category": "Toys & Games",
+      "bullets": [
+        "Experience the classic Turok trilogy in one convenient bundle.",
+        "Available for both PlayStation 5 and Nintendo Switch platforms.",
+        "Enjoy fast, free shipping options available through Amazon."
+      ],
+      "created_at": "2026-12-13T12:01:14+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1562,
+      "asin": "B0GWMJS55Y",
+      "en_title": "Swirise Cordless Air Pressure Leg Massager",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Cordless pair designed for easy muscle relaxation",
+        "Air pressure technology for soothing leg relief",
+        "Use promo code BGBU1F1O and clip on-page coupon"
+      ],
+      "created_at": "2026-12-13T12:01:13+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1563,
+      "asin": "B0FYR759TB",
+      "en_title": "Monster Hunter Stories 3: Twisted Reflection for Nintendo Switch 2",
+      "category": "Toys & Games",
+      "bullets": [
+        "Available for Nintendo Switch 2",
+        "Shipped with free shipping",
+        "Grab it on Amazon today"
+      ],
+      "created_at": "2026-12-13T12:01:13+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1564,
+      "asin": "B0BXB9N5CR",
+      "en_title": "Lies of P for PlayStation 5",
+      "category": "Toys & Games",
+      "bullets": [
+        "Experience thrilling action on PlayStation 5",
+        "Enjoy free shipping options available",
+        "Immersive gameplay and storyline"
+      ],
+      "created_at": "2026-12-13T12:01:13+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1565,
+      "asin": "B0CKZZ5BTR",
+      "en_title": "Apollo Justice: Ace Attorney Trilogy Nintendo Switch",
+      "category": "Toys & Games",
+      "bullets": [
+        "Includes three thrilling courtroom adventure games",
+        "Available for Nintendo Switch",
+        "Free shipping with Prime or on orders of $35 or more"
+      ],
+      "created_at": "2026-12-13T12:01:13+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
     {
       "n": 1561,
       "asin": "B0HGBLB4KR",
@@ -20,7 +109,7 @@
       "created_at": "2026-12-13T09:01:26+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1559,
@@ -35,7 +124,7 @@
       "created_at": "2026-12-13T06:01:40+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1560,
@@ -50,7 +139,7 @@
       "created_at": "2026-12-13T06:01:40+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1558,
@@ -65,7 +154,7 @@
       "created_at": "2026-12-13T06:01:33+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1555,
@@ -80,7 +169,7 @@
       "created_at": "2026-12-13T03:01:33+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1556,
@@ -95,7 +184,7 @@
       "created_at": "2026-12-13T03:01:33+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1553,
@@ -844,7 +933,7 @@
       ],
       "created_at": "2026-12-12T12:01:28+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -859,7 +948,7 @@
       ],
       "created_at": "2026-12-12T12:01:07+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -874,7 +963,7 @@
       ],
       "created_at": "2026-12-12T12:01:04+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -889,7 +978,7 @@
       ],
       "created_at": "2026-12-12T12:00:50+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -2913,96 +3002,6 @@
         "Suitable for both men and women"
       ],
       "created_at": "2026-12-08T21:01:09+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1159,
-      "asin": "B0HGRC7QPL",
-      "en_title": "Frcdaunrs Cozy Long Sleeve Matching Christmas Pajama Set for Couples",
-      "category": "Fashion",
-      "bullets": [
-        "Soft blend of 95% polyester and 5% spandex for comfort",
-        "Complete matching top and bottom set for couples",
-        "Convenient elastic waistband and chest for a perfect fit"
-      ],
-      "created_at": "2026-12-08T18:43:18+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1157,
-      "asin": "B0H4V5B3Z1",
-      "en_title": "Totatuit Velour Velvet 2-Piece V-Neck Sweatsuit",
-      "category": "Fashion",
-      "bullets": [
-        "95% polyester and 5% spandex blend",
-        "Soft everyday wear relaxed fit jogger outfit",
-        "Includes a V-neck long sleeve pullover and pants"
-      ],
-      "created_at": "2026-12-08T18:43:11+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1156,
-      "asin": "B0B768Z27Z",
-      "en_title": "HASAGEI Thermal Running Hat Men's Skull Cap",
-      "category": "Fashion",
-      "bullets": [
-        "Ideal thermal running hat for men",
-        "Works great as a cycling cap under a helmet",
-        "Classic black skull cap design"
-      ],
-      "created_at": "2026-12-08T18:43:02+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1155,
-      "asin": "B0H9RSNF6Z",
-      "en_title": "Soundcore by Anker Q31i Adaptive Noise Cancelling Headphones",
-      "category": "Tech",
-      "bullets": [
-        "Adaptive noise cancelling technology filters out distractions",
-        "Enjoy up to 50 hours of playtime with ANC enabled",
-        "High-resolution wireless audio with LDAC support"
-      ],
-      "created_at": "2026-12-08T18:43:00+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1154,
-      "asin": "B0H7JY92ZD",
-      "en_title": "Smart Drawing Robot for Kids with 100 Drawing Cards & Markers",
-      "category": "Toys & Games",
-      "bullets": [
-        "Interactive voice guide makes learning to draw fun and engaging",
-        "Includes 100 drawing cards for endless creative possibilities",
-        "Reusable drawing board design saves paper and reduces mess"
-      ],
-      "created_at": "2026-12-08T18:42:58+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1132,
-      "asin": "B08T5WPC53",
-      "en_title": "Ainope 2-Pack 6.6ft 60W Right Angle USB-C to USB-C Cables",
-      "category": "Tech",
-      "bullets": [
-        "2-pack of 6.6-foot USB-C to USB-C cables",
-        "Supports up to 60W fast charging",
-        "Convenient right-angle connector design"
-      ],
-      "created_at": "2026-12-08T18:42:18+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false
