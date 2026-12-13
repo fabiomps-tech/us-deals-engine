@@ -1,14 +1,73 @@
 {
-  "updated_et": "2026-12-12T19:02-05:00",
+  "updated_et": "2026-12-12T22:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     120,
     100,
     91,
-    90,
-    87
+    90
   ],
   "deals": [
+    {
+      "n": 1555,
+      "asin": "B06XK2M3H3",
+      "en_title": "Oral-B 3D White Manual Toothbrush 4-Pack",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Soft bristle manual toothbrushes for adults",
+        "Stain eraser design helps whiten teeth",
+        "Convenient 4-pack for daily use"
+      ],
+      "created_at": "2026-12-13T03:01:33+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1556,
+      "asin": "B08S8QNW2K",
+      "en_title": "Crest Plus Scope Active Fresh Toothpaste 8-Pack",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Includes eight 5.5oz tubes of toothpaste",
+        "Fights cavities and helps whiten teeth",
+        "Combines fluoride with Scope freshness"
+      ],
+      "created_at": "2026-12-13T03:01:33+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1553,
+      "asin": "B00SMS3KZO",
+      "en_title": "BLACK+DECKER 4-Slice Toaster",
+      "category": "Kitchen",
+      "bullets": [
+        "Features extra-wide slots for bagels and thick breads",
+        "Self-centering guides for even toasting",
+        "Available in a sleek black finish"
+      ],
+      "created_at": "2026-12-13T03:01:27+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1551,
+      "asin": "B0CGY4YRSJ",
+      "en_title": "LEGO Technic Mack LR Electric Garbage Truck 42167",
+      "category": "Toys & Games",
+      "bullets": [
+        "503-piece building set for kids and adults",
+        "Side-loading arm grabs, lifts, and tips the bin",
+        "Features working steering and authentic details"
+      ],
+      "created_at": "2026-12-13T03:01:04+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
     {
       "n": 1549,
       "asin": "B0CZW9KJ2V",
@@ -52,7 +111,7 @@
       "created_at": "2026-12-13T00:01:27+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1546,
@@ -67,7 +126,7 @@
       "created_at": "2026-12-13T00:01:25+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1547,
@@ -82,7 +141,7 @@
       "created_at": "2026-12-13T00:01:25+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1545,
@@ -97,7 +156,7 @@
       "created_at": "2026-12-13T00:01:23+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1543,
@@ -951,7 +1010,7 @@
       ],
       "created_at": "2026-12-12T03:01:35+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -966,7 +1025,7 @@
       ],
       "created_at": "2026-12-12T03:00:55+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -981,7 +1040,7 @@
       ],
       "created_at": "2026-12-12T03:00:48+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -996,7 +1055,7 @@
       ],
       "created_at": "2026-12-12T03:00:43+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -2945,66 +3004,6 @@
         "Great for home, office, party, and holiday decor"
       ],
       "created_at": "2026-12-08T18:01:39+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1107,
-      "asin": "B0DJTZ2ZYW",
-      "en_title": "Under Armour Men's Project Rock Rival Fleece Hoodie",
-      "category": "Fashion",
-      "bullets": [
-        "Project Rock collection design",
-        "Comfortable fleece material",
-        "Select sizes and colors available"
-      ],
-      "created_at": "2026-12-08T18:01:07+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1106,
-      "asin": "B0DD2WLP66",
-      "en_title": "GRACE KARIN Women's Hooded Warm Winter Fleece Lined Parka",
-      "category": "Fashion",
-      "bullets": [
-        "Fleece-lined design provides maximum warmth in winter",
-        "Fixed hood with stylish faux fur trim keeps out the cold",
-        "Long length parka style offers extra coverage"
-      ],
-      "created_at": "2026-12-08T15:02:13+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1105,
-      "asin": "B0FP5R9BDZ",
-      "en_title": "GoPro LIT Hero Lightweight 4K60 Waterproof Action Camera",
-      "category": "Tech",
-      "bullets": [
-        "Ultra HD 4K60 video and crisp 12MP photos",
-        "Lightweight and compact waterproof design",
-        "Built-in light for versatile shooting"
-      ],
-      "created_at": "2026-12-08T15:02:10+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1104,
-      "asin": "B0HMX3GPZJ",
-      "en_title": "Blue Corset Mini Dress with Tie-Shoulder Bows",
-      "category": "Fashion",
-      "bullets": [
-        "Corset-inspired silhouette for a flattering look",
-        "Cute tie-shoulder bows and ruched detailing",
-        "Perfect summer graduation sundress in blue XXL"
-      ],
-      "created_at": "2026-12-08T15:01:59+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false
