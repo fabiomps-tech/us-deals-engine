@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-12T16:01-05:00",
+  "updated_et": "2026-12-12T19:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     120,
@@ -9,6 +9,126 @@
     87
   ],
   "deals": [
+    {
+      "n": 1549,
+      "asin": "B0CZW9KJ2V",
+      "en_title": "Goliath Power Saber Energy Blade Green",
+      "category": "Toys & Games",
+      "bullets": [
+        "First ever automatic extending and retracting blade",
+        "Fun green energy blade design",
+        "Great action toy for kids"
+      ],
+      "created_at": "2026-12-13T00:01:34+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1550,
+      "asin": "B0HJ9YNK68",
+      "en_title": "STANLEY Flowstate Spring Bottle, 20 oz, Shadow Green",
+      "category": "Kitchen",
+      "bullets": [
+        "Capacity of 20 oz for your daily hydration needs",
+        "Features the Shadow Green Night Sky colorway",
+        "Equipped with the convenient Flowstate design"
+      ],
+      "created_at": "2026-12-13T00:01:34+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1548,
+      "asin": "B07X6VT5DX",
+      "en_title": "3-Pack Rubbermaid Brilliance Food Storage Containers",
+      "category": "Kitchen",
+      "bullets": [
+        "BPA-free food storage containers with lids and trays",
+        "Airtight design helps keep food fresh",
+        "Convenient 3-pack includes 6 total pieces"
+      ],
+      "created_at": "2026-12-13T00:01:27+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1546,
+      "asin": "B07XGMP5D2",
+      "en_title": "Kit Kat Big Kat Milk Chocolate Wafer Candy Bars, 24 Ct",
+      "category": "Kitchen",
+      "bullets": [
+        "Includes 24 individual 1.5 oz candy bars",
+        "Crispy wafer candy bars coated in milk chocolate",
+        "Bulk packed for parties, concessions, and resale"
+      ],
+      "created_at": "2026-12-13T00:01:25+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1547,
+      "asin": "B0B4N2T7GL",
+      "en_title": "Fitbit Sense 2 Health and Fitness Smartwatch",
+      "category": "Tech",
+      "bullets": [
+        "Includes stress and sleep management tools",
+        "Features ECG app, SpO2, and 24/7 heart rate tracking",
+        "Comes with a 3-month Google Health Premium membership"
+      ],
+      "created_at": "2026-12-13T00:01:25+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1545,
+      "asin": "B0H4JDF55F",
+      "en_title": "165W GaN Charger Station 6-Port USB C Desktop Fast Charger",
+      "category": "Tech",
+      "bullets": [
+        "165W total power to charge up to 6 devices simultaneously",
+        "Features 3 USB-C ports up to 40W each for fast charging",
+        "Includes 3 USB-A ports up to 15W each for added versatility"
+      ],
+      "created_at": "2026-12-13T00:01:23+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1543,
+      "asin": "B0BW2LVJ4P",
+      "en_title": "Sonos Era 100 Smart Speaker",
+      "category": "Tech",
+      "bullets": [
+        "Available in classic black or white color options",
+        "On sale now through Amazon",
+        "Delivers rich and immersive sound"
+      ],
+      "created_at": "2026-12-13T00:01:22+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "n": 1542,
+      "asin": "B0DTBZJLLZ",
+      "en_title": "DC Comics Batman Ninja Strike 6-Inch 3-Pack Action Figures",
+      "category": "Toys & Games",
+      "bullets": [
+        "Includes three 6-inch action figures: Batman, The Joker, and Robin",
+        "Features epic ninja-themed designs for imaginative play",
+        "Perfect set for bringing favorite DC Super Heroes to life"
+      ],
+      "created_at": "2026-12-13T00:01:20+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
     {
       "n": 1539,
       "asin": "B0GXLLC1W7",
@@ -22,7 +142,7 @@
       "created_at": "2026-12-12T21:01:27+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1540,
@@ -37,7 +157,7 @@
       "created_at": "2026-12-12T21:01:27+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1541,
@@ -52,7 +172,7 @@
       "created_at": "2026-12-12T21:01:27+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1538,
@@ -67,7 +187,7 @@
       "created_at": "2026-12-12T21:01:20+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1537,
@@ -82,7 +202,7 @@
       "created_at": "2026-12-12T21:01:19+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1536,
@@ -97,7 +217,7 @@
       "created_at": "2026-12-12T21:01:16+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1532,
@@ -891,7 +1011,7 @@
       ],
       "created_at": "2026-12-12T00:01:30+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -906,7 +1026,7 @@
       ],
       "created_at": "2026-12-12T00:01:17+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -921,7 +1041,7 @@
       ],
       "created_at": "2026-12-12T00:01:14+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -936,7 +1056,7 @@
       ],
       "created_at": "2026-12-12T00:00:45+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -951,7 +1071,7 @@
       ],
       "created_at": "2026-12-11T23:41:51+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -966,7 +1086,7 @@
       ],
       "created_at": "2026-12-11T23:41:40+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -2885,126 +3005,6 @@
         "Perfect summer graduation sundress in blue XXL"
       ],
       "created_at": "2026-12-08T15:01:59+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1103,
-      "asin": "B0HPBDM8C1",
-      "en_title": "Vesgantti 142\" 7-Seater Large Boneless Modular Couch",
-      "category": "Home",
-      "bullets": [
-        "Spacious 142-inch 7-seater modular design",
-        "Comfy boneless style seating for living rooms",
-        "Save 56% off with promo code BK00HNOL"
-      ],
-      "created_at": "2026-12-08T15:01:52+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1102,
-      "asin": "B0HTJ8R71W",
-      "en_title": "Vesgantti 118\" Boneless Corduroy Sofa",
-      "category": "Home",
-      "bullets": [
-        "Features a spacious 26-inch deep seat for ultimate comfort",
-        "Measures 80 inches wide with a stylish camel corduroy design",
-        "Save 50 percent off using the promo code at checkout"
-      ],
-      "created_at": "2026-12-08T15:01:49+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1101,
-      "asin": "B09Q59321N",
-      "en_title": "Tribit StormBox Micro 2 Portable Speaker",
-      "category": "Tech",
-      "bullets": [
-        "Best-bang-for-the-buck portable speaker",
-        "Great for bikes and outdoor activities",
-        "Popular choice featured across Reddit"
-      ],
-      "created_at": "2026-12-08T15:01:47+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1079,
-      "asin": "B0CP5RKPKH",
-      "en_title": "BTFBM Women Casual Striped Midi Dress",
-      "category": "Fashion",
-      "bullets": [
-        "Features a stylish striped midi design with decorative buttons",
-        "Made with a comfortable ribbed knit fabric for summer wear",
-        "Short sleeve style perfect for parties and casual outings"
-      ],
-      "created_at": "2026-12-08T04:29:05+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1080,
-      "asin": "B0F7SYV4YS",
-      "en_title": "Naturium Jumbo Multi-Peptide Advanced Face Serum, 2 oz",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Targets face, neck, and chest areas",
-        "Promotes smoother and firmer-looking skin",
-        "Formulated with Ferulic Acid and Shea Butter"
-      ],
-      "created_at": "2026-12-08T04:29:05+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1077,
-      "asin": "B0HNZPWJCX",
-      "en_title": "Ekouaer Women's Silk Pajama Set with Tie Knot Tank Top",
-      "category": "Fashion",
-      "bullets": [
-        "Soft silk pajama set featuring a stylish bow tie knot tank top.",
-        "Includes matching comfortable pajama pants for complete sleepwear.",
-        "Double savings available with clip coupon and promo code at checkout."
-      ],
-      "created_at": "2026-12-08T04:29:03+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1075,
-      "asin": "B0C69BVWGB",
-      "en_title": "llano V12 Gaming Laptop Cooling Pad",
-      "category": "Tech",
-      "bullets": [
-        "Equipped with a 5.5-inch turbofan for effective cooling",
-        "Features an airtight pressure chamber design",
-        "Fits laptops ranging from 15.6 to 19 inches"
-      ],
-      "created_at": "2026-12-08T04:28:57+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1054,
-      "asin": "B0G473B31P",
-      "en_title": "3-Pack IHU Boys' Woven Plaid PJs Lounge Bottoms",
-      "category": "Fashion",
-      "bullets": [
-        "Soft breathable cotton woven fabric for all seasons",
-        "Comfortable elastic waist with adjustable drawstring",
-        "Convenient pockets and classic plaid pattern"
-      ],
-      "created_at": "2026-12-08T04:28:53+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false
