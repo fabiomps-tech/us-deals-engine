@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-13T10:02-05:00",
+  "updated_et": "2026-12-13T13:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     210,
@@ -7,6 +7,171 @@
     100
   ],
   "deals": [
+    {
+      "n": 1591,
+      "asin": "B07B4P8DT8",
+      "en_title": "Oakley Men's Flak 2.0 XL Rectangular Sunglasses",
+      "category": "Fashion",
+      "bullets": [
+        "Featured from Sunglass Hut via Amazon",
+        "Designed with a 59 mm rectangular lens",
+        "Versatile style suitable for men and women"
+      ],
+      "created_at": "2026-12-13T18:01:51+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1590,
+      "asin": "B07W9G64V9",
+      "en_title": "Power Your Fun Robo Pets Unicorn Toy",
+      "category": "Toys & Games",
+      "bullets": [
+        "Interactive hand motion gestures and remote control",
+        "STEM programmable treats and walking functions",
+        "Delightful dancing robot unicorn in pink"
+      ],
+      "created_at": "2026-12-13T18:01:47+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1589,
+      "asin": "B0HHN54F7F",
+      "en_title": "Kids UV Toothbrush Sanitizer Holder",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Equipped with an 1800 mAh rechargeable battery",
+        "Wall-mounted design fits most size toothbrushes",
+        "Features air drying and a 2m30s countdown function"
+      ],
+      "created_at": "2026-12-13T18:01:46+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1582,
+      "asin": "B0G2M7V1SM",
+      "en_title": "JUKAMO Mom Birthday Christmas Gift Blanket 60x50 Inch",
+      "category": "Home",
+      "bullets": [
+        "Soft thoughtful throw blanket measuring 60x50 inches",
+        "Great gift idea for mom from daughter for multiple occasions",
+        "Perfect for Christmas, Mother's Day, birthdays, and more"
+      ],
+      "created_at": "2026-12-13T18:01:44+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1583,
+      "asin": "B0DPNFM7W8",
+      "en_title": "Hiboy S2 SE Electric Scooter",
+      "category": "Tech",
+      "bullets": [
+        "Equipped with a powerful 430W peak motor",
+        "Reaches speeds up to 19 MPH for quick commutes",
+        "Offers a 17-mile range on a single charge"
+      ],
+      "created_at": "2026-12-13T18:01:44+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1584,
+      "asin": "B0HHLGVDKL",
+      "en_title": "Tree Coasters Set of 5 with Stand Wooden Trivets",
+      "category": "Kitchen",
+      "bullets": [
+        "Includes a set of 5 foldable heat-resistant wooden trivets",
+        "Comes with a convenient stand for easy storage",
+        "Great for hot dishes, pots, and pans plus holiday decor"
+      ],
+      "created_at": "2026-12-13T18:01:44+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1587,
+      "asin": "B0009KMXWY",
+      "en_title": "Wilson Evolution Basketball",
+      "category": "Outdoors",
+      "bullets": [
+        "Wilson Evolution basketball model",
+        "On sale now on Amazon",
+        "Popular choice for basketball players"
+      ],
+      "created_at": "2026-12-13T18:01:44+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "n": 1588,
+      "asin": "B0GZPGQRNC",
+      "en_title": "Kids Electric Train Set with Storage Bag 103 PCS",
+      "category": "Toys & Games",
+      "bullets": [
+        "103-piece set includes gravity-defying car toy and traffic signs",
+        "Fun track building blocks toy designed for boys and girls",
+        "Comes with a convenient storage bag for easy cleanup"
+      ],
+      "created_at": "2026-12-13T18:01:44+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "n": 1581,
+      "asin": "B0F3MMK1J4",
+      "en_title": "AOC 16\" Portable Monitor FHD 60Hz Ultra Slim",
+      "category": "Tech",
+      "bullets": [
+        "1920x1080 Full HD resolution for crisp visuals",
+        "Ultra slim design with included smart cover",
+        "Convenient USB-C connectivity for easy setup"
+      ],
+      "created_at": "2026-12-13T18:01:41+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "n": 1580,
+      "asin": "B0DHLLH5Q7",
+      "en_title": "Wilson GST SpeedSkin Football Official Size",
+      "category": "Outdoors",
+      "bullets": [
+        "Official size Wilson GST SpeedSkin football",
+        "Free shipping included with Amazon",
+        "Great price drop compared to recent months"
+      ],
+      "created_at": "2026-12-13T18:01:40+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "n": 1578,
+      "asin": "B0F65YTY6B",
+      "en_title": "Puyo Puyo Tetris 2S for Nintendo Switch 2",
+      "category": "Toys & Games",
+      "bullets": [
+        "Game-Key Card edition for Nintendo Switch 2",
+        "Combine two iconic puzzle games in one title",
+        "Free shipping with Prime or on orders of $35 or more"
+      ],
+      "created_at": "2026-12-13T18:01:25+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
     {
       "n": 1576,
       "asin": "B0099HD3YA",
@@ -20,7 +185,7 @@
       "created_at": "2026-12-13T15:01:45+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1573,
@@ -35,7 +200,7 @@
       "created_at": "2026-12-13T15:01:41+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1574,
@@ -50,7 +215,7 @@
       "created_at": "2026-12-13T15:01:41+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1575,
@@ -65,7 +230,7 @@
       "created_at": "2026-12-13T15:01:41+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1572,
@@ -80,7 +245,7 @@
       "created_at": "2026-12-13T15:01:38+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1571,
@@ -95,7 +260,7 @@
       "created_at": "2026-12-13T15:01:37+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1570,
@@ -559,7 +724,7 @@
       ],
       "created_at": "2026-12-12T18:01:31+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -574,7 +739,7 @@
       ],
       "created_at": "2026-12-12T18:01:31+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -589,7 +754,7 @@
       ],
       "created_at": "2026-12-12T18:01:29+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -604,7 +769,7 @@
       ],
       "created_at": "2026-12-12T18:01:26+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -619,7 +784,7 @@
       ],
       "created_at": "2026-12-12T18:01:25+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -634,7 +799,7 @@
       ],
       "created_at": "2026-12-12T18:01:25+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -649,7 +814,7 @@
       ],
       "created_at": "2026-12-12T18:01:25+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -664,7 +829,7 @@
       ],
       "created_at": "2026-12-12T18:01:24+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -679,7 +844,7 @@
       ],
       "created_at": "2026-12-12T18:01:24+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -694,7 +859,7 @@
       ],
       "created_at": "2026-12-12T18:01:24+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -709,7 +874,7 @@
       ],
       "created_at": "2026-12-12T18:01:14+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -724,7 +889,7 @@
       ],
       "created_at": "2026-12-12T18:01:13+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -739,7 +904,7 @@
       ],
       "created_at": "2026-12-12T16:00:29+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -754,7 +919,7 @@
       ],
       "created_at": "2026-12-12T16:00:29+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -769,7 +934,7 @@
       ],
       "created_at": "2026-12-12T16:00:28+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -784,7 +949,7 @@
       ],
       "created_at": "2026-12-12T16:00:24+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -799,7 +964,7 @@
       ],
       "created_at": "2026-12-12T16:00:20+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -814,7 +979,7 @@
       ],
       "created_at": "2026-12-12T16:00:20+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -829,7 +994,7 @@
       ],
       "created_at": "2026-12-12T16:00:19+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -2838,171 +3003,6 @@
         "Perfect size for kids on the go"
       ],
       "created_at": "2026-12-09T12:01:31+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1309,
-      "asin": "B0C8KJJPKF",
-      "en_title": "Oakley Thermonuclear Protection Shell Jacket",
-      "category": "Fashion",
-      "bullets": [
-        "Amber Yellow and Blackout colorway",
-        "Medium size available at this price",
-        "Iconic throwback Thursday design"
-      ],
-      "created_at": "2026-12-09T09:02:15+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1288,
-      "asin": "B0FYK376DT",
-      "en_title": "LEGO Minifigures 100-Piece Puzzle Set 6-Pack",
-      "category": "Toys & Games",
-      "bullets": [
-        "Includes six build and swap character puzzles",
-        "Designed for puzzle fans ages 6 and up",
-        "Eligible for free shipping with Amazon Prime"
-      ],
-      "created_at": "2026-12-09T09:00:58+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1261,
-      "asin": "B0B9MTW1MH",
-      "en_title": "Merach Q1S Magnetic Indoor Rowing Machine",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Magnetic resistance for smooth indoor rowing workouts",
-        "Promo code ILEKCLJ2 available at checkout",
-        "Free shipping included with your order"
-      ],
-      "created_at": "2026-12-09T06:00:56+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1259,
-      "asin": "B0GMKR3PJ7",
-      "en_title": "Aura Digital HD Picture Frame 10 inch Carver Black Mat",
-      "category": "Tech",
-      "bullets": [
-        "Features a 10-inch display for your favorite memories",
-        "Carver Black Mat design fits nicely in any home decor",
-        "Makes a great digital photo frame for gifting"
-      ],
-      "created_at": "2026-12-09T05:54:47+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1260,
-      "asin": "B0D1VZ9SQ4",
-      "en_title": "Shark Steam & Scrub Steam Mop",
-      "category": "Home",
-      "bullets": [
-        "Features Steam Blaster Technology",
-        "Includes three distinct steam modes",
-        "Equipped with bright LED headlights"
-      ],
-      "created_at": "2026-12-09T05:54:47+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1258,
-      "asin": "B0F6723TF4",
-      "en_title": "Garmin Instinct 3 Tactical Solar 50mm Black",
-      "category": "Tech",
-      "bullets": [
-        "50mm rugged tactical design",
-        "Solar charging capability",
-        "Available in sleek black"
-      ],
-      "created_at": "2026-12-09T05:54:38+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1257,
-      "asin": "B0DD5ZZR6S",
-      "en_title": "Garmin fēnix 8 Solar Sapphire 47mm Titanium",
-      "category": "Tech",
-      "bullets": [
-        "Features a durable 47mm titanium design",
-        "Equipped with solar charging and sapphire lens",
-        "Striking Amp Yellow and Graphite colorway"
-      ],
-      "created_at": "2026-12-09T05:54:24+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1255,
-      "asin": "B0DJVQG5H8",
-      "en_title": "XPPen Artist 15.6 Pro V2 Drawing Tablet",
-      "category": "Tech",
-      "bullets": [
-        "Features a full-laminated anti-glare glass screen",
-        "Comes with an adjustable stand and 8 shortcut keys",
-        "Compatible with PC, Mac, Linux, and Android"
-      ],
-      "created_at": "2026-12-09T05:54:21+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1256,
-      "asin": "B0BRNWSVTV",
-      "en_title": "KitchenAid 7 Quart Bowl-Lift Stand Mixer with Accessories",
-      "category": "Kitchen",
-      "bullets": [
-        "Features a spacious 7 quart capacity for large batches",
-        "Bowl-lift design provides sturdy support for heavy mixing",
-        "Comes equipped with included accessories"
-      ],
-      "created_at": "2026-12-09T05:54:21+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1233,
-      "asin": "B0FL2YK8SR",
-      "en_title": "Converse Unisex Adult Chuck Relaxed Cap",
-      "category": "Fashion",
-      "bullets": [
-        "Classic Converse branding detail",
-        "Relaxed, comfortable fit",
-        "Versatile everyday style"
-      ],
-      "created_at": "2026-12-09T03:01:39+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1232,
-      "asin": "B07TKNGMJW",
-      "en_title": "The Addams Family / Addams Family Values Blu-ray Collection",
-      "category": "Toys & Games",
-      "bullets": [
-        "Includes two classic Addams Family movies",
-        "Brand new Blu-ray movie collection",
-        "Great option if you are tired of waiting for streaming"
-      ],
-      "created_at": "2026-12-09T03:01:37+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false
