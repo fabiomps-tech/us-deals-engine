@@ -1,11 +1,132 @@
 {
-  "updated_et": "2026-12-13T07:02-05:00",
+  "updated_et": "2026-12-13T10:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    210,
     120,
     100
   ],
   "deals": [
+    {
+      "n": 1576,
+      "asin": "B0099HD3YA",
+      "en_title": "Nespresso Original Variety Pack 50-Count Espresso Pods",
+      "category": "Kitchen",
+      "bullets": [
+        "Mixed roast variety pack of 50 espresso pods",
+        "Compatible with Nespresso Original line machines",
+        "Eligible for Subscribe and Save discounts for select customers"
+      ],
+      "created_at": "2026-12-13T15:01:45+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1573,
+      "asin": "B0H44FTSD7",
+      "en_title": "Hotel Diffuser Oil Refill 250ml",
+      "category": "Home",
+      "bullets": [
+        "250 ml (8.45 fl oz) aromatherapy essential oil",
+        "Features refreshing lemon, lavender, and wood notes",
+        "Ideal for ultrasonic and waterless diffusers"
+      ],
+      "created_at": "2026-12-13T15:01:41+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1574,
+      "asin": "B0DD35MGT1",
+      "en_title": "Sensodyne Pronamel Intensive Enamel Repair Toothpaste 3.4 Oz 4-Pack",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Comes in a convenient 4-pack of 3.4 oz tubes",
+        "Extra Fresh flavor leaves your mouth feeling clean",
+        "Designed specifically for sensitive teeth"
+      ],
+      "created_at": "2026-12-13T15:01:41+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1575,
+      "asin": "B0HHF9QRKY",
+      "en_title": "EZVALO Battery Operated Wall Sconces 2-Pack",
+      "category": "Home",
+      "bullets": [
+        "Large 10,000mAh rechargeable battery",
+        "Warm light and vibrant RGB options",
+        "Easy adhesive mount with remote control"
+      ],
+      "created_at": "2026-12-13T15:01:41+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1572,
+      "asin": "B0FQ9QLQ5Z",
+      "en_title": "Dracutum AA & AAA Lithium Rechargeable Battery Set with Charger",
+      "category": "Tech",
+      "bullets": [
+        "Includes 4 AA and 4 AAA rechargeable lithium batteries plus a charger",
+        "Supports 3-hour fast charging for quick power-ups",
+        "Rated for over 2000 recharge cycles for long-term use"
+      ],
+      "created_at": "2026-12-13T15:01:38+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1571,
+      "asin": "B0FVKRY2DD",
+      "en_title": "Red Light Panel 78 Dual Chip Therapy Lamp",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Features 660nm and 850nm dual chip wavelengths",
+        "Includes a 360-degree swivel stand",
+        "Convenient remote control and timer included"
+      ],
+      "created_at": "2026-12-13T15:01:37+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1570,
+      "asin": "B0FH57WQVF",
+      "en_title": "1000X Handheld Digital Microscope for Kids STEM Educational Toy",
+      "category": "Toys & Games",
+      "bullets": [
+        "High-magnification 1000X zoom for detailed scientific discovery",
+        "Built-in 2.4-inch screen with 4K photo and video capabilities",
+        "Portable handheld design perfect for curious kids and outdoor exploration"
+      ],
+      "created_at": "2026-12-13T15:01:36+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
+    {
+      "n": 1569,
+      "asin": "B0F8TYYLBG",
+      "en_title": "Galaxy Projector & White Noise Machine",
+      "category": "Home",
+      "bullets": [
+        "Features 28 soothing sounds to help you sleep",
+        "Solar system space planetarium night light",
+        "Great room decor for bedrooms"
+      ],
+      "created_at": "2026-12-13T15:01:35+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false
+    },
     {
       "n": 1566,
       "asin": "B0GZ4Z6QWM",
@@ -19,7 +140,7 @@
       "created_at": "2026-12-13T12:01:14+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1567,
@@ -34,7 +155,7 @@
       "created_at": "2026-12-13T12:01:14+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1562,
@@ -49,7 +170,7 @@
       "created_at": "2026-12-13T12:01:13+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1563,
@@ -64,7 +185,7 @@
       "created_at": "2026-12-13T12:01:13+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1564,
@@ -79,7 +200,7 @@
       "created_at": "2026-12-13T12:01:13+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1565,
@@ -94,7 +215,7 @@
       "created_at": "2026-12-13T12:01:13+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1561,
@@ -723,7 +844,7 @@
       ],
       "created_at": "2026-12-12T15:01:11+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -738,7 +859,7 @@
       ],
       "created_at": "2026-12-12T14:54:26+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -753,7 +874,7 @@
       ],
       "created_at": "2026-12-12T14:54:24+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -768,7 +889,7 @@
       ],
       "created_at": "2026-12-12T14:54:23+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -783,7 +904,7 @@
       ],
       "created_at": "2026-12-12T14:54:21+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -798,7 +919,7 @@
       ],
       "created_at": "2026-12-12T14:54:20+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -813,7 +934,7 @@
       ],
       "created_at": "2026-12-12T14:54:20+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -828,7 +949,7 @@
       ],
       "created_at": "2026-12-12T14:54:18+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -843,7 +964,7 @@
       ],
       "created_at": "2026-12-12T14:54:15+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -858,7 +979,7 @@
       ],
       "created_at": "2026-12-12T14:54:15+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -873,7 +994,7 @@
       ],
       "created_at": "2026-12-12T14:54:13+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -888,7 +1009,7 @@
       ],
       "created_at": "2026-12-12T14:54:03+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -903,7 +1024,7 @@
       ],
       "created_at": "2026-12-12T14:53:49+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -918,7 +1039,7 @@
       ],
       "created_at": "2026-12-12T14:53:48+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -2882,126 +3003,6 @@
         "Great option if you are tired of waiting for streaming"
       ],
       "created_at": "2026-12-09T03:01:37+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1191,
-      "asin": "B0GY61ZPM2",
-      "en_title": "Gold Bond Cherry Crush Hydrating Gel Cream Body Lotion 14 oz",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Juicy Cherry Crush Scent",
-        "24-hour hydrating body lotion",
-        "Generous 14 oz bottle size"
-      ],
-      "created_at": "2026-12-09T00:01:16+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1190,
-      "asin": "B0GGPBR4YP",
-      "en_title": "2-Pk Smile Station MagSafe 25W Wireless Charger for Apple",
-      "category": "Tech",
-      "bullets": [
-        "Comes in a convenient 2-pack for travel and bedside use",
-        "Magnetic fast charging pad compatible with various iPhone models",
-        "Slim and portable design for easy on-the-go charging"
-      ],
-      "created_at": "2026-12-09T00:01:08+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1189,
-      "asin": "B0HG1KC6Q8",
-      "en_title": "Loovoo Women's Lightweight Moisture Wicking Athletic Jacket",
-      "category": "Fashion",
-      "bullets": [
-        "Lightweight, moisture-wicking fabric for comfort",
-        "Features a zip-up stand collar and practical side pockets",
-        "Designed for workouts, hiking, and outdoor sun protection"
-      ],
-      "created_at": "2026-12-08T21:01:54+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1187,
-      "asin": "B0HDRWMXD4",
-      "en_title": "Soothfeel Men's Straight Leg Lounge Cotton Sweatpants",
-      "category": "Fashion",
-      "bullets": [
-        "Features convenient zipper pockets for secure storage",
-        "Soft cotton material ideal for lounging, yoga, and athletics",
-        "Includes an adjustable drawstring for a comfortable fit"
-      ],
-      "created_at": "2026-12-08T21:01:47+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1185,
-      "asin": "B0F79PMNBR",
-      "en_title": "OLLY Calm Body Wash Eucalyptus Amber 17oz",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Infused with soothing eucalyptus and amber scent",
-        "Formulated with hydrating hyaluronic acid",
-        "Generous 17oz size for daily use"
-      ],
-      "created_at": "2026-12-08T21:01:31+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1184,
-      "asin": "B0BW2923K7",
-      "en_title": "Melissa & Doug Race Around the World Floor Puzzle",
-      "category": "Toys & Games",
-      "bullets": [
-        "48-piece educational floor puzzle",
-        "Features a colorful race around the world design",
-        "Engaging activity for kids"
-      ],
-      "created_at": "2026-12-08T21:01:30+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1183,
-      "asin": "B0GYW192NR",
-      "en_title": "JOYROOM Magnetic Fast Charging Desk Dock Stand for Apple Watch",
-      "category": "Tech",
-      "bullets": [
-        "Compatible with a wide range of Apple Watch models",
-        "Magnetic fast charging desk dock design",
-        "Sleek black finish for any desk or nightstand"
-      ],
-      "created_at": "2026-12-08T21:01:28+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1161,
-      "asin": "B0FKS3XVC2",
-      "en_title": "Yaniky Fleece Lined Thick Knit Winter Beanie",
-      "category": "Fashion",
-      "bullets": [
-        "Supersoft and itch-free fabric for sensitive skin",
-        "Thick knit windproof design built for adventure",
-        "Suitable for both men and women"
-      ],
-      "created_at": "2026-12-08T21:01:09+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false
