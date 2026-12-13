@@ -1,13 +1,27 @@
 {
-  "updated_et": "2026-12-13T01:02-05:00",
+  "updated_et": "2026-12-13T04:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     120,
     100,
-    91,
-    90
+    91
   ],
   "deals": [
+    {
+      "n": 1561,
+      "asin": "B0HGBLB4KR",
+      "en_title": "Ninja TotalCrush Blender Professional Duo with Auto-iQ",
+      "category": "Kitchen",
+      "bullets": [
+        "Features intelligent Auto-iQ preset programs for perfect results",
+        "Professional-grade power crushes ice and frozen ingredients in seconds",
+        "Includes both a large pitcher and personal-sized blending cups"
+      ],
+      "created_at": "2026-12-13T09:01:26+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
     {
       "n": 1559,
       "asin": "B09R2CB61M",
@@ -96,7 +110,7 @@
       "created_at": "2026-12-13T03:01:27+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1551,
@@ -890,7 +904,7 @@
       ],
       "created_at": "2026-12-12T09:01:12+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -905,7 +919,7 @@
       ],
       "created_at": "2026-12-12T09:01:08+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -920,7 +934,7 @@
       ],
       "created_at": "2026-12-12T09:01:07+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -935,7 +949,7 @@
       ],
       "created_at": "2026-12-12T09:01:05+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -950,7 +964,7 @@
       ],
       "created_at": "2026-12-12T09:01:05+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -2994,16 +3008,31 @@
       "featured": false
     },
     {
-      "n": 1131,
-      "asin": "B0CGLMQNS9",
-      "en_title": "BABORUI Money Surprise Box with Confetti Explosion",
+      "n": 232,
+      "asin": "B0CJ4KF5J7",
+      "en_title": "Unicorn Overlord for PlayStation 5",
       "category": "Toys & Games",
       "bullets": [
-        "Features an exciting confetti explosion for cash gifts",
-        "Ideal Christmas gift box choice for friends and family",
-        "Apply eCoupon 30BABORUI at checkout for savings"
+        "Experience Unicorn Overlord on PlayStation 5",
+        "Immerse yourself in tactical RPG gameplay",
+        "Add this title to your PS5 game collection"
       ],
-      "created_at": "2026-12-08T18:02:05+00:00",
+      "created_at": "2026-12-01T12:02:23+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "n": 210,
+      "asin": "B08KRDN585",
+      "en_title": "Baby Shark 6 Bin Toy Storage Organizer",
+      "category": "Toys & Games",
+      "bullets": [
+        "Features fun Baby Shark graphics",
+        "Includes six fabric storage bins",
+        "Helps keep playrooms organized"
+      ],
+      "created_at": "2026-12-01T08:36:21+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false
@@ -3064,6 +3093,21 @@
         "Designed for kids ages 4 and up"
       ],
       "created_at": "2026-11-29T17:54:49+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false
+    },
+    {
+      "n": 231,
+      "asin": "B0C67VTX88",
+      "en_title": "CRAFTSMAN V20 RP Cordless Leaf Blower Kit",
+      "category": "Tools",
+      "bullets": [
+        "Up to 110 MPH power for efficient cleanup",
+        "Brushless motor for high performance",
+        "Lightweight handheld design with 5.0Ah battery"
+      ],
+      "created_at": "2026-12-01T12:02:02+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false
