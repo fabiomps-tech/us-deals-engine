@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-14T01:01-05:00",
+  "updated_et": "2026-12-14T04:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     232,
@@ -7,6 +7,22 @@
     210
   ],
   "deals": [
+    {
+      "n": 1630,
+      "asin": "B09B7NQT2K",
+      "en_title": "4-Pk Govee A19 Color Changing Smart Light Bulbs",
+      "category": "Tech",
+      "bullets": [
+        "4-pack of A19 E26 base color changing LED smart light bulbs",
+        "Delivers bright illumination at 800 lumens per bulb",
+        "Easily control lighting colors and settings with smart features"
+      ],
+      "created_at": "2026-12-14T09:01:17+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 1624,
       "asin": "B0G2MVQ9CC",
@@ -100,7 +116,7 @@
       "created_at": "2026-12-14T03:01:42+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -3186,22 +3202,6 @@
         "Sleek and stylish black and grey design"
       ],
       "created_at": "2026-12-07T13:43:45+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1019,
-      "asin": "B0C6SS643H",
-      "en_title": "SONGMICS 50-Pack Velvet Pants Hangers with Clips",
-      "category": "Home",
-      "bullets": [
-        "50-pack of velvet hangers with adjustable clips",
-        "Shipped and sold by Amazon with free shipping",
-        "About 52 cents per hanger for great value"
-      ],
-      "created_at": "2026-12-07T02:39:35+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
