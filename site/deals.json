@@ -1,15 +1,127 @@
 {
-  "updated_et": "2026-12-14T13:02-05:00",
+  "updated_et": "2026-12-14T16:03-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    349,
     348,
     143,
     327,
     232,
-    231,
-    210
+    231
   ],
   "deals": [
+    {
+      "n": 1666,
+      "asin": "B0FKB6WQCM",
+      "en_title": "ANOEPUY 4-Pack Adjustable Stocking & Garland Holders",
+      "category": "Home",
+      "bullets": [
+        "Versatile 2-in-1 design for stockings and garland",
+        "Adjustable durable hooks fit various mantle sizes",
+        "Features anti-slip pads to protect surfaces"
+      ],
+      "created_at": "2026-12-14T21:01:42+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1662,
+      "asin": "B00A8DJ06O",
+      "en_title": "Melissa & Doug Take-Along Show-Horse Stable Wooden Barn Set",
+      "category": "Toys & Games",
+      "bullets": [
+        "Includes 8 detailed horse toys and an informative breed guide",
+        "Wooden barn toy features a convenient built-in carry handle",
+        "Inspires imaginative pretend play, storytelling, and early learning"
+      ],
+      "created_at": "2026-12-14T21:01:38+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1661,
+      "asin": "B0HGLNSSDC",
+      "en_title": "ProCase Hard Shell Single Watch Travel Case",
+      "category": "Fashion",
+      "bullets": [
+        "Hard shell portable watch storage box",
+        "Fits luxury watches and smartwatches up to 50mm",
+        "Includes convenient carabiner clip"
+      ],
+      "created_at": "2026-12-14T21:01:35+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1659,
+      "asin": "B0DDL1FC2J",
+      "en_title": "TOSY Flying Ring with RGB LEDs",
+      "category": "Toys & Games",
+      "bullets": [
+        "Equipped with 36 multicolor RGB LEDs for a super bright light-up effect",
+        "Safe, soft, and waterproof design perfect for the pool or beach",
+        "Lightweight flying disc great for kids and teens as a gift"
+      ],
+      "created_at": "2026-12-14T21:01:32+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1660,
+      "asin": "B0CXH14PPD",
+      "en_title": "Razer BlackShark V2 X Wired PlayStation Gaming Headset",
+      "category": "Tech",
+      "bullets": [
+        "Wired gaming headset built for PlayStation",
+        "Designed in a sleek black finish",
+        "Reliable wired connection for gaming"
+      ],
+      "created_at": "2026-12-14T21:01:32+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1658,
+      "asin": "B0C3ZTKRGX",
+      "en_title": "TOSY Flying Disc with RGB LEDs",
+      "category": "Outdoors",
+      "bullets": [
+        "Features 16 million colors of RGB LEDs",
+        "Rechargeable design with smart modes",
+        "Official 175g weight and waterproof build"
+      ],
+      "created_at": "2026-12-14T21:01:30+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1657,
+      "asin": "B0FN838R9P",
+      "en_title": "Minikey Smart Solar Bird Feeder with 3K HD AI Camera",
+      "category": "Outdoors",
+      "bullets": [
+        "Equipped with a clear 3K HD AI camera for detailed viewing",
+        "Features built-in AI bird identification technology",
+        "Powered by solar energy with free shipping included"
+      ],
+      "created_at": "2026-12-14T21:01:12+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
     {
       "n": 1655,
       "asin": "B0HKSN5D87",
@@ -23,7 +135,7 @@
       "created_at": "2026-12-14T18:01:41+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -39,7 +151,7 @@
       "created_at": "2026-12-14T18:01:39+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -55,7 +167,7 @@
       "created_at": "2026-12-14T18:01:38+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -71,7 +183,7 @@
       "created_at": "2026-12-14T18:01:30+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -87,7 +199,7 @@
       "created_at": "2026-12-14T18:01:26+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -103,7 +215,7 @@
       "created_at": "2026-12-14T18:01:22+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -486,7 +598,7 @@
       ],
       "created_at": "2026-12-13T21:01:25+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -502,7 +614,7 @@
       ],
       "created_at": "2026-12-13T21:01:24+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -518,7 +630,7 @@
       ],
       "created_at": "2026-12-13T21:01:24+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -534,7 +646,7 @@
       ],
       "created_at": "2026-12-13T21:01:00+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3093,118 +3205,6 @@
         "Waterproof design with clear wire"
       ],
       "created_at": "2026-12-08T18:02:03+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1128,
-      "asin": "B0HS7NWH99",
-      "en_title": "MAOKOT 4FT Prelit Artificial Christmas Tree with 70 LED Lights",
-      "category": "Home",
-      "bullets": [
-        "Features 70 LED multicolor warm white lights with remote",
-        "Includes 216 PVC branches and a foldable base",
-        "Great for home, office, party, and holiday decor"
-      ],
-      "created_at": "2026-12-08T18:01:39+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1107,
-      "asin": "B0DJTZ2ZYW",
-      "en_title": "Under Armour Men's Project Rock Rival Fleece Hoodie",
-      "category": "Fashion",
-      "bullets": [
-        "Project Rock collection design",
-        "Comfortable fleece material",
-        "Select sizes and colors available"
-      ],
-      "created_at": "2026-12-08T18:01:07+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1106,
-      "asin": "B0DD2WLP66",
-      "en_title": "GRACE KARIN Women's Hooded Warm Winter Fleece Lined Parka",
-      "category": "Fashion",
-      "bullets": [
-        "Fleece-lined design provides maximum warmth in winter",
-        "Fixed hood with stylish faux fur trim keeps out the cold",
-        "Long length parka style offers extra coverage"
-      ],
-      "created_at": "2026-12-08T15:02:13+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1104,
-      "asin": "B0HMX3GPZJ",
-      "en_title": "Blue Corset Mini Dress with Tie-Shoulder Bows",
-      "category": "Fashion",
-      "bullets": [
-        "Corset-inspired silhouette for a flattering look",
-        "Cute tie-shoulder bows and ruched detailing",
-        "Perfect summer graduation sundress in blue XXL"
-      ],
-      "created_at": "2026-12-08T15:01:59+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1101,
-      "asin": "B09Q59321N",
-      "en_title": "Tribit StormBox Micro 2 Portable Speaker",
-      "category": "Tech",
-      "bullets": [
-        "Best-bang-for-the-buck portable speaker",
-        "Great for bikes and outdoor activities",
-        "Popular choice featured across Reddit"
-      ],
-      "created_at": "2026-12-08T15:01:47+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1079,
-      "asin": "B0CP5RKPKH",
-      "en_title": "BTFBM Women Casual Striped Midi Dress",
-      "category": "Fashion",
-      "bullets": [
-        "Features a stylish striped midi design with decorative buttons",
-        "Made with a comfortable ribbed knit fabric for summer wear",
-        "Short sleeve style perfect for parties and casual outings"
-      ],
-      "created_at": "2026-12-08T04:29:05+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1080,
-      "asin": "B0F7SYV4YS",
-      "en_title": "Naturium Jumbo Multi-Peptide Advanced Face Serum, 2 oz",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Targets face, neck, and chest areas",
-        "Promotes smoother and firmer-looking skin",
-        "Formulated with Ferulic Acid and Shea Butter"
-      ],
-      "created_at": "2026-12-08T04:29:05+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
