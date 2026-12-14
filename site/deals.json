@@ -1,13 +1,74 @@
 {
-  "updated_et": "2026-12-13T16:02-05:00",
+  "updated_et": "2026-12-13T19:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    232,
     231,
     210,
     120,
     100
   ],
   "deals": [
+    {
+      "n": 1603,
+      "asin": "B0HC8FV8G2",
+      "en_title": "The Children's Place Mommy and Me Matching Christmas Pajamas",
+      "category": "Fashion",
+      "bullets": [
+        "Festive matching holiday pajamas",
+        "Available in multiple sizes",
+        "Timed deal ending at midnight PST"
+      ],
+      "created_at": "2026-12-14T00:01:36+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1602,
+      "asin": "B0FQY8RGQ6",
+      "en_title": "Hyrule Warriors: Age of Imprisonment for Nintendo Switch 2",
+      "category": "Toys & Games",
+      "bullets": [
+        "Experience an epic adventure on the Nintendo Switch 2",
+        "Engage in intense battles within the Hyrule universe",
+        "Enjoy free shipping on your order today"
+      ],
+      "created_at": "2026-12-14T00:01:09+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1601,
+      "asin": "B0DK87842T",
+      "en_title": "Arm & Hammer Free & Clear Liquid Laundry Detergent",
+      "category": "Home",
+      "bullets": [
+        "170-oz size for up to 170 loads",
+        "Free & clear formula for sensitive skin",
+        "Available with clip coupon and Subscribe & Save options"
+      ],
+      "created_at": "2026-12-14T00:01:07+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
+    {
+      "n": 1600,
+      "asin": "B0HLRL7X4L",
+      "en_title": "Ninja HydraSense Countertop Water Filtration System",
+      "category": "Kitchen",
+      "bullets": [
+        "Intelligent water filtration system",
+        "Stylish pink countertop design",
+        "Free shipping included"
+      ],
+      "created_at": "2026-12-14T00:00:59+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true
+    },
     {
       "n": 1599,
       "asin": "B0DJX2HFZD",
@@ -51,7 +112,7 @@
       "created_at": "2026-12-13T21:01:25+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1595,
@@ -66,7 +127,7 @@
       "created_at": "2026-12-13T21:01:24+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1596,
@@ -81,7 +142,7 @@
       "created_at": "2026-12-13T21:01:24+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1594,
@@ -96,7 +157,7 @@
       "created_at": "2026-12-13T21:01:00+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false
     },
     {
       "n": 1591,
@@ -605,7 +666,7 @@
       ],
       "created_at": "2026-12-13T00:01:34+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -620,7 +681,7 @@
       ],
       "created_at": "2026-12-13T00:01:34+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -635,7 +696,7 @@
       ],
       "created_at": "2026-12-13T00:01:27+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -650,7 +711,7 @@
       ],
       "created_at": "2026-12-13T00:01:25+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -665,7 +726,7 @@
       ],
       "created_at": "2026-12-13T00:01:25+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -680,7 +741,7 @@
       ],
       "created_at": "2026-12-13T00:01:23+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -695,7 +756,7 @@
       ],
       "created_at": "2026-12-13T00:01:22+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -710,7 +771,7 @@
       ],
       "created_at": "2026-12-13T00:01:20+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false
     },
     {
@@ -2944,66 +3005,6 @@
         "Compact design fits easily on your countertop"
       ],
       "created_at": "2026-12-09T18:01:51+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1339,
-      "asin": "B0DWG1K24K",
-      "en_title": "iRobot Roomba 105 Vac Robot Vacuum with AutoEmpty Dock",
-      "category": "Home",
-      "bullets": [
-        "Includes AutoEmpty dock for hands-free cleanup",
-        "Matches the lowest Amazon price tracked to date",
-        "Shipped and sold directly by Amazon with free shipping"
-      ],
-      "created_at": "2026-12-09T18:01:50+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1340,
-      "asin": "B0H34T5PKZ",
-      "en_title": "iRobot Roomba Plus 415 Combo Robot Vacuum & Mop",
-      "category": "Home",
-      "bullets": [
-        "Combines vacuum and mop capabilities in one device",
-        "Includes the AutoWash dock for easy maintenance",
-        "Great discount available right now on Amazon"
-      ],
-      "created_at": "2026-12-09T18:01:50+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1338,
-      "asin": "B0FF4MR97N",
-      "en_title": "Rammus Women's Straight Leg Jeans",
-      "category": "Fashion",
-      "bullets": [
-        "Stretchy and buttery-soft denim material",
-        "Comfortable pull-on design with high waist",
-        "Available in 28 and 30 inch lengths"
-      ],
-      "created_at": "2026-12-09T15:02:22+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1336,
-      "asin": "B0HF778V44",
-      "en_title": "Men's Lightweight Fleece-Lined Softshell Hooded Hiking Jacket",
-      "category": "Fashion",
-      "bullets": [
-        "Fleece-lined interior for extra warmth",
-        "Lightweight, breathable softshell material",
-        "Features a protective hood for hiking"
-      ],
-      "created_at": "2026-12-09T15:02:20+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false
