@@ -1,7 +1,8 @@
 {
-  "updated_et": "2026-12-14T10:04-05:00",
+  "updated_et": "2026-12-14T13:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    348,
     143,
     327,
     232,
@@ -9,6 +10,102 @@
     210
   ],
   "deals": [
+    {
+      "n": 1655,
+      "asin": "B0HKSN5D87",
+      "en_title": "Damipow Boys Christmas Hawaiian Shirt",
+      "category": "Fashion",
+      "bullets": [
+        "Short sleeve holiday themed shirt for boys ages 6 to 14 years",
+        "Features festive Santa designs for Christmas celebrations",
+        "Use promo code at checkout for the discounted deal price"
+      ],
+      "created_at": "2026-12-14T18:01:41+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1654,
+      "asin": "B0HT2W56SL",
+      "en_title": "Crunchy Butter Squishy Sensory Fidget Toy",
+      "category": "Toys & Games",
+      "bullets": [
+        "Soft squeeze sensory fidget toy",
+        "Features crunchy ASMR texture",
+        "Great butter stick stress relief toy"
+      ],
+      "created_at": "2026-12-14T18:01:39+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1653,
+      "asin": "B0HKS4LTDB",
+      "en_title": "Avidlove Mesh Lace Teddy Lingerie Set 2-Piece",
+      "category": "Fashion",
+      "bullets": [
+        "Includes a two-piece mesh lace teddy set",
+        "Features delicate lace detailing",
+        "Available via Amazon"
+      ],
+      "created_at": "2026-12-14T18:01:38+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1652,
+      "asin": "B0BS3FL2KK",
+      "en_title": "FDTEK 22-Outlet Surge Protector Power Strip with 6 USB Ports",
+      "category": "Tech",
+      "bullets": [
+        "Features 22 AC outlets for all your devices",
+        "Includes 6 USB fast-charging ports",
+        "Heavy-duty 6.5-foot extension cord"
+      ],
+      "created_at": "2026-12-14T18:01:30+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1651,
+      "asin": "B00JM5G05I",
+      "en_title": "Melissa & Doug Alphabet Wooden Lacing Cards",
+      "category": "Toys & Games",
+      "bullets": [
+        "Includes 26 wooden cards and laces",
+        "Shipped and sold by Amazon",
+        "Great educational activity for kids"
+      ],
+      "created_at": "2026-12-14T18:01:26+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1650,
+      "asin": "B0HKFTFQZG",
+      "en_title": "SUMLGT 6-Pack Individual Electric Food Warming Mats",
+      "category": "Kitchen",
+      "bullets": [
+        "Includes 6 individual 6.38-inch silicone food heating pads",
+        "Features 3 temperature settings to keep dishes warm",
+        "Built-in 1, 2, and 4 hour timer for convenience"
+      ],
+      "created_at": "2026-12-14T18:01:22+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 1646,
       "asin": "B0GGZMQQMD",
@@ -22,7 +119,7 @@
       "created_at": "2026-12-14T15:01:53+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -38,7 +135,7 @@
       "created_at": "2026-12-14T15:01:45+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -54,7 +151,7 @@
       "created_at": "2026-12-14T15:01:32+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -70,7 +167,7 @@
       "created_at": "2026-12-14T15:01:13+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -86,7 +183,7 @@
       "created_at": "2026-12-14T12:01:21+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -102,7 +199,7 @@
       "created_at": "2026-12-14T12:01:17+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -453,7 +550,7 @@
       ],
       "created_at": "2026-12-13T18:01:47+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -469,7 +566,7 @@
       ],
       "created_at": "2026-12-13T18:01:46+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -485,7 +582,7 @@
       ],
       "created_at": "2026-12-13T18:01:44+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -501,7 +598,7 @@
       ],
       "created_at": "2026-12-13T18:01:44+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -517,7 +614,7 @@
       ],
       "created_at": "2026-12-13T18:01:44+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -533,7 +630,7 @@
       ],
       "created_at": "2026-12-13T18:01:41+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -549,7 +646,7 @@
       ],
       "created_at": "2026-12-13T18:01:40+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -565,7 +662,7 @@
       ],
       "created_at": "2026-12-13T18:01:25+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3108,102 +3205,6 @@
         "Formulated with Ferulic Acid and Shea Butter"
       ],
       "created_at": "2026-12-08T04:29:05+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1077,
-      "asin": "B0HNZPWJCX",
-      "en_title": "Ekouaer Women's Silk Pajama Set with Tie Knot Tank Top",
-      "category": "Fashion",
-      "bullets": [
-        "Soft silk pajama set featuring a stylish bow tie knot tank top.",
-        "Includes matching comfortable pajama pants for complete sleepwear.",
-        "Double savings available with clip coupon and promo code at checkout."
-      ],
-      "created_at": "2026-12-08T04:29:03+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1054,
-      "asin": "B0G473B31P",
-      "en_title": "3-Pack IHU Boys' Woven Plaid PJs Lounge Bottoms",
-      "category": "Fashion",
-      "bullets": [
-        "Soft breathable cotton woven fabric for all seasons",
-        "Comfortable elastic waist with adjustable drawstring",
-        "Convenient pockets and classic plaid pattern"
-      ],
-      "created_at": "2026-12-08T04:28:53+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1051,
-      "asin": "B0GLHZV5H2",
-      "en_title": "PDRN Marshmallow Whip Cleanser",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Deep cleansing foam for pore care",
-        "Helps manage excess oil and uneven skin tone",
-        "Low pH hydrating and nourishing face wash"
-      ],
-      "created_at": "2026-12-07T13:44:39+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1050,
-      "asin": "B0HF4P3HYT",
-      "en_title": "Avidlove Women's Lace Open-Front Babydoll Lingerie Set",
-      "category": "Fashion",
-      "bullets": [
-        "Sheer heart-pattern mesh with lovely scalloped lace cups",
-        "Flattering open-front closure and playful ruffled hem",
-        "Comes complete with a matching thong"
-      ],
-      "created_at": "2026-12-07T13:44:35+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1045,
-      "asin": "B0GQSGMZRX",
-      "en_title": "Solati All-Metal Cordless Beard Trimmer & Hair Clipper",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Features a durable all-metal body and smart LED display",
-        "Convenient Type-C rechargeable design for easy power-ups",
-        "Includes 4 guide combs for versatile grooming options"
-      ],
-      "created_at": "2026-12-07T13:44:28+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1046,
-      "asin": "B0GQXJNFY7",
-      "en_title": "Vitamin D3 K2 Supplement 10000 IU + K2 MK7 120ct",
-      "category": "Health & Beauty",
-      "bullets": [
-        "10000 IU Vitamin D3 with K2 MK7 200mcg",
-        "Formulated with coconut oil",
-        "Contains 120 count per bottle"
-      ],
-      "created_at": "2026-12-07T13:44:28+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
