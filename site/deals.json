@@ -1,14 +1,140 @@
 {
-  "updated_et": "2026-12-13T19:02-05:00",
+  "updated_et": "2026-12-13T22:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     232,
     231,
-    210,
-    120,
-    100
+    210
   ],
   "deals": [
+    {
+      "n": 1612,
+      "asin": "B0G5SP6TLW",
+      "en_title": "King of Tokyo: Limited Edition - Nintendo Switch",
+      "category": "Toys & Games",
+      "bullets": [
+        "Limited edition version for Nintendo Switch",
+        "Exciting monster-battling gameplay",
+        "Free shipping options available"
+      ],
+      "created_at": "2026-12-14T03:01:42+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1611,
+      "asin": "B0FMS88KP6",
+      "en_title": "LEGO Star Wars Clone Shock Trooper Mech",
+      "category": "Toys & Games",
+      "bullets": [
+        "Includes a clone minifigure for action-packed pretend play",
+        "151 pieces designed for boys and girls ages 6 and up",
+        "Fun building toy and great gift idea for kids"
+      ],
+      "created_at": "2026-12-14T03:01:39+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1610,
+      "asin": "B08VDDKVL5",
+      "en_title": "National Geographic Gross Science Kit for Kids",
+      "category": "Toys & Games",
+      "bullets": [
+        "Includes 45 gross science experiments",
+        "Designed for kids ages 8 to 12",
+        "Engaging STEM learning activity set"
+      ],
+      "created_at": "2026-12-14T03:01:31+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1609,
+      "asin": "B0HMN51T3P",
+      "en_title": "Ecoeve Permanent Outdoor Smart RGB Lights",
+      "category": "Home",
+      "bullets": [
+        "Available in various lengths from 48 ft up to 200 ft",
+        "Smart RGB lighting suitable for holidays and year-round use",
+        "Clip the coupon on Amazon for the current deal"
+      ],
+      "created_at": "2026-12-14T03:01:21+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1606,
+      "asin": "B0GMPN17CC",
+      "en_title": "Silent Hill: Townfall Day One Edition for PS5",
+      "category": "Tech",
+      "bullets": [
+        "Available for PlayStation 5",
+        "Day One Edition physical release",
+        "Eligible for free shipping"
+      ],
+      "created_at": "2026-12-14T03:01:09+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1607,
+      "asin": "B01ARMUZ1E",
+      "en_title": "12-Ct BIC 4-Color Original Retractable Ballpoint Pens",
+      "category": "Office",
+      "bullets": [
+        "Convenient 12-count pack of retractable ballpoint pens",
+        "Four classic ink colors in every single pen",
+        "Reliable original design for everyday writing needs"
+      ],
+      "created_at": "2026-12-14T03:01:09+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1605,
+      "asin": "B0D5SM3K4Q",
+      "en_title": "Astro Bot (PS5)",
+      "category": "Toys & Games",
+      "bullets": [
+        "Available for PS5",
+        "Free shipping with Prime or on orders of $35 or more",
+        "Find this deal directly on Amazon"
+      ],
+      "created_at": "2026-12-14T03:00:56+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1604,
+      "asin": "B0GMLLHCQR",
+      "en_title": "Metal Gear Solid: Master Collection Vol. 2 for PS5",
+      "category": "Toys & Games",
+      "bullets": [
+        "Available for PlayStation 5",
+        "Free shipping included",
+        "Part of the Master Collection"
+      ],
+      "created_at": "2026-12-14T03:00:48+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
     {
       "n": 1603,
       "asin": "B0HC8FV8G2",
@@ -22,7 +148,8 @@
       "created_at": "2026-12-14T00:01:36+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1602,
@@ -37,7 +164,8 @@
       "created_at": "2026-12-14T00:01:09+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1601,
@@ -52,52 +180,8 @@
       "created_at": "2026-12-14T00:01:07+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true
-    },
-    {
-      "n": 1600,
-      "asin": "B0HLRL7X4L",
-      "en_title": "Ninja HydraSense Countertop Water Filtration System",
-      "category": "Kitchen",
-      "bullets": [
-        "Intelligent water filtration system",
-        "Stylish pink countertop design",
-        "Free shipping included"
-      ],
-      "created_at": "2026-12-14T00:00:59+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": true
-    },
-    {
-      "n": 1599,
-      "asin": "B0DJX2HFZD",
-      "en_title": "Gaialoop Down Puffy Blanket 53x78 Light Gray",
-      "category": "Outdoors",
-      "bullets": [
-        "Filled with soft duck down for cozy warmth",
-        "Lightweight and portable for travel and camping",
-        "Generous 53 by 78 inch size in light gray"
-      ],
-      "created_at": "2026-12-13T21:01:33+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": true
-    },
-    {
-      "n": 1598,
-      "asin": "B0GYP5F5VL",
-      "en_title": "XGIMI Elfin Flip 4K Portable Projector with Google TV",
-      "category": "Tech",
-      "bullets": [
-        "Stunning 4K visuals with 1600 ISO Lumens and RGB triple laser technology.",
-        "Immersive Harman Kardon sound for a complete cinematic experience.",
-        "Built-in Google TV with Wi-Fi and Bluetooth for seamless streaming."
-      ],
-      "created_at": "2026-12-13T21:01:32+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": true
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1597,
@@ -112,7 +196,8 @@
       "created_at": "2026-12-13T21:01:25+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1595,
@@ -127,7 +212,8 @@
       "created_at": "2026-12-13T21:01:24+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1596,
@@ -142,7 +228,8 @@
       "created_at": "2026-12-13T21:01:24+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1594,
@@ -157,22 +244,8 @@
       "created_at": "2026-12-13T21:01:00+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": false
-    },
-    {
-      "n": 1591,
-      "asin": "B07B4P8DT8",
-      "en_title": "Oakley Men's Flak 2.0 XL Rectangular Sunglasses",
-      "category": "Fashion",
-      "bullets": [
-        "Featured from Sunglass Hut via Amazon",
-        "Designed with a 59 mm rectangular lens",
-        "Versatile style suitable for men and women"
-      ],
-      "created_at": "2026-12-13T18:01:51+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1590,
@@ -187,7 +260,8 @@
       "created_at": "2026-12-13T18:01:47+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1589,
@@ -202,7 +276,8 @@
       "created_at": "2026-12-13T18:01:46+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1582,
@@ -217,22 +292,8 @@
       "created_at": "2026-12-13T18:01:44+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": false
-    },
-    {
-      "n": 1583,
-      "asin": "B0DPNFM7W8",
-      "en_title": "Hiboy S2 SE Electric Scooter",
-      "category": "Tech",
-      "bullets": [
-        "Equipped with a powerful 430W peak motor",
-        "Reaches speeds up to 19 MPH for quick commutes",
-        "Offers a 17-mile range on a single charge"
-      ],
-      "created_at": "2026-12-13T18:01:44+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1584,
@@ -247,22 +308,8 @@
       "created_at": "2026-12-13T18:01:44+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": false
-    },
-    {
-      "n": 1587,
-      "asin": "B0009KMXWY",
-      "en_title": "Wilson Evolution Basketball",
-      "category": "Outdoors",
-      "bullets": [
-        "Wilson Evolution basketball model",
-        "On sale now on Amazon",
-        "Popular choice for basketball players"
-      ],
-      "created_at": "2026-12-13T18:01:44+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1588,
@@ -277,7 +324,8 @@
       "created_at": "2026-12-13T18:01:44+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1581,
@@ -292,7 +340,8 @@
       "created_at": "2026-12-13T18:01:41+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1580,
@@ -307,7 +356,8 @@
       "created_at": "2026-12-13T18:01:40+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1578,
@@ -322,7 +372,8 @@
       "created_at": "2026-12-13T18:01:25+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1576,
@@ -337,7 +388,8 @@
       "created_at": "2026-12-13T15:01:45+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1573,
@@ -352,7 +404,8 @@
       "created_at": "2026-12-13T15:01:41+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1574,
@@ -367,22 +420,8 @@
       "created_at": "2026-12-13T15:01:41+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": false
-    },
-    {
-      "n": 1575,
-      "asin": "B0HHF9QRKY",
-      "en_title": "EZVALO Battery Operated Wall Sconces 2-Pack",
-      "category": "Home",
-      "bullets": [
-        "Large 10,000mAh rechargeable battery",
-        "Warm light and vibrant RGB options",
-        "Easy adhesive mount with remote control"
-      ],
-      "created_at": "2026-12-13T15:01:41+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1572,
@@ -397,22 +436,8 @@
       "created_at": "2026-12-13T15:01:38+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": false
-    },
-    {
-      "n": 1571,
-      "asin": "B0FVKRY2DD",
-      "en_title": "Red Light Panel 78 Dual Chip Therapy Lamp",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Features 660nm and 850nm dual chip wavelengths",
-        "Includes a 360-degree swivel stand",
-        "Convenient remote control and timer included"
-      ],
-      "created_at": "2026-12-13T15:01:37+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1570,
@@ -427,7 +452,8 @@
       "created_at": "2026-12-13T15:01:36+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1569,
@@ -442,7 +468,8 @@
       "created_at": "2026-12-13T15:01:35+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1566,
@@ -457,7 +484,8 @@
       "created_at": "2026-12-13T12:01:14+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1567,
@@ -472,22 +500,8 @@
       "created_at": "2026-12-13T12:01:14+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": false
-    },
-    {
-      "n": 1562,
-      "asin": "B0GWMJS55Y",
-      "en_title": "Swirise Cordless Air Pressure Leg Massager",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Cordless pair designed for easy muscle relaxation",
-        "Air pressure technology for soothing leg relief",
-        "Use promo code BGBU1F1O and clip on-page coupon"
-      ],
-      "created_at": "2026-12-13T12:01:13+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1563,
@@ -502,7 +516,8 @@
       "created_at": "2026-12-13T12:01:13+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1564,
@@ -517,7 +532,8 @@
       "created_at": "2026-12-13T12:01:13+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1565,
@@ -532,22 +548,8 @@
       "created_at": "2026-12-13T12:01:13+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": false
-    },
-    {
-      "n": 1561,
-      "asin": "B0HGBLB4KR",
-      "en_title": "Ninja TotalCrush Blender Professional Duo with Auto-iQ",
-      "category": "Kitchen",
-      "bullets": [
-        "Features intelligent Auto-iQ preset programs for perfect results",
-        "Professional-grade power crushes ice and frozen ingredients in seconds",
-        "Includes both a large pitcher and personal-sized blending cups"
-      ],
-      "created_at": "2026-12-13T09:01:26+00:00",
-      "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1559,
@@ -562,7 +564,8 @@
       "created_at": "2026-12-13T06:01:40+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1560,
@@ -577,7 +580,8 @@
       "created_at": "2026-12-13T06:01:40+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1558,
@@ -592,7 +596,8 @@
       "created_at": "2026-12-13T06:01:33+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1555,
@@ -606,8 +611,9 @@
       ],
       "created_at": "2026-12-13T03:01:33+00:00",
       "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
+      "is_new": false,
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1556,
@@ -621,8 +627,9 @@
       ],
       "created_at": "2026-12-13T03:01:33+00:00",
       "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
+      "is_new": false,
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1553,
@@ -636,8 +643,9 @@
       ],
       "created_at": "2026-12-13T03:01:27+00:00",
       "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
+      "is_new": false,
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1551,
@@ -651,8 +659,9 @@
       ],
       "created_at": "2026-12-13T03:01:04+00:00",
       "badge": "Hot deal",
-      "is_new": true,
-      "featured": false
+      "is_new": false,
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1549,
@@ -667,7 +676,8 @@
       "created_at": "2026-12-13T00:01:34+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1550,
@@ -682,7 +692,8 @@
       "created_at": "2026-12-13T00:01:34+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1548,
@@ -697,7 +708,8 @@
       "created_at": "2026-12-13T00:01:27+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1546,
@@ -712,22 +724,8 @@
       "created_at": "2026-12-13T00:01:25+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1547,
-      "asin": "B0B4N2T7GL",
-      "en_title": "Fitbit Sense 2 Health and Fitness Smartwatch",
-      "category": "Tech",
-      "bullets": [
-        "Includes stress and sleep management tools",
-        "Features ECG app, SpO2, and 24/7 heart rate tracking",
-        "Comes with a 3-month Google Health Premium membership"
-      ],
-      "created_at": "2026-12-13T00:01:25+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1545,
@@ -742,22 +740,8 @@
       "created_at": "2026-12-13T00:01:23+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1543,
-      "asin": "B0BW2LVJ4P",
-      "en_title": "Sonos Era 100 Smart Speaker",
-      "category": "Tech",
-      "bullets": [
-        "Available in classic black or white color options",
-        "On sale now through Amazon",
-        "Delivers rich and immersive sound"
-      ],
-      "created_at": "2026-12-13T00:01:22+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1542,
@@ -772,7 +756,8 @@
       "created_at": "2026-12-13T00:01:20+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1539,
@@ -787,7 +772,8 @@
       "created_at": "2026-12-12T21:01:27+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1540,
@@ -802,22 +788,8 @@
       "created_at": "2026-12-12T21:01:27+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1541,
-      "asin": "B0CTR49RS1",
-      "en_title": "KitchenAid Go Cordless Hand Blender with Battery",
-      "category": "Kitchen",
-      "bullets": [
-        "Cordless design for convenient blending anywhere in the kitchen",
-        "Includes a 12V MAX battery with up to 30 minutes of runtime",
-        "Features a stylish matte black finish"
-      ],
-      "created_at": "2026-12-12T21:01:27+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1538,
@@ -832,52 +804,8 @@
       "created_at": "2026-12-12T21:01:20+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1537,
-      "asin": "B004W2UBYW",
-      "en_title": "Steve Jobs by Walter Isaacson Kindle Edition",
-      "category": "Tech",
-      "bullets": [
-        "Enthralling worldwide bestselling biography",
-        "Written by acclaimed author Walter Isaacson",
-        "Instant access on your Kindle device"
-      ],
-      "created_at": "2026-12-12T21:01:19+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1536,
-      "asin": "B00JH98GR4",
-      "en_title": "Shark NV360 Navigator Lift-Away Vacuum with Credit",
-      "category": "Home",
-      "bullets": [
-        "Includes a $15 Amazon credit with purchase",
-        "Features Lift-Away technology for portable cleaning",
-        "Versatile upright vacuum for deep home cleaning"
-      ],
-      "created_at": "2026-12-12T21:01:16+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1532,
-      "asin": "B0HKR8FP97",
-      "en_title": "7.5 ft Prelit Snow Flocked Christmas Tree",
-      "category": "Home",
-      "bullets": [
-        "Stunning 7.5 foot prelit design",
-        "Beautiful snow flocked branches",
-        "On sale for a limited time"
-      ],
-      "created_at": "2026-12-12T18:01:31+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1533,
@@ -892,7 +820,8 @@
       "created_at": "2026-12-12T18:01:31+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1531,
@@ -907,7 +836,8 @@
       "created_at": "2026-12-12T18:01:29+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1530,
@@ -922,7 +852,8 @@
       "created_at": "2026-12-12T18:01:26+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1527,
@@ -937,7 +868,8 @@
       "created_at": "2026-12-12T18:01:25+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1528,
@@ -952,7 +884,8 @@
       "created_at": "2026-12-12T18:01:25+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1529,
@@ -967,7 +900,8 @@
       "created_at": "2026-12-12T18:01:25+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1524,
@@ -982,7 +916,8 @@
       "created_at": "2026-12-12T18:01:24+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1525,
@@ -997,7 +932,8 @@
       "created_at": "2026-12-12T18:01:24+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1526,
@@ -1012,37 +948,8 @@
       "created_at": "2026-12-12T18:01:24+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1522,
-      "asin": "B0DGJ736JM",
-      "en_title": "Apple Watch SE 2nd Gen GPS 40mm Smartwatch",
-      "category": "Tech",
-      "bullets": [
-        "Features a 40mm Midnight Case with a matching Sport Band",
-        "Built-in GPS for tracking distance, pace, and route",
-        "Essential fitness and health tracking capabilities"
-      ],
-      "created_at": "2026-12-12T18:01:14+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1521,
-      "asin": "B0GTXG8CSR",
-      "en_title": "OKD 70 Inch Modern Farmhouse TV Stand for TVs up to 80 Inch",
-      "category": "Home",
-      "bullets": [
-        "Fits televisions up to 80 inches",
-        "Modern farmhouse style in white",
-        "Free shipping included"
-      ],
-      "created_at": "2026-12-12T18:01:13+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1519,
@@ -1057,7 +964,8 @@
       "created_at": "2026-12-12T16:00:29+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1520,
@@ -1072,7 +980,8 @@
       "created_at": "2026-12-12T16:00:29+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1518,
@@ -1087,7 +996,8 @@
       "created_at": "2026-12-12T16:00:28+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1516,
@@ -1102,7 +1012,8 @@
       "created_at": "2026-12-12T16:00:24+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1514,
@@ -1117,7 +1028,8 @@
       "created_at": "2026-12-12T16:00:20+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1515,
@@ -1132,7 +1044,8 @@
       "created_at": "2026-12-12T16:00:20+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1513,
@@ -1147,7 +1060,8 @@
       "created_at": "2026-12-12T16:00:19+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1498,
@@ -1162,37 +1076,8 @@
       "created_at": "2026-12-12T15:01:11+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1495,
-      "asin": "B0CTR5X8L1",
-      "en_title": "KitchenAid Go Cordless Hand Mixer with Battery",
-      "category": "Kitchen",
-      "bullets": [
-        "Comes with a 12V MAX battery for up to 60 minutes of runtime",
-        "7 speeds to easily mix up all your favorite recipes",
-        "Convenient cordless design lets you bake anywhere in the kitchen"
-      ],
-      "created_at": "2026-12-12T14:54:26+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1494,
-      "asin": "B0FSGSYF79",
-      "en_title": "Ninja BlendBOSS Personal Blender with 26oz Tumbler",
-      "category": "Kitchen",
-      "bullets": [
-        "1200-peak-watt motor base crushes ice easily",
-        "Includes a convenient 26oz tumbler",
-        "Blend your favorite drinks right in the cup"
-      ],
-      "created_at": "2026-12-12T14:54:24+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1493,
@@ -1207,7 +1092,8 @@
       "created_at": "2026-12-12T14:54:23+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1492,
@@ -1222,7 +1108,8 @@
       "created_at": "2026-12-12T14:54:21+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1490,
@@ -1237,7 +1124,8 @@
       "created_at": "2026-12-12T14:54:20+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1491,
@@ -1252,7 +1140,8 @@
       "created_at": "2026-12-12T14:54:20+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1489,
@@ -1267,7 +1156,8 @@
       "created_at": "2026-12-12T14:54:18+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1485,
@@ -1282,7 +1172,8 @@
       "created_at": "2026-12-12T14:54:15+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1486,
@@ -1297,7 +1188,8 @@
       "created_at": "2026-12-12T14:54:15+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1483,
@@ -1312,22 +1204,8 @@
       "created_at": "2026-12-12T14:54:13+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1482,
-      "asin": "B0CGVSKR1G",
-      "en_title": "Amazon Kindle Colorsoft Signature Edition 16GB",
-      "category": "Tech",
-      "bullets": [
-        "16GB storage capacity for your entire library",
-        "Colorsoft eReader design in sleek black",
-        "Free shipping included with your order"
-      ],
-      "created_at": "2026-12-12T14:54:03+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1481,
@@ -1342,7 +1220,8 @@
       "created_at": "2026-12-12T14:53:49+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1480,
@@ -1357,7 +1236,8 @@
       "created_at": "2026-12-12T14:53:48+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1479,
@@ -1372,22 +1252,8 @@
       "created_at": "2026-12-12T12:01:28+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1477,
-      "asin": "B0BL5WZ6HF",
-      "en_title": "Amazon Fire HD 10 Tablet 32GB Lilac",
-      "category": "Tech",
-      "bullets": [
-        "10.1 inch 1080p Full HD display",
-        "Powered by an octa-core processor with 3GB RAM",
-        "Includes 32GB of storage capacity"
-      ],
-      "created_at": "2026-12-12T12:01:07+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1476,
@@ -1402,7 +1268,8 @@
       "created_at": "2026-12-12T12:01:04+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1475,
@@ -1417,37 +1284,8 @@
       "created_at": "2026-12-12T12:00:50+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1474,
-      "asin": "B0GF9TL8BQ",
-      "en_title": "Predator: Badlands - 4K + Blu-ray + Digital",
-      "category": "Tech",
-      "bullets": [
-        "Includes 4K Ultra HD format",
-        "Comes with Blu-ray disc included",
-        "Digital copy included with purchase"
-      ],
-      "created_at": "2026-12-12T09:01:12+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1473,
-      "asin": "B0BL3R3L45",
-      "en_title": "DJI Mini 3 Fly More Combo With DJI RC",
-      "category": "Tech",
-      "bullets": [
-        "Includes DJI RC remote controller",
-        "Comes with 3 batteries for extended flight time",
-        "On sale now at Amazon"
-      ],
-      "created_at": "2026-12-12T09:01:08+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1472,
@@ -1462,37 +1300,8 @@
       "created_at": "2026-12-12T09:01:07+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1470,
-      "asin": "B0DNT9FCX5",
-      "en_title": "AGM Global Vision ObservIR LRF 25-256 Fusion Thermal Binoculars",
-      "category": "Outdoors",
-      "bullets": [
-        "Features a 256x192 12um thermal sensor and 25mm lens",
-        "Equipped with a 4K optical channel for clear viewing",
-        "Includes a built-in laser rangefinder"
-      ],
-      "created_at": "2026-12-12T09:01:05+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1471,
-      "asin": "B0DDS1368S",
-      "en_title": "DJI Neo Three-Battery Combo Mini Drone",
-      "category": "Tech",
-      "bullets": [
-        "Comes with a 4K UHD camera for stunning aerial footage",
-        "Controller-free design for effortless operation",
-        "Includes a convenient three-battery combo for extended flight time"
-      ],
-      "created_at": "2026-12-12T09:01:05+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1465,
@@ -1507,7 +1316,8 @@
       "created_at": "2026-12-12T06:01:31+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1466,
@@ -1522,7 +1332,8 @@
       "created_at": "2026-12-12T06:01:31+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1464,
@@ -1537,22 +1348,8 @@
       "created_at": "2026-12-12T06:01:28+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1463,
-      "asin": "B0F2QBH8SB",
-      "en_title": "BISSELL PowerClean 200W Self-Standing Cordless Vacuum",
-      "category": "Home",
-      "bullets": [
-        "200W cordless cleaning power",
-        "Self-standing design with wall mount",
-        "Includes tangle-free brush roll and headlights"
-      ],
-      "created_at": "2026-12-12T06:01:26+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1462,
@@ -1567,7 +1364,8 @@
       "created_at": "2026-12-12T06:01:19+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1460,
@@ -1582,7 +1380,8 @@
       "created_at": "2026-12-12T06:00:43+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1459,
@@ -1597,7 +1396,8 @@
       "created_at": "2026-12-12T03:01:35+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1457,
@@ -1612,7 +1412,8 @@
       "created_at": "2026-12-12T03:00:55+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1455,
@@ -1627,7 +1428,8 @@
       "created_at": "2026-12-12T03:00:48+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1454,
@@ -1642,7 +1444,8 @@
       "created_at": "2026-12-12T03:00:43+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1453,
@@ -1657,7 +1460,8 @@
       "created_at": "2026-12-12T00:01:30+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1452,
@@ -1672,7 +1476,8 @@
       "created_at": "2026-12-12T00:01:17+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1451,
@@ -1687,7 +1492,8 @@
       "created_at": "2026-12-12T00:01:14+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1450,
@@ -1702,7 +1508,8 @@
       "created_at": "2026-12-12T00:00:45+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1449,
@@ -1717,7 +1524,8 @@
       "created_at": "2026-12-11T23:41:51+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1448,
@@ -1732,22 +1540,8 @@
       "created_at": "2026-12-11T23:41:40+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1445,
-      "asin": "B0FQTQ1M98",
-      "en_title": "Yarbo Y40 Core Robot Lawn Mower Pro",
-      "category": "Outdoors",
-      "bullets": [
-        "Wire-free design covers up to 6 acres",
-        "Handles up to 70% slopes with dual 300W motors",
-        "Offers four-season care with AI vision and NetRTK"
-      ],
-      "created_at": "2026-12-11T21:01:45+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1446,
@@ -1762,22 +1556,8 @@
       "created_at": "2026-12-11T21:01:45+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1447,
-      "asin": "B0GRFR7TX2",
-      "en_title": "BOSGAME E2 Mini PC Ryzen 5 3500U 16GB DDR4 256GB SSD",
-      "category": "Tech",
-      "bullets": [
-        "Equipped with AMD Ryzen 5 3500U processor",
-        "Includes 16GB DDR4 memory for multitasking",
-        "Features a 256GB SSD for fast storage"
-      ],
-      "created_at": "2026-12-11T21:01:45+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1442,
@@ -1792,7 +1572,8 @@
       "created_at": "2026-12-11T21:01:42+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1444,
@@ -1807,22 +1588,8 @@
       "created_at": "2026-12-11T21:01:42+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1440,
-      "asin": "B0F2937DQQ",
-      "en_title": "Astercook 21 Pcs Nonstick Ceramic Cookware Set",
-      "category": "Kitchen",
-      "bullets": [
-        "Complete 21-piece set for all your cooking needs",
-        "Non-stick ceramic coating for easy food release",
-        "Features a convenient detachable handle design"
-      ],
-      "created_at": "2026-12-11T21:01:38+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1441,
@@ -1837,7 +1604,8 @@
       "created_at": "2026-12-11T21:01:38+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1439,
@@ -1852,7 +1620,8 @@
       "created_at": "2026-12-11T21:01:37+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1438,
@@ -1867,37 +1636,8 @@
       "created_at": "2026-12-11T21:01:33+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1437,
-      "asin": "B0FJ2L67HJ",
-      "en_title": "DJI Osmo Mobile 8 Gimbal Stabilizer",
-      "category": "Tech",
-      "bullets": [
-        "3-axis stabilization for smooth footage",
-        "AI native tracking with audio and lighting",
-        "Built-in extension rod and tripod"
-      ],
-      "created_at": "2026-12-11T21:01:28+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1434,
-      "asin": "B0HJ23DVQ6",
-      "en_title": "Lenovo ThinkCentre M70C SFF Desktop Core i3 32GB RAM 1TB SSD",
-      "category": "Tech",
-      "bullets": [
-        "Equipped with an Intel Core i3 processor reaching up to 4.3 GHz",
-        "Massive 32GB RAM and speedy 1TB SSD storage included",
-        "Features a built-in DVD-RW drive and three video output types"
-      ],
-      "created_at": "2026-12-11T18:01:33+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1435,
@@ -1912,37 +1652,8 @@
       "created_at": "2026-12-11T18:01:33+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1436,
-      "asin": "B0HGDJBW7H",
-      "en_title": "Lenovo ThinkCentre M70C SFF Desktop, i3, 16GB RAM, 512GB SSD",
-      "category": "Tech",
-      "bullets": [
-        "Powerful performance with an Intel Core i3 processor up to 4.3GHz",
-        "Multitask easily with 16GB of RAM and a fast 512GB SSD",
-        "Versatile connectivity featuring HDMI, VGA, and DisplayPort outputs"
-      ],
-      "created_at": "2026-12-11T18:01:33+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1433,
-      "asin": "B0FPG1XX7M",
-      "en_title": "FIT KING Cordless Air Compression Leg Massager",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Cordless design for convenient recovery anywhere",
-        "Air compression technology for leg relief",
-        "FSA and HSA eligible for added savings"
-      ],
-      "created_at": "2026-12-11T18:01:32+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1432,
@@ -1957,37 +1668,8 @@
       "created_at": "2026-12-11T18:01:29+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1431,
-      "asin": "B0CFPNV5KM",
-      "en_title": "Kindle Paperwhite Kids 16GB (2024, Cyber City)",
-      "category": "Tech",
-      "bullets": [
-        "7-inch glare-free display",
-        "Weeks of battery life",
-        "Includes 16GB of storage"
-      ],
-      "created_at": "2026-12-11T18:01:28+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1430,
-      "asin": "B0CV3ZJ2PN",
-      "en_title": "Ulike Air 10 IPL Laser Hair Removal Device",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Features ice cool technology",
-        "Designed for permanent hair reduction",
-        "Available via Amazon"
-      ],
-      "created_at": "2026-12-11T18:01:27+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1429,
@@ -2002,22 +1684,8 @@
       "created_at": "2026-12-11T18:01:26+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1426,
-      "asin": "B000A7NN4I",
-      "en_title": "Zojirushi Neuro Fuzzy 10-Cup Rice Cooker",
-      "category": "Kitchen",
-      "bullets": [
-        "Neuro Fuzzy logic technology",
-        "Automatic keep-warm feature",
-        "10-cup capacity in premium white"
-      ],
-      "created_at": "2026-12-11T15:01:27+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1427,
@@ -2032,7 +1700,8 @@
       "created_at": "2026-12-11T15:01:27+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1425,
@@ -2047,7 +1716,8 @@
       "created_at": "2026-12-11T15:01:26+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1423,
@@ -2062,7 +1732,8 @@
       "created_at": "2026-12-11T15:01:13+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1424,
@@ -2077,7 +1748,8 @@
       "created_at": "2026-12-11T15:01:13+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1421,
@@ -2092,7 +1764,8 @@
       "created_at": "2026-12-11T15:00:50+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1420,
@@ -2107,7 +1780,8 @@
       "created_at": "2026-12-11T15:00:44+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1418,
@@ -2122,7 +1796,8 @@
       "created_at": "2026-12-11T12:01:32+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1419,
@@ -2137,22 +1812,8 @@
       "created_at": "2026-12-11T12:01:32+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1416,
-      "asin": "B0D49BZFZB",
-      "en_title": "SCUF Envision Pro Wireless V2 Gaming Controller",
-      "category": "Tech",
-      "bullets": [
-        "Equipped with anti-drift thumbsticks for precise control",
-        "Features five remapable G-keys and back paddles",
-        "Designed with instant triggers for PC gaming"
-      ],
-      "created_at": "2026-12-11T12:01:29+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1417,
@@ -2167,7 +1828,8 @@
       "created_at": "2026-12-11T12:01:29+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1415,
@@ -2182,37 +1844,8 @@
       "created_at": "2026-12-11T12:00:51+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1414,
-      "asin": "B0DD7T8H2Q",
-      "en_title": "Marshall Willen II Portable Bluetooth Waterproof Speaker",
-      "category": "Tech",
-      "bullets": [
-        "Portable Bluetooth speaker design",
-        "Waterproof construction for outdoor use",
-        "Available in Black or Cream color options"
-      ],
-      "created_at": "2026-12-11T09:01:22+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1413,
-      "asin": "B0CXPR5412",
-      "en_title": "Nothing Ear (a) Wireless Earbuds",
-      "category": "Tech",
-      "bullets": [
-        "45dB Hybrid Noise Cancelling Earbuds",
-        "Available in Black, Yellow, and White",
-        "Includes free shipping at Amazon"
-      ],
-      "created_at": "2026-12-11T09:01:19+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1412,
@@ -2227,37 +1860,8 @@
       "created_at": "2026-12-11T09:01:17+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1411,
-      "asin": "B0H97W3QL8",
-      "en_title": "Nothing Headphone (1) Pro Noise Cancelling Headphone",
-      "category": "Tech",
-      "bullets": [
-        "Triple driver audio system",
-        "Hi-Res sound quality",
-        "Noise cancelling technology"
-      ],
-      "created_at": "2026-12-11T09:01:13+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1410,
-      "asin": "B0BBYF2SXX",
-      "en_title": "Marshall Acton III Bluetooth Home Speaker",
-      "category": "Tech",
-      "bullets": [
-        "Delivers loud stereo sound with bass and treble controls",
-        "Convenient plug-in powered design for continuous listening",
-        "Includes a 3.5mm aux input for versatile wired connections"
-      ],
-      "created_at": "2026-12-11T09:01:11+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1408,
@@ -2272,7 +1876,8 @@
       "created_at": "2026-12-11T06:00:48+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1407,
@@ -2287,7 +1892,8 @@
       "created_at": "2026-12-11T05:57:23+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1406,
@@ -2302,22 +1908,8 @@
       "created_at": "2026-12-11T03:01:43+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1402,
-      "asin": "B01HGM33HG",
-      "en_title": "AKASO EK7000 4K 20MP WiFi Action Camera",
-      "category": "Tech",
-      "bullets": [
-        "Shoots in 4K30FPS video and 20MP photos",
-        "Waterproof up to 131 feet for underwater use",
-        "Includes remote control and helmet accessories"
-      ],
-      "created_at": "2026-12-11T00:01:39+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1403,
@@ -2332,7 +1924,8 @@
       "created_at": "2026-12-11T00:01:39+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1401,
@@ -2347,22 +1940,8 @@
       "created_at": "2026-12-11T00:01:37+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1395,
-      "asin": "B0FJXSV1QS",
-      "en_title": "MOVA Z60 Ultra Roller Robot Vacuum and Mop with Self-Cleaning",
-      "category": "Home",
-      "bullets": [
-        "Combined vacuum and mop functionality for deep floor cleaning.",
-        "Features a convenient self-cleaning roller mop system.",
-        "Advanced robotic navigation for automated home maintenance."
-      ],
-      "created_at": "2026-12-10T21:01:27+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1396,
@@ -2377,7 +1956,8 @@
       "created_at": "2026-12-10T21:01:27+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1397,
@@ -2392,7 +1972,8 @@
       "created_at": "2026-12-10T21:01:27+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1398,
@@ -2407,7 +1988,8 @@
       "created_at": "2026-12-10T21:01:27+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1400,
@@ -2422,7 +2004,8 @@
       "created_at": "2026-12-10T21:01:27+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1394,
@@ -2437,7 +2020,8 @@
       "created_at": "2026-12-10T21:01:22+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1392,
@@ -2452,7 +2036,8 @@
       "created_at": "2026-12-10T21:01:19+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1388,
@@ -2467,7 +2052,8 @@
       "created_at": "2026-12-10T21:01:18+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1389,
@@ -2482,7 +2068,8 @@
       "created_at": "2026-12-10T21:01:18+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1390,
@@ -2497,7 +2084,8 @@
       "created_at": "2026-12-10T21:01:18+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1391,
@@ -2512,7 +2100,8 @@
       "created_at": "2026-12-10T21:01:18+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1386,
@@ -2527,7 +2116,8 @@
       "created_at": "2026-12-10T21:00:58+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1385,
@@ -2542,7 +2132,8 @@
       "created_at": "2026-12-10T18:01:51+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1384,
@@ -2557,67 +2148,8 @@
       "created_at": "2026-12-10T18:01:48+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1383,
-      "asin": "B0F1DV217B",
-      "en_title": "Hisense 65\" U8 Series Mini-LED 4K Smart Google TV",
-      "category": "Tech",
-      "bullets": [
-        "65\" ULED Mini-LED 4K UHD smart display",
-        "Stunning brightness up to 5000 Nits and native 165Hz",
-        "Immersive IMAX Enhanced and 4.1.2 channel audio"
-      ],
-      "created_at": "2026-12-10T18:01:47+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1381,
-      "asin": "B0H832WGF9",
-      "en_title": "Google Pixel 11 Pro 512GB Obsidian Unlocked",
-      "category": "Tech",
-      "bullets": [
-        "Equipped with Gemini AI features",
-        "Spacious 512 GB storage capacity",
-        "Unlocked smartphone in Obsidian color"
-      ],
-      "created_at": "2026-12-10T18:01:45+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1382,
-      "asin": "B0FJRZRKDF",
-      "en_title": "ELEMARA 4 Seater All-Terrain Foldable Wagon Stroller",
-      "category": "Outdoors",
-      "bullets": [
-        "Spacious seating for 4 kids with durable oxford cloth",
-        "All-terrain design featuring adjustable push and pull handles",
-        "Includes a built-in organizer and a protective canopy"
-      ],
-      "created_at": "2026-12-10T18:01:45+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1380,
-      "asin": "B0FV5NV72Y",
-      "en_title": "Renewed Apple iPhone Air 256GB eSIM Light Gold AT&T",
-      "category": "Tech",
-      "bullets": [
-        "256GB of storage for your apps and media",
-        "Light Gold finish designed for AT&T",
-        "Renewed US Version with eSIM capability"
-      ],
-      "created_at": "2026-12-10T18:01:43+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1379,
@@ -2632,7 +2164,8 @@
       "created_at": "2026-12-10T18:01:42+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1378,
@@ -2647,7 +2180,8 @@
       "created_at": "2026-12-10T18:01:33+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1376,
@@ -2662,7 +2196,8 @@
       "created_at": "2026-12-10T18:00:54+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1375,
@@ -2677,7 +2212,8 @@
       "created_at": "2026-12-10T15:01:21+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1373,
@@ -2692,7 +2228,8 @@
       "created_at": "2026-12-10T15:01:18+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1371,
@@ -2707,7 +2244,8 @@
       "created_at": "2026-12-10T12:01:43+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1370,
@@ -2722,22 +2260,8 @@
       "created_at": "2026-12-10T12:01:42+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1368,
-      "asin": "B0G12HGHGM",
-      "en_title": "Logitech G PRO X2 Wireless Gaming Mouse",
-      "category": "Tech",
-      "bullets": [
-        "Customizable rapid trigger magnetic analog switches",
-        "Features adjustable click haptics for precision",
-        "Lightweight 61g design with USB-C connectivity"
-      ],
-      "created_at": "2026-12-10T09:01:36+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1365,
@@ -2752,22 +2276,8 @@
       "created_at": "2026-12-10T03:01:22+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1364,
-      "asin": "B00E1Z14SM",
-      "en_title": "Badia Five Spice Asian Seasoning 16 oz",
-      "category": "Kitchen",
-      "bullets": [
-        "Sweet aromatic flavor profile",
-        "Asian fusion blend of anise, cloves, cinnamon, fennel, and ginger",
-        "Contains no salt"
-      ],
-      "created_at": "2026-12-10T03:01:21+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1361,
@@ -2782,7 +2292,8 @@
       "created_at": "2026-12-10T03:01:15+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1362,
@@ -2797,37 +2308,8 @@
       "created_at": "2026-12-10T03:01:15+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1358,
-      "asin": "B0C9T3PYQN",
-      "en_title": "ATERCEL Waterproof 3M Thinsulate Ski Gloves",
-      "category": "Outdoors",
-      "bullets": [
-        "Waterproof design for winter weather",
-        "Warm 3M Thinsulate insulation",
-        "Touchscreen compatible fingertips"
-      ],
-      "created_at": "2026-12-10T00:01:41+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1359,
-      "asin": "B0CD21WF4B",
-      "en_title": "BEYYON Rechargeable Electric Hand Warmers 2 Pack",
-      "category": "Outdoors",
-      "bullets": [
-        "2 pack of rechargeable hand warmers with LED display",
-        "Large 8000mAh capacity provides up to 32 hours of heat",
-        "Dual-side portable heater design for ultimate comfort"
-      ],
-      "created_at": "2026-12-10T00:01:41+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1357,
@@ -2842,52 +2324,8 @@
       "created_at": "2026-12-10T00:01:06+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1356,
-      "asin": "B0HBWF1WWH",
-      "en_title": "Hisense 65\" E6SR Hi-QLED 4K Roku Smart TV",
-      "category": "Tech",
-      "bullets": [
-        "Stunning 4K UHD picture with Dolby Vision",
-        "Game Mode Plus with VRR and ALLM for smooth play",
-        "Built-in Roku Smart TV with Apple AirPlay and Alexa support"
-      ],
-      "created_at": "2026-12-10T00:01:04+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1355,
-      "asin": "B0DRW5PX4B",
-      "en_title": "LEGO Netflix ONE PIECE The Baratie Floating Restaurant Set",
-      "category": "Toys & Games",
-      "bullets": [
-        "Includes 3402 pieces and 10 minifigures for adults ages 18 and up",
-        "Detailed collectible building set designed as bookshelf decor",
-        "Free shipping included with your purchase"
-      ],
-      "created_at": "2026-12-10T00:00:49+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1351,
-      "asin": "B000OM82J0",
-      "en_title": "SUPERthrive Vitamin Solution with Kelp, 4 fl oz",
-      "category": "Outdoors",
-      "bullets": [
-        "0.5-0-0 formula with kelp extract",
-        "For indoor and outdoor plants, houseplants, and trees",
-        "Helps reduce transplant and environmental shock"
-      ],
-      "created_at": "2026-12-09T21:01:27+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1350,
@@ -2902,7 +2340,8 @@
       "created_at": "2026-12-09T21:01:24+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1349,
@@ -2917,22 +2356,8 @@
       "created_at": "2026-12-09T21:01:14+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1348,
-      "asin": "B0CWPB9CZV",
-      "en_title": "2-Pk WYZE Cam v4 2.5K Wired Security Cameras",
-      "category": "Tech",
-      "bullets": [
-        "Sharp 2.5K resolution for clear video",
-        "Indoor and outdoor weather-resistant design",
-        "Color night vision for enhanced visibility"
-      ],
-      "created_at": "2026-12-09T21:01:05+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1346,
@@ -2947,22 +2372,8 @@
       "created_at": "2026-12-09T18:02:13+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 1347,
-      "asin": "B0HC6D9TSL",
-      "en_title": "iSpring RO10001F Tankless Reverse Osmosis Water Filter",
-      "category": "Kitchen",
-      "bullets": [
-        "Fills 8 oz in just 6 seconds",
-        "High capacity 1000 GPD under sink RO system",
-        "Features an all-in-one composite filter and reminder"
-      ],
-      "created_at": "2026-12-09T18:02:13+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1344,
@@ -2977,7 +2388,8 @@
       "created_at": "2026-12-09T18:02:00+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 1342,
@@ -2992,37 +2404,808 @@
       "created_at": "2026-12-09T18:01:57+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
-      "n": 1341,
-      "asin": "B0HN5ZLP5K",
-      "en_title": "Ninja DualBrew Coffee Maker (Grounds & Pods, CFP153A)",
+      "n": 1338,
+      "asin": "B0FF4MR97N",
+      "en_title": "Rammus Women's Straight Leg Jeans",
+      "category": "Fashion",
+      "bullets": [
+        "Stretchy and buttery-soft denim material",
+        "Comfortable pull-on design with high waist",
+        "Available in 28 and 30 inch lengths"
+      ],
+      "created_at": "2026-12-09T15:02:22+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1336,
+      "asin": "B0HF778V44",
+      "en_title": "Men's Lightweight Fleece-Lined Softshell Hooded Hiking Jacket",
+      "category": "Fashion",
+      "bullets": [
+        "Fleece-lined interior for extra warmth",
+        "Lightweight, breathable softshell material",
+        "Features a protective hood for hiking"
+      ],
+      "created_at": "2026-12-09T15:02:20+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1337,
+      "asin": "B0FM1RXRMJ",
+      "en_title": "NAPRE S40 Cordless Percussion Massage Gun, 3 Angles, 6 Heads",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Features three adjustable angles for targeted muscle relief.",
+        "Includes six interchangeable massage heads for customized therapy.",
+        "Cordless design provides convenient, portable recovery anywhere."
+      ],
+      "created_at": "2026-12-09T15:02:20+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1335,
+      "asin": "B0HB9HC2MW",
+      "en_title": "Soothfeel Men's Fleece Lined Water-Resistant Winter Golf Pants",
+      "category": "Fashion",
+      "bullets": [
+        "Cozy fleece-lined thermal fabric for extra warmth",
+        "Water-resistant design keeps you dry in light rain",
+        "Perfect for golf or outdoor activities in cold weather"
+      ],
+      "created_at": "2026-12-09T15:02:14+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1334,
+      "asin": "B0HF8G8ZZV",
+      "en_title": "Men's Fleece Lined Crewneck Pullover Sweatshirt",
+      "category": "Fashion",
+      "bullets": [
+        "Soft fleece lining for ultimate warmth",
+        "Classic crewneck design for a timeless look",
+        "Comfortable regular fit perfect for layering"
+      ],
+      "created_at": "2026-12-09T15:02:03+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1333,
+      "asin": "B0FPZPB2LT",
+      "en_title": "12-Day Assorted Hot Cocoa Advent Calendar Gift Box",
       "category": "Kitchen",
       "bullets": [
-        "Compatible with both coffee grounds and pods",
-        "Versatile brewing options for any preference",
-        "Compact design fits easily on your countertop"
+        "Features 12 days of delicious assorted hot cocoa flavors",
+        "Beautifully packaged in a premium Christmas gift box",
+        "Perfect way to count down the holidays with a cozy treat"
       ],
-      "created_at": "2026-12-09T18:01:51+00:00",
+      "created_at": "2026-12-09T15:01:49+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
-      "n": 232,
-      "asin": "B0CJ4KF5J7",
-      "en_title": "Unicorn Overlord for PlayStation 5",
+      "n": 1332,
+      "asin": "B0G2STSGW3",
+      "en_title": "LEGO Star Wars Gingerbread AT-AT Walker Building Set",
       "category": "Toys & Games",
       "bullets": [
-        "Experience Unicorn Overlord on PlayStation 5",
-        "Immerse yourself in tactical RPG gameplay",
-        "Add this title to your PS5 game collection"
+        "Festive holiday-themed Star Wars building set",
+        "Features a fun gingerbread-style AT-AT design",
+        "Includes 697 pieces for an engaging build experience"
       ],
-      "created_at": "2026-12-01T12:02:23+00:00",
+      "created_at": "2026-12-09T15:01:08+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1331,
+      "asin": "B0DM5ZMT2T",
+      "en_title": "Zak Designs Sanrio Hello Kitty 19oz Stainless Steel Kids Water Bottle",
+      "category": "Kitchen",
+      "bullets": [
+        "Durable 19oz stainless steel construction",
+        "Features iconic Hello Kitty design",
+        "Perfect size for kids on the go"
+      ],
+      "created_at": "2026-12-09T12:01:31+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1288,
+      "asin": "B0FYK376DT",
+      "en_title": "LEGO Minifigures 100-Piece Puzzle Set 6-Pack",
+      "category": "Toys & Games",
+      "bullets": [
+        "Includes six build and swap character puzzles",
+        "Designed for puzzle fans ages 6 and up",
+        "Eligible for free shipping with Amazon Prime"
+      ],
+      "created_at": "2026-12-09T09:00:58+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1233,
+      "asin": "B0FL2YK8SR",
+      "en_title": "Converse Unisex Adult Chuck Relaxed Cap",
+      "category": "Fashion",
+      "bullets": [
+        "Classic Converse branding detail",
+        "Relaxed, comfortable fit",
+        "Versatile everyday style"
+      ],
+      "created_at": "2026-12-09T03:01:39+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1191,
+      "asin": "B0GY61ZPM2",
+      "en_title": "Gold Bond Cherry Crush Hydrating Gel Cream Body Lotion 14 oz",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Juicy Cherry Crush Scent",
+        "24-hour hydrating body lotion",
+        "Generous 14 oz bottle size"
+      ],
+      "created_at": "2026-12-09T00:01:16+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1190,
+      "asin": "B0GGPBR4YP",
+      "en_title": "2-Pk Smile Station MagSafe 25W Wireless Charger for Apple",
+      "category": "Tech",
+      "bullets": [
+        "Comes in a convenient 2-pack for travel and bedside use",
+        "Magnetic fast charging pad compatible with various iPhone models",
+        "Slim and portable design for easy on-the-go charging"
+      ],
+      "created_at": "2026-12-09T00:01:08+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1189,
+      "asin": "B0HG1KC6Q8",
+      "en_title": "Loovoo Women's Lightweight Moisture Wicking Athletic Jacket",
+      "category": "Fashion",
+      "bullets": [
+        "Lightweight, moisture-wicking fabric for comfort",
+        "Features a zip-up stand collar and practical side pockets",
+        "Designed for workouts, hiking, and outdoor sun protection"
+      ],
+      "created_at": "2026-12-08T21:01:54+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1187,
+      "asin": "B0HDRWMXD4",
+      "en_title": "Soothfeel Men's Straight Leg Lounge Cotton Sweatpants",
+      "category": "Fashion",
+      "bullets": [
+        "Features convenient zipper pockets for secure storage",
+        "Soft cotton material ideal for lounging, yoga, and athletics",
+        "Includes an adjustable drawstring for a comfortable fit"
+      ],
+      "created_at": "2026-12-08T21:01:47+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1185,
+      "asin": "B0F79PMNBR",
+      "en_title": "OLLY Calm Body Wash Eucalyptus Amber 17oz",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Infused with soothing eucalyptus and amber scent",
+        "Formulated with hydrating hyaluronic acid",
+        "Generous 17oz size for daily use"
+      ],
+      "created_at": "2026-12-08T21:01:31+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1184,
+      "asin": "B0BW2923K7",
+      "en_title": "Melissa & Doug Race Around the World Floor Puzzle",
+      "category": "Toys & Games",
+      "bullets": [
+        "48-piece educational floor puzzle",
+        "Features a colorful race around the world design",
+        "Engaging activity for kids"
+      ],
+      "created_at": "2026-12-08T21:01:30+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1183,
+      "asin": "B0GYW192NR",
+      "en_title": "JOYROOM Magnetic Fast Charging Desk Dock Stand for Apple Watch",
+      "category": "Tech",
+      "bullets": [
+        "Compatible with a wide range of Apple Watch models",
+        "Magnetic fast charging desk dock design",
+        "Sleek black finish for any desk or nightstand"
+      ],
+      "created_at": "2026-12-08T21:01:28+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1161,
+      "asin": "B0FKS3XVC2",
+      "en_title": "Yaniky Fleece Lined Thick Knit Winter Beanie",
+      "category": "Fashion",
+      "bullets": [
+        "Supersoft and itch-free fabric for sensitive skin",
+        "Thick knit windproof design built for adventure",
+        "Suitable for both men and women"
+      ],
+      "created_at": "2026-12-08T21:01:09+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1159,
+      "asin": "B0HGRC7QPL",
+      "en_title": "Frcdaunrs Cozy Long Sleeve Matching Christmas Pajama Set for Couples",
+      "category": "Fashion",
+      "bullets": [
+        "Soft blend of 95% polyester and 5% spandex for comfort",
+        "Complete matching top and bottom set for couples",
+        "Convenient elastic waistband and chest for a perfect fit"
+      ],
+      "created_at": "2026-12-08T18:43:18+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1157,
+      "asin": "B0H4V5B3Z1",
+      "en_title": "Totatuit Velour Velvet 2-Piece V-Neck Sweatsuit",
+      "category": "Fashion",
+      "bullets": [
+        "95% polyester and 5% spandex blend",
+        "Soft everyday wear relaxed fit jogger outfit",
+        "Includes a V-neck long sleeve pullover and pants"
+      ],
+      "created_at": "2026-12-08T18:43:11+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1156,
+      "asin": "B0B768Z27Z",
+      "en_title": "HASAGEI Thermal Running Hat Men's Skull Cap",
+      "category": "Fashion",
+      "bullets": [
+        "Ideal thermal running hat for men",
+        "Works great as a cycling cap under a helmet",
+        "Classic black skull cap design"
+      ],
+      "created_at": "2026-12-08T18:43:02+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1154,
+      "asin": "B0H7JY92ZD",
+      "en_title": "Smart Drawing Robot for Kids with 100 Drawing Cards & Markers",
+      "category": "Toys & Games",
+      "bullets": [
+        "Interactive voice guide makes learning to draw fun and engaging",
+        "Includes 100 drawing cards for endless creative possibilities",
+        "Reusable drawing board design saves paper and reduces mess"
+      ],
+      "created_at": "2026-12-08T18:42:58+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1132,
+      "asin": "B08T5WPC53",
+      "en_title": "Ainope 2-Pack 6.6ft 60W Right Angle USB-C to USB-C Cables",
+      "category": "Tech",
+      "bullets": [
+        "2-pack of 6.6-foot USB-C to USB-C cables",
+        "Supports up to 60W fast charging",
+        "Convenient right-angle connector design"
+      ],
+      "created_at": "2026-12-08T18:42:18+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1131,
+      "asin": "B0CGLMQNS9",
+      "en_title": "BABORUI Money Surprise Box with Confetti Explosion",
+      "category": "Toys & Games",
+      "bullets": [
+        "Features an exciting confetti explosion for cash gifts",
+        "Ideal Christmas gift box choice for friends and family",
+        "Apply eCoupon 30BABORUI at checkout for savings"
+      ],
+      "created_at": "2026-12-08T18:02:05+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1130,
+      "asin": "B0995PV4W4",
+      "en_title": "Dazzle Bright 360 LED Christmas Net Lights",
+      "category": "Home",
+      "bullets": [
+        "Generous 12 feet by 5 feet net light size",
+        "Features 8 lighting modes for custom displays",
+        "Waterproof design with clear wire"
+      ],
+      "created_at": "2026-12-08T18:02:03+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1128,
+      "asin": "B0HS7NWH99",
+      "en_title": "MAOKOT 4FT Prelit Artificial Christmas Tree with 70 LED Lights",
+      "category": "Home",
+      "bullets": [
+        "Features 70 LED multicolor warm white lights with remote",
+        "Includes 216 PVC branches and a foldable base",
+        "Great for home, office, party, and holiday decor"
+      ],
+      "created_at": "2026-12-08T18:01:39+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1107,
+      "asin": "B0DJTZ2ZYW",
+      "en_title": "Under Armour Men's Project Rock Rival Fleece Hoodie",
+      "category": "Fashion",
+      "bullets": [
+        "Project Rock collection design",
+        "Comfortable fleece material",
+        "Select sizes and colors available"
+      ],
+      "created_at": "2026-12-08T18:01:07+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1106,
+      "asin": "B0DD2WLP66",
+      "en_title": "GRACE KARIN Women's Hooded Warm Winter Fleece Lined Parka",
+      "category": "Fashion",
+      "bullets": [
+        "Fleece-lined design provides maximum warmth in winter",
+        "Fixed hood with stylish faux fur trim keeps out the cold",
+        "Long length parka style offers extra coverage"
+      ],
+      "created_at": "2026-12-08T15:02:13+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1104,
+      "asin": "B0HMX3GPZJ",
+      "en_title": "Blue Corset Mini Dress with Tie-Shoulder Bows",
+      "category": "Fashion",
+      "bullets": [
+        "Corset-inspired silhouette for a flattering look",
+        "Cute tie-shoulder bows and ruched detailing",
+        "Perfect summer graduation sundress in blue XXL"
+      ],
+      "created_at": "2026-12-08T15:01:59+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1101,
+      "asin": "B09Q59321N",
+      "en_title": "Tribit StormBox Micro 2 Portable Speaker",
+      "category": "Tech",
+      "bullets": [
+        "Best-bang-for-the-buck portable speaker",
+        "Great for bikes and outdoor activities",
+        "Popular choice featured across Reddit"
+      ],
+      "created_at": "2026-12-08T15:01:47+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1079,
+      "asin": "B0CP5RKPKH",
+      "en_title": "BTFBM Women Casual Striped Midi Dress",
+      "category": "Fashion",
+      "bullets": [
+        "Features a stylish striped midi design with decorative buttons",
+        "Made with a comfortable ribbed knit fabric for summer wear",
+        "Short sleeve style perfect for parties and casual outings"
+      ],
+      "created_at": "2026-12-08T04:29:05+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1080,
+      "asin": "B0F7SYV4YS",
+      "en_title": "Naturium Jumbo Multi-Peptide Advanced Face Serum, 2 oz",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Targets face, neck, and chest areas",
+        "Promotes smoother and firmer-looking skin",
+        "Formulated with Ferulic Acid and Shea Butter"
+      ],
+      "created_at": "2026-12-08T04:29:05+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1077,
+      "asin": "B0HNZPWJCX",
+      "en_title": "Ekouaer Women's Silk Pajama Set with Tie Knot Tank Top",
+      "category": "Fashion",
+      "bullets": [
+        "Soft silk pajama set featuring a stylish bow tie knot tank top.",
+        "Includes matching comfortable pajama pants for complete sleepwear.",
+        "Double savings available with clip coupon and promo code at checkout."
+      ],
+      "created_at": "2026-12-08T04:29:03+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1054,
+      "asin": "B0G473B31P",
+      "en_title": "3-Pack IHU Boys' Woven Plaid PJs Lounge Bottoms",
+      "category": "Fashion",
+      "bullets": [
+        "Soft breathable cotton woven fabric for all seasons",
+        "Comfortable elastic waist with adjustable drawstring",
+        "Convenient pockets and classic plaid pattern"
+      ],
+      "created_at": "2026-12-08T04:28:53+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1051,
+      "asin": "B0GLHZV5H2",
+      "en_title": "PDRN Marshmallow Whip Cleanser",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Deep cleansing foam for pore care",
+        "Helps manage excess oil and uneven skin tone",
+        "Low pH hydrating and nourishing face wash"
+      ],
+      "created_at": "2026-12-07T13:44:39+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1050,
+      "asin": "B0HF4P3HYT",
+      "en_title": "Avidlove Women's Lace Open-Front Babydoll Lingerie Set",
+      "category": "Fashion",
+      "bullets": [
+        "Sheer heart-pattern mesh with lovely scalloped lace cups",
+        "Flattering open-front closure and playful ruffled hem",
+        "Comes complete with a matching thong"
+      ],
+      "created_at": "2026-12-07T13:44:35+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1045,
+      "asin": "B0GQSGMZRX",
+      "en_title": "Solati All-Metal Cordless Beard Trimmer & Hair Clipper",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Features a durable all-metal body and smart LED display",
+        "Convenient Type-C rechargeable design for easy power-ups",
+        "Includes 4 guide combs for versatile grooming options"
+      ],
+      "created_at": "2026-12-07T13:44:28+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1046,
+      "asin": "B0GQXJNFY7",
+      "en_title": "Vitamin D3 K2 Supplement 10000 IU + K2 MK7 120ct",
+      "category": "Health & Beauty",
+      "bullets": [
+        "10000 IU Vitamin D3 with K2 MK7 200mcg",
+        "Formulated with coconut oil",
+        "Contains 120 count per bottle"
+      ],
+      "created_at": "2026-12-07T13:44:28+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1047,
+      "asin": "B0H7HTT475",
+      "en_title": "Soft Chenille Non Slip Stair Treads 12-Pack",
+      "category": "Home",
+      "bullets": [
+        "Made with soft chenille material",
+        "Designed for wooden steps",
+        "Non-slip design for safety"
+      ],
+      "created_at": "2026-12-07T13:44:28+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1048,
+      "asin": "B0HCZDPJMF",
+      "en_title": "Stelle Women's Fleece Lined Wide Leg Sweatpants",
+      "category": "Fashion",
+      "bullets": [
+        "Cozy fleece-lined interior",
+        "Convenient side pockets",
+        "Comfortable high-waisted fit"
+      ],
+      "created_at": "2026-12-07T13:44:28+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1049,
+      "asin": "B0H9MBDDL8",
+      "en_title": "Belle Poque Women's Cropped Lightweight Wool Cardigan",
+      "category": "Fashion",
+      "bullets": [
+        "Lightweight wool material for comfortable wear",
+        "Stylish cropped silhouette perfect for layering",
+        "Special discount available with promo code 4VGSG1OU"
+      ],
+      "created_at": "2026-12-07T13:44:28+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1043,
+      "asin": "B0HD6T8XP8",
+      "en_title": "Rechargeable Magnetic Hand Warmers 2-Pack",
+      "category": "Outdoors",
+      "bullets": [
+        "Magnetic 2-pack design with 3 adjustable heat levels",
+        "Clear digital screen display with 6000mAh battery life",
+        "Portable pocket heaters perfect for camping and outdoor gifts"
+      ],
+      "created_at": "2026-12-07T13:44:26+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1022,
+      "asin": "B0DCZG33ZJ",
+      "en_title": "Amazon Basics 65W Fast Charging USB-C Nano GaN Wall Charger",
+      "category": "Tech",
+      "bullets": [
+        "Powerful 65W output for laptops, tablets, and phones",
+        "Compact Nano GaN technology for portable charging",
+        "Single-port PD 3.1 fast charging capability"
+      ],
+      "created_at": "2026-12-07T13:44:00+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1021,
+      "asin": "B0GFD9ZR7H",
+      "en_title": "PITAKA Ultra-Slim Edge Case for Samsung Galaxy S26 Ultra",
+      "category": "Tech",
+      "bullets": [
+        "Ultra-slim profile keeps your phone feeling lightweight",
+        "Precision-engineered fit for the Galaxy S26 Ultra",
+        "Sleek and stylish black and grey design"
+      ],
+      "created_at": "2026-12-07T13:43:45+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1019,
+      "asin": "B0C6SS643H",
+      "en_title": "SONGMICS 50-Pack Velvet Pants Hangers with Clips",
+      "category": "Home",
+      "bullets": [
+        "50-pack of velvet hangers with adjustable clips",
+        "Shipped and sold by Amazon with free shipping",
+        "About 52 cents per hanger for great value"
+      ],
+      "created_at": "2026-12-07T02:39:35+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 998,
+      "asin": "B01LZNGPY3",
+      "en_title": "Nintendo eShop Gift Card 10",
+      "category": "Toys & Games",
+      "bullets": [
+        "Digital code for fast email delivery",
+        "Redeemable on the Nintendo eShop",
+        "Great gift for gamers of all ages"
+      ],
+      "created_at": "2026-12-07T02:38:43+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 997,
+      "asin": "B0GVJDMDN6",
+      "en_title": "GIDEON 3-Outlet Voltage Protector Surge Protector",
+      "category": "Home",
+      "bullets": [
+        "3-outlet plug-in surge protector for appliances",
+        "120V 15A 1875W wall outlet capacity",
+        "Over and under voltage protection with delay timer"
+      ],
+      "created_at": "2026-12-06T20:41:24+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 996,
+      "asin": "B0CDRDK6MR",
+      "en_title": "Candle Warmer Lamp with Timer",
+      "category": "Home",
+      "bullets": [
+        "Features a built-in timer for convenience",
+        "Great Christmas gift option for women",
+        "Safely warms candles without an open flame"
+      ],
+      "created_at": "2026-12-06T20:41:20+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 975,
+      "asin": "B0GYPD639L",
+      "en_title": "AIRTOK AP2801 Air Purifier",
+      "category": "Home",
+      "bullets": [
+        "Covers rooms up to 2240 sq. ft in one hour",
+        "Equipped with a True HEPA filter",
+        "Includes a convenient AQI display"
+      ],
+      "created_at": "2026-12-06T20:40:48+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 973,
+      "asin": "B0GVYYS286",
+      "en_title": "Eraser 4K Ultra HD + Digital",
+      "category": "Tech",
+      "bullets": [
+        "Includes 4K Ultra HD and digital formats",
+        "Shipped free by Amazon",
+        "Sold by GRUV via Amazon"
+      ],
+      "created_at": "2026-12-06T12:08:29+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
     },
     {
       "n": 210,
@@ -3037,7 +3220,8 @@
       "created_at": "2026-12-01T08:36:21+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 143,
@@ -3052,37 +3236,8 @@
       "created_at": "2026-11-30T01:51:44+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 120,
-      "asin": "1465477020",
-      "en_title": "An Anthology of Intriguing Animals Book",
-      "category": "Toys & Games",
-      "bullets": [
-        "Engaging animal book designed for curious kids aged 6-8",
-        "Reveal fascinating stories behind your favorite creatures",
-        "Explore the awe-inspiring truths of the animal kingdom"
-      ],
-      "created_at": "2026-11-29T19:03:17+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 96,
-      "asin": "B0D14WP9TB",
-      "en_title": "Govee 100-Foot Permanent Outdoor Lights 2",
-      "category": "Outdoors",
-      "bullets": [
-        "Features 100 feet of permanent outdoor lighting coverage",
-        "Equipped with 72 vibrant RGBIC LED lights",
-        "Designed for reliable year-round outdoor use"
-      ],
-      "created_at": "2026-11-29T18:59:43+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 47,
@@ -3097,7 +3252,24 @@
       "created_at": "2026-11-29T17:54:49+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 232,
+      "asin": "B0CJ4KF5J7",
+      "en_title": "Unicorn Overlord for PlayStation 5",
+      "category": "Toys & Games",
+      "bullets": [
+        "Experience Unicorn Overlord on PlayStation 5",
+        "Immerse yourself in tactical RPG gameplay",
+        "Add this title to your PS5 game collection"
+      ],
+      "created_at": "2026-12-01T12:02:23+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
     },
     {
       "n": 231,
@@ -3112,7 +3284,24 @@
       "created_at": "2026-12-01T12:02:02+00:00",
       "badge": "Hot deal",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": false
+    },
+    {
+      "n": 96,
+      "asin": "B0D14WP9TB",
+      "en_title": "Govee 100-Foot Permanent Outdoor Lights 2",
+      "category": "Outdoors",
+      "bullets": [
+        "Features 100 feet of permanent outdoor lighting coverage",
+        "Equipped with 72 vibrant RGBIC LED lights",
+        "Designed for reliable year-round outdoor use"
+      ],
+      "created_at": "2026-11-29T18:59:43+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": false
     },
     {
       "n": 77,
@@ -3127,7 +3316,8 @@
       "created_at": "2026-11-29T18:59:08+00:00",
       "badge": "Big price drop",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 57,
@@ -3142,7 +3332,8 @@
       "created_at": "2026-11-29T18:03:29+00:00",
       "badge": "Big price drop",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 79,
@@ -3157,7 +3348,8 @@
       "created_at": "2026-11-29T18:59:08+00:00",
       "badge": "Big price drop",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 51,
@@ -3172,7 +3364,8 @@
       "created_at": "2026-11-29T18:03:29+00:00",
       "badge": "Big price drop",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 61,
@@ -3187,7 +3380,8 @@
       "created_at": "2026-11-29T18:03:29+00:00",
       "badge": "Big price drop",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 37,
@@ -3202,7 +3396,8 @@
       "created_at": "2026-11-29T17:54:45+00:00",
       "badge": "Big price drop",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 53,
@@ -3217,7 +3412,8 @@
       "created_at": "2026-11-29T18:03:29+00:00",
       "badge": "Big price drop",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 35,
@@ -3232,7 +3428,8 @@
       "created_at": "2026-11-29T17:54:45+00:00",
       "badge": "Price drop",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 54,
@@ -3247,7 +3444,8 @@
       "created_at": "2026-11-29T18:03:29+00:00",
       "badge": "Price drop",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 59,
@@ -3262,22 +3460,8 @@
       "created_at": "2026-11-29T18:03:29+00:00",
       "badge": "Price drop",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 36,
-      "asin": "B0845RCGR6",
-      "en_title": "ADJ Products Entour Chill",
-      "category": "Tech",
-      "bullets": [
-        "Professional atmospheric effect machine",
-        "Reliable performance for events and shows",
-        "Current deal available on Amazon"
-      ],
-      "created_at": "2026-11-29T17:54:45+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 60,
@@ -3292,7 +3476,8 @@
       "created_at": "2026-11-29T18:03:29+00:00",
       "badge": "Price drop",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 76,
@@ -3307,22 +3492,8 @@
       "created_at": "2026-11-29T18:59:08+00:00",
       "badge": "Price drop",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 55,
-      "asin": "B016E3X77Y",
-      "en_title": "Holloway Men's Navy Medium Apparel",
-      "category": "Fashion",
-      "bullets": [
-        "Classic Navy colorway",
-        "Medium size fit",
-        "Versatile everyday wear"
-      ],
-      "created_at": "2026-11-29T18:03:29+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 90,
@@ -3337,7 +3508,8 @@
       "created_at": "2026-11-29T18:59:08+00:00",
       "badge": "Price drop",
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 56,
@@ -3352,7 +3524,8 @@
       "created_at": "2026-11-29T18:03:29+00:00",
       "badge": null,
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 58,
@@ -3367,22 +3540,8 @@
       "created_at": "2026-11-29T18:03:29+00:00",
       "badge": null,
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 30,
-      "asin": "B005JVH7TC",
-      "en_title": "RideTech Black Billet Locking Gas Cap",
-      "category": "Automotive",
-      "bullets": [
-        "Durable black billet construction",
-        "Adds a sleek custom look to your vehicle",
-        "Secure locking mechanism for peace of mind"
-      ],
-      "created_at": "2026-11-29T17:54:45+00:00",
-      "badge": "Price drop",
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 52,
@@ -3397,7 +3556,8 @@
       "created_at": "2026-11-29T18:03:29+00:00",
       "badge": null,
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
     },
     {
       "n": 87,
@@ -3412,7 +3572,40 @@
       "created_at": "2026-11-29T18:59:08+00:00",
       "badge": null,
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 55,
+      "asin": "B016E3X77Y",
+      "en_title": "Holloway Men's Navy Medium Apparel",
+      "category": "Fashion",
+      "bullets": [
+        "Classic Navy colorway",
+        "Medium size fit",
+        "Versatile everyday wear"
+      ],
+      "created_at": "2026-11-29T18:03:29+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false,
+      "gift": false
+    },
+    {
+      "n": 36,
+      "asin": "B0845RCGR6",
+      "en_title": "ADJ Products Entour Chill",
+      "category": "Tech",
+      "bullets": [
+        "Professional atmospheric effect machine",
+        "Reliable performance for events and shows",
+        "Current deal available on Amazon"
+      ],
+      "created_at": "2026-11-29T17:54:45+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false,
+      "gift": false
     },
     {
       "n": 32,
@@ -3427,7 +3620,8 @@
       "created_at": "2026-11-29T17:54:45+00:00",
       "badge": null,
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": false
     },
     {
       "n": 34,
@@ -3442,7 +3636,8 @@
       "created_at": "2026-11-29T17:54:45+00:00",
       "badge": null,
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": false
     },
     {
       "n": 78,
@@ -3457,22 +3652,8 @@
       "created_at": "2026-11-29T18:59:08+00:00",
       "badge": "Price drop",
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 100,
-      "asin": "B0H85T6B2N",
-      "en_title": "Silent Night, Bloody Night 2 [DVD]",
-      "category": "Other",
-      "bullets": [
-        "Format: DVD",
-        "Horror movie sequel",
-        "Add to your film collection"
-      ],
-      "created_at": "2026-11-29T19:03:10+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": false
     },
     {
       "n": 31,
@@ -3487,7 +3668,8 @@
       "created_at": "2026-11-29T17:54:45+00:00",
       "badge": null,
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": false
     },
     {
       "n": 81,
@@ -3502,7 +3684,8 @@
       "created_at": "2026-11-29T18:59:08+00:00",
       "badge": null,
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": false
     },
     {
       "n": 82,
@@ -3517,22 +3700,8 @@
       "created_at": "2026-11-29T18:59:08+00:00",
       "badge": null,
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 80,
-      "asin": "1638583501",
-      "en_title": "Mushoku Tensei: Jobless Reincarnation (Light Novel) Vol. 18",
-      "category": "Other",
-      "bullets": [
-        "Volume 18 of the light novel series",
-        "Popular Mushoku Tensei storyline",
-        "Available now on Amazon"
-      ],
-      "created_at": "2026-11-29T18:59:08+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": false
     },
     {
       "n": 91,
@@ -3547,7 +3716,8 @@
       "created_at": "2026-11-29T18:59:08+00:00",
       "badge": null,
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": false
     },
     {
       "n": 33,
@@ -3562,22 +3732,8 @@
       "created_at": "2026-11-29T17:54:45+00:00",
       "badge": null,
       "is_new": false,
-      "featured": false
-    },
-    {
-      "n": 62,
-      "asin": "B08641VG8N",
-      "en_title": "1100 Short & Useful Korean Phrases for Beginners",
-      "category": "Other",
-      "bullets": [
-        "Features 1100 short and useful Korean phrases",
-        "Designed specifically for beginners",
-        "Great resource for learning Korean"
-      ],
-      "created_at": "2026-11-29T18:03:29+00:00",
-      "badge": null,
-      "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": false
     },
     {
       "n": 86,
@@ -3592,7 +3748,40 @@
       "created_at": "2026-11-29T18:59:08+00:00",
       "badge": null,
       "is_new": false,
-      "featured": false
+      "featured": false,
+      "gift": false
+    },
+    {
+      "n": 30,
+      "asin": "B005JVH7TC",
+      "en_title": "RideTech Black Billet Locking Gas Cap",
+      "category": "Automotive",
+      "bullets": [
+        "Durable black billet construction",
+        "Adds a sleek custom look to your vehicle",
+        "Secure locking mechanism for peace of mind"
+      ],
+      "created_at": "2026-11-29T17:54:45+00:00",
+      "badge": "Price drop",
+      "is_new": false,
+      "featured": false,
+      "gift": false
+    },
+    {
+      "n": 62,
+      "asin": "B08641VG8N",
+      "en_title": "1100 Short & Useful Korean Phrases for Beginners",
+      "category": "Other",
+      "bullets": [
+        "Features 1100 short and useful Korean phrases",
+        "Designed specifically for beginners",
+        "Great resource for learning Korean"
+      ],
+      "created_at": "2026-11-29T18:03:29+00:00",
+      "badge": null,
+      "is_new": false,
+      "featured": false,
+      "gift": false
     }
   ]
 }
