@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-13T22:02-05:00",
+  "updated_et": "2026-12-14T01:01-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     232,
@@ -7,6 +7,86 @@
     210
   ],
   "deals": [
+    {
+      "n": 1624,
+      "asin": "B0G2MVQ9CC",
+      "en_title": "Tides of Tomorrow - PlayStation 5",
+      "category": "Tech",
+      "bullets": [
+        "Available for PlayStation 5",
+        "Free shipping with Prime",
+        "Eligible for free delivery on qualifying orders"
+      ],
+      "created_at": "2026-12-14T06:01:29+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1626,
+      "asin": "B083L8RNJR",
+      "en_title": "TOLOCO Deep Tissue Massage Gun",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Deep tissue muscle relief",
+        "Back massager for daily recovery",
+        "Easy to use at home or the gym"
+      ],
+      "created_at": "2026-12-14T06:01:29+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1627,
+      "asin": "B0DCB6NPWV",
+      "en_title": "PinAmigos 17IN Heavy Duty Roasting Pan with Rack",
+      "category": "Kitchen",
+      "bullets": [
+        "Fits up to 25 lbs for large holiday turkeys and meats",
+        "Nonstick finish for easy food release and cleanup",
+        "Dishwasher safe for effortless post-meal maintenance"
+      ],
+      "created_at": "2026-12-14T06:01:29+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1623,
+      "asin": "B0HF7BSCDN",
+      "en_title": "1MORE S20 Ultra Open-Ear Clip-On Wireless Bluetooth Headphones",
+      "category": "Tech",
+      "bullets": [
+        "Open-ear clip-on design with a secure and ultra-comfortable fit for running and workouts",
+        "Equipped with 11mm drivers for powerful bass and Hi-Res LDAC audio",
+        "Features 40 hours of total battery and a 4-mic clear call system"
+      ],
+      "created_at": "2026-12-14T06:01:28+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1618,
+      "asin": "B0H83FQLMM",
+      "en_title": "Fuutreo 24 Pack Christmas Felt Hanging Ornaments",
+      "category": "Home",
+      "bullets": [
+        "Includes 24 Christmas felt hanging ornaments",
+        "Each ornament measures 3.15 inches",
+        "Great for holiday tree and home decorations"
+      ],
+      "created_at": "2026-12-14T06:01:25+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 1612,
       "asin": "B0G5SP6TLW",
@@ -36,7 +116,7 @@
       "created_at": "2026-12-14T03:01:39+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -52,7 +132,7 @@
       "created_at": "2026-12-14T03:01:31+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -68,7 +148,7 @@
       "created_at": "2026-12-14T03:01:21+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -84,7 +164,7 @@
       "created_at": "2026-12-14T03:01:09+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -100,7 +180,7 @@
       "created_at": "2026-12-14T03:01:09+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -563,7 +643,7 @@
       ],
       "created_at": "2026-12-13T06:01:40+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -579,7 +659,7 @@
       ],
       "created_at": "2026-12-13T06:01:40+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -595,7 +675,7 @@
       ],
       "created_at": "2026-12-13T06:01:33+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3128,80 +3208,48 @@
       "gift": true
     },
     {
-      "n": 998,
-      "asin": "B01LZNGPY3",
-      "en_title": "Nintendo eShop Gift Card 10",
-      "category": "Toys & Games",
+      "n": 357,
+      "asin": "B004DLYHKQ",
+      "en_title": "Snyder's of Hanover Pretzels 16 oz Bag",
+      "category": "Kitchen",
       "bullets": [
-        "Digital code for fast email delivery",
-        "Redeemable on the Nintendo eShop",
-        "Great gift for gamers of all ages"
+        "Choose from sticks or sourdough nibblers",
+        "Convenient 16 oz size bag",
+        "Clip available coupons to save more"
       ],
-      "created_at": "2026-12-07T02:38:43+00:00",
+      "created_at": "2026-12-02T03:02:10+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
       "gift": true
     },
     {
-      "n": 997,
-      "asin": "B0GVJDMDN6",
-      "en_title": "GIDEON 3-Outlet Voltage Protector Surge Protector",
-      "category": "Home",
+      "n": 354,
+      "asin": "B0H9KHT6SH",
+      "en_title": "VEIRFOO PDRN Radiance Hydraglow Facial Oil-In-Cream, 1.14oz",
+      "category": "Health & Beauty",
       "bullets": [
-        "3-outlet plug-in surge protector for appliances",
-        "120V 15A 1875W wall outlet capacity",
-        "Over and under voltage protection with delay timer"
+        "Reduces the appearance of wrinkles and dullness",
+        "Delivers deep hydration and nourishment",
+        "Creates a radiant glass skin finish"
       ],
-      "created_at": "2026-12-06T20:41:24+00:00",
+      "created_at": "2026-12-02T03:02:05+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
       "gift": true
     },
     {
-      "n": 996,
-      "asin": "B0CDRDK6MR",
-      "en_title": "Candle Warmer Lamp with Timer",
-      "category": "Home",
+      "n": 327,
+      "asin": "B0FNFCPFW4",
+      "en_title": "Pantene Abundant & Strong Daily Scalp Serum, 2 oz",
+      "category": "Health & Beauty",
       "bullets": [
-        "Features a built-in timer for convenience",
-        "Great Christmas gift option for women",
-        "Safely warms candles without an open flame"
+        "Strengthens scalp's hold on roots",
+        "Formulated as a daily scalp serum",
+        "Comes in a convenient 2 oz bottle"
       ],
-      "created_at": "2026-12-06T20:41:20+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 975,
-      "asin": "B0GYPD639L",
-      "en_title": "AIRTOK AP2801 Air Purifier",
-      "category": "Home",
-      "bullets": [
-        "Covers rooms up to 2240 sq. ft in one hour",
-        "Equipped with a True HEPA filter",
-        "Includes a convenient AQI display"
-      ],
-      "created_at": "2026-12-06T20:40:48+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 973,
-      "asin": "B0GVYYS286",
-      "en_title": "Eraser 4K Ultra HD + Digital",
-      "category": "Tech",
-      "bullets": [
-        "Includes 4K Ultra HD and digital formats",
-        "Shipped free by Amazon",
-        "Sold by GRUV via Amazon"
-      ],
-      "created_at": "2026-12-06T12:08:29+00:00",
+      "created_at": "2026-12-02T00:02:24+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
@@ -3250,6 +3298,38 @@
         "Designed for kids ages 4 and up"
       ],
       "created_at": "2026-11-29T17:54:49+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 349,
+      "asin": "B0FMRDZQN7",
+      "en_title": "Ahosoutly Infrared Thermometer Laser Temperature Gun",
+      "category": "Tools",
+      "bullets": [
+        "Measures temperatures from -58F to 1112F",
+        "Quick and accurate laser targeting",
+        "Slightly better price than last time"
+      ],
+      "created_at": "2026-12-02T03:01:51+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 348,
+      "asin": "B0H4Q6SVB6",
+      "en_title": "WynWerth 1x12ft Retractable Ratchet Straps 4-Pack",
+      "category": "Tools",
+      "bullets": [
+        "4-pack of 1 inch by 12 feet retractable ratchet straps",
+        "Heavy duty tie down straps built for secure hauling",
+        "Features a robust 1800lb break strength capacity"
+      ],
+      "created_at": "2026-12-02T03:01:46+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
