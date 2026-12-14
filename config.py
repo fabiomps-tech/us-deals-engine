@@ -25,7 +25,7 @@ BRAND_NAME = os.getenv("BRAND_NAME", "Daily Smart Finds US")
 GOATCOUNTER_CODE = (os.getenv("GOATCOUNTER_CODE") or "").strip()
 
 US_TZ = "America/New_York"
-PEAK_HOURS_US = [10, 14, 18, 21]
+PEAK_HOURS_US = [9, 12, 15, 18, 21]   # 5 Shorts/dia (horário de Nova York)
 
 # Aviso obrigatório (Amazon Associates Operating Agreement + FTC 16 CFR Part 255)
 AFFILIATE_DISCLOSURE = (

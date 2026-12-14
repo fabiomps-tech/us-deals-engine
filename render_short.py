@@ -19,6 +19,7 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
+import curation
 from config import BASE_DIR, BRAND_NAME, QUEUE_FILE, SITE_URL
 
 VOICES = ("en-US-GuyNeural", "en-US-JennyNeural")   # A/B fixo por oferta: n par = Guy, ímpar = Jenny
@@ -226,7 +227,8 @@ def benefit_sentence(item, max_words=12):
 def build_script(item):
     """Roteiro de ~15 s: gancho → benefício → aviso de preço → onde achar (#N)."""
     n = item["n"]
-    return (f"{item['short']}. {benefit_sentence(item)} "
+    h = curation.hook()                                    # gancho sazonal ("Last-minute gift idea!")
+    return (f"{h + ' ' if h else ''}{item['short']}. {benefit_sentence(item)} "
             f"Prices can change anytime, so check today's price on Amazon. "
             f"Find number {n} on our deals page. Link in bio.")
 
@@ -661,13 +663,13 @@ def render_pin(item, dest):
 
 # ---------------------------------------------------------------- orquestração
 def youtube_title(item):
-    return f"{item['short']} · Deal #{item['n']} #shorts #ad"[:100]
+    return f"{curation.title_prefix()}{item['short']} · Deal #{item['n']} #shorts #ad"[:100]
 
 
 def youtube_description(item):
     return (f"Find #{item['n']} on our deals page (link in bio): {SITE_URL}/?n={item['n']}\n\n"
             f"{item['title']}\n{benefit_sentence(item)} Prices can change anytime; check today's price on Amazon.\n\n"
-            "#ad #AmazonFinds #shorts\n"
+            f"#ad #AmazonFinds #shorts {curation.season_tags()}\n"
             "As an Amazon Associate I earn from qualifying purchases. Prices and availability change; "
             "check the current price on Amazon.")
 
@@ -676,7 +678,8 @@ def render(limit=3):
     items = enrich_from_db(queue_items())
     manifest = json.loads(MANIFEST.read_text(encoding="utf-8")) if MANIFEST.exists() else {}
     published = set(json.loads(PUBLISHED.read_text(encoding="utf-8"))) if PUBLISHED.exists() else set()
-    items = [prepare(it) for it in items if it["asin"] not in published and it.get("n")]
+    items = [prepare(it) for it in items
+             if it["asin"] not in published and it.get("n") and not curation.excluded(it)]
 
     def current(it):
         return (manifest.get(it["asin"], {}).get("v", 1) >= RENDER_VERSION

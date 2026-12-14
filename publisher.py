@@ -3,6 +3,7 @@ import json
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
+import curation
 import database as db
 from config import AFFILIATE_DISCLOSURE, PEAK_HOURS_US, QUEUE_FILE, US_TZ
 
@@ -27,12 +28,14 @@ def publish():
     last = db.latest_scheduled()
     cursor = max(now, datetime.fromisoformat(last).astimezone(TZ)) if last else now
     for deal in db.unqueued_ready():
+        if curation.excluded(deal):
+            continue
         cursor = next_peak_slot(cursor)
         db.mark_queued(deal["asin"], cursor.isoformat())
 
     queue = []
     for d in db.ready_deals(limit=1000):
-        if not d["queued_short"] or not d["scheduled_us_iso"]:
+        if not d["queued_short"] or not d["scheduled_us_iso"] or curation.excluded(d):
             continue
         if datetime.fromisoformat(d["scheduled_us_iso"]) < now - timedelta(days=1):
             continue  # mantém só o que ainda vai sair (ou saiu nas últimas 24h)
@@ -45,9 +48,13 @@ def publish():
                               "description": f"{d['short_script']}\n\n{AFFILIATE_DISCLOSURE}"},
             "pinterest": {"title": d["pin_title"], "description": d["pin_desc"], "link": d["affiliate_url"]},
             "social_post": d["social_post"],
+            "_gift": curation.gift_score(d),
         })
-    # Prioriza ofertas do Slickdeals antes de itens antigos do CamelCamelCamel na fila de Shorts
-    queue.sort(key=lambda x: (0 if str(x.get("source") or "").startswith("slickdeals") else 1, x["scheduled_us_iso"]))
+    # Na temporada: presentes primeiro; depois Slickdeals antes de itens antigos do CamelCamelCamel
+    queue.sort(key=lambda x: (-x.get("_gift", 0), 0 if str(x.get("source") or "").startswith("slickdeals") else 1,
+                              x["scheduled_us_iso"]))
+    for x in queue:
+        x.pop("_gift", None)
     QUEUE_FILE.write_text(json.dumps(queue, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"[publish] {len(queue)} itens em {QUEUE_FILE.name}")
     return len(queue)

@@ -4,11 +4,12 @@ from datetime import datetime
 from html import escape
 from zoneinfo import ZoneInfo
 
+import curation
 import database as db
 from config import (AFFILIATE_DISCLOSURE, AMAZON_TAG, BASE_DIR, BRAND_NAME, GOATCOUNTER_CODE, SITE_DIR, SITE_URL,
                     US_TZ)
 
-PUBLIC_FIELDS = ("n", "asin", "en_title", "category", "bullets", "created_at", "badge", "is_new", "featured")
+PUBLIC_FIELDS = ("n", "asin", "en_title", "category", "bullets", "created_at", "badge", "is_new", "featured", "gift")
 
 import re
 from datetime import timedelta, timezone
@@ -54,7 +55,8 @@ def _rank(d, now_utc):
         d["badge"] = None
     cat = d.get("category") or "Other"
     cat_boost = 10 if cat in _TOP_CONSUMER_CATEGORIES else (-12 if cat == "Other" else 0)
-    d["_score"] = (120 if hot else 0) + drop + (8 if d["is_new"] else 0) + cat_boost
+    d["_score"] = (120 if hot else 0) + drop + (8 if d["is_new"] else 0) + cat_boost + curation.gift_score(d)
+    d["gift"] = bool(curation.season()) and curation.is_gift(d)
     return d
 
 from site_template import TEMPLATE  # noqa: E402  (modelo da página fica em site_template.py)
@@ -134,7 +136,7 @@ def build(now_utc=None):
     db.init_db()
     now_utc = now_utc or datetime.now(timezone.utc)
     now = now_utc.astimezone(ZoneInfo(US_TZ))
-    ready = [d for d in db.ready_deals(limit=100000) if not _is_stale_deal(d)]
+    ready = [d for d in db.ready_deals(limit=100000) if not _is_stale_deal(d) and not curation.excluded(d)]
     by_asin = {d["asin"]: d for d in ready}
     today = todays_video_ns(now_utc, by_asin)
     in_videos = video_ns(by_asin) | set(today)
@@ -157,6 +159,7 @@ def build(now_utc=None):
             .replace("__UPDATED__", now.strftime("%b %d, %I:%M %p"))
             .replace("__YEAR__", str(now.year))
             .replace("__AMZ_TAG__", escape(AMAZON_TAG))
+            .replace("__GIFT_TITLE__", curation.gift_title())
             .replace("__DATA__", data))
     (SITE_DIR / "index.html").write_text(page, encoding="utf-8")
     (SITE_DIR / "robots.txt").write_text(

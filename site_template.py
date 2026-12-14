@@ -38,6 +38,10 @@ __ANALYTICS__
     <h2 class="text-lg sm:text-xl font-extrabold mb-2">📺 From today's videos</h2>
     <div id="today-grid" class="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4"></div>
   </section>
+  <section id="gifts" class="hidden mt-8">
+    <h2 class="text-lg sm:text-xl font-extrabold mb-2 text-emerald-300">__GIFT_TITLE__</h2>
+    <div id="gifts-grid" class="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4"></div>
+  </section>
   <section class="mt-8">
     <div class="flex items-center justify-between gap-2 mb-2">
       <h2 class="text-lg sm:text-xl font-extrabold">More deals</h2>
@@ -111,6 +115,9 @@ function render() {
   const todays = today.map(n => byN[String(n)]).filter(Boolean);
   $('today').classList.toggle('hidden', !!term || todays.length === 0);
   $('today-grid').innerHTML = todays.map(d => card(d, 'today', false)).join('');
+  const gifts = '__GIFT_TITLE__' ? deals.filter(d => d.gift).slice(0, 8) : [];
+  $('gifts').classList.toggle('hidden', !!term || gifts.length === 0);
+  $('gifts-grid').innerHTML = gifts.map(d => card(d, 'gifts', false)).join('');
   const list = deals.filter(d => (!c || d.category === c) &&
     (num || !term || (d.en_title + ' ' + (d.bullets || []).join(' ') + ' ' + d.category).toLowerCase().includes(term)));
   $('grid').innerHTML = list.slice(0, shown).map(d => card(d, 'list', false)).join('');
