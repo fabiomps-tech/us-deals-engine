@@ -199,5 +199,40 @@
     "n": 232,
     "voice": "en-US-GuyNeural",
     "uploaded_at": "2026-12-13T07:46:27+00:00"
+  },
+  "B0FNFCPFW4": {
+    "youtube_id": "-gxvIJr01bU",
+    "youtube_publish_at": "2026-12-14T09:00:00-05:00",
+    "n": 327,
+    "voice": "en-US-JennyNeural",
+    "uploaded_at": "2026-12-14T05:21:32+00:00"
+  },
+  "B0H4Q6SVB6": {
+    "youtube_id": "yLflVUAWzWc",
+    "youtube_publish_at": "2026-12-14T12:00:00-05:00",
+    "n": 348,
+    "voice": "en-US-GuyNeural",
+    "uploaded_at": "2026-12-14T05:21:33+00:00"
+  },
+  "B0FMRDZQN7": {
+    "youtube_id": "sfED06Wwn_8",
+    "youtube_publish_at": "2026-12-14T15:00:00-05:00",
+    "n": 349,
+    "voice": "en-US-JennyNeural",
+    "uploaded_at": "2026-12-14T05:21:35+00:00"
+  },
+  "B0H9KHT6SH": {
+    "youtube_id": "IwBVgXIPcxs",
+    "youtube_publish_at": "2026-12-14T18:00:00-05:00",
+    "n": 354,
+    "voice": "en-US-GuyNeural",
+    "uploaded_at": "2026-12-14T05:21:37+00:00"
+  },
+  "B004DLYHKQ": {
+    "youtube_id": "ldQS5_rL6QA",
+    "youtube_publish_at": "2026-12-14T21:00:00-05:00",
+    "n": 357,
+    "voice": "en-US-JennyNeural",
+    "uploaded_at": "2026-12-14T05:21:38+00:00"
   }
 }
