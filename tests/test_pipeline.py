@@ -18,24 +18,24 @@ def test_publish_slot_ignora_data_distante_da_fila():
     now = datetime(2026, 12, 12, 11, 0, tzinfo=ET)
     used = set()
     t = publish_social.publish_slot("2027-08-03T21:00:00-04:00", used, now=now)
-    assert t == datetime(2026, 12, 12, 14, 0, tzinfo=ET)
+    assert t == datetime(2026, 12, 12, 12, 0, tzinfo=ET)
 
 
 def test_publish_slot_pula_horarios_ocupados_e_respeita_30_min():
-    now = datetime(2026, 12, 12, 13, 45, tzinfo=ET)      # 14:00 fica a menos de 30 min
+    now = datetime(2026, 12, 12, 14, 45, tzinfo=ET)      # 15:00 fica a menos de 30 min
     used = {datetime(2026, 12, 12, 18, 0, tzinfo=ET).isoformat()}
     t1 = publish_social.publish_slot(None, used, now=now)
     t2 = publish_social.publish_slot(None, used, now=now)
     t3 = publish_social.publish_slot(None, used, now=now)
-    assert [t1.hour, t2.hour, t3.hour] == [21, 10, 14]
+    assert [t1.hour, t2.hour, t3.hour] == [21, 9, 12]
     assert t1.date() == now.date() and t2.date() == now.date() + timedelta(days=1)
     assert all(t.hour in PEAK_HOURS_US for t in (t1, t2, t3))
 
 
 def test_publish_slot_reconhece_horario_usado_em_utc():
     now = datetime(2026, 12, 12, 11, 0, tzinfo=ET)
-    used = {datetime(2026, 12, 12, 19, 0, tzinfo=timezone.utc).isoformat()}   # = 14:00 ET
-    assert publish_social.publish_slot(None, used, now=now).hour == 18
+    used = {datetime(2026, 12, 12, 17, 0, tzinfo=timezone.utc).isoformat()}   # = 12:00 ET
+    assert publish_social.publish_slot(None, used, now=now).hour == 15
 
 
 def test_short_name_corta_no_primeiro_trecho():
@@ -52,12 +52,25 @@ def item(n=231):
                         "Second bullet"]}
 
 
-def test_roteiro_curto_sem_preco_e_com_numero():
+def test_roteiro_curto_sem_preco_e_com_numero(monkeypatch):
+    monkeypatch.setattr(render_short.curation, "hook", lambda now=None: "")   # fora da temporada
     s = render_short.build_script(item())
     assert s.startswith("KitchenAid Go Cordless Hand Mixer.")
     assert "Prices can change anytime" in s and "Find number 231 on our deals page. Link in bio." in s
     assert "$" not in s
     assert len(s.split()) <= 40                          # ~15 s de fala
+
+
+def test_gancho_de_natal_e_curadoria():
+    import curation
+    dec = datetime(2026, 12, 14, 12, 0, tzinfo=ET)
+    assert curation.season(dec) == "gift" and curation.hook(dec)
+    assert curation.season(datetime(2026, 12, 28, tzinfo=ET)) == "after"
+    assert curation.season(datetime(2026, 3, 1, tzinfo=ET)) is None
+    assert curation.excluded({"en_title": "Silent Night 2 [DVD]", "category": "Other"})
+    assert not curation.excluded({"en_title": "LEGO Classic Suitcase", "category": "Toys & Games"})
+    assert curation.price_usd({"raw_title": "Case - down 9.98% ($0.81) to $7.31 from $8.12"}) == 7.31
+    assert curation.price_usd({"raw_title": "Nathan QuickStart 15L Black $31.35"}) == 31.35
 
 
 def test_voz_ab_fixa_por_oferta():
