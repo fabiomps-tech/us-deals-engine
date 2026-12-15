@@ -25,7 +25,11 @@ BRAND_NAME = os.getenv("BRAND_NAME", "Daily Smart Finds US")
 GOATCOUNTER_CODE = (os.getenv("GOATCOUNTER_CODE") or "").strip()
 
 US_TZ = "America/New_York"
-PEAK_HOURS_US = [9, 12, 15, 18, 21]   # 5 Shorts/dia (horário de Nova York)
+PEAK_HOURS_US = [12, 18, 21]   # 3 Shorts/dia (horário de Nova York; no inverno = 14h, 20h e 23h de Brasília)
+
+# Vídeo-hub 16:9 que deve ser o "Vídeo relacionado" dos Shorts (ID do YouTube). A API oficial não tem esse
+# campo: o uploader registra a pendência no log e o vínculo é feito no YouTube Studio.
+RELATED_VIDEO_ID = (os.getenv("RELATED_VIDEO_ID") or "").strip()
 
 # Aviso obrigatório (Amazon Associates Operating Agreement + FTC 16 CFR Part 255)
 AFFILIATE_DISCLOSURE = (

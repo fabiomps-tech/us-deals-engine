@@ -24,7 +24,7 @@ from config import BASE_DIR, BRAND_NAME, QUEUE_FILE, SITE_URL
 
 VOICES = ("en-US-GuyNeural", "en-US-JennyNeural")   # A/B fixo por oferta: n par = Guy, ímpar = Jenny
 TTS_RATE = "+6%"
-RENDER_VERSION = 2          # renders antigos (sem #N) são refeitos e não são publicados
+RENDER_VERSION = 3          # renders antigos (sem a chamada "Tap link below") são refeitos e não são publicados
 HOOK_SECONDS = 1.4
 OUT_DIR = BASE_DIR / "output"
 SHORTS_DIR = OUT_DIR / "shorts"
@@ -508,6 +508,7 @@ def caption_frame(base, text):
 
 
 CTA_FRAMES = 24
+TAP_TEXT = "Tap link below for deal ↓"
 
 
 def pulse_scales(n=CTA_FRAMES, cycles=3, amp=0.10):
@@ -532,6 +533,17 @@ def _cta_background():
 _CTA_BG = None
 
 
+def tap_link_pill(d):
+    """Chamada discreta no canto inferior esquerdo, ~20% acima da borda (fora da interface do player de Shorts),
+    apontando para o link de Vídeo relacionado."""
+    f = font(44)
+    x0, y1 = 50, int(H * 0.80)
+    y0 = y1 - 84
+    d.rounded_rectangle([x0, y0, x0 + d.textlength(TAP_TEXT, font=f) + 64, y1], radius=42,
+                        fill=(0, 0, 0, 255), outline=AMBER, width=3)
+    d.text((x0 + 32, (y0 + y1) / 2), TAP_TEXT, font=f, fill=WHITE, anchor="lm")
+
+
 def cta_frame(item, scale=1.0):
     """Chamada final: '#N ON OUR DEALS PAGE' + 'LINK IN BIO' num botão que pulsa (scale varia por quadro)."""
     global _CTA_BG
@@ -539,18 +551,19 @@ def cta_frame(item, scale=1.0):
         _CTA_BG = _cta_background()
     img = _CTA_BG.copy()
     d = ImageDraw.Draw(img)
-    d.text((W / 2, 800), f"#{item['n']} ON OUR", font=font(96), fill=WHITE, anchor="ma",
+    d.text((W / 2, 740), f"#{item['n']} ON OUR", font=font(96), fill=WHITE, anchor="ma",
            stroke_width=4, stroke_fill=(0, 0, 0))
-    d.text((W / 2, 915), "DEALS PAGE", font=font(96), fill=AMBER, anchor="ma",
+    d.text((W / 2, 855), "DEALS PAGE", font=font(96), fill=AMBER, anchor="ma",
            stroke_width=4, stroke_fill=(0, 0, 0))
     bw, bh = 860 * scale, 230 * scale
-    cy = 1215
+    cy = 1130
     d.rounded_rectangle([W / 2 - bw / 2, cy - bh / 2, W / 2 + bw / 2, cy + bh / 2], radius=int(60 * scale), fill=AMBER)
     d.text((W / 2, cy - 78 * scale), "LINK IN BIO", font=font(int(96 * scale)), fill=BG, anchor="ma")
     d.text((W / 2, cy + 40 * scale), SITE_SHORT, font=font(int(34 * scale)), fill=BG, anchor="ma")
-    d.text((W / 2, 1440), "Prices can change anytime · check Amazon", font=font(36, False), fill=WHITE, anchor="ma")
-    d.text((W / 2, 1520), "#ad · As an Amazon Associate", font=font(32, False), fill=GREY, anchor="ma")
-    d.text((W / 2, 1566), "I earn from qualifying purchases.", font=font(32, False), fill=GREY, anchor="ma")
+    d.text((W / 2, 1278), "Prices can change anytime · check Amazon", font=font(36, False), fill=WHITE, anchor="ma")
+    d.text((W / 2, 1336), "#ad · As an Amazon Associate", font=font(32, False), fill=GREY, anchor="ma")
+    d.text((W / 2, 1380), "I earn from qualifying purchases.", font=font(32, False), fill=GREY, anchor="ma")
+    tap_link_pill(d)
     return img
 
 
@@ -706,7 +719,7 @@ def render(limit=3):
             "youtube_description": youtube_description(it) + (f"\n{it['bg_credit']} (illustrative)." if it.get("bg_credit") else ""),
             "pinterest_title": f"#{it['n']} {it['pinterest_title'] or it['title']}"[:100],
             "pinterest_desc": it["pinterest_desc"],
-            "link": f"{SITE_URL}/?n={it['n']}",
+            "link": f"{SITE_URL}/?asin={it['asin']}",
         }
         done += 1
         print(f"[render] {it['asin']} #{it['n']}: {mp4.name} ({secs:.1f}s, {it['voice']}) + {png.name}")

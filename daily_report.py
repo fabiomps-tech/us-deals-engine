@@ -29,7 +29,7 @@ TOKEN = os.getenv("GITHUB_TOKEN", "")
 API = f"https://api.github.com/repos/{REPO}"
 H = {"Authorization": f"Bearer {TOKEN}", "Accept": "application/vnd.github+json"}
 BRT = timezone(timedelta(hours=-3))
-SHORTS_PER_DAY = 5
+SHORTS_PER_DAY = 3
 OWNER = REPO.split("/")[0]
 HISTORY = BASE / "data" / "report_history.json"
 YT_API_KEY = os.getenv("YT_API_KEY", "").strip()

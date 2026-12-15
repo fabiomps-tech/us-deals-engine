@@ -26,5 +26,5 @@ jobs:
           echo "Hora UTC: $H"
           run() { echo "-> $1"; gh workflow run "$1" -R "$REPO" ${2:+-f "$2"}; }
           if [ $((H % 3)) -eq 0 ]; then run update_deals.yml; fi
-          if [ "$H" -eq 13 ] || [ "$H" -eq 16 ]; then run render_media.yml "limit=5"; fi   # fora das horas do update_deals
+          if [ "$H" -eq 13 ] || [ "$H" -eq 16 ]; then run render_media.yml "limit=3"; fi   # fora das horas do update_deals
           if [ "$H" -eq 2 ]; then run daily_report.yml; fi

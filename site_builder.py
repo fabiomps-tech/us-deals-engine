@@ -114,12 +114,18 @@ def _social_log():
 
 
 def video_ns(by_asin):
-    """#N de todas as ofertas que já foram para um Short (precisam ser achadas pela busca do site)."""
-    return {by_asin[a]["id"] for a, v in _social_log().items() if v.get("youtube_id") and a in by_asin}
+    """#N de todas as ofertas que já foram para um Short ou Pin (precisam ser achadas pela busca e por ?asin=)."""
+    return {by_asin[a]["id"] for a, v in _social_log().items()
+            if (v.get("youtube_id") or v.get("pin_id")) and a in by_asin}
 
 
-def todays_video_ns(now_utc, by_asin, hours=36, limit=6):
-    """#N dos Shorts que já ficaram públicos nas últimas `hours` horas (mais recente primeiro)."""
+SEEN_ON_SHORTS = 3          # quantos dos Shorts públicos mais recentes levam o selo "As Seen on Shorts"
+
+
+def todays_video_ns(now_utc, by_asin, hours=36, limit=6, min_items=0):
+    """#N dos Shorts que já ficaram públicos nas últimas `hours` horas (mais recente primeiro).
+
+    min_items completa com Shorts públicos mais antigos quando houver poucos na janela."""
     log = _social_log()
     rows = []
     for asin, v in log.items():
@@ -127,9 +133,11 @@ def todays_video_ns(now_utc, by_asin, hours=36, limit=6):
         if not (pub and v.get("youtube_id") and asin in by_asin):
             continue
         when = datetime.fromisoformat(pub).astimezone(timezone.utc)
-        if now_utc - timedelta(hours=hours) <= when <= now_utc:
+        if when <= now_utc:
             rows.append((when, by_asin[asin]["id"]))
-    return [n for _, n in sorted(rows, reverse=True)][:limit]
+    rows.sort(reverse=True)
+    recent = sum(1 for when, _ in rows if when >= now_utc - timedelta(hours=hours))
+    return [n for _, n in rows[:min(limit, max(recent, min_items))]]
 
 
 def build(now_utc=None):
@@ -138,7 +146,8 @@ def build(now_utc=None):
     now = now_utc.astimezone(ZoneInfo(US_TZ))
     ready = [d for d in db.ready_deals(limit=100000) if not _is_stale_deal(d) and not curation.excluded(d)]
     by_asin = {d["asin"]: d for d in ready}
-    today = todays_video_ns(now_utc, by_asin)
+    today = todays_video_ns(now_utc, by_asin, min_items=SEEN_ON_SHORTS)
+    seen = today[:SEEN_ON_SHORTS]
     in_videos = video_ns(by_asin) | set(today)
     ranked = sorted((_rank(d, now_utc) for d in ready), key=lambda d: d["_score"], reverse=True)
     top = ranked[:200]
@@ -150,8 +159,8 @@ def build(now_utc=None):
     deals = [{k: d.get(k) for k in PUBLIC_FIELDS} for d in top]
     (SITE_DIR / "deals.json").write_text(
         json.dumps({"updated_et": now.isoformat(timespec="minutes"), "disclosure": AFFILIATE_DISCLOSURE,
-                    "today": today, "deals": deals}, ensure_ascii=False, indent=2), encoding="utf-8")
-    data = json.dumps({"deals": deals, "today": today}, ensure_ascii=False).replace("</", "<\\/")
+                    "today": today, "seen": seen, "deals": deals}, ensure_ascii=False, indent=2), encoding="utf-8")
+    data = json.dumps({"deals": deals, "today": today, "seen": seen}, ensure_ascii=False).replace("</", "<\\/")
     page = (TEMPLATE.replace("__BRAND__", escape(BRAND_NAME))
             .replace("__SITE_URL__", escape(SITE_URL))
             .replace("__ANALYTICS__", analytics_tag())

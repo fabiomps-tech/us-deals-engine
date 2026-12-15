@@ -22,7 +22,8 @@ def _env(k):
 
 import requests
 
-from config import BASE_DIR, US_TZ
+import curation
+from config import BASE_DIR, RELATED_VIDEO_ID, SITE_URL, US_TZ
 from publisher import next_peak_slot
 
 OUT = BASE_DIR / "output"
@@ -30,7 +31,8 @@ MANIFEST = OUT / "manifest.json"
 PUBLISHED = BASE_DIR / "data" / "published.json"
 LOG = BASE_DIR / "data" / "social_log.json"
 BOARD_NAME = "Amazon Finds - Daily Deals"
-MIN_RENDER_VERSION = 2
+MIN_RENDER_VERSION = 3
+PINTEREST_USERNAME = "dailysmartfinds_us"          # única conta em que o projeto pode publicar
 TIMEOUT = 60
 
 
@@ -94,6 +96,30 @@ def pinterest_token():
                       data={"grant_type": "refresh_token", "refresh_token": rt})
     r.raise_for_status()
     return r.json()["access_token"]
+
+
+def pinterest_account_ok(token):
+    """Só publica se o token for da conta Business do projeto (nunca em outra conta, ex.: pessoal)."""
+    r = requests.get("https://api.pinterest.com/v5/user_account", timeout=TIMEOUT,
+                     headers={"Authorization": f"Bearer {token}"})
+    r.raise_for_status()
+    if (r.json().get("username") or "").lower() != PINTEREST_USERNAME:
+        print(f"[social] ERRO Pinterest: o token não é de @{PINTEREST_USERNAME}; nada será publicado lá")
+        return False
+    return True
+
+
+def pin_link(asin):
+    return f"{SITE_URL}/?asin={asin}"
+
+
+def pin_backlog(manifest, log, limit):
+    """Shorts já enviados ao YouTube que ainda não viraram Pin (mais recentes primeiro)."""
+    rows = [(v.get("uploaded_at") or "", a) for a, v in log.items()
+            if v.get("youtube_id") and not v.get("pin_id") and a in manifest
+            and not curation.excluded({"en_title": manifest[a].get("pinterest_title")})
+            and (BASE_DIR / manifest[a]["pin"]).exists()]
+    return [a for _, a in sorted(rows, reverse=True)][:limit]
 
 
 def pinterest_board(token):
@@ -163,8 +189,7 @@ def publish(limit=3):
     todo = [(a, m) for a, m in manifest.items()
             if a not in published and m.get("v", 1) >= MIN_RENDER_VERSION][:limit]
     if not todo:
-        print("[social] nada novo para publicar")
-        return 0
+        print("[social] nenhum Short novo para publicar")
 
     try:
         yt = youtube_token()
@@ -173,6 +198,8 @@ def publish(limit=3):
         yt = None
     try:
         pt = pinterest_token()
+        if pt and not pinterest_account_ok(pt):
+            pt = None
         board = pinterest_board(pt) if pt else None
     except requests.HTTPError as e:
         print(f"[social] Pinterest: falha no token/board ({e.response.status_code}) — pulando")
@@ -207,9 +234,13 @@ def publish(limit=3):
                     entry["voice"] = m.get("voice")
                     entry["uploaded_at"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
                     print(f"[social] {asin}: YouTube {vid} agendado {when:%Y-%m-%d %H:%M} ET")
+                    if RELATED_VIDEO_ID:           # sem campo na API: vínculo manual no Studio
+                        entry["related_video_pending"] = RELATED_VIDEO_ID
+                        print(f"[social] {asin}: vincular o vídeo relacionado {RELATED_VIDEO_ID} em "
+                              f"https://studio.youtube.com/video/{vid}/edit")
             if pt and not entry.get("pin_id"):
                 entry["pin_id"] = pinterest_pin(pt, board, BASE_DIR / m["pin"], m["pinterest_title"],
-                                                m["pinterest_desc"], m["link"])
+                                                m["pinterest_desc"], pin_link(asin))
                 print(f"[social] {asin}: Pin {entry['pin_id']}")
         except requests.HTTPError as e:
             print(f"[social] {asin}: erro {e.response.status_code} {e.response.text[:200]}")
@@ -217,6 +248,14 @@ def publish(limit=3):
         if (not yt or entry.get("youtube_id")) and (not pt or entry.get("pin_id")):
             published.add(asin)
             done += 1
+    for asin in (pin_backlog(manifest, log, limit) if pt else []):
+        m = manifest[asin]
+        try:
+            log[asin]["pin_id"] = pinterest_pin(pt, board, BASE_DIR / m["pin"], m["pinterest_title"],
+                                                m["pinterest_desc"], pin_link(asin))
+            print(f"[social] {asin}: Pin {log[asin]['pin_id']} (Short já enviado)")
+        except requests.HTTPError as e:
+            print(f"[social] {asin}: erro no Pin {e.response.status_code} {e.response.text[:200]}")
     _save(LOG, log)
     _save(PUBLISHED, sorted(published))
     print(f"[social] {done} itens publicados")

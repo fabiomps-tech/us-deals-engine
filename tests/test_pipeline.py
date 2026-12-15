@@ -22,12 +22,12 @@ def test_publish_slot_ignora_data_distante_da_fila():
 
 
 def test_publish_slot_pula_horarios_ocupados_e_respeita_30_min():
-    now = datetime(2026, 12, 12, 14, 45, tzinfo=ET)      # 15:00 fica a menos de 30 min
-    used = {datetime(2026, 12, 12, 18, 0, tzinfo=ET).isoformat()}
+    now = datetime(2026, 12, 12, 17, 45, tzinfo=ET)      # 18:00 fica a menos de 30 min
+    used = set()
     t1 = publish_social.publish_slot(None, used, now=now)
     t2 = publish_social.publish_slot(None, used, now=now)
     t3 = publish_social.publish_slot(None, used, now=now)
-    assert [t1.hour, t2.hour, t3.hour] == [21, 9, 12]
+    assert [t1.hour, t2.hour, t3.hour] == [21, 12, 18]
     assert t1.date() == now.date() and t2.date() == now.date() + timedelta(days=1)
     assert all(t.hour in PEAK_HOURS_US for t in (t1, t2, t3))
 
@@ -35,7 +35,7 @@ def test_publish_slot_pula_horarios_ocupados_e_respeita_30_min():
 def test_publish_slot_reconhece_horario_usado_em_utc():
     now = datetime(2026, 12, 12, 11, 0, tzinfo=ET)
     used = {datetime(2026, 12, 12, 17, 0, tzinfo=timezone.utc).isoformat()}   # = 12:00 ET
-    assert publish_social.publish_slot(None, used, now=now).hour == 15
+    assert publish_social.publish_slot(None, used, now=now).hour == 18
 
 
 def test_short_name_corta_no_primeiro_trecho():
@@ -109,6 +109,7 @@ def test_videos_de_hoje(monkeypatch):
     monkeypatch.setattr(site_builder, "_social_log", lambda: log)
     by_asin = {"A1": {"id": 11}, "A2": {"id": 12}, "A3": {"id": 13}}
     assert site_builder.todays_video_ns(now, by_asin) == [11]
+    assert site_builder.todays_video_ns(now, by_asin, min_items=3) == [11, 13]   # completa, sem o que não saiu
     assert site_builder.video_ns(by_asin) == {11, 12, 13}
 
 
@@ -117,3 +118,36 @@ def test_modelo_do_site_tem_busca_por_numero_e_aviso():
     assert "Type the # from the video" in t and "View on Amazon" in t
     assert "As an Amazon Associate I earn from qualifying purchases" in t
     assert "grid-cols-2" in t
+
+
+def test_vitrine_sem_link_estatico_da_amazon():
+    t = site_builder.TEMPLATE
+    assert 'href="https://www.amazon' not in t and "onclick=" not in t
+    assert "button[data-asin]" in t and "navigator.webdriver" in t
+    assert "'amazon-click/' + asin" in t and "As Seen on Shorts" in t and "featured-deal" in t
+
+
+def test_pinterest_so_na_conta_do_projeto(monkeypatch):
+    class R:
+        def __init__(self, u):
+            self.u = u
+
+        def raise_for_status(self):
+            pass
+
+        def json(self):
+            return {"username": self.u}
+    monkeypatch.setattr(publish_social.requests, "get", lambda *a, **k: R("dailysmartfinds_us"))
+    assert publish_social.pinterest_account_ok("t")
+    monkeypatch.setattr(publish_social.requests, "get", lambda *a, **k: R("outra_conta"))
+    assert not publish_social.pinterest_account_ok("t")
+    assert publish_social.pin_link("B0TEST0001").endswith("/us-deals-engine/?asin=B0TEST0001")
+
+
+def test_pins_pendentes_mais_recentes_primeiro(monkeypatch, tmp_path):
+    monkeypatch.setattr(publish_social, "BASE_DIR", tmp_path)
+    (tmp_path / "a.png").write_bytes(b"x")
+    man = {"A": {"pin": "a.png"}, "B": {"pin": "a.png"}, "C": {"pin": "a.png"}, "D": {"pin": "nao_existe.png"}}
+    log = {"A": {"youtube_id": "1", "uploaded_at": "2026-12-01"}, "B": {"youtube_id": "2", "uploaded_at": "2026-12-02"},
+           "C": {"youtube_id": "3", "pin_id": "9"}, "D": {"youtube_id": "4"}}
+    assert publish_social.pin_backlog(man, log, 5) == ["B", "A"]

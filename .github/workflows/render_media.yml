@@ -8,7 +8,7 @@ on:
     inputs:
       limit:
         description: "Quantos itens renderizar"
-        default: "5"
+        default: "3"
 
 permissions:
   actions: read
@@ -59,7 +59,7 @@ jobs:
           log = json.load(open("data/social_log.json"))
           today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
           n = sum(1 for v in log.values() if (v.get("uploaded_at") or "").startswith(today))
-          print("skip=" + ("true" if n >= int("${{ github.event.inputs.limit || '5' }}") else "false"))
+          print("skip=" + ("true" if n >= int("${{ github.event.inputs.limit || '3' }}") else "false"))
           PY
       - name: Restore previous renders
         if: steps.quota.outputs.skip != 'true'
@@ -74,17 +74,18 @@ jobs:
         env:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
-        run: python -u main.py --render --limit "${{ github.event.inputs.limit || '5' }}"
+        run: python -u main.py --render --limit "${{ github.event.inputs.limit || '3' }}"
       - name: Publish via APIs (YouTube / Pinterest)
         if: steps.quota.outputs.skip != 'true'
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          RELATED_VIDEO_ID: ${{ vars.RELATED_VIDEO_ID }}
           PINTEREST_APP_ID: ${{ secrets.PINTEREST_APP_ID }}
           PINTEREST_APP_SECRET: ${{ secrets.PINTEREST_APP_SECRET }}
           PINTEREST_REFRESH_TOKEN: ${{ secrets.PINTEREST_REFRESH_TOKEN }}
-        run: python -u main.py --social --limit "${{ github.event.inputs.limit || '5' }}"
+        run: python -u main.py --social --limit "${{ github.event.inputs.limit || '3' }}"
       - name: Commit publish log to main
         if: steps.quota.outputs.skip != 'true'
         run: |
