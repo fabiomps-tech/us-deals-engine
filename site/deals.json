@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-15T01:02-05:00",
+  "updated_et": "2026-12-15T04:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     357,
@@ -10,6 +10,70 @@
     327
   ],
   "deals": [
+    {
+      "n": 1686,
+      "asin": "B0FPR1C53Q",
+      "en_title": "High-Speed Plasma Ion Hair Dryer",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Powered by a lightweight high-speed BLDC motor",
+        "Plasma ion technology helps reduce frizz and static",
+        "Smart temperature control prevents heat damage"
+      ],
+      "created_at": "2026-12-15T09:01:19+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1684,
+      "asin": "B0H63BSHN5",
+      "en_title": "Grime II: Definitive Edition - PlayStation 5",
+      "category": "Tech",
+      "bullets": [
+        "Definitive Edition for PlayStation 5",
+        "Engaging action adventure gameplay",
+        "Available now at Amazon"
+      ],
+      "created_at": "2026-12-15T09:01:18+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1685,
+      "asin": "B074MX8VN5",
+      "en_title": "Amazon Basics 500W Portable Mini Space Heater",
+      "category": "Home",
+      "bullets": [
+        "Fast heating 500W ceramic design ideal for office desks and indoor use",
+        "Built-in tip-over protection for added safety during use",
+        "Lightweight 1.4 lb construction for easy portability"
+      ],
+      "created_at": "2026-12-15T09:01:18+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1683,
+      "asin": "B01BRGU8R0",
+      "en_title": "Amazon Basics Stainless Steel Scissors, 3-Pack",
+      "category": "Office",
+      "bullets": [
+        "Multipurpose stainless steel scissors",
+        "Convenient 3-pack with multicolor handles",
+        "Eligible for free shipping with Prime"
+      ],
+      "created_at": "2026-12-15T09:01:14+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 1678,
       "asin": "B0F9J1LLSS",
@@ -55,7 +119,7 @@
       "created_at": "2026-12-15T03:01:28+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -71,7 +135,7 @@
       "created_at": "2026-12-15T00:01:25+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -87,7 +151,7 @@
       "created_at": "2026-12-15T00:01:24+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -103,7 +167,7 @@
       "created_at": "2026-12-15T00:01:02+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -438,7 +502,7 @@
       ],
       "created_at": "2026-12-14T09:01:17+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3141,70 +3205,6 @@
         "Includes an adjustable drawstring for a comfortable fit"
       ],
       "created_at": "2026-12-08T21:01:47+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1185,
-      "asin": "B0F79PMNBR",
-      "en_title": "OLLY Calm Body Wash Eucalyptus Amber 17oz",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Infused with soothing eucalyptus and amber scent",
-        "Formulated with hydrating hyaluronic acid",
-        "Generous 17oz size for daily use"
-      ],
-      "created_at": "2026-12-08T21:01:31+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1184,
-      "asin": "B0BW2923K7",
-      "en_title": "Melissa & Doug Race Around the World Floor Puzzle",
-      "category": "Toys & Games",
-      "bullets": [
-        "48-piece educational floor puzzle",
-        "Features a colorful race around the world design",
-        "Engaging activity for kids"
-      ],
-      "created_at": "2026-12-08T21:01:30+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1183,
-      "asin": "B0GYW192NR",
-      "en_title": "JOYROOM Magnetic Fast Charging Desk Dock Stand for Apple Watch",
-      "category": "Tech",
-      "bullets": [
-        "Compatible with a wide range of Apple Watch models",
-        "Magnetic fast charging desk dock design",
-        "Sleek black finish for any desk or nightstand"
-      ],
-      "created_at": "2026-12-08T21:01:28+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1161,
-      "asin": "B0FKS3XVC2",
-      "en_title": "Yaniky Fleece Lined Thick Knit Winter Beanie",
-      "category": "Fashion",
-      "bullets": [
-        "Supersoft and itch-free fabric for sensitive skin",
-        "Thick knit windproof design built for adventure",
-        "Suitable for both men and women"
-      ],
-      "created_at": "2026-12-08T21:01:09+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
