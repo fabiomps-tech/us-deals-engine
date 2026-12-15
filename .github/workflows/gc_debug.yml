@@ -1,0 +1,15 @@
+name: GoatCounter debug
+on: workflow_dispatch
+jobs:
+  dbg:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          T: ${{ secrets.GOATCOUNTER_TOKEN }}
+        run: |
+          B=https://dailysmartfindsus.goatcounter.com/api/v0
+          for q in "start=2026-12-14&end=2026-12-14" "start=2026-12-14&end=2026-12-15" "start=2026-12-01T00:00:00Z&end=2026-12-15T23:59:59Z"; do
+            echo "== total $q"; curl -s -H "Authorization: Bearer $T" "$B/stats/total?$q" | head -c 400; echo
+          done
+          echo "== hits 1-15/12"; curl -s -H "Authorization: Bearer $T" "$B/stats/hits?start=2026-12-01T00:00:00Z&end=2026-12-15T23:59:59Z&limit=20" | python3 -c "import json,sys;d=json.load(sys.stdin);[print(h.get('path'),h.get('count')) for h in d.get('hits',[])]" || true
+          echo "== site tag"; curl -s https://fabiomps-tech.github.io/us-deals-engine/ | grep -o 'data-goatcounter="[^"]*"'
