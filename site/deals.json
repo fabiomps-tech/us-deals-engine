@@ -1,15 +1,63 @@
 {
-  "updated_et": "2026-12-14T19:02-05:00",
+  "updated_et": "2026-12-14T22:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    357,
     354,
     349,
     348,
     143,
-    327,
-    232
+    327
   ],
   "deals": [
+    {
+      "n": 1678,
+      "asin": "B0F9J1LLSS",
+      "en_title": "The North Face Jester Laptop Pack",
+      "category": "Outdoors",
+      "bullets": [
+        "Features a dedicated laptop sleeve for commuters",
+        "Water-repellent finish for everyday weather protection",
+        "Spacious 28L capacity with free shipping available"
+      ],
+      "created_at": "2026-12-15T03:01:43+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1677,
+      "asin": "B07RK366J3",
+      "en_title": "BODYARMOR Strawberry Banana Sports Drink, 12 Oz 8-Pack",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Electrolyte-packed sports drink",
+        "Delicious strawberry banana flavor",
+        "Convenient 8-pack of 12 oz bottles"
+      ],
+      "created_at": "2026-12-15T03:01:40+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1675,
+      "asin": "B0HHS712YS",
+      "en_title": "Novilla 2 Inch California King Gel Memory Foam Mattress Topper",
+      "category": "Home",
+      "bullets": [
+        "Adds extra cushion to your existing mattress",
+        "Features 2 inch gel memory foam for added comfort",
+        "California King size sold and shipped by Amazon"
+      ],
+      "created_at": "2026-12-15T03:01:28+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 1671,
       "asin": "B0CF1XS8TC",
@@ -71,7 +119,7 @@
       "created_at": "2026-12-15T00:01:02+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -87,7 +135,7 @@
       "created_at": "2026-12-14T21:01:42+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -103,7 +151,7 @@
       "created_at": "2026-12-14T21:01:38+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -486,7 +534,7 @@
       ],
       "created_at": "2026-12-14T03:01:42+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -502,7 +550,7 @@
       ],
       "created_at": "2026-12-14T03:01:39+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -518,7 +566,7 @@
       ],
       "created_at": "2026-12-14T03:01:31+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -534,7 +582,7 @@
       ],
       "created_at": "2026-12-14T03:01:21+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -550,7 +598,7 @@
       ],
       "created_at": "2026-12-14T03:01:09+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -566,7 +614,7 @@
       ],
       "created_at": "2026-12-14T03:01:09+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -582,7 +630,7 @@
       ],
       "created_at": "2026-12-14T03:00:56+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -598,7 +646,7 @@
       ],
       "created_at": "2026-12-14T03:00:48+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3157,54 +3205,6 @@
         "Suitable for both men and women"
       ],
       "created_at": "2026-12-08T21:01:09+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1159,
-      "asin": "B0HGRC7QPL",
-      "en_title": "Frcdaunrs Cozy Long Sleeve Matching Christmas Pajama Set for Couples",
-      "category": "Fashion",
-      "bullets": [
-        "Soft blend of 95% polyester and 5% spandex for comfort",
-        "Complete matching top and bottom set for couples",
-        "Convenient elastic waistband and chest for a perfect fit"
-      ],
-      "created_at": "2026-12-08T18:43:18+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1157,
-      "asin": "B0H4V5B3Z1",
-      "en_title": "Totatuit Velour Velvet 2-Piece V-Neck Sweatsuit",
-      "category": "Fashion",
-      "bullets": [
-        "95% polyester and 5% spandex blend",
-        "Soft everyday wear relaxed fit jogger outfit",
-        "Includes a V-neck long sleeve pullover and pants"
-      ],
-      "created_at": "2026-12-08T18:43:11+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1156,
-      "asin": "B0B768Z27Z",
-      "en_title": "HASAGEI Thermal Running Hat Men's Skull Cap",
-      "category": "Fashion",
-      "bullets": [
-        "Ideal thermal running hat for men",
-        "Works great as a cycling cap under a helmet",
-        "Classic black skull cap design"
-      ],
-      "created_at": "2026-12-08T18:43:02+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
