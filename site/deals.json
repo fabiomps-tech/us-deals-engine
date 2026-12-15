@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-15T04:02-05:00",
+  "updated_et": "2026-12-15T07:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     357,
@@ -10,6 +10,38 @@
     327
   ],
   "deals": [
+    {
+      "n": 1689,
+      "asin": "B07NXG4NV9",
+      "en_title": "Amazon Basics 24-Pack AAA Rechargeable Batteries",
+      "category": "Tech",
+      "bullets": [
+        "24-pack of AAA rechargeable NiMH batteries",
+        "800 mAh capacity and 1.2V",
+        "Pre-charged and can be recharged up to 1000 times"
+      ],
+      "created_at": "2026-12-15T12:01:44+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1688,
+      "asin": "B09KSXF1GP",
+      "en_title": "Carhartt Men's Iconic K288 Logo Sweatshirt",
+      "category": "Fashion",
+      "bullets": [
+        "Genuine Carhartt men's logo sweatshirt",
+        "Available in Malt and Dusty Olive colors",
+        "Comfortable everyday classic style"
+      ],
+      "created_at": "2026-12-15T12:01:30+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 1686,
       "asin": "B0FPR1C53Q",
@@ -87,7 +119,7 @@
       "created_at": "2026-12-15T03:01:43+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -103,7 +135,7 @@
       "created_at": "2026-12-15T03:01:40+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -470,7 +502,7 @@
       ],
       "created_at": "2026-12-14T12:01:21+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -486,7 +518,7 @@
       ],
       "created_at": "2026-12-14T12:01:17+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3179,32 +3211,80 @@
       "gift": true
     },
     {
-      "n": 1189,
-      "asin": "B0HG1KC6Q8",
-      "en_title": "Loovoo Women's Lightweight Moisture Wicking Athletic Jacket",
-      "category": "Fashion",
+      "n": 599,
+      "asin": "0593434382",
+      "en_title": "Dr. Seuss How the Grinch Stole Christmas! Full Color Edition",
+      "category": "Toys & Games",
       "bullets": [
-        "Lightweight, moisture-wicking fabric for comfort",
-        "Features a zip-up stand collar and practical side pockets",
-        "Designed for workouts, hiking, and outdoor sun protection"
+        "Classic holiday story by Dr. Seuss",
+        "Full color edition with vibrant illustrations",
+        "Great addition to your family holiday traditions"
       ],
-      "created_at": "2026-12-08T21:01:54+00:00",
+      "created_at": "2026-12-03T06:02:16+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
       "gift": true
     },
     {
-      "n": 1187,
-      "asin": "B0HDRWMXD4",
-      "en_title": "Soothfeel Men's Straight Leg Lounge Cotton Sweatpants",
-      "category": "Fashion",
+      "n": 570,
+      "asin": "B0FNMNWVX7",
+      "en_title": "Teeanzo 4 Pcs Christmas Plush Stockings 18'' Large Faux Fur",
+      "category": "Home",
       "bullets": [
-        "Features convenient zipper pockets for secure storage",
-        "Soft cotton material ideal for lounging, yoga, and athletics",
-        "Includes an adjustable drawstring for a comfortable fit"
+        "Set of 4 large 18-inch Christmas stockings",
+        "Features cozy white, brown, and grey faux fur",
+        "Perfect for holiday home decor and mantel hanging"
       ],
-      "created_at": "2026-12-08T21:01:47+00:00",
+      "created_at": "2026-12-03T03:02:17+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 571,
+      "asin": "B0GVYHS2GJ",
+      "en_title": "Clear Frosted Bottle Cap Shooter Gun 2PC Black",
+      "category": "Kitchen",
+      "bullets": [
+        "Functions as both a bottle opener and a cap shooter",
+        "Great for parties, BBQs, and bar games",
+        "Convenient 2-piece set in black"
+      ],
+      "created_at": "2026-12-03T03:02:17+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 572,
+      "asin": "B0G3W85TSH",
+      "en_title": "Bedsure CoolOxy Cooling Comforter King, Grey",
+      "category": "Home",
+      "bullets": [
+        "King size cooling comforter in grey",
+        "Measures 102 by 90 inches",
+        "Special multi-item deal available"
+      ],
+      "created_at": "2026-12-03T03:02:17+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 567,
+      "asin": "B0G2F78MD3",
+      "en_title": "Colgate Optic White Stain Fighter Whitening Toothpaste 4-Pack",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Four 3.8oz tubes of whitening toothpaste",
+        "Helps remove surface stains for a brighter smile",
+        "Extra savings available with Subscribe and Save"
+      ],
+      "created_at": "2026-12-03T03:02:14+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
