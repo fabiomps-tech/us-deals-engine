@@ -63,7 +63,8 @@ def goatcounter(day):
         return None
     base = f"https://{GC_CODE}.goatcounter.com/api/v0"
     h = {"Authorization": f"Bearer {GC_TOKEN}", "Content-Type": "application/json"}
-    p = {"start": day.isoformat(), "end": day.isoformat()}
+    # end igual a start (só a data) vira uma janela de duração zero e a API devolve 0: usar o dia inteiro.
+    p = {"start": f"{day.isoformat()}T00:00:00Z", "end": f"{day.isoformat()}T23:59:59Z"}
     try:
         tot = requests.get(f"{base}/stats/total", headers=h, params=p, timeout=30)
         tot.raise_for_status()
