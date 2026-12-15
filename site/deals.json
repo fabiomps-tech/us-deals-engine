@@ -1,20 +1,52 @@
 {
-  "updated_et": "2026-12-15T13:02-05:00",
+  "updated_et": "2026-12-15T16:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    571,
     570,
     567,
     357,
     354,
-    349,
-    348
+    349
   ],
   "seen": [
+    571,
     570,
-    567,
-    357
+    567
   ],
   "deals": [
+    {
+      "n": 1716,
+      "asin": "B08SL1YFJ1",
+      "en_title": "Afun Heavy Duty Cotton Canvas Chef Apron",
+      "category": "Kitchen",
+      "bullets": [
+        "Made with 16-ounce cotton canvas",
+        "Features oversized pockets for convenience",
+        "Designed with a comfortable cross back"
+      ],
+      "created_at": "2026-12-15T21:01:35+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1715,
+      "asin": "B0GS9111WK",
+      "en_title": "Ladies High Waisted Underwear 10-Pack",
+      "category": "Fashion",
+      "bullets": [
+        "High waisted design for comfortable fit",
+        "Available in size XXL and 3XL",
+        "Buy one get one 50 percent off deal"
+      ],
+      "created_at": "2026-12-15T21:01:32+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 1712,
       "asin": "B0D4F6HHHS",
@@ -92,7 +124,7 @@
       "created_at": "2026-12-15T13:50:21+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -108,7 +140,7 @@
       "created_at": "2026-12-15T13:50:21+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -491,7 +523,7 @@
       ],
       "created_at": "2026-12-14T21:01:42+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -507,7 +539,7 @@
       ],
       "created_at": "2026-12-14T21:01:38+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -523,7 +555,7 @@
       ],
       "created_at": "2026-12-14T21:01:35+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -539,7 +571,7 @@
       ],
       "created_at": "2026-12-14T21:01:32+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -555,7 +587,7 @@
       ],
       "created_at": "2026-12-14T21:01:32+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -571,7 +603,7 @@
       ],
       "created_at": "2026-12-14T21:01:30+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -587,7 +619,7 @@
       ],
       "created_at": "2026-12-14T21:01:12+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3178,38 +3210,6 @@
         "Flexible adjustable lace-up for a secure fit"
       ],
       "created_at": "2026-12-10T03:01:15+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1357,
-      "asin": "B0DSM16XFV",
-      "en_title": "Progresso Pitmaster Steakhouse-Style Steak & Bean Soup",
-      "category": "Kitchen",
-      "bullets": [
-        "18.5-ounce can of soup",
-        "Steakhouse-style steak and bean flavor",
-        "Available with Subscribe & Save options"
-      ],
-      "created_at": "2026-12-10T00:01:06+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1350,
-      "asin": "B0C6FCKQML",
-      "en_title": "DREO Portable Electric Space Heater",
-      "category": "Home",
-      "bullets": [
-        "1500W PTC ceramic fast safety heat",
-        "Ultra-quiet 34dB operation for bedrooms and offices",
-        "Includes remote, 12-hour timer, and 5 modes"
-      ],
-      "created_at": "2026-12-09T21:01:24+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
