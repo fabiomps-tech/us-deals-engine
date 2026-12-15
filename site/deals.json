@@ -1,20 +1,36 @@
 {
-  "updated_et": "2026-12-15T10:03-05:00",
+  "updated_et": "2026-12-15T13:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    570,
     567,
     357,
     354,
     349,
-    348,
-    143
+    348
   ],
   "seen": [
+    570,
     567,
-    357,
-    354
+    357
   ],
   "deals": [
+    {
+      "n": 1712,
+      "asin": "B0D4F6HHHS",
+      "en_title": "Squishmallows Original Sanrio 8in Hello Kitty and Pompompurin 2-Pack",
+      "category": "Toys & Games",
+      "bullets": [
+        "Authentic Squishmallows Sanrio design",
+        "Includes both Hello Kitty and Pompompurin",
+        "Perfect 8-inch size for cuddling"
+      ],
+      "created_at": "2026-12-15T18:01:40+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 1708,
       "asin": "B0H3VKFRJ6",
@@ -108,7 +124,7 @@
       "created_at": "2026-12-15T13:50:19+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -587,7 +603,7 @@
       ],
       "created_at": "2026-12-14T18:01:41+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -603,7 +619,7 @@
       ],
       "created_at": "2026-12-14T18:01:39+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -619,7 +635,7 @@
       ],
       "created_at": "2026-12-14T18:01:38+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -635,7 +651,7 @@
       ],
       "created_at": "2026-12-14T18:01:30+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -651,7 +667,7 @@
       ],
       "created_at": "2026-12-14T18:01:26+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -667,7 +683,7 @@
       ],
       "created_at": "2026-12-14T18:01:22+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3194,22 +3210,6 @@
         "Includes remote, 12-hour timer, and 5 modes"
       ],
       "created_at": "2026-12-09T21:01:24+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1349,
-      "asin": "B09TKQCCKF",
-      "en_title": "24-Tube 12\" LED Outdoor Meteor Shower Christmas Lights (Blue)",
-      "category": "Home",
-      "bullets": [
-        "Features 24 tubes of 12-inch blue LED lights",
-        "Designed for outdoor holiday and Christmas decor",
-        "Applies eCoupon code TMWB2BCI at checkout"
-      ],
-      "created_at": "2026-12-09T21:01:14+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
