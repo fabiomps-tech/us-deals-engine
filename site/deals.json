@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-15T07:02-05:00",
+  "updated_et": "2026-12-15T08:04-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     357,
@@ -10,6 +10,54 @@
     327
   ],
   "deals": [
+    {
+      "n": 1693,
+      "asin": "B08LJVNW82",
+      "en_title": "Amazon Grocery 90% Lean 10% Fat Ground Beef 1 lb",
+      "category": "Kitchen",
+      "bullets": [
+        "Convenient 1 lb package of 90% lean and 10% fat ground beef",
+        "Qualifies for free shipping on orders of $25 or more with Prime",
+        "Order limit of up to 5 items per purchase"
+      ],
+      "created_at": "2026-12-15T13:03:45+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1692,
+      "asin": "B0HC38BWZ7",
+      "en_title": "4-in-2 Multi Charging Cable for iPhone, Apple Watch & USB-C Devices",
+      "category": "Tech",
+      "bullets": [
+        "Features versatile USB-C, Lightning, and Micro USB connectors",
+        "Generous 5ft length for flexible charging at home or in the car",
+        "Streamlines your setup by charging multiple devices with one cable"
+      ],
+      "created_at": "2026-12-15T13:03:39+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1690,
+      "asin": "B0FLCX9VJJ",
+      "en_title": "SCODI Men's Athletic Short Sleeve Golf Polo Shirt",
+      "category": "Fashion",
+      "bullets": [
+        "Moisture-wicking and quick-drying fabric",
+        "Stretchy, soft material for maximum comfort",
+        "Perfect for golf, tennis, and outdoor activities"
+      ],
+      "created_at": "2026-12-15T13:03:35+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 1689,
       "asin": "B07NXG4NV9",
@@ -71,7 +119,7 @@
       "created_at": "2026-12-15T09:01:18+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -87,7 +135,7 @@
       "created_at": "2026-12-15T09:01:18+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -103,7 +151,7 @@
       "created_at": "2026-12-15T09:01:14+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -3157,54 +3205,6 @@
         "Eligible for free shipping with Amazon Prime"
       ],
       "created_at": "2026-12-09T09:00:58+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1233,
-      "asin": "B0FL2YK8SR",
-      "en_title": "Converse Unisex Adult Chuck Relaxed Cap",
-      "category": "Fashion",
-      "bullets": [
-        "Classic Converse branding detail",
-        "Relaxed, comfortable fit",
-        "Versatile everyday style"
-      ],
-      "created_at": "2026-12-09T03:01:39+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1191,
-      "asin": "B0GY61ZPM2",
-      "en_title": "Gold Bond Cherry Crush Hydrating Gel Cream Body Lotion 14 oz",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Juicy Cherry Crush Scent",
-        "24-hour hydrating body lotion",
-        "Generous 14 oz bottle size"
-      ],
-      "created_at": "2026-12-09T00:01:16+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1190,
-      "asin": "B0GGPBR4YP",
-      "en_title": "2-Pk Smile Station MagSafe 25W Wireless Charger for Apple",
-      "category": "Tech",
-      "bullets": [
-        "Comes in a convenient 2-pack for travel and bedside use",
-        "Magnetic fast charging pad compatible with various iPhone models",
-        "Slim and portable design for easy on-the-go charging"
-      ],
-      "created_at": "2026-12-09T00:01:08+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
