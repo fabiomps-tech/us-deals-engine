@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-15T08:43-05:00",
+  "updated_et": "2026-12-15T08:53-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     357,
@@ -16,6 +16,166 @@
   ],
   "deals": [
     {
+      "n": 1705,
+      "asin": "B0H7B1QCQG",
+      "en_title": "EMMIOL Women's Oversized Striped Y2K Long Sleeve Casual Shirt",
+      "category": "Fashion",
+      "bullets": [
+        "Trendy oversized baggy fit for a relaxed Y2K streetwear look",
+        "Versatile long sleeve design perfect for autumn layering",
+        "Save extra with coupon code CNUUF38T at checkout"
+      ],
+      "created_at": "2026-12-15T13:50:24+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1702,
+      "asin": "B0G2SZZ6TR",
+      "en_title": "LEGO Fortnite Battle Bus Building Kit 77081",
+      "category": "Toys & Games",
+      "bullets": [
+        "Includes 1230 pieces for an immersive building experience",
+        "Inspired by the popular Fortnite game universe",
+        "Qualifies for an Amazon promotional credit with qualifying filler"
+      ],
+      "created_at": "2026-12-15T13:50:21+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1703,
+      "asin": "B0043RSSHI",
+      "en_title": "Melissa & Doug Classic Wooden Christmas Nativity Set",
+      "category": "Toys & Games",
+      "bullets": [
+        "Includes a sturdy wooden stable and 11 figures",
+        "Classic holiday design from Melissa & Doug",
+        "Shipped and sold directly by Amazon"
+      ],
+      "created_at": "2026-12-15T13:50:21+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1701,
+      "asin": "B0F4XL8M53",
+      "en_title": "G Gradual Men's Athletic Workout T-Shirts",
+      "category": "Fashion",
+      "bullets": [
+        "Moisture wicking fabric to keep you dry",
+        "Designed for athletic workouts and running",
+        "Promo code required for discount at checkout"
+      ],
+      "created_at": "2026-12-15T13:50:19+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1700,
+      "asin": "B0H5K2NFCL",
+      "en_title": "Dntorx Christmas Wreath Sash 2-Pack",
+      "category": "Home",
+      "bullets": [
+        "Includes two plaid wreath sashes",
+        "Designed for front door holiday decor",
+        "Festive style for the Christmas season"
+      ],
+      "created_at": "2026-12-15T13:50:18+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1699,
+      "asin": "B004Z4MNGQ",
+      "en_title": "Johnson's Baby Powder with Aloe & Vitamin E, 9 oz",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Naturally derived cornstarch formula",
+        "Hypoallergenic and gentle on skin",
+        "Infused with soothing aloe and vitamin E"
+      ],
+      "created_at": "2026-12-15T13:50:15+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1697,
+      "asin": "B0C9Q9Z4Y6",
+      "en_title": "Fireproof Hearth Mat and Grill Pad",
+      "category": "Outdoors",
+      "bullets": [
+        "Measures 26 by 46 inches for versatile placement",
+        "Fire resistant rectangle design protects decks and patios",
+        "Suitable for fireplaces, fire pits, and outdoor grills"
+      ],
+      "created_at": "2026-12-15T13:50:13+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1698,
+      "asin": "B0F7HMVKKF",
+      "en_title": "HORLIMER 3-Piece 12.2-Inch Lighted Christmas Gnomes",
+      "category": "Home",
+      "bullets": [
+        "Set of 3 light-up Swedish Santa gnome plush figures",
+        "Measures 12.2 inches tall for cozy holiday display",
+        "Save 50% off using coupon code YGU0LR7O"
+      ],
+      "created_at": "2026-12-15T13:50:13+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1696,
+      "asin": "B00WEBVM5U",
+      "en_title": "Johnson's Baby Oil Enriched with Shea & Cocoa Butter, 20 fl. oz",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Enriched with shea and cocoa butter to lock in moisture.",
+        "Hypoallergenic formula is gentle on sensitive skin.",
+        "Large 20 fluid ounce bottle for long-lasting use."
+      ],
+      "created_at": "2026-12-15T13:50:12+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1695,
+      "asin": "B09JJZ6692",
+      "en_title": "Reese's Milk Chocolate Peanut Butter Cups Pantry Pack 25-Ct",
+      "category": "Kitchen",
+      "bullets": [
+        "25 snack size snack packs included",
+        "Made with milk chocolate and peanut butter",
+        "Convenient pantry pack packaging"
+      ],
+      "created_at": "2026-12-15T13:50:10+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
+    {
       "n": 1693,
       "asin": "B08LJVNW82",
       "en_title": "Amazon Grocery 90% Lean 10% Fat Ground Beef 1 lb",
@@ -28,7 +188,7 @@
       "created_at": "2026-12-15T13:03:45+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -44,7 +204,7 @@
       "created_at": "2026-12-15T13:03:39+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -60,7 +220,7 @@
       "created_at": "2026-12-15T13:03:35+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -76,7 +236,7 @@
       "created_at": "2026-12-15T12:01:44+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -92,7 +252,7 @@
       "created_at": "2026-12-15T12:01:30+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -108,7 +268,7 @@
       "created_at": "2026-12-15T09:01:19+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -3050,166 +3210,6 @@
         "Versatile style perfect for warm weather"
       ],
       "created_at": "2026-12-09T18:02:00+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1342,
-      "asin": "B0FFGYD967",
-      "en_title": "PrinStory Womens Ribbed Pajama Set",
-      "category": "Fashion",
-      "bullets": [
-        "Includes long sleeve top and pants",
-        "Features convenient pockets",
-        "Soft ribbed fabric blend"
-      ],
-      "created_at": "2026-12-09T18:01:57+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1338,
-      "asin": "B0FF4MR97N",
-      "en_title": "Rammus Women's Straight Leg Jeans",
-      "category": "Fashion",
-      "bullets": [
-        "Stretchy and buttery-soft denim material",
-        "Comfortable pull-on design with high waist",
-        "Available in 28 and 30 inch lengths"
-      ],
-      "created_at": "2026-12-09T15:02:22+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1336,
-      "asin": "B0HF778V44",
-      "en_title": "Men's Lightweight Fleece-Lined Softshell Hooded Hiking Jacket",
-      "category": "Fashion",
-      "bullets": [
-        "Fleece-lined interior for extra warmth",
-        "Lightweight, breathable softshell material",
-        "Features a protective hood for hiking"
-      ],
-      "created_at": "2026-12-09T15:02:20+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1337,
-      "asin": "B0FM1RXRMJ",
-      "en_title": "NAPRE S40 Cordless Percussion Massage Gun, 3 Angles, 6 Heads",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Features three adjustable angles for targeted muscle relief.",
-        "Includes six interchangeable massage heads for customized therapy.",
-        "Cordless design provides convenient, portable recovery anywhere."
-      ],
-      "created_at": "2026-12-09T15:02:20+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1335,
-      "asin": "B0HB9HC2MW",
-      "en_title": "Soothfeel Men's Fleece Lined Water-Resistant Winter Golf Pants",
-      "category": "Fashion",
-      "bullets": [
-        "Cozy fleece-lined thermal fabric for extra warmth",
-        "Water-resistant design keeps you dry in light rain",
-        "Perfect for golf or outdoor activities in cold weather"
-      ],
-      "created_at": "2026-12-09T15:02:14+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1334,
-      "asin": "B0HF8G8ZZV",
-      "en_title": "Men's Fleece Lined Crewneck Pullover Sweatshirt",
-      "category": "Fashion",
-      "bullets": [
-        "Soft fleece lining for ultimate warmth",
-        "Classic crewneck design for a timeless look",
-        "Comfortable regular fit perfect for layering"
-      ],
-      "created_at": "2026-12-09T15:02:03+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1333,
-      "asin": "B0FPZPB2LT",
-      "en_title": "12-Day Assorted Hot Cocoa Advent Calendar Gift Box",
-      "category": "Kitchen",
-      "bullets": [
-        "Features 12 days of delicious assorted hot cocoa flavors",
-        "Beautifully packaged in a premium Christmas gift box",
-        "Perfect way to count down the holidays with a cozy treat"
-      ],
-      "created_at": "2026-12-09T15:01:49+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1332,
-      "asin": "B0G2STSGW3",
-      "en_title": "LEGO Star Wars Gingerbread AT-AT Walker Building Set",
-      "category": "Toys & Games",
-      "bullets": [
-        "Festive holiday-themed Star Wars building set",
-        "Features a fun gingerbread-style AT-AT design",
-        "Includes 697 pieces for an engaging build experience"
-      ],
-      "created_at": "2026-12-09T15:01:08+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1331,
-      "asin": "B0DM5ZMT2T",
-      "en_title": "Zak Designs Sanrio Hello Kitty 19oz Stainless Steel Kids Water Bottle",
-      "category": "Kitchen",
-      "bullets": [
-        "Durable 19oz stainless steel construction",
-        "Features iconic Hello Kitty design",
-        "Perfect size for kids on the go"
-      ],
-      "created_at": "2026-12-09T12:01:31+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1288,
-      "asin": "B0FYK376DT",
-      "en_title": "LEGO Minifigures 100-Piece Puzzle Set 6-Pack",
-      "category": "Toys & Games",
-      "bullets": [
-        "Includes six build and swap character puzzles",
-        "Designed for puzzle fans ages 6 and up",
-        "Eligible for free shipping with Amazon Prime"
-      ],
-      "created_at": "2026-12-09T09:00:58+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
