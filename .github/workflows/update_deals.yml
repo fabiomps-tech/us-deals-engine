@@ -81,5 +81,9 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
+          name: github-pages-${{ github.run_attempt }}   # nome único: repetir a execução não conflita
+      - run: sleep 20                                    # o GitHub demora a listar o artefato ("Found 0 artifacts")
       - id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
