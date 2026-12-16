@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-16T13:03-05:00",
+  "updated_et": "2026-12-16T16:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     688,
@@ -16,6 +16,102 @@
   ],
   "deals": [
     {
+      "n": 1761,
+      "asin": "B00JUM3XM6",
+      "en_title": "Hanes Men's Pullover EcoSmart Hooded Sweatshirt",
+      "category": "Fashion",
+      "bullets": [
+        "Made with EcoSmart fleece for cozy warmth",
+        "Classic pullover hooded sweatshirt design",
+        "Comfortable everyday wear for men"
+      ],
+      "created_at": "2026-12-16T21:01:38+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1762,
+      "asin": "B07VH667FV",
+      "en_title": "ARM & HAMMER Plus OxiClean Odor Blasters Detergent Paks, 42 Ct",
+      "category": "Home",
+      "bullets": [
+        "Fights tough odors and stains",
+        "Convenient 42 count detergent paks",
+        "Eligible for Subscribe and Save discounts"
+      ],
+      "created_at": "2026-12-16T21:01:38+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1760,
+      "asin": "B0CVM9YJS5",
+      "en_title": "Persil Original Ultra Pacs Laundry Detergent, 100 Count",
+      "category": "Home",
+      "bullets": [
+        "Powerful stain-fighting formula",
+        "Convenient pre-measured pacs",
+        "Suitable for all washing machines"
+      ],
+      "created_at": "2026-12-16T21:01:37+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1759,
+      "asin": "B0GJ6W7X9B",
+      "en_title": "Finish Ultimate Quantum Dishwasher Pods 47ct",
+      "category": "Kitchen",
+      "bullets": [
+        "Fresh scent dishwasher detergent pods",
+        "Contains 47 counts per pack",
+        "Eligible for Subscribe and Save and page coupon"
+      ],
+      "created_at": "2026-12-16T21:01:36+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1757,
+      "asin": "B07PK2F4R2",
+      "en_title": "Cincom Corded Electric Air Compression Leg Massager Pair",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Targets both calf and foot areas for soothing relief",
+        "Includes two extensions for a customizable fit",
+        "Easy-to-use corded design for consistent power"
+      ],
+      "created_at": "2026-12-16T21:01:20+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1756,
+      "asin": "B00LHSAARW",
+      "en_title": "Rayovac AA Batteries 60-Count Pack",
+      "category": "Tech",
+      "bullets": [
+        "60-count pack of AA batteries",
+        "Eligible for Subscribe and Save",
+        "Clip the available coupon for extra savings"
+      ],
+      "created_at": "2026-12-16T21:01:09+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
       "n": 1755,
       "asin": "B0H4JJC2S9",
       "en_title": "Lyeasw Durable Resin Garden Dragonfly Statue with Glowing Wings",
@@ -28,7 +124,7 @@
       "created_at": "2026-12-16T18:01:50+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -44,7 +140,7 @@
       "created_at": "2026-12-16T18:01:39+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -60,7 +156,7 @@
       "created_at": "2026-12-16T18:01:33+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -76,7 +172,7 @@
       "created_at": "2026-12-16T15:01:38+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -92,7 +188,7 @@
       "created_at": "2026-12-16T15:01:37+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -108,7 +204,7 @@
       "created_at": "2026-12-16T15:01:35+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -411,7 +507,7 @@
       ],
       "created_at": "2026-12-15T21:01:35+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -427,7 +523,7 @@
       ],
       "created_at": "2026-12-15T21:01:32+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3114,102 +3210,6 @@
         "Standard and fast delivery options offered"
       ],
       "created_at": "2026-12-11T12:01:29+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1415,
-      "asin": "B0H27DR9SY",
-      "en_title": "Gears of War: E-Day Standard Edition (Xbox Series X)",
-      "category": "Tech",
-      "bullets": [
-        "Available for Xbox Series X",
-        "Physical copy of the game",
-        "On sale with 30% off at Amazon"
-      ],
-      "created_at": "2026-12-11T12:00:51+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1412,
-      "asin": "B0FLKC5JN4",
-      "en_title": "CMF BY Nothing Headphone Pro ANC Wireless Headphones",
-      "category": "Tech",
-      "bullets": [
-        "Features active noise cancellation",
-        "Wireless connectivity for easy listening",
-        "Available in multiple colors at Amazon"
-      ],
-      "created_at": "2026-12-11T09:01:17+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1408,
-      "asin": "B0HMF9G5PC",
-      "en_title": "Dreamust 4D Cloud Memory Foam Insoles",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Features 4D cloud memory foam for extra cushioning",
-        "Designed with built-in arch support",
-        "Helps provide relief for plantar fasciitis"
-      ],
-      "created_at": "2026-12-11T06:00:48+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1407,
-      "asin": "B0G6157JKW",
-      "en_title": "Marvel's Wolverine for PS5",
-      "category": "Toys & Games",
-      "bullets": [
-        "Available for PlayStation 5",
-        "Special 24-hour deal for Prime members",
-        "Free shipping included"
-      ],
-      "created_at": "2026-12-11T05:57:23+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1406,
-      "asin": "B0FS1S67DP",
-      "en_title": "Espera Slim Minimalist RFID-Blocking Front Pocket Wallet",
-      "category": "Fashion",
-      "bullets": [
-        "Ultra-slim minimalist design",
-        "Built-in RFID-blocking protection",
-        "Convenient slots for cards and ID"
-      ],
-      "created_at": "2026-12-11T03:01:43+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1403,
-      "asin": "B0DZ34KKLT",
-      "en_title": "USDA Choice Bone-In Beef Ribeye Roast",
-      "category": "Kitchen",
-      "bullets": [
-        "USDA Choice quality beef ribeye roast",
-        "Available in convenient bone-in options",
-        "Great choice for a delicious homemade meal"
-      ],
-      "created_at": "2026-12-11T00:01:39+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
