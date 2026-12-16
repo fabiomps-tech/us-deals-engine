@@ -1,13 +1,12 @@
 {
-  "updated_et": "2026-12-16T07:03-05:00",
+  "updated_et": "2026-12-16T10:03-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     599,
     572,
     571,
     570,
-    567,
-    357
+    567
   ],
   "seen": [
     599,
@@ -15,6 +14,150 @@
     571
   ],
   "deals": [
+    {
+      "n": 1752,
+      "asin": "B0FWF7RZB2",
+      "en_title": "LEGO Ideas Italian Riviera Puzzle, 1000 Pieces",
+      "category": "Toys & Games",
+      "bullets": [
+        "Features a beautiful Italian Riviera coastal scene",
+        "Contains 1000 high-quality puzzle pieces",
+        "Finished size measures 26.75 by 19.75 inches"
+      ],
+      "created_at": "2026-12-16T15:01:38+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1751,
+      "asin": "B0GXDDMXNF",
+      "en_title": "GRAPENT High Waisted Cuffed Ripped Denim Jean Shorts",
+      "category": "Fashion",
+      "bullets": [
+        "High-waisted fit with a 4-inch inseam",
+        "Trendy cuffed hem and ripped details",
+        "Stretchy casual denim material"
+      ],
+      "created_at": "2026-12-16T15:01:37+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1749,
+      "asin": "B0FZT17LVC",
+      "en_title": "Vetinee Women's High Waisted Wide Leg Leopard Print Barrel Jeans",
+      "category": "Fashion",
+      "bullets": [
+        "Trendy wide-leg silhouette with a bold leopard print pattern",
+        "Comfortable high-waisted fit with an adjustable drawstring",
+        "Made with stretchy denim fabric for all-day comfort"
+      ],
+      "created_at": "2026-12-16T15:01:35+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1748,
+      "asin": "B0G5B77ZJQ",
+      "en_title": "Mattel Marvel Avengers: Doomsday Doctor Doom 12-Inch Feature Plush",
+      "category": "Toys & Games",
+      "bullets": [
+        "Features authentic lights and sounds",
+        "Soft plush body with detailed vinyl head",
+        "Large 12-inch stylized collectible design"
+      ],
+      "created_at": "2026-12-16T15:01:34+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1747,
+      "asin": "B0GYPT4LX7",
+      "en_title": "Mens Ratchet Leather Belt 2-Pack with Adjustable Slide Buckle",
+      "category": "Fashion",
+      "bullets": [
+        "Precision fit with 1/5-inch micro-adjustments",
+        "Convenient easy one-hand operation",
+        "Comes in a convenient 2-pack set"
+      ],
+      "created_at": "2026-12-16T15:01:33+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1742,
+      "asin": "B0DNMM94QV",
+      "en_title": "Leafigure 2-Pack Biker Shorts with Pockets",
+      "category": "Fashion",
+      "bullets": [
+        "Convenient side pockets for your essentials",
+        "Comfortable 6-inch inseam length",
+        "Soft, stretchy polyester blend fabric"
+      ],
+      "created_at": "2026-12-16T15:01:31+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1744,
+      "asin": "B0H82V9S8S",
+      "en_title": "CADITEX Women's Tummy Control Leggings",
+      "category": "Fashion",
+      "bullets": [
+        "Buttery soft fabric for all-day comfort",
+        "4-way stretch material moves with you",
+        "High-waist design for tummy control"
+      ],
+      "created_at": "2026-12-16T15:01:31+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1746,
+      "asin": "B0FKSV82KZ",
+      "en_title": "Fleece Lined Joggers with Pockets",
+      "category": "Fashion",
+      "bullets": [
+        "High-density fleece lining for warmth",
+        "Convenient pockets for your essentials",
+        "Available with a special 40 percent discount code"
+      ],
+      "created_at": "2026-12-16T15:01:31+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1741,
+      "asin": "B0H6RR7946",
+      "en_title": "12-Pack Borosilicate Glass Meal Prep Containers with Snap Lock Lids",
+      "category": "Kitchen",
+      "bullets": [
+        "Durable borosilicate glass handles extreme temperature changes",
+        "Leak-proof snap lock lids keep your food fresh and secure",
+        "BPA-free construction for healthy and safe meal storage"
+      ],
+      "created_at": "2026-12-16T15:01:29+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
     {
       "n": 1738,
       "asin": "B0F2JM2ZQS",
@@ -28,7 +171,7 @@
       "created_at": "2026-12-16T12:01:45+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -44,7 +187,7 @@
       "created_at": "2026-12-16T12:01:42+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -60,7 +203,7 @@
       "created_at": "2026-12-16T12:01:39+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -76,7 +219,7 @@
       "created_at": "2026-12-16T09:01:28+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -92,7 +235,7 @@
       "created_at": "2026-12-16T09:01:11+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -108,7 +251,7 @@
       "created_at": "2026-12-16T03:01:35+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -251,7 +394,7 @@
       ],
       "created_at": "2026-12-15T15:01:43+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -267,7 +410,7 @@
       ],
       "created_at": "2026-12-15T15:01:35+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -283,7 +426,7 @@
       ],
       "created_at": "2026-12-15T13:50:24+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -299,7 +442,7 @@
       ],
       "created_at": "2026-12-15T13:50:21+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -315,7 +458,7 @@
       ],
       "created_at": "2026-12-15T13:50:21+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -331,7 +474,7 @@
       ],
       "created_at": "2026-12-15T13:50:19+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -347,7 +490,7 @@
       ],
       "created_at": "2026-12-15T13:50:18+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -363,7 +506,7 @@
       ],
       "created_at": "2026-12-15T13:50:15+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -379,7 +522,7 @@
       ],
       "created_at": "2026-12-15T13:50:13+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -395,7 +538,7 @@
       ],
       "created_at": "2026-12-15T13:50:13+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -411,7 +554,7 @@
       ],
       "created_at": "2026-12-15T13:50:12+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -427,7 +570,7 @@
       ],
       "created_at": "2026-12-15T13:50:10+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -443,7 +586,7 @@
       ],
       "created_at": "2026-12-15T13:03:45+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -459,7 +602,7 @@
       ],
       "created_at": "2026-12-15T13:03:39+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -475,7 +618,7 @@
       ],
       "created_at": "2026-12-15T13:03:35+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3066,150 +3209,6 @@
         "Easy Wi-Fi setup for indoor monitoring"
       ],
       "created_at": "2026-12-10T21:01:27+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1400,
-      "asin": "B0G7FHFCNQ",
-      "en_title": "YOOPAI High Speed PETG 3D Printer Filament 1.75mm Yellow",
-      "category": "Tech",
-      "bullets": [
-        "High speed PETG filament in yellow",
-        "Standard 1.75mm diameter size",
-        "Free shipping with Prime"
-      ],
-      "created_at": "2026-12-10T21:01:27+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1394,
-      "asin": "B0FMR9V5TD",
-      "en_title": "Kistore Striped Button-Down Collared Women Long Sleeve",
-      "category": "Fashion",
-      "bullets": [
-        "Classic collared design with two chest pockets",
-        "Soft drape and easy care cotton fabric",
-        "Oversized loose fit for comfortable wear"
-      ],
-      "created_at": "2026-12-10T21:01:22+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1392,
-      "asin": "B0H4TVF56J",
-      "en_title": "LOMON Womens Crew Neck Long Sleeve Pullover Sweater",
-      "category": "Fashion",
-      "bullets": [
-        "Cozy knit pullover sweater design",
-        "Made from a blend of viscose, nylon, and polyester",
-        "Machine washable in a laundry bag with air dry"
-      ],
-      "created_at": "2026-12-10T21:01:19+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1388,
-      "asin": "B0D87QJPQ4",
-      "en_title": "Charmin Ultra Strong Toilet Paper 6 Mega XL Rolls",
-      "category": "Home",
-      "bullets": [
-        "Includes 6 Mega XL Rolls with 330 sheets per roll",
-        "Equals 36 regular rolls for long-lasting use",
-        "Clip the on-page price coupon for extra savings"
-      ],
-      "created_at": "2026-12-10T21:01:18+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1389,
-      "asin": "B0H7QX81MK",
-      "en_title": "LOMON Women's High Waisted Wide Leg Denim Jeans",
-      "category": "Fashion",
-      "bullets": [
-        "Stretchy denim with a boyfriend fit",
-        "High waisted design for comfort",
-        "Stylish front vertical center seam detail"
-      ],
-      "created_at": "2026-12-10T21:01:18+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1390,
-      "asin": "B07FT5RYGF",
-      "en_title": "Zep Air and Fabric Odor Eliminator, 32 oz",
-      "category": "Home",
-      "bullets": [
-        "32 ounce bottle size",
-        "Works on both air and fabric",
-        "Freshens your space effectively"
-      ],
-      "created_at": "2026-12-10T21:01:18+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1391,
-      "asin": "B0DFCYZKJM",
-      "en_title": "Clorox Fraganzia Booster Crystals Cedarwood Sage 18 Oz 2-Pack",
-      "category": "Home",
-      "bullets": [
-        "Cedarwood Sage scent",
-        "18 oz bottles, 2-pack",
-        "In-wash booster crystals"
-      ],
-      "created_at": "2026-12-10T21:01:18+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1386,
-      "asin": "B005OJ4X32",
-      "en_title": "Lavazza Espresso Barista Gran Crema Whole Bean Coffee 2.2-Lb",
-      "category": "Kitchen",
-      "bullets": [
-        "2.2-pound bag of whole bean coffee",
-        "Medium roast espresso blend",
-        "Available with Subscribe and Save options"
-      ],
-      "created_at": "2026-12-10T21:00:58+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1385,
-      "asin": "B09X1JBJ3C",
-      "en_title": "G Gradual Women's Joggers Pants with Zipper Pockets",
-      "category": "Fashion",
-      "bullets": [
-        "Features convenient zipper pockets for secure storage",
-        "Tapered design ideal for running, jogging, and lounging",
-        "Available for a deal on Amazon using the checkout code"
-      ],
-      "created_at": "2026-12-10T18:01:51+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
