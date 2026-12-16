@@ -1,20 +1,84 @@
 {
-  "updated_et": "2026-12-15T19:02-05:00",
+  "updated_et": "2026-12-15T22:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    599,
     572,
     571,
     570,
     567,
-    357,
-    354
+    357
   ],
   "seen": [
+    599,
     572,
-    571,
-    570
+    571
   ],
   "deals": [
+    {
+      "n": 1726,
+      "asin": "B0H767VDNK",
+      "en_title": "Lenovo 16-inch Commuter Backpack B10",
+      "category": "Tech",
+      "bullets": [
+        "Fits laptops up to 16 inches securely",
+        "Water-resistant 30L design with 6 compartments",
+        "Includes anti-theft pocket and luggage strap"
+      ],
+      "created_at": "2026-12-16T03:01:35+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1725,
+      "asin": "B0H6X5X1HH",
+      "en_title": "wegear 100W GaN USB C Charger Block 3-Port Slim Wall Charger",
+      "category": "Tech",
+      "bullets": [
+        "Features 100W power delivery for fast charging",
+        "Equipped with 3 ports for multiple devices",
+        "Slim and foldable design for easy travel"
+      ],
+      "created_at": "2026-12-16T03:01:34+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1724,
+      "asin": "B01KQ9EPBY",
+      "en_title": "SpaghettiOs Super Mario Bros Canned Pasta with Meatballs 15.6 oz 12-Pa",
+      "category": "Kitchen",
+      "bullets": [
+        "Pack of twelve 15.6 oz cans",
+        "Features fun Super Mario Bros shapes",
+        "Includes delicious meatballs"
+      ],
+      "created_at": "2026-12-16T03:01:29+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1723,
+      "asin": "B009LJO3R2",
+      "en_title": "Campbell's Condensed Vegan Tomato Soup, 10.75 Oz Can (Pack of 4)",
+      "category": "Kitchen",
+      "bullets": [
+        "Pack of four 10.75-ounce cans",
+        "Condensed vegan tomato soup",
+        "Convenient pantry staple"
+      ],
+      "created_at": "2026-12-16T03:01:27+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 1721,
       "asin": "B0H2L1X7VY",
@@ -60,7 +124,7 @@
       "created_at": "2026-12-15T21:01:35+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -76,7 +140,7 @@
       "created_at": "2026-12-15T21:01:32+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -92,7 +156,7 @@
       "created_at": "2026-12-15T18:01:40+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -108,7 +172,7 @@
       "created_at": "2026-12-15T15:01:43+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -443,7 +507,7 @@
       ],
       "created_at": "2026-12-15T03:01:43+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -459,7 +523,7 @@
       ],
       "created_at": "2026-12-15T03:01:40+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -475,7 +539,7 @@
       ],
       "created_at": "2026-12-15T03:01:28+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3146,70 +3210,6 @@
         "Sleek matte black finish for a modern look"
       ],
       "created_at": "2026-12-10T15:01:21+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1373,
-      "asin": "B0HJ56SMKL",
-      "en_title": "Hand Massager with Heat and Compression",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Combines gentle compression and soothing heat therapy",
-        "Helps relax tired hands and relieve daily tension",
-        "Save extra at checkout using promo code 5AZ4VHZ8"
-      ],
-      "created_at": "2026-12-10T15:01:18+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1371,
-      "asin": "B0DVRJGX6T",
-      "en_title": "PowerA Advantage Plus Wired Controller for Xbox - Night Blossom",
-      "category": "Tech",
-      "bullets": [
-        "Officially licensed for Xbox Series X|S and Xbox One",
-        "Features adjustable height thumbsticks and hall effect",
-        "Includes mappable buttons for customized gameplay"
-      ],
-      "created_at": "2026-12-10T12:01:43+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1370,
-      "asin": "B0D79G8K7K",
-      "en_title": "PowerA Enhanced Wireless Controller - Pokémon Blossom",
-      "category": "Tech",
-      "bullets": [
-        "Officially licensed by Nintendo",
-        "Compatible with Switch, Switch Lite, and OLED models",
-        "Features a beautiful Pokémon Blossom design"
-      ],
-      "created_at": "2026-12-10T12:01:42+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1365,
-      "asin": "B0HGQG81SZ",
-      "en_title": "QMKGEC Cordless Heating Pad Shoulder Brace",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Equipped with a 5000 mAh rechargeable battery for cordless use",
-        "Features 4 heat levels and 4 vibration modes for customized comfort",
-        "Includes auto-off function and portable design for easy travel"
-      ],
-      "created_at": "2026-12-10T03:01:22+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
