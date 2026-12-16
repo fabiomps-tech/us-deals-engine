@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-16T01:02-05:00",
+  "updated_et": "2026-12-16T04:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     599,
@@ -15,6 +15,38 @@
     571
   ],
   "deals": [
+    {
+      "n": 1735,
+      "asin": "B0FVYBPSWY",
+      "en_title": "Queen Ultra Soft Mattress Topper Dark Gray",
+      "category": "Home",
+      "bullets": [
+        "Bamboo-derived rayon blend cover",
+        "Deep pockets fit 8 to 20 inch mattresses",
+        "Extra cushioning for added comfort"
+      ],
+      "created_at": "2026-12-16T09:01:28+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1733,
+      "asin": "B0HQ476XQT",
+      "en_title": "AI Voice Recorder with Transcription & Summarization, 64GB",
+      "category": "Tech",
+      "bullets": [
+        "Built-in 64GB of storage for all your recordings",
+        "Convenient app control for easy management",
+        "Secure magnetic housing design"
+      ],
+      "created_at": "2026-12-16T09:01:11+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 1726,
       "asin": "B0H767VDNK",
@@ -92,7 +124,7 @@
       "created_at": "2026-12-16T00:01:34+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -108,7 +140,7 @@
       "created_at": "2026-12-16T00:01:08+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -443,7 +475,7 @@
       ],
       "created_at": "2026-12-15T09:01:19+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -459,7 +491,7 @@
       ],
       "created_at": "2026-12-15T09:01:18+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -475,7 +507,7 @@
       ],
       "created_at": "2026-12-15T09:01:18+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -491,7 +523,7 @@
       ],
       "created_at": "2026-12-15T09:01:14+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3184,32 +3216,48 @@
       "gift": true
     },
     {
-      "n": 1376,
-      "asin": "B0F1CKD1SG",
-      "en_title": "72\" 8-Shelf Over the Door Hanging Organizer",
-      "category": "Home",
+      "n": 688,
+      "asin": "B0048EZNR4",
+      "en_title": "OGX Renewing + Argan Oil of Morocco Hair Oil 3.3 fl oz",
+      "category": "Health & Beauty",
       "bullets": [
-        "Features 8 spacious shelves and 16 side pockets",
-        "Measures 72 inches long for ample vertical storage",
-        "Ideal for closets, bathrooms, bedrooms, and nurseries"
+        "Infused with argan oil of Morocco",
+        "Helps penetrate hair shafts",
+        "Renews and restores shine"
       ],
-      "created_at": "2026-12-10T18:00:54+00:00",
+      "created_at": "2026-12-03T15:01:45+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
       "gift": true
     },
     {
-      "n": 1375,
-      "asin": "B08DL7SHHR",
-      "en_title": "BirdRock Home Oversized Memory Foam Lap Desk",
+      "n": 690,
+      "asin": "B0C6668B7Z",
+      "en_title": "MALORY 126mm Brass Top Low Voltage In Ground Landscape Well Light",
       "category": "Home",
       "bullets": [
-        "Features a comfortable memory foam cushion for your lap",
-        "Includes a convenient USB light and built-in wrist rest",
-        "Sleek matte black finish for a modern look"
+        "Features a durable brass top design",
+        "Low voltage in ground landscape well light",
+        "Free shipping available with Amazon"
       ],
-      "created_at": "2026-12-10T15:01:21+00:00",
+      "created_at": "2026-12-03T15:01:45+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 692,
+      "asin": "B0D14XS1LQ",
+      "en_title": "Benadryl Children's Allergy Liquid 8 fl. oz 2-Pack",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Contains diphenhydramine HCl antihistamine for kids",
+        "Cherry flavor liquid medicine formulated for children",
+        "Convenient pack of two 8 fl. oz bottles"
+      ],
+      "created_at": "2026-12-03T15:01:45+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
