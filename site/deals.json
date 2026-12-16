@@ -1,20 +1,52 @@
 {
-  "updated_et": "2026-12-15T16:02-05:00",
+  "updated_et": "2026-12-15T19:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    572,
     571,
     570,
     567,
     357,
-    354,
-    349
+    354
   ],
   "seen": [
+    572,
     571,
-    570,
-    567
+    570
   ],
   "deals": [
+    {
+      "n": 1721,
+      "asin": "B0H2L1X7VY",
+      "en_title": "SeasonBliss 36-Inch White Faux Fur Christmas Tree Skirt",
+      "category": "Home",
+      "bullets": [
+        "Perfect for small Christmas trees between 4 and 7.5 feet tall.",
+        "Elegant white faux fur design featuring delicate snowflake details.",
+        "Provides beautiful, decorative coverage for your tree stand."
+      ],
+      "created_at": "2026-12-16T00:01:34+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1717,
+      "asin": "B0D9Y2ZC2P",
+      "en_title": "SWISSWELL Mens Waterproof Packable Windbreaker Jacket",
+      "category": "Fashion",
+      "bullets": [
+        "Durable waterproof and windproof coating for light to moderate rain",
+        "Lightweight 12 oz design with breathable mesh lining",
+        "Packable construction available in sizes S through 6XL"
+      ],
+      "created_at": "2026-12-16T00:01:08+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 1716,
       "asin": "B08SL1YFJ1",
@@ -92,7 +124,7 @@
       "created_at": "2026-12-15T15:01:35+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -108,7 +140,7 @@
       "created_at": "2026-12-15T13:50:24+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -459,7 +491,7 @@
       ],
       "created_at": "2026-12-15T00:01:25+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -475,7 +507,7 @@
       ],
       "created_at": "2026-12-15T00:01:24+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -491,7 +523,7 @@
       ],
       "created_at": "2026-12-15T00:01:02+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -507,7 +539,7 @@
       ],
       "created_at": "2026-12-15T00:01:02+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3178,38 +3210,6 @@
         "Includes auto-off function and portable design for easy travel"
       ],
       "created_at": "2026-12-10T03:01:22+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1361,
-      "asin": "B0BCKJBX2H",
-      "en_title": "Pudolla Men's Water-Resistant Fleece Lined Joggers",
-      "category": "Fashion",
-      "bullets": [
-        "Water-resistant and fleece-lined for warmth",
-        "Equipped with secure zipper pockets",
-        "Features 4-way stretch and an elastic waistband"
-      ],
-      "created_at": "2026-12-10T03:01:15+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1362,
-      "asin": "B0HC1N34RG",
-      "en_title": "Vilanva Women's Winter Fur Lined Ankle Booties",
-      "category": "Fashion",
-      "bullets": [
-        "Warm fur lined interior for cold days",
-        "Water-resistant upper keeps feet dry",
-        "Flexible adjustable lace-up for a secure fit"
-      ],
-      "created_at": "2026-12-10T03:01:15+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
