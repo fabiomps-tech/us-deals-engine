@@ -1,7 +1,8 @@
 {
-  "updated_et": "2026-12-16T10:03-05:00",
+  "updated_et": "2026-12-16T13:03-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    688,
     599,
     572,
     571,
@@ -9,11 +10,59 @@
     567
   ],
   "seen": [
+    688,
     599,
-    572,
-    571
+    572
   ],
   "deals": [
+    {
+      "n": 1755,
+      "asin": "B0H4JJC2S9",
+      "en_title": "Lyeasw Durable Resin Garden Dragonfly Statue with Glowing Wings",
+      "category": "Outdoors",
+      "bullets": [
+        "Durable resin construction built for outdoor weather",
+        "Beautiful colorful wings that feature a glowing design",
+        "Perfect decorative accent for yards, patios, and flower beds"
+      ],
+      "created_at": "2026-12-16T18:01:50+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1754,
+      "asin": "B0FLP9VB8K",
+      "en_title": "KEXMO Folding Pocket Knife with D2 Steel Blade and G10 Handle",
+      "category": "Outdoors",
+      "bullets": [
+        "Durable 3.46 inch D2 steel blade with 58-60HRC hardness",
+        "Non-slip ergonomic textured G10 handle for a secure grip",
+        "Features a reliable liner lock and deep reversible clip"
+      ],
+      "created_at": "2026-12-16T18:01:39+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1753,
+      "asin": "B0FH2CW591",
+      "en_title": "Minetom 12 Pack Warm White Battery-Operated Fairy String Lights",
+      "category": "Home",
+      "bullets": [
+        "Includes 12 individual strands of warm white fairy lights",
+        "Features 8 different lighting modes for custom ambiance",
+        "Waterproof silver wire design perfect for DIY projects"
+      ],
+      "created_at": "2026-12-16T18:01:33+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 1752,
       "asin": "B0FWF7RZB2",
@@ -75,7 +124,7 @@
       "created_at": "2026-12-16T15:01:34+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -91,7 +140,7 @@
       "created_at": "2026-12-16T15:01:33+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -107,7 +156,7 @@
       "created_at": "2026-12-16T15:01:31+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -153,6 +202,22 @@
         "BPA-free construction for healthy and safe meal storage"
       ],
       "created_at": "2026-12-16T15:01:29+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1740,
+      "asin": "B0030BEPPW",
+      "en_title": "Honey-Can-Do 5-Tier Adjustable Chrome Shelving Unit",
+      "category": "Home",
+      "bullets": [
+        "Heavy-duty storage for tools and bins",
+        "Spacious 36x72x14 inch dimensions",
+        "Adjustable shelves for custom organization"
+      ],
+      "created_at": "2026-12-16T15:01:11+00:00",
       "badge": "Hot deal",
       "is_new": true,
       "featured": false,
@@ -378,7 +443,7 @@
       ],
       "created_at": "2026-12-15T18:01:40+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3145,70 +3210,6 @@
         "Great choice for a delicious homemade meal"
       ],
       "created_at": "2026-12-11T00:01:39+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1401,
-      "asin": "B07WFX1WD2",
-      "en_title": "Oral-B Glide Dental Floss 2 x 6-Packs",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Includes two 6-packs of 40m dental floss",
-        "Clip the coupon on Amazon for extra savings",
-        "Eligible for additional subscription discount"
-      ],
-      "created_at": "2026-12-11T00:01:37+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1396,
-      "asin": "B0FQ9TNF8B",
-      "en_title": "Ivicoer Women's 3/4 Sleeve Polo Top Basic Tee",
-      "category": "Fashion",
-      "bullets": [
-        "Made with a soft and breathable blend of 60% polyester, 35% rayon, and 5% spandex",
-        "Features a comfortable loose fit for easy daily wear",
-        "Versatile dressy casual style with 3/4 length sleeves"
-      ],
-      "created_at": "2026-12-10T21:01:27+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1397,
-      "asin": "B0GDJXCYCL",
-      "en_title": "NULAS 10-Inch Serrated Bread Knife with Sheath",
-      "category": "Kitchen",
-      "bullets": [
-        "10-inch 1.4116 German stainless steel sharp blade",
-        "Professional restaurant grade for artisan loaves",
-        "Includes protective cover and dishwasher safe design"
-      ],
-      "created_at": "2026-12-10T21:01:27+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1398,
-      "asin": "B0FD3V47BH",
-      "en_title": "GNCC 2-Pack 1080p Indoor Wi-Fi Security Cameras",
-      "category": "Tech",
-      "bullets": [
-        "High-definition 1080p video clarity",
-        "Two-pack set for better home coverage",
-        "Easy Wi-Fi setup for indoor monitoring"
-      ],
-      "created_at": "2026-12-10T21:01:27+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
