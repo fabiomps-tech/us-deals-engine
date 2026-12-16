@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-16T04:02-05:00",
+  "updated_et": "2026-12-16T07:03-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     599,
@@ -15,6 +15,54 @@
     571
   ],
   "deals": [
+    {
+      "n": 1738,
+      "asin": "B0F2JM2ZQS",
+      "en_title": "Mucinex DM 12Hr Max Strength Chest Congestion & Cough Medicine, 48 Tab",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Provides 12-hour relief for chest congestion and cough",
+        "Max strength formula for effective symptom management",
+        "Convenient 48-tablet pack for your medicine cabinet"
+      ],
+      "created_at": "2026-12-16T12:01:45+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1737,
+      "asin": "B07YX4QXQ4",
+      "en_title": "Mucinex Sinus-Max Severe Congestion & Pain",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Severe congestion and pain relief",
+        "Day and night formula pack",
+        "Save with Subscribe & Save and coupons"
+      ],
+      "created_at": "2026-12-16T12:01:42+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1736,
+      "asin": "B00CJ8LHG2",
+      "en_title": "Duncan Hines Brownie Mix, Milk Chocolate or Chewy Fudge, 18 oz",
+      "category": "Kitchen",
+      "bullets": [
+        "Choose between rich Milk Chocolate or Chewy Fudge flavors",
+        "Easy to prepare for a quick homemade dessert",
+        "Save more with Subscribe & Save and the on-page coupon"
+      ],
+      "created_at": "2026-12-16T12:01:39+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 1735,
       "asin": "B0FVYBPSWY",
@@ -76,7 +124,7 @@
       "created_at": "2026-12-16T03:01:34+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -92,7 +140,7 @@
       "created_at": "2026-12-16T03:01:29+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -108,7 +156,7 @@
       "created_at": "2026-12-16T03:01:27+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -443,7 +491,7 @@
       ],
       "created_at": "2026-12-15T12:01:44+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -459,7 +507,7 @@
       ],
       "created_at": "2026-12-15T12:01:30+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3162,54 +3210,6 @@
         "Available for a deal on Amazon using the checkout code"
       ],
       "created_at": "2026-12-10T18:01:51+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1384,
-      "asin": "B0CHSL7SLR",
-      "en_title": "Juncox 12-Pack 3.15-Inch Rustic Christmas Ball Ornaments",
-      "category": "Home",
-      "bullets": [
-        "12-pack of rustic white and gold ornaments",
-        "Each ornament measures 3.15 inches",
-        "Use promo code AO82OAVF at checkout"
-      ],
-      "created_at": "2026-12-10T18:01:48+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1379,
-      "asin": "B0HRQ1L2CR",
-      "en_title": "SOLARBABY 6 FT Pre-Lit Artificial Christmas Tree",
-      "category": "Home",
-      "bullets": [
-        "Features 150 multicolor and warm white LED string lights",
-        "Includes remote control with 8 different lighting modes",
-        "Built with 560 hard needle and PVC mixed hinged tips"
-      ],
-      "created_at": "2026-12-10T18:01:42+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1378,
-      "asin": "B0H87WVRZY",
-      "en_title": "G-GRADUAL Men's Fleece Quarter Zip Pullover",
-      "category": "Fashion",
-      "bullets": [
-        "Soft, warm, and thermal fleece material",
-        "Comfortable lightweight design with mock neck",
-        "Ideal for athletic workouts, golf, and the gym"
-      ],
-      "created_at": "2026-12-10T18:01:33+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
