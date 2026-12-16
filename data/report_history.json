@@ -180,6 +180,7 @@
    "0fla3eYhxb0": 156,
    "3BiKLJA-lDI": 14,
    "41cwpE9Ot1Q": 132,
+   "525qhNm4tqA": 0,
    "9nGPgLJleHU": 190,
    "A26o3RN_fIY": 54,
    "BT6oWzoNpA4": 0,
@@ -198,14 +199,14 @@
    "YaO6UtAwsQ4": 186,
    "b6q1MshILX4": 15,
    "bUUfcczGP1s": 166,
-   "btRrSMG7-iI": 303,
+   "btRrSMG7-iI": 304,
    "cVPjifuAmzc": 43,
    "eEcjQgp6TZE": 205,
    "eFNzpWuz8LA": 173,
    "hSxan61qkP0": 194,
    "jP-QD5lcrv0": 4,
    "jRf8cJdwkOc": 197,
-   "kPl5RMXgp64": 11,
+   "kPl5RMXgp64": 12,
    "ldQS5_rL6QA": 8,
    "mO18eVpSa2c": 138,
    "mcxPNE47w6I": 172,
@@ -224,6 +225,20 @@
    "yjQiWs5WCMw": 206
   },
   "site": {
+   "2026-12-14": {
+    "visits": 17,
+    "amazon_clicks": 0,
+    "refs": [
+     [
+      "(direct)",
+      13
+     ],
+     [
+      "web.whatsapp.com",
+      5
+     ]
+    ]
+   },
    "2026-12-15": {
     "visits": 13,
     "amazon_clicks": 0,
