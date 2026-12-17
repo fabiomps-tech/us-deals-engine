@@ -1,11 +1,10 @@
 {
-  "updated_et": "2026-12-17T07:02-05:00",
+  "updated_et": "2026-12-17T10:06-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     692,
     690,
-    688,
-    599
+    688
   ],
   "seen": [
     692,
@@ -13,6 +12,70 @@
     688
   ],
   "deals": [
+    {
+      "n": 1798,
+      "asin": "B0G2Y777XW",
+      "en_title": "Phylluz 42\" Black Flush Mount Ceiling Fan with Lights",
+      "category": "Home",
+      "bullets": [
+        "Low profile space-saving design",
+        "Quiet 35dB DC motor with 6 speeds",
+        "3CCT dimmable lighting with app and remote"
+      ],
+      "created_at": "2026-12-17T15:01:27+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1797,
+      "asin": "B0HBCBBSKX",
+      "en_title": "Avont 2-in-1 Christmas Inflatable Dog Cone Collar",
+      "category": "Pets",
+      "bullets": [
+        "Soft inflatable donut design for maximum comfort",
+        "Effective at blocking licking while healing",
+        "Includes a clear shield and is fully washable"
+      ],
+      "created_at": "2026-12-17T15:01:23+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1796,
+      "asin": "B0G3X52YGH",
+      "en_title": "Cordless Automatic Curling Iron",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Beginner-friendly automatic rotation",
+        "Safe anti-scald design with adjustable temperature",
+        "Rechargeable and dual-voltage for travel"
+      ],
+      "created_at": "2026-12-17T15:01:21+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1794,
+      "asin": "B0CMHLZZGT",
+      "en_title": "Trakiom Universal Tripod Clamp Rest Head for Monopods",
+      "category": "Tech",
+      "bullets": [
+        "Compatible with both 1/4\" and 3/8\" screw holes",
+        "Lightweight construction for easy carrying",
+        "Versatile saddle mount for outdoor photography"
+      ],
+      "created_at": "2026-12-17T15:01:20+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 1783,
       "asin": "B0BZJPXBL7",
@@ -58,7 +121,7 @@
       "created_at": "2026-12-17T09:01:20+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -74,7 +137,7 @@
       "created_at": "2026-12-17T06:01:24+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -90,7 +153,7 @@
       "created_at": "2026-12-17T06:01:21+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +169,7 @@
       "created_at": "2026-12-17T06:01:17+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -393,7 +456,7 @@
       ],
       "created_at": "2026-12-16T15:01:38+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -409,7 +472,7 @@
       ],
       "created_at": "2026-12-16T15:01:37+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -425,7 +488,7 @@
       ],
       "created_at": "2026-12-16T15:01:35+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -441,7 +504,7 @@
       ],
       "created_at": "2026-12-16T15:01:34+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -457,7 +520,7 @@
       ],
       "created_at": "2026-12-16T15:01:33+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -473,7 +536,7 @@
       ],
       "created_at": "2026-12-16T15:01:31+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -489,7 +552,7 @@
       ],
       "created_at": "2026-12-16T15:01:31+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -505,7 +568,7 @@
       ],
       "created_at": "2026-12-16T15:01:31+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -521,7 +584,7 @@
       ],
       "created_at": "2026-12-16T15:01:29+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -537,7 +600,7 @@
       ],
       "created_at": "2026-12-16T15:01:11+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3150,64 +3213,48 @@
       "gift": true
     },
     {
-      "n": 1446,
-      "asin": "B0H338LWXM",
-      "en_title": "Zeagoo Women's Cable Knit Long Sleeve Crewneck Pullover",
-      "category": "Fashion",
+      "n": 721,
+      "asin": "B0DSVNVKV5",
+      "en_title": "Topcee Double Sided Moisture Wicking Cooling Blanket",
+      "category": "Home",
       "bullets": [
-        "Classic cable knit design",
-        "Long sleeve crewneck pullover style",
-        "Available on Amazon"
+        "Arc-Chill Q-Max greater than 0.5 cool fiber for hot sleepers",
+        "Oeko-TEX 100 percent certified soft and breathable material",
+        "Double-sided bed throw design for year-round comfort"
       ],
-      "created_at": "2026-12-11T21:01:45+00:00",
+      "created_at": "2026-12-03T18:01:46+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
       "gift": true
     },
     {
-      "n": 1442,
-      "asin": "B0HDPQQP37",
-      "en_title": "Tengsen 32GB MP3 Player with Bluetooth 5.3, Touch Screen & Speaker",
-      "category": "Tech",
+      "n": 720,
+      "asin": "B0GDFT78X9",
+      "en_title": "YOEYOU Wireless Heated Nasal Mask",
+      "category": "Health & Beauty",
       "bullets": [
-        "Features advanced Bluetooth 5.3 for stable wireless connections.",
-        "Equipped with a responsive touch screen for easy navigation.",
-        "Built-in speaker allows for convenient playback without headphones."
+        "Wireless design for convenient nighttime relaxation",
+        "Provides soothing warmth for dry air relief",
+        "Use promo code PPYD02LI and clip on-page coupon"
       ],
-      "created_at": "2026-12-11T21:01:42+00:00",
+      "created_at": "2026-12-03T18:01:43+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
       "gift": true
     },
     {
-      "n": 1444,
-      "asin": "B08H4RXFQ6",
-      "en_title": "HASAGEI Thermal Fleece Skull Cap with Glasses Holes",
-      "category": "Outdoors",
+      "n": 719,
+      "asin": "B0GVY83W8M",
+      "en_title": "EagleStone 5-in-1 Dinosaur Bean Bag Toss Game",
+      "category": "Toys & Games",
       "bullets": [
-        "Thermal fleece liner with wind-resistant surface",
-        "Convenient glasses holes and ear flaps for comfort",
-        "Great helmet liner for cold weather outdoor activities"
+        "Features 5 fun games in one set including bean bag toss, ring toss, and sticky ball target",
+        "Folds flat for easy storage and portability",
+        "Designed for both indoor and outdoor play"
       ],
-      "created_at": "2026-12-11T21:01:42+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1441,
-      "asin": "B0BF193WQG",
-      "en_title": "Thai Kitchen Premium Fish Sauce 23.66 fl oz Pack of 6",
-      "category": "Kitchen",
-      "bullets": [
-        "Includes six 23.66 fluid ounce bottles",
-        "Premium quality Thai fish sauce",
-        "Eligible for Subscribe and Save discounts"
-      ],
-      "created_at": "2026-12-11T21:01:38+00:00",
+      "created_at": "2026-12-03T18:01:38+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
