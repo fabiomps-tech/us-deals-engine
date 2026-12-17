@@ -1,13 +1,12 @@
 {
-  "updated_et": "2026-12-17T01:02-05:00",
+  "updated_et": "2026-12-17T04:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     692,
     690,
     688,
     599,
-    572,
-    571
+    572
   ],
   "seen": [
     692,
@@ -15,6 +14,38 @@
     688
   ],
   "deals": [
+    {
+      "n": 1780,
+      "asin": "B007S7OOJQ",
+      "en_title": "McCormick Brown Gravy Mix 0.87 oz Pack of 24",
+      "category": "Kitchen",
+      "bullets": [
+        "Convenient pack of 24 individual packets",
+        "Rich and savory brown gravy flavor",
+        "Easy to prepare for homemade meals"
+      ],
+      "created_at": "2026-12-17T09:01:39+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1779,
+      "asin": "B0GY5YZBKF",
+      "en_title": "Gold Bond 24-Hour Hydrating Body Lotion 14-Oz",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Provides 24-hour hydration for dry skin",
+        "Formulated with shea butter and cocoa butter",
+        "Available in multiple scented options"
+      ],
+      "created_at": "2026-12-17T09:01:20+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 1778,
       "asin": "B0C7CL7TGQ",
@@ -92,7 +123,7 @@
       "created_at": "2026-12-17T03:01:26+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -108,7 +139,7 @@
       "created_at": "2026-12-17T03:01:26+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -555,7 +586,7 @@
       ],
       "created_at": "2026-12-16T09:01:28+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -571,7 +602,7 @@
       ],
       "created_at": "2026-12-16T09:01:11+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3178,38 +3209,6 @@
         "Officially licensed Peanuts product"
       ],
       "created_at": "2026-12-11T21:01:37+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1438,
-      "asin": "B0DCSFS6CM",
-      "en_title": "G Gradual Men's Fleece Lined Winter Pants",
-      "category": "Fashion",
-      "bullets": [
-        "Fleece lined interior for warmth",
-        "Equipped with 3 zipper pockets",
-        "Designed for winter weather"
-      ],
-      "created_at": "2026-12-11T21:01:33+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1435,
-      "asin": "B0DFM6DDFW",
-      "en_title": "YANIKY Winter Balaclava Ski Mask for Men and Women",
-      "category": "Outdoors",
-      "bullets": [
-        "Breathable fabric keeps you comfortable",
-        "Provides essential warmth for winter activities",
-        "Versatile design fits both men and women"
-      ],
-      "created_at": "2026-12-11T18:01:33+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
