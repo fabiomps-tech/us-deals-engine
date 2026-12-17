@@ -1,20 +1,116 @@
 {
-  "updated_et": "2026-12-16T19:02-05:00",
+  "updated_et": "2026-12-16T22:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    692,
     690,
     688,
     599,
     572,
-    571,
-    570
+    571
   ],
   "seen": [
+    692,
     690,
-    688,
-    599
+    688
   ],
   "deals": [
+    {
+      "n": 1772,
+      "asin": "B0HFVTKXN9",
+      "en_title": "LC-dolida Bluetooth 5.4 Sleep Mask with Headphones",
+      "category": "Tech",
+      "bullets": [
+        "Equipped with Bluetooth 5.4 connectivity",
+        "Features built-in ultra-thin stereo speakers",
+        "Made with soft bamboo material for comfort"
+      ],
+      "created_at": "2026-12-17T03:01:29+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1769,
+      "asin": "B08DK9PG4Z",
+      "en_title": "Melissa & Doug Vroom & Zoom Interactive Wooden Dashboard",
+      "category": "Toys & Games",
+      "bullets": [
+        "Interactive wooden steering wheel toy",
+        "Features a realistic dashboard design",
+        "Great for racing car role play"
+      ],
+      "created_at": "2026-12-17T03:01:26+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1770,
+      "asin": "B0H7RHDZ7B",
+      "en_title": "EGO Power+ 21-Inch Single-Stage Snow Blower",
+      "category": "Outdoors",
+      "bullets": [
+        "Peak Power technology handles tough winter conditions",
+        "Includes two 4Ah batteries and a 320W charger",
+        "Convenient single-stage cordless snow blowing"
+      ],
+      "created_at": "2026-12-17T03:01:26+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1768,
+      "asin": "B0FN6NKZGT",
+      "en_title": "Keurig My K-Cup Universal Reusable Coffee Filter",
+      "category": "Kitchen",
+      "bullets": [
+        "Designed and approved by Keurig",
+        "Brew your favorite ground coffee",
+        "Compatible with select Keurig brewers"
+      ],
+      "created_at": "2026-12-17T03:01:24+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1767,
+      "asin": "B0DX6RVJF7",
+      "en_title": "NULLTONEX Thermal Shipping Label Printer 4x6 Bluetooth",
+      "category": "Office",
+      "bullets": [
+        "Uses direct thermal technology with no ink or toner needed",
+        "Delivers crisp 203 DPI resolution for clear labels",
+        "Wireless Bluetooth printing compatible with major platforms"
+      ],
+      "created_at": "2026-12-17T03:01:19+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1766,
+      "asin": "B08K63PQGB",
+      "en_title": "3-Pk 17-Oz Fusion Select Popping Boba Pearls",
+      "category": "Kitchen",
+      "bullets": [
+        "Includes strawberry, mango, and passion fruit flavors",
+        "Comes in a convenient 3-pack of 17-ounce containers",
+        "Fun addition to your favorite drinks and desserts"
+      ],
+      "created_at": "2026-12-17T03:00:53+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 1765,
       "asin": "B01BZOKLOO",
@@ -28,7 +124,7 @@
       "created_at": "2026-12-17T00:01:38+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -44,7 +140,7 @@
       "created_at": "2026-12-17T00:01:12+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -60,7 +156,7 @@
       "created_at": "2026-12-16T21:01:38+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -76,7 +172,7 @@
       "created_at": "2026-12-16T21:01:38+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -92,7 +188,7 @@
       "created_at": "2026-12-16T21:01:37+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -108,7 +204,7 @@
       "created_at": "2026-12-16T21:01:36+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -443,7 +539,7 @@
       ],
       "created_at": "2026-12-16T03:01:35+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -459,7 +555,7 @@
       ],
       "created_at": "2026-12-16T03:01:34+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -475,7 +571,7 @@
       ],
       "created_at": "2026-12-16T03:01:29+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -491,7 +587,7 @@
       ],
       "created_at": "2026-12-16T03:01:27+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3114,102 +3210,6 @@
         "Includes two units for better coverage"
       ],
       "created_at": "2026-12-11T15:01:27+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1425,
-      "asin": "B0G47QCKH3",
-      "en_title": "3-Pack Girls’ Cotton Plaid Pajama & Lounge Pants",
-      "category": "Fashion",
-      "bullets": [
-        "Made with comfortable cotton plaid fabric",
-        "Convenient built-in pockets for small items",
-        "Comes in a handy 3-pack with various colors and sizes"
-      ],
-      "created_at": "2026-12-11T15:01:26+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1423,
-      "asin": "B0FLGHHZFG",
-      "en_title": "JanSport 26L All Around Pack with 15-inch Laptop Sleeve, Navy",
-      "category": "Fashion",
-      "bullets": [
-        "Spacious 26L capacity for daily essentials",
-        "Dedicated sleeve fits a 15-inch laptop",
-        "Classic navy design for everyday wear"
-      ],
-      "created_at": "2026-12-11T15:01:13+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1424,
-      "asin": "B000FZX93K",
-      "en_title": "Stanley Heritage Classic Vacuum Insulated Bottle, 1.1 qt",
-      "category": "Outdoors",
-      "bullets": [
-        "Vacuum insulation keeps drinks hot or cold for hours",
-        "Durable stainless steel construction with hammertone finish",
-        "Convenient integrated handle for easy carrying"
-      ],
-      "created_at": "2026-12-11T15:01:13+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1421,
-      "asin": "B0CDG5HCCH",
-      "en_title": "8Bitdo Micro Bluetooth Gamepad Pocket-sized Mini Controller",
-      "category": "Tech",
-      "bullets": [
-        "Pocket-sized mini design for extreme portability",
-        "Compatible with Switch and Switch 2 systems",
-        "Convenient wireless Bluetooth connectivity"
-      ],
-      "created_at": "2026-12-11T15:00:50+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1420,
-      "asin": "B0G2TB51WV",
-      "en_title": "Invincible VS - PlayStation 5 Standard Edition",
-      "category": "Tech",
-      "bullets": [
-        "Standard Edition for PlayStation 5",
-        "Experience intense combat action",
-        "Eligible for Prime free shipping"
-      ],
-      "created_at": "2026-12-11T15:00:44+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1418,
-      "asin": "B0FRLCF5NH",
-      "en_title": "Beet Root Gummies with L-Theanine, 60-Count",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Contains 60 vegan chewable gummies per bottle",
-        "Formulated with beet root powder and L-theanine",
-        "Includes grape seed extract and vitamin C"
-      ],
-      "created_at": "2026-12-11T12:01:32+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
