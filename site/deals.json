@@ -1,20 +1,52 @@
 {
-  "updated_et": "2026-12-16T16:02-05:00",
+  "updated_et": "2026-12-16T19:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    690,
     688,
     599,
     572,
     571,
-    570,
-    567
+    570
   ],
   "seen": [
+    690,
     688,
-    599,
-    572
+    599
   ],
   "deals": [
+    {
+      "n": 1765,
+      "asin": "B01BZOKLOO",
+      "en_title": "Nekteck Shiatsu Neck Massager with Heat",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Shiatsu kneading massage for neck, back, and shoulders",
+        "Includes soothing heat function for pain relief",
+        "Plugin design, not cordless for steady power"
+      ],
+      "created_at": "2026-12-17T00:01:38+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1764,
+      "asin": "B0GS9C74W6",
+      "en_title": "Starbucks by Nespresso Vertuo Peppermint Mocha 30-Ct",
+      "category": "Kitchen",
+      "bullets": [
+        "30-count pack of Peppermint Mocha coffee pods",
+        "Made for Nespresso Vertuo machines",
+        "Extra savings available with coupons and Subscribe & Save"
+      ],
+      "created_at": "2026-12-17T00:01:12+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 1761,
       "asin": "B00JUM3XM6",
@@ -92,7 +124,7 @@
       "created_at": "2026-12-16T21:01:20+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -108,7 +140,7 @@
       "created_at": "2026-12-16T21:01:09+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -475,7 +507,7 @@
       ],
       "created_at": "2026-12-16T00:01:34+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -491,7 +523,7 @@
       ],
       "created_at": "2026-12-16T00:01:08+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3178,38 +3210,6 @@
         "Includes grape seed extract and vitamin C"
       ],
       "created_at": "2026-12-11T12:01:32+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1419,
-      "asin": "B0C4G7FHR8",
-      "en_title": "HITMAN: World of Assassination - PlayStation 5",
-      "category": "Toys & Games",
-      "bullets": [
-        "Available for PlayStation 5",
-        "Free shipping with Prime or on orders of $35 or more",
-        "Offers immersive stealth gameplay"
-      ],
-      "created_at": "2026-12-11T12:01:32+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1417,
-      "asin": "B0GV1YHQRP",
-      "en_title": "Farming Simulator 26: Nintendo Switch Edition",
-      "category": "Toys & Games",
-      "bullets": [
-        "Farming Simulator 26 for Nintendo Switch",
-        "Free shipping available from Amazon",
-        "Standard and fast delivery options offered"
-      ],
-      "created_at": "2026-12-11T12:01:29+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
