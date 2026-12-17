@@ -1,17 +1,178 @@
 {
-  "updated_et": "2026-12-17T10:06-05:00",
+  "updated_et": "2026-12-17T13:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    719,
     692,
     690,
     688
   ],
   "seen": [
+    719,
     692,
-    690,
-    688
+    690
   ],
   "deals": [
+    {
+      "n": 1812,
+      "asin": "B0HKRTJNW8",
+      "en_title": "MISERWE Height Adjustable Candle Warmer Lamp with Timer",
+      "category": "Home",
+      "bullets": [
+        "Features a stylish pebble glass shade and wooden base",
+        "Uses top-down radiant heat with an easy-turn rotary knob",
+        "Includes a built-in automatic cycle and height adjustment"
+      ],
+      "created_at": "2026-12-17T18:01:33+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1811,
+      "asin": "B0GWCW3FMH",
+      "en_title": "MUJERBAY Portable Carpet and Upholstery Cleaner",
+      "category": "Home",
+      "bullets": [
+        "Portable spot and stain cleaner",
+        "Easy to move with universal wheels",
+        "Features 1.18-inch deep cleaning"
+      ],
+      "created_at": "2026-12-17T18:01:32+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1810,
+      "asin": "B0HCVHRTYY",
+      "en_title": "Nelko 2-in-1 Label Maker & Sticker Printer",
+      "category": "Office",
+      "bullets": [
+        "Functions as both a label maker and a mini sticker printer",
+        "Comes with 3 rolls and includes 2 paper types",
+        "Fun orange color for everyday organizing and crafting"
+      ],
+      "created_at": "2026-12-17T18:01:31+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1809,
+      "asin": "B0D5GQZQBG",
+      "en_title": "BALEINE Non-Adhesive Drawer Shelf Liners 12'' x 20''",
+      "category": "Kitchen",
+      "bullets": [
+        "Non-adhesive design is easy to remove and reposition",
+        "Measures 12 inches by 20 feet for versatile use",
+        "Great for kitchen cabinets, drawers, and shelves"
+      ],
+      "created_at": "2026-12-17T18:01:30+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1805,
+      "asin": "B0HJB42Q2X",
+      "en_title": "STANLEY IceFlow 2.0 Flip Straw Tumbler, 30 oz, Rouge Bows",
+      "category": "Kitchen",
+      "bullets": [
+        "Convenient flip straw design for easy hydration on the go",
+        "Generous 30 oz capacity keeps your favorite drinks cold",
+        "Features a stylish Rouge Bows pattern for a unique look"
+      ],
+      "created_at": "2026-12-17T18:01:29+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1806,
+      "asin": "B000SHMQW0",
+      "en_title": "illy Intenso Ground Espresso Coffee, Bold Roast, 8.8 Oz",
+      "category": "Kitchen",
+      "bullets": [
+        "Intense, robust and full flavored bold roast espresso",
+        "Features delightful notes of deep cocoa",
+        "Made with 100% Arabica coffee and no preservatives"
+      ],
+      "created_at": "2026-12-17T18:01:29+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1807,
+      "asin": "B00JG92XW4",
+      "en_title": "Wilson Championship Extra Duty Tennis Balls, 4-Pack",
+      "category": "Outdoors",
+      "bullets": [
+        "Durable extra duty felt for long-lasting performance",
+        "Designed for high-quality play on all court surfaces",
+        "Convenient four-pack ensures you have plenty of fresh balls"
+      ],
+      "created_at": "2026-12-17T18:01:29+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1808,
+      "asin": "B0GWFGGLGR",
+      "en_title": "Black Flag Flea and Tick Killer Yard Treatment, 32 Oz, 3 Pack",
+      "category": "Outdoors",
+      "bullets": [
+        "Flea and tick killer concentrate yard treatment",
+        "Comes in a convenient 3 pack",
+        "Each bottle contains 32 ounces"
+      ],
+      "created_at": "2026-12-17T18:01:29+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1803,
+      "asin": "B0GGRV8KP2",
+      "en_title": "Bluvol SonicDry H10 Apex Travel Hair Dryer",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Ultra-lightweight design weighing only 0.74lb",
+        "Quiet 56dB operation with powerful 10,000 RPM motor",
+        "Advanced Ionic AquaGlow and LightFlow technology"
+      ],
+      "created_at": "2026-12-17T18:01:27+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1804,
+      "asin": "B0CCK8SVVC",
+      "en_title": "Silver Buffalo Hello Kitty Skeleton Web Ceramic Cookie Jar",
+      "category": "Kitchen",
+      "bullets": [
+        "Adorable Hello Kitty skeleton web design",
+        "High-quality ceramic construction",
+        "Includes a secure bamboo lid"
+      ],
+      "created_at": "2026-12-17T18:01:27+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
     {
       "n": 1798,
       "asin": "B0G2Y777XW",
@@ -25,7 +186,7 @@
       "created_at": "2026-12-17T15:01:27+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -41,7 +202,7 @@
       "created_at": "2026-12-17T15:01:23+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -57,7 +218,7 @@
       "created_at": "2026-12-17T15:01:21+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -73,7 +234,7 @@
       "created_at": "2026-12-17T15:01:20+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -89,7 +250,7 @@
       "created_at": "2026-12-17T12:00:52+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -105,7 +266,7 @@
       "created_at": "2026-12-17T09:01:39+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -408,7 +569,7 @@
       ],
       "created_at": "2026-12-16T18:01:50+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -424,7 +585,7 @@
       ],
       "created_at": "2026-12-16T18:01:39+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -440,7 +601,7 @@
       ],
       "created_at": "2026-12-16T18:01:33+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3047,166 +3208,6 @@
         "Generous 12-inch size for cuddling"
       ],
       "created_at": "2026-12-12T06:00:43+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1459,
-      "asin": "B0083QZ8IM",
-      "en_title": "CAP Barbell Doorway Situp Bar",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Convenient doorway design for home workouts",
-        "Great for core strengthening and situps",
-        "Free shipping available with Prime"
-      ],
-      "created_at": "2026-12-12T03:01:35+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1457,
-      "asin": "B0FY9BBRJS",
-      "en_title": "Resident Evil Requiem Amazon Edition Xbox Series X",
-      "category": "Toys & Games",
-      "bullets": [
-        "Amazon exclusive edition for Xbox Series X",
-        "Special edition packaging and content",
-        "Free shipping available for Prime members"
-      ],
-      "created_at": "2026-12-12T03:00:55+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1455,
-      "asin": "B0H6G1NLY7",
-      "en_title": "Avidlove Women's Embroidered Mesh Bra & Panties Set",
-      "category": "Fashion",
-      "bullets": [
-        "Features embroidered mesh design",
-        "Includes matching bra and thong set",
-        "Use promo code DJOH7XJS at checkout"
-      ],
-      "created_at": "2026-12-12T03:00:48+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1454,
-      "asin": "B0GYNZW356",
-      "en_title": "ADOME Women's Off-Shoulder Babydoll Lingerie Set",
-      "category": "Fashion",
-      "bullets": [
-        "2-piece off-shoulder bra and panty set",
-        "Available in various options",
-        "Use promo code at checkout"
-      ],
-      "created_at": "2026-12-12T03:00:43+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1453,
-      "asin": "B0CPLC8GTF",
-      "en_title": "Hot Wheels Monster Trucks Charge & Chase Challenge Playset",
-      "category": "Toys & Games",
-      "bullets": [
-        "Includes a 1:24 scale Skelesaurus truck",
-        "Comes with a 1:64 scale Bone Shaker truck",
-        "Features 2 crushed cars and launch switch"
-      ],
-      "created_at": "2026-12-12T00:01:30+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1452,
-      "asin": "B0HCY57ND2",
-      "en_title": "LOMON Womens Striped 3/4 Ruffle Sleeve V Neck Lightweight Knit Sweater",
-      "category": "Fashion",
-      "bullets": [
-        "Features trendy striped design with 3/4 ruffle sleeves",
-        "Lightweight knit fabric ideal for summer and spring",
-        "Versatile V neck style great for dressy casual wear"
-      ],
-      "created_at": "2026-12-12T00:01:17+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1451,
-      "asin": "B0HGR33RQS",
-      "en_title": "LOMON Women's Cotton Linen Embroidered Tunic Top",
-      "category": "Fashion",
-      "bullets": [
-        "Made with breathable textured fabric",
-        "Features delicate embroidery and openwork neckline",
-        "Designed with a relaxed fit for easy everyday styling"
-      ],
-      "created_at": "2026-12-12T00:01:14+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1450,
-      "asin": "B0F3YXTMPF",
-      "en_title": "RDS Game Traveler Deluxe Travel Case for Nintendo Switch",
-      "category": "Tech",
-      "bullets": [
-        "Officially licensed travel case for Nintendo Switch systems",
-        "Compatible with original Switch, Switch 2, and OLED models",
-        "Secure storage and protection for gaming on the go"
-      ],
-      "created_at": "2026-12-12T00:00:45+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1449,
-      "asin": "B0H5C7775X",
-      "en_title": "MAELREG Men's UPF50+ Quarter Zip Golf Pullover",
-      "category": "Fashion",
-      "bullets": [
-        "UPF 50+ sun protection",
-        "Moisture-wicking dry fit material",
-        "Lightweight quick-drying mid-layer"
-      ],
-      "created_at": "2026-12-11T23:41:51+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1448,
-      "asin": "B01MXFBNS2",
-      "en_title": "Mentos Pure Spearmint Gum 2-Pack 240 Pieces",
-      "category": "Kitchen",
-      "bullets": [
-        "Includes two packs with 240 total pieces",
-        "Refreshing pure spearmint flavor",
-        "Eligible for Subscribe and Save discounts"
-      ],
-      "created_at": "2026-12-11T23:41:40+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
