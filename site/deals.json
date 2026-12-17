@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-17T13:02-05:00",
+  "updated_et": "2026-12-17T16:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     719,
@@ -13,6 +13,38 @@
     690
   ],
   "deals": [
+    {
+      "n": 1818,
+      "asin": "B0HVHJ5MVJ",
+      "en_title": "KOCWELL 5-Piece Bamboo Drawer Organizer with Knife Block",
+      "category": "Kitchen",
+      "bullets": [
+        "Natural bamboo construction",
+        "Includes 5 space-saving boxes and 1 knife block",
+        "Folds down for easy use"
+      ],
+      "created_at": "2026-12-17T21:01:31+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1817,
+      "asin": "B0HFJ2D9YH",
+      "en_title": "3-Pack Women's & Girls' DIY Novelty Socks",
+      "category": "Fashion",
+      "bullets": [
+        "Includes 3 pairs of socks in various colors",
+        "Comes with 24 fun snap-on charms for DIY styling",
+        "Packaged in a gift box for easy giving"
+      ],
+      "created_at": "2026-12-17T21:01:23+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 1812,
       "asin": "B0HKRTJNW8",
@@ -90,7 +122,7 @@
       "created_at": "2026-12-17T18:01:29+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +138,7 @@
       "created_at": "2026-12-17T18:01:29+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -168,6 +200,22 @@
         "Includes a secure bamboo lid"
       ],
       "created_at": "2026-12-17T18:01:27+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1801,
+      "asin": "B0FQJX3G3M",
+      "en_title": "Quip Ultra Lite Sonic Electric Toothbrush with Mirror Mount, Ash",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Choose from sensitive, daily, or deep clean modes",
+        "Long-lasting battery provides up to 30 days of use",
+        "Includes a convenient mirror mount for easy storage"
+      ],
+      "created_at": "2026-12-17T18:01:23+00:00",
       "badge": "Hot deal",
       "is_new": true,
       "featured": false,
@@ -473,7 +521,7 @@
       ],
       "created_at": "2026-12-16T21:01:38+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -489,7 +537,7 @@
       ],
       "created_at": "2026-12-16T21:01:38+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -505,7 +553,7 @@
       ],
       "created_at": "2026-12-16T21:01:37+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -521,7 +569,7 @@
       ],
       "created_at": "2026-12-16T21:01:36+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -537,7 +585,7 @@
       ],
       "created_at": "2026-12-16T21:01:20+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -553,7 +601,7 @@
       ],
       "created_at": "2026-12-16T21:01:09+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3160,54 +3208,6 @@
         "Long-lasting durability and easy to carry"
       ],
       "created_at": "2026-12-12T06:01:31+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1464,
-      "asin": "B0D2KNQBK2",
-      "en_title": "FIT KING Hand Massager with Heat and Portable LCD Touch Control",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Personalized relief with 3 massage modes and 3 intensity levels",
-        "Soothing heat function with 2 adjustable temperature settings",
-        "Cordless design with 3000mAh battery for portable hand therapy"
-      ],
-      "created_at": "2026-12-12T06:01:28+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1462,
-      "asin": "B0DP78XZRX",
-      "en_title": "Funko POP! Animation: Kaiju No. 8 - Kafka Hibino",
-      "category": "Toys & Games",
-      "bullets": [
-        "Collectible vinyl figure from Kaiju No. 8",
-        "Features character Kafka Hibino",
-        "Eligible for free shipping on orders over 35 dollars or with Prime"
-      ],
-      "created_at": "2026-12-12T06:01:19+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1460,
-      "asin": "B0DK7X7SQL",
-      "en_title": "Squishmallows Star Wars Mandalorian Plush 12-Inch",
-      "category": "Toys & Games",
-      "bullets": [
-        "Official Original Squishmallows plush toy",
-        "Features Star Wars Mandalorian character design",
-        "Generous 12-inch size for cuddling"
-      ],
-      "created_at": "2026-12-12T06:00:43+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
