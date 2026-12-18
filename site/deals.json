@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-18T15:52-05:00",
+  "updated_et": "2026-12-18T16:03-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     776,
@@ -13,6 +13,38 @@
     720
   ],
   "deals": [
+    {
+      "n": 1875,
+      "asin": "B0GT95HWH3",
+      "en_title": "Raimy 7-in-1 Kids Wooden Musical Instrument Set",
+      "category": "Toys & Games",
+      "bullets": [
+        "Includes 7 unique wooden instruments for musical exploration",
+        "Encourages sensory development through Montessori-style play",
+        "Available in two fun colors: blue or pink"
+      ],
+      "created_at": "2026-12-18T21:01:30+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1873,
+      "asin": "B0DJY3RXMD",
+      "en_title": "FYY Extra Large Electric Food Warming Mat",
+      "category": "Kitchen",
+      "bullets": [
+        "Rapid and full surface heating with seven temperature levels",
+        "Convenient six-hour timer for effortless hosting",
+        "Portable silicone design ideal for countertops and buffet parties"
+      ],
+      "created_at": "2026-12-18T21:01:26+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 1869,
       "asin": "B0CF9FXP1T",
@@ -90,7 +122,7 @@
       "created_at": "2026-12-18T20:51:17+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +138,7 @@
       "created_at": "2026-12-18T20:51:17+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -617,7 +649,7 @@
       ],
       "created_at": "2026-12-17T21:01:31+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -633,7 +665,7 @@
       ],
       "created_at": "2026-12-17T21:01:23+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3176,38 +3208,6 @@
         "Convenient 3-pack includes 6 total pieces"
       ],
       "created_at": "2026-12-13T00:01:27+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1546,
-      "asin": "B07XGMP5D2",
-      "en_title": "Kit Kat Big Kat Milk Chocolate Wafer Candy Bars, 24 Ct",
-      "category": "Kitchen",
-      "bullets": [
-        "Includes 24 individual 1.5 oz candy bars",
-        "Crispy wafer candy bars coated in milk chocolate",
-        "Bulk packed for parties, concessions, and resale"
-      ],
-      "created_at": "2026-12-13T00:01:25+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1545,
-      "asin": "B0H4JDF55F",
-      "en_title": "165W GaN Charger Station 6-Port USB C Desktop Fast Charger",
-      "category": "Tech",
-      "bullets": [
-        "165W total power to charge up to 6 devices simultaneously",
-        "Features 3 USB-C ports up to 40W each for fast charging",
-        "Includes 3 USB-A ports up to 15W each for added versatility"
-      ],
-      "created_at": "2026-12-13T00:01:23+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
