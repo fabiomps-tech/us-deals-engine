@@ -1,7 +1,8 @@
 {
-  "updated_et": "2026-12-17T19:02-05:00",
+  "updated_et": "2026-12-17T22:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    721,
     720,
     719,
     692,
@@ -9,11 +10,155 @@
     688
   ],
   "seen": [
+    721,
     720,
-    719,
-    692
+    719
   ],
   "deals": [
+    {
+      "n": 1841,
+      "asin": "B0G2T28DF9",
+      "en_title": "LEGO Animal Crossing Timmy & Tommy's Fun Day Out 77059",
+      "category": "Toys & Games",
+      "bullets": [
+        "Includes 513 pieces for a fun building experience",
+        "Designed for kids ages 10 and up",
+        "Great collectible toy for bedroom display"
+      ],
+      "created_at": "2026-12-18T03:01:41+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1836,
+      "asin": "B0DCJPKQ8S",
+      "en_title": "Bluetooth Calling Smart Watch with Alexa and Fitness Tracker",
+      "category": "Tech",
+      "bullets": [
+        "Make and answer calls directly from your wrist using Bluetooth",
+        "Built-in Alexa and a clear 1.85-inch HD screen",
+        "Tracks heart rate, sleep, and fitness activities"
+      ],
+      "created_at": "2026-12-18T03:01:38+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1838,
+      "asin": "B0BDRP9B7M",
+      "en_title": "Quercetin Gummies with Bromelain, Elderberry, Zinc & Vitamin C",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Contains 100mg quercetin per serving",
+        "Formulated with bromelain and elderberry",
+        "Provides immune, respiratory and antioxidant support"
+      ],
+      "created_at": "2026-12-18T03:01:38+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1835,
+      "asin": "B0GV1KZQYB",
+      "en_title": "Sesame Street Amazon Exclusive with Stickers Nintendo Switch",
+      "category": "Toys & Games",
+      "bullets": [
+        "Amazon exclusive version featuring fun stickers",
+        "Available for the Nintendo Switch console",
+        "Eligible for free shipping with Prime"
+      ],
+      "created_at": "2026-12-18T03:01:35+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1834,
+      "asin": "B0F34PJJR4",
+      "en_title": "Amazon Essentials Women's Quilted Shirt Jacket",
+      "category": "Fashion",
+      "bullets": [
+        "Relaxed, comfortable fit through the body",
+        "Stylish quilted design for everyday wear",
+        "Available in size Large at this price"
+      ],
+      "created_at": "2026-12-18T03:01:34+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1832,
+      "asin": "B0F1YHS5T1",
+      "en_title": "Rapoo MT760 PRO 12K DPI Wireless Mouse",
+      "category": "Tech",
+      "bullets": [
+        "Up to 12K DPI wireless performance",
+        "Features 2K polling rate",
+        "Includes 11 programmable buttons"
+      ],
+      "created_at": "2026-12-18T03:01:32+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1833,
+      "asin": "B0GFD4BL8J",
+      "en_title": "Rapoo K50 22-Key Wireless Number Pad for Windows",
+      "category": "Tech",
+      "bullets": [
+        "22-key layout designed for Windows",
+        "Convenient 2.4GHz wireless connection",
+        "Promo code required for discount"
+      ],
+      "created_at": "2026-12-18T03:01:32+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1831,
+      "asin": "B08C81Y6DG",
+      "en_title": "Refresh Sports Foam Boomerang for Kids",
+      "category": "Toys & Games",
+      "bullets": [
+        "Soft foam construction for safe play",
+        "Designed specifically for outdoor use",
+        "Available in multiple fun colors"
+      ],
+      "created_at": "2026-12-18T03:01:12+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1830,
+      "asin": "B0HHS6X8XK",
+      "en_title": "Avidlove Women's Long Sleeve Bodysuit",
+      "category": "Fashion",
+      "bullets": [
+        "Fitted long-sleeve design",
+        "Creates a smooth, tucked-in look",
+        "Easy to pair with your favorite outfits"
+      ],
+      "created_at": "2026-12-18T03:01:10+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
     {
       "n": 1829,
       "asin": "B0BBPFCXSZ",
@@ -27,7 +172,7 @@
       "created_at": "2026-12-18T00:01:57+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -43,7 +188,7 @@
       "created_at": "2026-12-18T00:01:56+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -59,7 +204,7 @@
       "created_at": "2026-12-18T00:01:55+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -75,7 +220,7 @@
       "created_at": "2026-12-18T00:01:55+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -91,7 +236,7 @@
       "created_at": "2026-12-18T00:01:54+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -107,7 +252,7 @@
       "created_at": "2026-12-18T00:01:52+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -554,7 +699,7 @@
       ],
       "created_at": "2026-12-17T03:01:29+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -570,7 +715,7 @@
       ],
       "created_at": "2026-12-17T03:01:26+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -586,7 +731,7 @@
       ],
       "created_at": "2026-12-17T03:01:26+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -602,7 +747,7 @@
       ],
       "created_at": "2026-12-17T03:01:24+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -618,7 +763,7 @@
       ],
       "created_at": "2026-12-17T03:01:19+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -634,7 +779,7 @@
       ],
       "created_at": "2026-12-17T03:00:53+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3065,150 +3210,6 @@
         "Available with free shipping on Amazon"
       ],
       "created_at": "2026-12-12T16:00:20+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1515,
-      "asin": "B0BJ6B5JVF",
-      "en_title": "Shuttle Art 28-Color Double Line Outline Markers",
-      "category": "Toys & Games",
-      "bullets": [
-        "Includes 28 vibrant colors",
-        "Features a unique double line outline effect",
-        "Available with free shipping"
-      ],
-      "created_at": "2026-12-12T16:00:20+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1513,
-      "asin": "B0HJ4MJTPP",
-      "en_title": "Hanna Nikole Tankini Swimsuit with Shorts",
-      "category": "Fashion",
-      "bullets": [
-        "Tummy coverage design with front tunnel ruching and drawstring",
-        "Includes printed panels and a matching tankini with shorts",
-        "Features adjustable straps for a custom fit"
-      ],
-      "created_at": "2026-12-12T16:00:19+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1498,
-      "asin": "B0HCX14GWF",
-      "en_title": "The Walking Dead: Streets of Survival Deluxe Edition - PS5",
-      "category": "Toys & Games",
-      "bullets": [
-        "Deluxe Edition for PlayStation 5",
-        "Free shipping with Prime or on $35+ orders",
-        "Available now on Amazon"
-      ],
-      "created_at": "2026-12-12T15:01:11+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1493,
-      "asin": "B0D426H394",
-      "en_title": "Funko POP! Movies: Pretty in Pink - Andie Walsh",
-      "category": "Toys & Games",
-      "bullets": [
-        "Collectible vinyl figure from Pretty in Pink",
-        "Features fan-favorite character Andie Walsh",
-        "Great addition for 80s movie fans and Pop collectors"
-      ],
-      "created_at": "2026-12-12T14:54:23+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1492,
-      "asin": "B0H5T51M4M",
-      "en_title": "Maestro for Nintendo Switch",
-      "category": "Toys & Games",
-      "bullets": [
-        "Available for Nintendo Switch",
-        "Eligible for free shipping with Prime",
-        "Qualifies for free shipping on orders of thirty five dollars or more"
-      ],
-      "created_at": "2026-12-12T14:54:21+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1490,
-      "asin": "B0FPSP47W9",
-      "en_title": "Peanuts Snoopy Crystal Keychain Bag Charm",
-      "category": "Fashion",
-      "bullets": [
-        "Officially licensed Peanuts merchandise",
-        "Features a full-body crystal Snoopy charm",
-        "Attached to a silvery keychain and bag charm"
-      ],
-      "created_at": "2026-12-12T14:54:20+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1491,
-      "asin": "B08N88GWNR",
-      "en_title": "Strideline Athletic Crew Socks 16-Pair Pack",
-      "category": "Fashion",
-      "bullets": [
-        "Includes 2 packs of 8-pair athletic crew socks for a total of 16 pairs",
-        "Buy one get one free promotional offer available at Amazon",
-        "Qualifies for free shipping with Amazon Prime"
-      ],
-      "created_at": "2026-12-12T14:54:20+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1489,
-      "asin": "B0GW1CNMD1",
-      "en_title": "Goat Simulator 3: GOAT Overload Edition - PlayStation 5",
-      "category": "Toys & Games",
-      "bullets": [
-        "Includes Goat Simulator 3 for PlayStation 5",
-        "Get the GOAT Overload Edition",
-        "Free shipping available with Prime or on $35+ orders"
-      ],
-      "created_at": "2026-12-12T14:54:18+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1485,
-      "asin": "B0GWNC9QSL",
-      "en_title": "Resonance: A Plague Tale Legacy - PS5 / Xbox Series X",
-      "category": "Toys & Games",
-      "bullets": [
-        "Available for PlayStation 5 and Xbox Series X",
-        "Enjoy free shipping from Amazon",
-        "Add this title to your console gaming library"
-      ],
-      "created_at": "2026-12-12T14:54:15+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
