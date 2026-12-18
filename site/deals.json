@@ -1,11 +1,10 @@
 {
-  "updated_et": "2026-12-18T07:02-05:00",
+  "updated_et": "2026-12-18T10:03-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     721,
     720,
-    719,
-    692
+    719
   ],
   "seen": [
     721,
@@ -13,6 +12,102 @@
     719
   ],
   "deals": [
+    {
+      "n": 1859,
+      "asin": "B004QTOJ0I",
+      "en_title": "Collection of Free Kindle eBooks",
+      "category": "Tech",
+      "bullets": [
+        "Download popular Kindle titles at no cost",
+        "Includes complete series bundles like Lust, Money & Murder",
+        "Enjoy multiple episodes of The Ravenglass Chronicles for free"
+      ],
+      "created_at": "2026-12-18T15:01:57+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1858,
+      "asin": "B0HDNMLH5Q",
+      "en_title": "GXCROR 3M Thinsulate Thermal Winter Gloves",
+      "category": "Outdoors",
+      "bullets": [
+        "Features high-quality 3M Thinsulate thermal insulation",
+        "Anti-slip design ideal for cycling and outdoor sports",
+        "Lightweight, slim fit perfect for layering in cool weather"
+      ],
+      "created_at": "2026-12-18T15:01:54+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1857,
+      "asin": "B0H82WJCX4",
+      "en_title": "Rrtizan Men's 12-Zone Heated Vest with 7.4V Battery Pack",
+      "category": "Fashion",
+      "bullets": [
+        "Features 12 heated zones for warmth",
+        "Includes a 7.4V battery pack",
+        "Available via Amazon with free shipping"
+      ],
+      "created_at": "2026-12-18T15:01:53+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1856,
+      "asin": "B0005ZYSI0",
+      "en_title": "Try Me Yucatan Sunshine Habanero Pepper Sauce 5 Fl Oz",
+      "category": "Kitchen",
+      "bullets": [
+        "Features 5 fluid ounces of habanero pepper sauce",
+        "Comes in a single pack of 1",
+        "Eligible for free shipping with Prime or on orders of $35 or more"
+      ],
+      "created_at": "2026-12-18T15:01:51+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1850,
+      "asin": "B0HFHC4F91",
+      "en_title": "Ceramic Bud Vase, 4-Inch Flower Vase Gift Set",
+      "category": "Home",
+      "bullets": [
+        "Includes gift box and card with no wrapping needed",
+        "Features a lovely pink cherry blossom design",
+        "Compact 4-inch size perfect for small spaces"
+      ],
+      "created_at": "2026-12-18T15:01:49+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1853,
+      "asin": "B0HDNFMNMS",
+      "en_title": "GXCROR Lightweight Breathable Fleece Running Skull Cap",
+      "category": "Fashion",
+      "bullets": [
+        "Lightweight and breathable fleece material",
+        "Quick-drying with excellent sweat absorption",
+        "Stretch fit design perfect for wearing under helmets"
+      ],
+      "created_at": "2026-12-18T15:01:49+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 1848,
       "asin": "B074N8ZYLX",
@@ -26,7 +121,7 @@
       "created_at": "2026-12-18T12:01:09+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -42,7 +137,7 @@
       "created_at": "2026-12-18T09:01:39+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -58,7 +153,7 @@
       "created_at": "2026-12-18T06:01:27+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -74,7 +169,7 @@
       "created_at": "2026-12-18T03:01:41+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -90,7 +185,7 @@
       "created_at": "2026-12-18T03:01:38+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +201,7 @@
       "created_at": "2026-12-18T03:01:38+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -585,7 +680,7 @@
       ],
       "created_at": "2026-12-17T15:01:27+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -601,7 +696,7 @@
       ],
       "created_at": "2026-12-17T15:01:23+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -617,7 +712,7 @@
       ],
       "created_at": "2026-12-17T15:01:21+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -633,7 +728,7 @@
       ],
       "created_at": "2026-12-17T15:01:20+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3118,96 +3213,48 @@
       "gift": true
     },
     {
-      "n": 1529,
-      "asin": "B0FXGM3B9B",
-      "en_title": "GRACE KARIN Womens Wrap Top Dressy Casual Fall Lace Top",
+      "n": 801,
+      "asin": "B0FF59LBYZ",
+      "en_title": "Amazon Essentials Men's Modern Oversized-Fit Heavyweight Parka",
       "category": "Fashion",
       "bullets": [
-        "Features a stylish wrap design and delicate lace details",
-        "Versatile piece great for dressy casual fall outfits",
-        "Use the provided code at Amazon checkout for savings"
+        "Modern oversized-fit design",
+        "Heavyweight parka jacket",
+        "Available in select sizes and colors"
       ],
-      "created_at": "2026-12-12T18:01:25+00:00",
+      "created_at": "2026-12-04T03:01:35+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
       "gift": true
     },
     {
-      "n": 1524,
-      "asin": "B0H36ZV7YP",
-      "en_title": "COCOMARTS Women's No Underwire Full Coverage Push Up Jelly Bra",
+      "n": 800,
+      "asin": "B0FRM2WMXZ",
+      "en_title": "adidas Amplifier School Backpack 27L",
       "category": "Fashion",
       "bullets": [
-        "Wireless design for all-day comfort",
-        "Full coverage fit with push-up support",
-        "Soft jelly material for a smooth feel"
+        "Padded 16-inch laptop sleeve to protect your tech",
+        "Spacious 27L capacity holds books and daily gear",
+        "Comfortable to carry for school, gym, and travel"
       ],
-      "created_at": "2026-12-12T18:01:24+00:00",
+      "created_at": "2026-12-04T03:01:30+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
       "gift": true
     },
     {
-      "n": 1525,
-      "asin": "B0GRTVZX23",
-      "en_title": "COCOMARTS Seamless Push Up Jelly Bra",
-      "category": "Fashion",
+      "n": 776,
+      "asin": "B0GR1J7W6S",
+      "en_title": "Lindt LINDOR Holiday Assorted Chocolate Candy Truffles Gift Box",
+      "category": "Kitchen",
       "bullets": [
-        "No underwire design for all-day comfort",
-        "Seamless push-up support",
-        "Available at a special discount with code"
+        "Holiday assorted chocolate candy truffles",
+        "Comes in a convenient 3.8 oz gift box",
+        "Smooth melting chocolate centers"
       ],
-      "created_at": "2026-12-12T18:01:24+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1526,
-      "asin": "B0G3XKRM9N",
-      "en_title": "GRACE KARIN Women Business Casual Peplum Work Top",
-      "category": "Fashion",
-      "bullets": [
-        "Business casual peplum style",
-        "Great for work outfits",
-        "Available on Amazon"
-      ],
-      "created_at": "2026-12-12T18:01:24+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1519,
-      "asin": "B0H1N16F15",
-      "en_title": "4kg YOOPAI Black INGEO PLA Plus 1.75mm 3D Printer Filament",
-      "category": "Tech",
-      "bullets": [
-        "4kg total of black 1.75mm filament",
-        "Made with INGEO PLA Plus",
-        "Free shipping included via Amazon"
-      ],
-      "created_at": "2026-12-12T16:00:29+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1520,
-      "asin": "B0FL7TWCR1",
-      "en_title": "5-Pair SISOSOCK Women's Winter Warm Thick Crew Socks",
-      "category": "Fashion",
-      "bullets": [
-        "Includes 5 pairs of winter warm thick crew socks",
-        "Cozy design ideal for cold weather",
-        "Available in various styles"
-      ],
-      "created_at": "2026-12-12T16:00:29+00:00",
+      "created_at": "2026-12-04T00:02:25+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
