@@ -1,17 +1,66 @@
 {
-  "updated_et": "2026-12-18T10:03-05:00",
+  "updated_et": "2026-12-18T13:03-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    776,
     721,
     720,
     719
   ],
   "seen": [
+    776,
     721,
-    720,
-    719
+    720
   ],
   "deals": [
+    {
+      "n": 1860,
+      "asin": "B0CXQ5ZHWH",
+      "en_title": "CLIF Protein Energy Bars - Chocolate Chip and Cool Mint Chocolate",
+      "category": "Health & Beauty",
+      "bullets": [
+        "High-protein energy bars for sustained fuel",
+        "Available in delicious flavors like Cool Mint Chocolate",
+        "35% off coupon available for select Amazon accounts"
+      ],
+      "created_at": "2026-12-18T18:01:55+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1861,
+      "asin": "B0DX6ZP6K4",
+      "en_title": "KIRUNDO Women's 2-Piece Casual Summer Lounge Set",
+      "category": "Fashion",
+      "bullets": [
+        "Perfect for lounging or casual summer outings",
+        "Convenient two-piece matching set design",
+        "Stylish and comfortable fit for everyday wear"
+      ],
+      "created_at": "2026-12-18T18:01:55+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1862,
+      "asin": "B0H4VGGHCV",
+      "en_title": "MICHEL ROUEN Men's Long Sleeve Performance Polo",
+      "category": "Fashion",
+      "bullets": [
+        "Lightweight and moisture-wicking fabric",
+        "Breathable 4-way stretch for comfort",
+        "Classic 3-button long sleeve design"
+      ],
+      "created_at": "2026-12-18T18:01:55+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 1859,
       "asin": "B004QTOJ0I",
@@ -73,7 +122,7 @@
       "created_at": "2026-12-18T15:01:51+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -89,7 +138,7 @@
       "created_at": "2026-12-18T15:01:49+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -105,7 +154,7 @@
       "created_at": "2026-12-18T15:01:49+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -504,7 +553,7 @@
       ],
       "created_at": "2026-12-17T18:01:33+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -520,7 +569,7 @@
       ],
       "created_at": "2026-12-17T18:01:32+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -536,7 +585,7 @@
       ],
       "created_at": "2026-12-17T18:01:31+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -552,7 +601,7 @@
       ],
       "created_at": "2026-12-17T18:01:30+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -568,7 +617,7 @@
       ],
       "created_at": "2026-12-17T18:01:29+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -584,7 +633,7 @@
       ],
       "created_at": "2026-12-17T18:01:29+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -600,7 +649,7 @@
       ],
       "created_at": "2026-12-17T18:01:29+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -616,7 +665,7 @@
       ],
       "created_at": "2026-12-17T18:01:29+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -632,7 +681,7 @@
       ],
       "created_at": "2026-12-17T18:01:27+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -648,7 +697,7 @@
       ],
       "created_at": "2026-12-17T18:01:27+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -664,7 +713,7 @@
       ],
       "created_at": "2026-12-17T18:01:23+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3159,54 +3208,6 @@
         "Can also be used to help relieve knee pain"
       ],
       "created_at": "2026-12-12T18:01:29+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1530,
-      "asin": "B0DPMY4G37",
-      "en_title": "GRACE KARIN Women's Summer Floral Boho Dress",
-      "category": "Fashion",
-      "bullets": [
-        "Features a beautiful summer floral boho design",
-        "Available for a special discount with promo code at checkout",
-        "Perfect addition to your warm-weather wardrobe"
-      ],
-      "created_at": "2026-12-12T18:01:26+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1527,
-      "asin": "B0GKZDGNV8",
-      "en_title": "Scarlet Darkness Floral Corset Midi Dress with Pockets",
-      "category": "Fashion",
-      "bullets": [
-        "Features a flattering corset waist and split floral design",
-        "Includes convenient pockets for everyday wear",
-        "Use promo code TNM9BWNC at checkout for the deal"
-      ],
-      "created_at": "2026-12-12T18:01:25+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1528,
-      "asin": "B0BGWTVG8T",
-      "en_title": "Jousen Men's Lace-Up Oxford Dress Sneakers",
-      "category": "Fashion",
-      "bullets": [
-        "Available in sizes 8 through 14",
-        "Choice of various colors",
-        "Free shipping options available"
-      ],
-      "created_at": "2026-12-12T18:01:25+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
