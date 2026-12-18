@@ -311,5 +311,26 @@
     "n": 721,
     "voice": "en-US-JennyNeural",
     "uploaded_at": "2026-12-17T13:02:45+00:00"
+  },
+  "B0GR1J7W6S": {
+    "youtube_id": "XpIgqh2XSXw",
+    "youtube_publish_at": "2026-12-18T12:00:00-05:00",
+    "n": 776,
+    "voice": "en-US-GuyNeural",
+    "uploaded_at": "2026-12-18T13:02:53+00:00"
+  },
+  "B0FRM2WMXZ": {
+    "youtube_id": "XnJgQipgqxM",
+    "youtube_publish_at": "2026-12-18T18:00:00-05:00",
+    "n": 800,
+    "voice": "en-US-GuyNeural",
+    "uploaded_at": "2026-12-18T13:02:55+00:00"
+  },
+  "B0FF59LBYZ": {
+    "youtube_id": "DRo7Hgv4Zzs",
+    "youtube_publish_at": "2026-12-18T21:00:00-05:00",
+    "n": 801,
+    "voice": "en-US-JennyNeural",
+    "uploaded_at": "2026-12-18T13:02:56+00:00"
   }
 }
