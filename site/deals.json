@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-18T13:03-05:00",
+  "updated_et": "2026-12-18T15:52-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     776,
@@ -14,6 +14,102 @@
   ],
   "deals": [
     {
+      "n": 1869,
+      "asin": "B0CF9FXP1T",
+      "en_title": "RUNBOX Mens Slim RFID Bifold Wallet with Money Clip",
+      "category": "Fashion",
+      "bullets": [
+        "Minimalist front pocket design",
+        "Built-in RFID blocking technology",
+        "Includes quick access credit card slots"
+      ],
+      "created_at": "2026-12-18T20:51:25+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1867,
+      "asin": "B0H295F9SZ",
+      "en_title": "10,000mAh Magnetic Portable Charger 15W Wireless Power Bank",
+      "category": "Tech",
+      "bullets": [
+        "Supports 22.5W fast wired charging",
+        "Compact and ultra-slim design for travel",
+        "Strong magnetic attachment for wireless charging"
+      ],
+      "created_at": "2026-12-18T20:51:23+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1868,
+      "asin": "B00N4OP3OW",
+      "en_title": "Hasbro Gaming Simon Micro Series Electronic Game",
+      "category": "Toys & Games",
+      "bullets": [
+        "Classic Simon gameplay in a compact, portable size",
+        "Fun and fast-paced game for one or more players",
+        "Perfect party game for kids ages 8 and up"
+      ],
+      "created_at": "2026-12-18T20:51:23+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1865,
+      "asin": "B0GWLQDXS4",
+      "en_title": "Veloqor Bug & Mosquito Bite Relief Device",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Chemical-free physical heat soothing in 3s or 6s",
+        "Targets insect stings, bites, and swelling",
+        "Features dual-mode heat and a built-in night light"
+      ],
+      "created_at": "2026-12-18T20:51:19+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1863,
+      "asin": "B0HLDFRNPR",
+      "en_title": "GAOMON 7.5ft Artificial Snow Flocked Prelit Christmas Tree",
+      "category": "Home",
+      "bullets": [
+        "7.5-foot artificial snow flocked Christmas tree",
+        "Comes prelit with pine cones for easy holiday decorating",
+        "Green and flocked color design"
+      ],
+      "created_at": "2026-12-18T20:51:17+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1864,
+      "asin": "B0HM64V3P4",
+      "en_title": "Ski and Snowboard Goggles with Anti-Fog and UV400",
+      "category": "Outdoors",
+      "bullets": [
+        "Push-open ventilation for airflow control",
+        "Anti-fog and UV400 protection lenses",
+        "Over-glasses design with helmet compatibility"
+      ],
+      "created_at": "2026-12-18T20:51:17+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
       "n": 1860,
       "asin": "B0CXQ5ZHWH",
       "en_title": "CLIF Protein Energy Bars - Chocolate Chip and Cool Mint Chocolate",
@@ -26,7 +122,7 @@
       "created_at": "2026-12-18T18:01:55+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -42,7 +138,7 @@
       "created_at": "2026-12-18T18:01:55+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -58,7 +154,7 @@
       "created_at": "2026-12-18T18:01:55+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -74,7 +170,7 @@
       "created_at": "2026-12-18T15:01:57+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -90,7 +186,7 @@
       "created_at": "2026-12-18T15:01:54+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +202,7 @@
       "created_at": "2026-12-18T15:01:53+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -3112,102 +3208,6 @@
         "Includes 3 USB-A ports up to 15W each for added versatility"
       ],
       "created_at": "2026-12-13T00:01:23+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1542,
-      "asin": "B0DTBZJLLZ",
-      "en_title": "DC Comics Batman Ninja Strike 6-Inch 3-Pack Action Figures",
-      "category": "Toys & Games",
-      "bullets": [
-        "Includes three 6-inch action figures: Batman, The Joker, and Robin",
-        "Features epic ninja-themed designs for imaginative play",
-        "Perfect set for bringing favorite DC Super Heroes to life"
-      ],
-      "created_at": "2026-12-13T00:01:20+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1539,
-      "asin": "B0GXLLC1W7",
-      "en_title": "Meta Adventurer Glasses with Amazon Gift Card",
-      "category": "Tech",
-      "bullets": [
-        "Includes a fifty dollar Amazon gift card with purchase",
-        "Priced at one hundred ninety-nine dollars total",
-        "Order securely directly through Amazon"
-      ],
-      "created_at": "2026-12-12T21:01:27+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1540,
-      "asin": "B004MAI074",
-      "en_title": "De'Longhi Double Walled Thermo Latte Glasses Set of 2",
-      "category": "Kitchen",
-      "bullets": [
-        "Double wall thermo glasses keep drinks hot or cold",
-        "Condensation free design for a clean grip",
-        "Dishwasher safe for easy cleaning"
-      ],
-      "created_at": "2026-12-12T21:01:27+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1538,
-      "asin": "B0F31VWCC7",
-      "en_title": "Weightless: A Doctor's Guide to GLP-1 Medications",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Authored by Rocio Salas-Whalen MD",
-        "Focuses on sustainable weight loss",
-        "Guides readers on GLP-1 medications"
-      ],
-      "created_at": "2026-12-12T21:01:20+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1533,
-      "asin": "B0HGRK7ZF4",
-      "en_title": "Marvmys Women's 2-Piece Ribbed Knit Button Down Lounge Set",
-      "category": "Fashion",
-      "bullets": [
-        "Cozy two-piece ribbed knit lounge set",
-        "Stylish button-down top design",
-        "Perfect for relaxing or sleeping"
-      ],
-      "created_at": "2026-12-12T18:01:31+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1531,
-      "asin": "B0HL5YGFN2",
-      "en_title": "Side Sleeper Pillow with Arm Hole for Neck & Shoulder Pain",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Features a special arm hole designed for side sleepers",
-        "Helps improve breathing and relieve neck and shoulder pain",
-        "Can also be used to help relieve knee pain"
-      ],
-      "created_at": "2026-12-12T18:01:29+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
