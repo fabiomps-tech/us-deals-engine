@@ -1,12 +1,11 @@
 {
-  "updated_et": "2026-12-18T04:02-05:00",
+  "updated_et": "2026-12-18T07:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     721,
     720,
     719,
-    692,
-    690
+    692
   ],
   "seen": [
     721,
@@ -14,6 +13,22 @@
     719
   ],
   "deals": [
+    {
+      "n": 1848,
+      "asin": "B074N8ZYLX",
+      "en_title": "40-Count Ruffles Original Potato Chips 1-Oz Bags",
+      "category": "Kitchen",
+      "bullets": [
+        "Includes forty convenient 1-ounce single-serve bags",
+        "Classic original Ruffles potato chips flavor",
+        "Eligible for Subscribe and Save ordering"
+      ],
+      "created_at": "2026-12-18T12:01:09+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 1846,
       "asin": "B0G2T2MZSW",
@@ -107,7 +122,7 @@
       "created_at": "2026-12-18T03:01:35+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -634,7 +649,7 @@
       ],
       "created_at": "2026-12-17T12:00:52+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3193,22 +3208,6 @@
         "Available in various styles"
       ],
       "created_at": "2026-12-12T16:00:29+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1518,
-      "asin": "B09ZGYX56G",
-      "en_title": "Kettle Brand Jalapeno Potato Chips, 7.5 oz Bag",
-      "category": "Kitchen",
-      "bullets": [
-        "7.5 oz bag of Kettle Brand potato chips",
-        "Jalapeno flavor with a spicy kick",
-        "Available with Amazon coupon and Subscribe & Save"
-      ],
-      "created_at": "2026-12-12T16:00:28+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
