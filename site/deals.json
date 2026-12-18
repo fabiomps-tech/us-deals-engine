@@ -1,18 +1,179 @@
 {
-  "updated_et": "2026-12-17T16:02-05:00",
+  "updated_et": "2026-12-17T19:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    720,
     719,
     692,
     690,
     688
   ],
   "seen": [
+    720,
     719,
-    692,
-    690
+    692
   ],
   "deals": [
+    {
+      "n": 1829,
+      "asin": "B0BBPFCXSZ",
+      "en_title": "Logitech ERGO M575 S Wireless Ergonomic Trackball Mouse",
+      "category": "Tech",
+      "bullets": [
+        "Wireless ergonomic trackball design",
+        "Helps keep your hand and arm relaxed",
+        "Smooth and responsive cursor control"
+      ],
+      "created_at": "2026-12-18T00:01:57+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1828,
+      "asin": "B0G4DSKLD3",
+      "en_title": "Kate Kasin Women's Linen High Waist Skort with Pockets",
+      "category": "Fashion",
+      "bullets": [
+        "High waist A-line mini skirt design with practical pockets",
+        "Comfortable elastic back waist and convenient belt loops",
+        "Versatile dressy casual style perfect for Y2K outfits and work"
+      ],
+      "created_at": "2026-12-18T00:01:56+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1826,
+      "asin": "B01JPOLKDW",
+      "en_title": "Logitech M330 SILENT Wireless Optical Mouse",
+      "category": "Tech",
+      "bullets": [
+        "Enjoy quiet clicks without disturbing noise",
+        "Reliable wireless design for a clean desk",
+        "Smooth optical tracking performance"
+      ],
+      "created_at": "2026-12-18T00:01:55+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1827,
+      "asin": "B0H2HMTRY6",
+      "en_title": "Odoland Snowboard Helmet with Adjustable Dial Fit",
+      "category": "Outdoors",
+      "bullets": [
+        "Adjustable dial fit system for a custom feel",
+        "ASTM safety certified for dependable protection",
+        "Goggles compatible design for skiing and snowboarding"
+      ],
+      "created_at": "2026-12-18T00:01:55+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1825,
+      "asin": "B0GF83Y7KG",
+      "en_title": "MONGEY Hard Shell Carrying Case for Nintendo Switch 2",
+      "category": "Tech",
+      "bullets": [
+        "Hard shell exterior provides durable protection for travel",
+        "Soft interior prevents scratches during daily use",
+        "Includes 10 built-in game card slots for your cartridges"
+      ],
+      "created_at": "2026-12-18T00:01:54+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1824,
+      "asin": "B07CR3LW6B",
+      "en_title": "Prego Traditional Sensitive Recipe Low FODMAP Pasta Sauce 6-Pack",
+      "category": "Kitchen",
+      "bullets": [
+        "Sensitive recipe low FODMAP formula",
+        "Convenient case of six 23.75 oz jars",
+        "Save with Subscribe & Save and clip coupon"
+      ],
+      "created_at": "2026-12-18T00:01:52+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1823,
+      "asin": "B0GFJ2FH23",
+      "en_title": "LINTYLE Touch LED Desk Lamp with 5 Colors & 6 Brightness Levels",
+      "category": "Office",
+      "bullets": [
+        "Choose from 5 color modes and 6 dimmable brightness levels",
+        "Handy memory function recalls your last preferred setting",
+        "Built-in 1-hour timer for convenience at your desk or bedside"
+      ],
+      "created_at": "2026-12-18T00:01:50+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1822,
+      "asin": "B0B81W9FH9",
+      "en_title": "Campbell's Chunky New England Clam Chowder, 16.3 Oz Can (8-Pack)",
+      "category": "Kitchen",
+      "bullets": [
+        "Convenient case of eight 16.3 oz cans",
+        "Hearty New England Clam Chowder flavor",
+        "Eligible for Subscribe and Save discounts"
+      ],
+      "created_at": "2026-12-18T00:01:48+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1821,
+      "asin": "B0F9XB3J52",
+      "en_title": "Ekouaer Womens Long Sleeve Undershirt",
+      "category": "Fashion",
+      "bullets": [
+        "Fitted top design",
+        "Versatile underscrub style",
+        "Comfortable long sleeves"
+      ],
+      "created_at": "2026-12-18T00:01:45+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1820,
+      "asin": "B0G2T3BVS1",
+      "en_title": "LEGO Fortnite Tomatohead 77079 Building Toy",
+      "category": "Toys & Games",
+      "bullets": [
+        "210-piece building set for kids and gamers ages 10 and up",
+        "Great gaming display piece for any bedroom",
+        "Fun Fortnite gift idea for boys and girls"
+      ],
+      "created_at": "2026-12-18T00:01:44+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
     {
       "n": 1818,
       "asin": "B0HVHJ5MVJ",
@@ -26,7 +187,7 @@
       "created_at": "2026-12-17T21:01:31+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -42,7 +203,7 @@
       "created_at": "2026-12-17T21:01:23+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -58,7 +219,7 @@
       "created_at": "2026-12-17T18:01:33+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -74,7 +235,7 @@
       "created_at": "2026-12-17T18:01:32+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -90,7 +251,7 @@
       "created_at": "2026-12-17T18:01:31+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +267,7 @@
       "created_at": "2026-12-17T18:01:30+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -489,7 +650,7 @@
       ],
       "created_at": "2026-12-17T00:01:38+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -505,7 +666,7 @@
       ],
       "created_at": "2026-12-17T00:01:12+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3048,166 +3209,6 @@
         "Add this title to your console gaming library"
       ],
       "created_at": "2026-12-12T14:54:15+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1486,
-      "asin": "B0FXBTD2LX",
-      "en_title": "RoboCop: Rogue City Collection - PlayStation 5",
-      "category": "Toys & Games",
-      "bullets": [
-        "Available for PlayStation 5",
-        "Includes the RoboCop: Rogue City Collection",
-        "Ships free with Amazon"
-      ],
-      "created_at": "2026-12-12T14:54:15+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1483,
-      "asin": "B0CVSDK499",
-      "en_title": "Warhammer 40,000: Space Marine 2 - Xbox Series X",
-      "category": "Toys & Games",
-      "bullets": [
-        "Available for Xbox Series X at Amazon",
-        "Free shipping with Prime or on orders of $35 or more",
-        "Action-packed gaming experience"
-      ],
-      "created_at": "2026-12-12T14:54:13+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1481,
-      "asin": "B00EB4ADQW",
-      "en_title": "Fujifilm Instax Mini Instant Film 20-Sheet Pack",
-      "category": "Tech",
-      "bullets": [
-        "20 sheets of white border instant film",
-        "Only 69 cents per print value",
-        "Compatible with Fujifilm Instax Mini cameras"
-      ],
-      "created_at": "2026-12-12T14:53:49+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1480,
-      "asin": "B00MNV8E0C",
-      "en_title": "Amazon Basics 48-Pack AA Alkaline Batteries",
-      "category": "Tech",
-      "bullets": [
-        "48-pack of high-performance AA alkaline batteries",
-        "Eligible for Subscribe and Save discounts",
-        "Part of select multi-item Prime promotional savings"
-      ],
-      "created_at": "2026-12-12T14:53:48+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1479,
-      "asin": "B0CV9G1GX4",
-      "en_title": "Samsung 50W Duo 2-Port Wall Charger with Cable",
-      "category": "Tech",
-      "bullets": [
-        "Charge two devices at once",
-        "Includes charging cable",
-        "Super Fast charging capability"
-      ],
-      "created_at": "2026-12-12T12:01:28+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1476,
-      "asin": "B0B81RM16F",
-      "en_title": "8-Pack 16.3-Oz Campbell’s Chunky Sirloin Burger Soup",
-      "category": "Kitchen",
-      "bullets": [
-        "Pack of eight 16.3-ounce cans",
-        "Hearty Sirloin Burger flavor",
-        "Convenient Subscribe and Save option"
-      ],
-      "created_at": "2026-12-12T12:01:04+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1475,
-      "asin": "B0DK7XW2HN",
-      "en_title": "Squishmallows Care Bears Funshine Bear Plush",
-      "category": "Toys & Games",
-      "bullets": [
-        "Official 12-inch Squishmallows plush",
-        "Features the lovable Care Bears Funshine Bear design",
-        "Made with ultra-soft, marshmallow-like material"
-      ],
-      "created_at": "2026-12-12T12:00:50+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1472,
-      "asin": "B0CM7JC6CN",
-      "en_title": "Kindle Paperwhite & Colorsoft Premium Leather Case (Ruby)",
-      "category": "Tech",
-      "bullets": [
-        "Compatible with Kindle Paperwhite and Colorsoft",
-        "Made with premium leather in a vibrant Ruby color",
-        "Eligible for free shipping with Prime or on orders of $35 or more"
-      ],
-      "created_at": "2026-12-12T09:01:07+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1465,
-      "asin": "B09NLW5HMX",
-      "en_title": "Flemoon Large Outdoor Electrical Box Weatherproof Cover",
-      "category": "Outdoors",
-      "bullets": [
-        "Measures 12.5 x 8.5 x 5 inches for plenty of room",
-        "IP54 waterproof design protects plugs and timers",
-        "Great for extension cords and power strips"
-      ],
-      "created_at": "2026-12-12T06:01:31+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1466,
-      "asin": "B0FD6Y1LVP",
-      "en_title": "Rubbermaid EasyStore Food Storage Containers 38-Piece Set",
-      "category": "Kitchen",
-      "bullets": [
-        "38-piece set for all your food storage needs",
-        "Sturdy ridged lids for neat and organized stacking",
-        "Long-lasting durability and easy to carry"
-      ],
-      "created_at": "2026-12-12T06:01:31+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
