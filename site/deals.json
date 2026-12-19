@@ -1,11 +1,10 @@
 {
-  "updated_et": "2026-12-19T07:02-05:00",
+  "updated_et": "2026-12-19T10:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     801,
     800,
-    776,
-    721
+    776
   ],
   "seen": [
     801,
@@ -13,6 +12,118 @@
     776
   ],
   "deals": [
+    {
+      "n": 1923,
+      "asin": "B0HKHXVTTR",
+      "en_title": "Red Light Therapy LED Face Mask for Wrinkles and Acne",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Targets both wrinkles and acne for clear skin",
+        "Great for home, work, travel, and yoga use",
+        "Features a convenient coupon code for 67% off"
+      ],
+      "created_at": "2026-12-19T15:01:48+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1918,
+      "asin": "B0FYNJPRG8",
+      "en_title": "Floral Corset Dress Summer Milkmaid Sundress",
+      "category": "Fashion",
+      "bullets": [
+        "Features a flattering floral corset design",
+        "Perfect for summer and warm weather outings",
+        "Save with clip coupon and promo code at checkout"
+      ],
+      "created_at": "2026-12-19T15:01:44+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1919,
+      "asin": "B0GJ5KRB59",
+      "en_title": "GRACE KARIN Womens Summer Work Business Casual Midi Shirt Dress",
+      "category": "Fashion",
+      "bullets": [
+        "Ideal for summer work and business casual wear",
+        "Classic midi shirt dress design",
+        "Use promo code at checkout for special savings"
+      ],
+      "created_at": "2026-12-19T15:01:44+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1920,
+      "asin": "B0H339MVSQ",
+      "en_title": "GRACE KARIN Womens Business Casual Lace Blouse",
+      "category": "Fashion",
+      "bullets": [
+        "Features elegant sheer lace long sleeves and a stylish ruffle V-neck",
+        "Great for work office outfits and formal dressy occasions",
+        "Available via Amazon with a special promo code at checkout"
+      ],
+      "created_at": "2026-12-19T15:01:44+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1921,
+      "asin": "B0H79F8XSF",
+      "en_title": "GRACE KARIN Women Long Sleeve Boho Ruffle Work Blouse",
+      "category": "Fashion",
+      "bullets": [
+        "Features a stylish long sleeve boho design",
+        "Chiffon fabric offers comfortable wear",
+        "Versatile for both work and casual outfits"
+      ],
+      "created_at": "2026-12-19T15:01:44+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1917,
+      "asin": "B0GRTTKVT8",
+      "en_title": "AMZ Bike Lights Front and Back Set",
+      "category": "Outdoors",
+      "bullets": [
+        "Includes both front and rear bike lights for safe night riding",
+        "Rechargeable design for convenient everyday use",
+        "Promo code available for added savings"
+      ],
+      "created_at": "2026-12-19T15:01:41+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1916,
+      "asin": "B0HGM9C7RQ",
+      "en_title": "40x60 HD Monocular Telescope with Smartphone Adapter",
+      "category": "Outdoors",
+      "bullets": [
+        "Features 40x60 high-definition magnification for clear viewing",
+        "Includes a smartphone adapter for easy photo sharing",
+        "Available with a promo code and clip-on coupon offer"
+      ],
+      "created_at": "2026-12-19T15:01:40+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
     {
       "n": 1911,
       "asin": "B0CN9T685Q",
@@ -26,7 +137,7 @@
       "created_at": "2026-12-19T12:01:58+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -42,7 +153,7 @@
       "created_at": "2026-12-19T09:01:30+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -58,7 +169,7 @@
       "created_at": "2026-12-19T09:01:29+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -74,7 +185,7 @@
       "created_at": "2026-12-19T09:01:28+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -90,7 +201,7 @@
       "created_at": "2026-12-19T09:01:24+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +217,7 @@
       "created_at": "2026-12-19T09:01:23+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -489,7 +600,7 @@
       ],
       "created_at": "2026-12-18T15:01:57+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -505,7 +616,7 @@
       ],
       "created_at": "2026-12-18T15:01:54+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -521,7 +632,7 @@
       ],
       "created_at": "2026-12-18T15:01:53+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -537,7 +648,7 @@
       ],
       "created_at": "2026-12-18T15:01:51+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -553,7 +664,7 @@
       ],
       "created_at": "2026-12-18T15:01:49+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -569,7 +680,7 @@
       ],
       "created_at": "2026-12-18T15:01:49+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3102,112 +3213,48 @@
       "gift": true
     },
     {
-      "n": 1588,
-      "asin": "B0GZPGQRNC",
-      "en_title": "Kids Electric Train Set with Storage Bag 103 PCS",
-      "category": "Toys & Games",
+      "n": 853,
+      "asin": "B0H7Z8XZXL",
+      "en_title": "Ekouaer 3/4 Sleeve Scoop Neck Business Work Tunic",
+      "category": "Fashion",
       "bullets": [
-        "103-piece set includes gravity-defying car toy and traffic signs",
-        "Fun track building blocks toy designed for boys and girls",
-        "Comes with a convenient storage bag for easy cleanup"
+        "Features a versatile scoop neck and 3/4 sleeves",
+        "Casual basic tee designed for work and everyday wear",
+        "Apply code at checkout for the special deal"
       ],
-      "created_at": "2026-12-13T18:01:44+00:00",
+      "created_at": "2026-12-04T18:07:29+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
       "gift": true
     },
     {
-      "n": 1581,
-      "asin": "B0F3MMK1J4",
-      "en_title": "AOC 16\" Portable Monitor FHD 60Hz Ultra Slim",
-      "category": "Tech",
+      "n": 851,
+      "asin": "B0D1CBDFP3",
+      "en_title": "NIIMBOT D110 Upgrade Mini Label Maker, Bluetooth Thermal Printer",
+      "category": "Office",
       "bullets": [
-        "1920x1080 Full HD resolution for crisp visuals",
-        "Ultra slim design with included smart cover",
-        "Convenient USB-C connectivity for easy setup"
+        "Compact and portable design",
+        "Easy Bluetooth connectivity",
+        "Reliable thermal printing technology"
       ],
-      "created_at": "2026-12-13T18:01:41+00:00",
+      "created_at": "2026-12-04T18:07:14+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
       "gift": true
     },
     {
-      "n": 1580,
-      "asin": "B0DHLLH5Q7",
-      "en_title": "Wilson GST SpeedSkin Football Official Size",
-      "category": "Outdoors",
-      "bullets": [
-        "Official size Wilson GST SpeedSkin football",
-        "Free shipping included with Amazon",
-        "Great price drop compared to recent months"
-      ],
-      "created_at": "2026-12-13T18:01:40+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1578,
-      "asin": "B0F65YTY6B",
-      "en_title": "Puyo Puyo Tetris 2S for Nintendo Switch 2",
-      "category": "Toys & Games",
-      "bullets": [
-        "Game-Key Card edition for Nintendo Switch 2",
-        "Combine two iconic puzzle games in one title",
-        "Free shipping with Prime or on orders of $35 or more"
-      ],
-      "created_at": "2026-12-13T18:01:25+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1576,
-      "asin": "B0099HD3YA",
-      "en_title": "Nespresso Original Variety Pack 50-Count Espresso Pods",
+      "n": 809,
+      "asin": "B00J7ODICM",
+      "en_title": "Rice Chex Gluten-Free Breakfast Cereal 12 oz",
       "category": "Kitchen",
       "bullets": [
-        "Mixed roast variety pack of 50 espresso pods",
-        "Compatible with Nespresso Original line machines",
-        "Eligible for Subscribe and Save discounts for select customers"
+        "Gluten free breakfast cereal option",
+        "12 oz box size",
+        "Great for making holiday Chex mix"
       ],
-      "created_at": "2026-12-13T15:01:45+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1573,
-      "asin": "B0H44FTSD7",
-      "en_title": "Hotel Diffuser Oil Refill 250ml",
-      "category": "Home",
-      "bullets": [
-        "250 ml (8.45 fl oz) aromatherapy essential oil",
-        "Features refreshing lemon, lavender, and wood notes",
-        "Ideal for ultrasonic and waterless diffusers"
-      ],
-      "created_at": "2026-12-13T15:01:41+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1574,
-      "asin": "B0DD35MGT1",
-      "en_title": "Sensodyne Pronamel Intensive Enamel Repair Toothpaste 3.4 Oz 4-Pack",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Comes in a convenient 4-pack of 3.4 oz tubes",
-        "Extra Fresh flavor leaves your mouth feeling clean",
-        "Designed specifically for sensitive teeth"
-      ],
-      "created_at": "2026-12-13T15:01:41+00:00",
+      "created_at": "2026-12-04T03:01:46+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
