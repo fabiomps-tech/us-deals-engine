@@ -1,12 +1,11 @@
 {
-  "updated_et": "2026-12-19T04:02-05:00",
+  "updated_et": "2026-12-19T07:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     801,
     800,
     776,
-    721,
-    720
+    721
   ],
   "seen": [
     801,
@@ -14,6 +13,22 @@
     776
   ],
   "deals": [
+    {
+      "n": 1911,
+      "asin": "B0CN9T685Q",
+      "en_title": "The North Face Jester Everyday Laptop Backpack",
+      "category": "Outdoors",
+      "bullets": [
+        "28L commuter daypack with water-repellent finish",
+        "Includes a dedicated laptop sleeve for tech",
+        "Leather Brwn/Blk-NPF design in OSFA size"
+      ],
+      "created_at": "2026-12-19T12:01:58+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 1909,
       "asin": "B0HFQBKPWL",
@@ -107,7 +122,7 @@
       "created_at": "2026-12-19T06:01:32+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -570,7 +585,7 @@
       ],
       "created_at": "2026-12-18T12:01:09+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3193,22 +3208,6 @@
         "Designed specifically for sensitive teeth"
       ],
       "created_at": "2026-12-13T15:01:41+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1572,
-      "asin": "B0FQ9QLQ5Z",
-      "en_title": "Dracutum AA & AAA Lithium Rechargeable Battery Set with Charger",
-      "category": "Tech",
-      "bullets": [
-        "Includes 4 AA and 4 AAA rechargeable lithium batteries plus a charger",
-        "Supports 3-hour fast charging for quick power-ups",
-        "Rated for over 2000 recharge cycles for long-term use"
-      ],
-      "created_at": "2026-12-13T15:01:38+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
