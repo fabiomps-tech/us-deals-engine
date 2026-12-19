@@ -1,13 +1,12 @@
 {
-  "updated_et": "2026-12-18T22:02-05:00",
+  "updated_et": "2026-12-19T01:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     801,
     800,
     776,
     721,
-    720,
-    719
+    720
   ],
   "seen": [
     801,
@@ -15,6 +14,38 @@
     776
   ],
   "deals": [
+    {
+      "n": 1900,
+      "asin": "B0GK2R5QGQ",
+      "en_title": "Lodge Pre-Seasoned Cast Iron Skillet - Limited Edition USA Icons",
+      "category": "Kitchen",
+      "bullets": [
+        "Pre-seasoned with 100% natural vegetable oil",
+        "Versatile for stovetop, oven, grill, or campfire",
+        "Made in the USA and completely PFAS-free"
+      ],
+      "created_at": "2026-12-19T06:01:32+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1899,
+      "asin": "B0HMJ9KC48",
+      "en_title": "Call of Duty: Modern Warfare 4 - PlayStation 5",
+      "category": "Toys & Games",
+      "bullets": [
+        "Available for PlayStation 5",
+        "Experience the iconic Call of Duty franchise",
+        "Dive into Modern Warfare 4"
+      ],
+      "created_at": "2026-12-19T06:01:29+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 1898,
       "asin": "B0GQW5RRXY",
@@ -92,7 +123,7 @@
       "created_at": "2026-12-19T00:01:59+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -108,7 +139,7 @@
       "created_at": "2026-12-19T00:01:58+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -491,7 +522,7 @@
       ],
       "created_at": "2026-12-18T06:01:27+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3176,38 +3207,6 @@
         "Available for Nintendo Switch 2",
         "Shipped with free shipping",
         "Grab it on Amazon today"
-      ],
-      "created_at": "2026-12-13T12:01:13+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1564,
-      "asin": "B0BXB9N5CR",
-      "en_title": "Lies of P for PlayStation 5",
-      "category": "Toys & Games",
-      "bullets": [
-        "Experience thrilling action on PlayStation 5",
-        "Enjoy free shipping options available",
-        "Immersive gameplay and storyline"
-      ],
-      "created_at": "2026-12-13T12:01:13+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1565,
-      "asin": "B0CKZZ5BTR",
-      "en_title": "Apollo Justice: Ace Attorney Trilogy Nintendo Switch",
-      "category": "Toys & Games",
-      "bullets": [
-        "Includes three thrilling courtroom adventure games",
-        "Available for Nintendo Switch",
-        "Free shipping with Prime or on orders of $35 or more"
       ],
       "created_at": "2026-12-13T12:01:13+00:00",
       "badge": "Hot deal",
