@@ -1,7 +1,8 @@
 {
-  "updated_et": "2026-12-18T19:02-05:00",
+  "updated_et": "2026-12-18T22:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    801,
     800,
     776,
     721,
@@ -9,11 +10,59 @@
     719
   ],
   "seen": [
+    801,
     800,
-    776,
-    721
+    776
   ],
   "deals": [
+    {
+      "n": 1898,
+      "asin": "B0GQW5RRXY",
+      "en_title": "Blue Buffalo Life Protection Formula Lamb Adult Dry Dog Food, 40 lb",
+      "category": "Pets",
+      "bullets": [
+        "40 pound bag of adult dry dog food",
+        "Made with real lamb",
+        "Eligible for Subscribe and Save discounts"
+      ],
+      "created_at": "2026-12-19T03:01:32+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1895,
+      "asin": "B0DKFL1T33",
+      "en_title": "Neakasa Magic 1 Vacuum Garment Steamer",
+      "category": "Home",
+      "bullets": [
+        "Features recycled steam technology",
+        "Smooths wrinkles in one glide",
+        "Includes a 2-year protection plan"
+      ],
+      "created_at": "2026-12-19T03:01:26+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1893,
+      "asin": "B0GMZN1TBM",
+      "en_title": "Avidlove Women's Chiffon Capelet Shawl",
+      "category": "Fashion",
+      "bullets": [
+        "Sheer polyester chiffon fabric",
+        "Ideal cover up for evening dresses and weddings",
+        "Use promo code at checkout for savings"
+      ],
+      "created_at": "2026-12-19T03:01:08+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 1891,
       "asin": "B0HGHM51CR",
@@ -75,7 +124,7 @@
       "created_at": "2026-12-19T00:01:58+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -91,7 +140,7 @@
       "created_at": "2026-12-19T00:01:56+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -107,7 +156,7 @@
       "created_at": "2026-12-19T00:01:56+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -458,7 +507,7 @@
       ],
       "created_at": "2026-12-18T03:01:41+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -474,7 +523,7 @@
       ],
       "created_at": "2026-12-18T03:01:38+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -490,7 +539,7 @@
       ],
       "created_at": "2026-12-18T03:01:38+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -506,7 +555,7 @@
       ],
       "created_at": "2026-12-18T03:01:35+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -522,7 +571,7 @@
       ],
       "created_at": "2026-12-18T03:01:34+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -538,7 +587,7 @@
       ],
       "created_at": "2026-12-18T03:01:32+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -554,7 +603,7 @@
       ],
       "created_at": "2026-12-18T03:01:32+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -570,7 +619,7 @@
       ],
       "created_at": "2026-12-18T03:01:12+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -586,7 +635,7 @@
       ],
       "created_at": "2026-12-18T03:01:10+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3161,54 +3210,6 @@
         "Free shipping with Prime or on orders of $35 or more"
       ],
       "created_at": "2026-12-13T12:01:13+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1559,
-      "asin": "B09R2CB61M",
-      "en_title": "Disney Little Mermaid Ariel Silver Plated Necklace",
-      "category": "Fashion",
-      "bullets": [
-        "Features Disney's beloved Ariel design",
-        "Silver plated finish for a classic look",
-        "Suitable for girls and women"
-      ],
-      "created_at": "2026-12-13T06:01:40+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1560,
-      "asin": "B0HTNBL1P1",
-      "en_title": "Ergonomic Memory Foam Wedge Body Pillow",
-      "category": "Home",
-      "bullets": [
-        "Features a 27-degree angle for the perfect supported position",
-        "Ergonomic contoured memory foam provides comfortable back support",
-        "Multi-functional design ideal for sleeping, reading, and massage"
-      ],
-      "created_at": "2026-12-13T06:01:40+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1558,
-      "asin": "B093CKHPKK",
-      "en_title": "Scott 1000 Trusted Clean Toilet Paper, 32 Rolls",
-      "category": "Home",
-      "bullets": [
-        "32 rolls with 1000 sheets per roll",
-        "Eligible for Subscribe & Save discounts",
-        "Clip the 25% off coupon for extra savings"
-      ],
-      "created_at": "2026-12-13T06:01:33+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
