@@ -1,17 +1,50 @@
 {
-  "updated_et": "2026-12-19T10:02-05:00",
+  "updated_et": "2026-12-19T12:57-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    809,
     801,
     800,
     776
   ],
   "seen": [
+    809,
     801,
-    800,
-    776
+    800
   ],
   "deals": [
+    {
+      "n": 1928,
+      "asin": "B0HJ8SBZJ2",
+      "en_title": "Baseus Security PrimeSentinel W1 Window 4K Camera",
+      "category": "Tech",
+      "bullets": [
+        "Features sharp 4K resolution for crystal-clear security monitoring",
+        "Designed specifically for window placement in your home",
+        "Available with a major 60% discount using the promo code"
+      ],
+      "created_at": "2026-12-19T17:57:07+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1927,
+      "asin": "B0HF969S9R",
+      "en_title": "grace & stella Lip Balm Butter Trio Set",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Includes 3 lip balms and moisturizers in 1 convenient set",
+        "Features 3 delicious flavors: Vanilla Ice Cream, Toffee Apple, and Caramel Latte",
+        "Hydrating formula helps keep lips moisturized"
+      ],
+      "created_at": "2026-12-19T17:56:58+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 1923,
       "asin": "B0HKHXVTTR",
@@ -89,7 +122,7 @@
       "created_at": "2026-12-19T15:01:44+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -105,7 +138,7 @@
       "created_at": "2026-12-19T15:01:41+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -3175,38 +3208,6 @@
         "Features air drying and a 2m30s countdown function"
       ],
       "created_at": "2026-12-13T18:01:46+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1582,
-      "asin": "B0G2M7V1SM",
-      "en_title": "JUKAMO Mom Birthday Christmas Gift Blanket 60x50 Inch",
-      "category": "Home",
-      "bullets": [
-        "Soft thoughtful throw blanket measuring 60x50 inches",
-        "Great gift idea for mom from daughter for multiple occasions",
-        "Perfect for Christmas, Mother's Day, birthdays, and more"
-      ],
-      "created_at": "2026-12-13T18:01:44+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1584,
-      "asin": "B0HHLGVDKL",
-      "en_title": "Tree Coasters Set of 5 with Stand Wooden Trivets",
-      "category": "Kitchen",
-      "bullets": [
-        "Includes a set of 5 foldable heat-resistant wooden trivets",
-        "Comes with a convenient stand for easy storage",
-        "Great for hot dishes, pots, and pans plus holiday decor"
-      ],
-      "created_at": "2026-12-13T18:01:44+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
