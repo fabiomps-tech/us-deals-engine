@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-19T13:02-05:00",
+  "updated_et": "2026-12-19T16:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     809,
@@ -13,6 +13,70 @@
     800
   ],
   "deals": [
+    {
+      "n": 1938,
+      "asin": "B0GXVJMRTG",
+      "en_title": "Ekouaer Women's Christmas Pajamas Set",
+      "category": "Fashion",
+      "bullets": [
+        "Festive holiday design for the season",
+        "Comfortable button down short style",
+        "Great option for sleepwear and lounging"
+      ],
+      "created_at": "2026-12-19T21:01:40+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1939,
+      "asin": "B0FZP9NCVD",
+      "en_title": "Arm & Hammer Nubbies Dog Dental Wave Chew Toy Mint",
+      "category": "Pets",
+      "bullets": [
+        "Mint flavored dog dental chew toy",
+        "Features a wave texture design",
+        "Special multi-pack deal and coupon savings available"
+      ],
+      "created_at": "2026-12-19T21:01:40+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1942,
+      "asin": "B0GY5ZCFQB",
+      "en_title": "Gold Bond Smoothing Silk Cream Juicy Peach Scent 14 oz",
+      "category": "Health & Beauty",
+      "bullets": [
+        "14-ounce bottle of hydrating body lotion",
+        "Delicious juicy peach scent",
+        "Save with Subscribe and Save option"
+      ],
+      "created_at": "2026-12-19T21:01:40+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1935,
+      "asin": "B0H2B1PY95",
+      "en_title": "Avidlove Women's High-Waisted Mesh Fishnet Stockings",
+      "category": "Fashion",
+      "bullets": [
+        "Features sparkly rhinestone detailing",
+        "Classic high-waisted mesh fishnet design",
+        "Use promo code L7KNO78M at checkout"
+      ],
+      "created_at": "2026-12-19T21:00:59+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 1932,
       "asin": "B0FKTPXW3Q",
@@ -58,7 +122,7 @@
       "created_at": "2026-12-19T17:57:07+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -74,7 +138,7 @@
       "created_at": "2026-12-19T17:56:58+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -90,7 +154,7 @@
       "created_at": "2026-12-19T15:01:48+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +170,7 @@
       "created_at": "2026-12-19T15:01:44+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -489,7 +553,7 @@
       ],
       "created_at": "2026-12-18T21:01:30+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -505,7 +569,7 @@
       ],
       "created_at": "2026-12-18T21:01:26+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -521,7 +585,7 @@
       ],
       "created_at": "2026-12-18T20:51:25+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -537,7 +601,7 @@
       ],
       "created_at": "2026-12-18T20:51:23+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -553,7 +617,7 @@
       ],
       "created_at": "2026-12-18T20:51:23+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -569,7 +633,7 @@
       ],
       "created_at": "2026-12-18T20:51:19+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -585,7 +649,7 @@
       ],
       "created_at": "2026-12-18T20:51:17+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -601,7 +665,7 @@
       ],
       "created_at": "2026-12-18T20:51:17+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3144,70 +3208,6 @@
         "Available with clip coupon and Subscribe & Save options"
       ],
       "created_at": "2026-12-14T00:01:07+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1597,
-      "asin": "B0GQBG2487",
-      "en_title": "Nathan QuickStart 15L Black",
-      "category": "Outdoors",
-      "bullets": [
-        "15L capacity for your gear",
-        "Sleek black design",
-        "Great outdoor deal available now"
-      ],
-      "created_at": "2026-12-13T21:01:25+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1595,
-      "asin": "B0CD15C641",
-      "en_title": "Meta Quest Elite Strap for Quest 3/3S",
-      "category": "Tech",
-      "bullets": [
-        "Compatible with Meta Quest 3 and Quest 3S",
-        "Version without a built-in battery",
-        "Eligible for free shipping on Amazon"
-      ],
-      "created_at": "2026-12-13T21:01:24+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1596,
-      "asin": "B0GQBP15DM",
-      "en_title": "Nathan QuickStart 15L Hydration Pack",
-      "category": "Outdoors",
-      "bullets": [
-        "15L capacity for gear and hydration",
-        "Indigo and reflective silver design",
-        "One size fits most comfortable fit"
-      ],
-      "created_at": "2026-12-13T21:01:24+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1594,
-      "asin": "B0FYHRBRG3",
-      "en_title": "Animal Crossing: New Horizons Nintendo Switch 2 Edition",
-      "category": "Tech",
-      "bullets": [
-        "Available for the Nintendo Switch 2 system",
-        "Popular life simulation gameplay",
-        "Free shipping included with Amazon"
-      ],
-      "created_at": "2026-12-13T21:01:00+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
