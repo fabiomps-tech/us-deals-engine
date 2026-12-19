@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-19T12:57-05:00",
+  "updated_et": "2026-12-19T13:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     809,
@@ -13,6 +13,38 @@
     800
   ],
   "deals": [
+    {
+      "n": 1932,
+      "asin": "B0FKTPXW3Q",
+      "en_title": "Elmer's Eclipse Slime Kit, 4 Piece Kit",
+      "category": "Toys & Games",
+      "bullets": [
+        "Includes glue and activators for easy mixing",
+        "Complete 4 piece DIY slime kit",
+        "Fun hands-on creative activity for kids"
+      ],
+      "created_at": "2026-12-19T18:01:28+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1931,
+      "asin": "B09ZDRP5DM",
+      "en_title": "National Geographic Microscope for Kids",
+      "category": "Toys & Games",
+      "bullets": [
+        "Features up to 400x magnification",
+        "Designed specifically for kids",
+        "Great for science exploration"
+      ],
+      "created_at": "2026-12-19T18:01:27+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 1928,
       "asin": "B0HJ8SBZJ2",
@@ -90,7 +122,7 @@
       "created_at": "2026-12-19T15:01:44+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +138,7 @@
       "created_at": "2026-12-19T15:01:44+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -585,7 +617,7 @@
       ],
       "created_at": "2026-12-18T18:01:55+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -601,7 +633,7 @@
       ],
       "created_at": "2026-12-18T18:01:55+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -617,7 +649,7 @@
       ],
       "created_at": "2026-12-18T18:01:55+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3176,38 +3208,6 @@
         "Free shipping included with Amazon"
       ],
       "created_at": "2026-12-13T21:01:00+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1590,
-      "asin": "B07W9G64V9",
-      "en_title": "Power Your Fun Robo Pets Unicorn Toy",
-      "category": "Toys & Games",
-      "bullets": [
-        "Interactive hand motion gestures and remote control",
-        "STEM programmable treats and walking functions",
-        "Delightful dancing robot unicorn in pink"
-      ],
-      "created_at": "2026-12-13T18:01:47+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1589,
-      "asin": "B0HHN54F7F",
-      "en_title": "Kids UV Toothbrush Sanitizer Holder",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Equipped with an 1800 mAh rechargeable battery",
-        "Wall-mounted design fits most size toothbrushes",
-        "Features air drying and a 2m30s countdown function"
-      ],
-      "created_at": "2026-12-13T18:01:46+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
