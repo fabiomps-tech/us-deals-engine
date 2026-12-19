@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-19T01:02-05:00",
+  "updated_et": "2026-12-19T04:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     801,
@@ -14,6 +14,86 @@
     776
   ],
   "deals": [
+    {
+      "n": 1909,
+      "asin": "B0HFQBKPWL",
+      "en_title": "Hela: Harmony Edition - Nintendo Switch 2",
+      "category": "Toys & Games",
+      "bullets": [
+        "Latest release for Nintendo Switch 2",
+        "Engaging gameplay experience",
+        "Free shipping available with Prime"
+      ],
+      "created_at": "2026-12-19T09:01:30+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1908,
+      "asin": "B01NAXQGLV",
+      "en_title": "CAP Barbell Abdominal Wheel, Black/Gray",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Durable wheel design for core workouts",
+        "Comfortable grip handles for stability",
+        "Compact and lightweight for easy storage"
+      ],
+      "created_at": "2026-12-19T09:01:29+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1906,
+      "asin": "B0BQPZ7DMV",
+      "en_title": "JBL Vibe Buds True Wireless Earbuds",
+      "category": "Tech",
+      "bullets": [
+        "JBL Deep Bass Sound for high-quality audio",
+        "Comfortable fit for all-day wear",
+        "Up to 32 hours of total battery life with speed charging"
+      ],
+      "created_at": "2026-12-19T09:01:28+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1904,
+      "asin": "B0FKCXCHRP",
+      "en_title": "Mario + Rabbids Kingdom Battle & Sparks of Hope Switch",
+      "category": "Toys & Games",
+      "bullets": [
+        "Includes Mario + Rabbids Kingdom Battle and Sparks of Hope",
+        "Available as a Code in a Box for Nintendo Switch",
+        "Free shipping available with Prime or on qualifying orders"
+      ],
+      "created_at": "2026-12-19T09:01:24+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1901,
+      "asin": "B0FDPZ8591",
+      "en_title": "Unicorn Wrist Walkie Talkies 2-Pack",
+      "category": "Toys & Games",
+      "bullets": [
+        "Fun wrist-worn design for kids ages 3 to 12",
+        "Clear two-way communication up to 1500FT range",
+        "Comes in a convenient 2-pack set"
+      ],
+      "created_at": "2026-12-19T09:01:23+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 1900,
       "asin": "B0GK2R5QGQ",
@@ -43,7 +123,7 @@
       "created_at": "2026-12-19T06:01:29+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -59,7 +139,7 @@
       "created_at": "2026-12-19T03:01:32+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -75,7 +155,7 @@
       "created_at": "2026-12-19T03:01:26+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -91,7 +171,7 @@
       "created_at": "2026-12-19T03:01:08+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -107,7 +187,7 @@
       "created_at": "2026-12-19T00:02:03+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -506,7 +586,7 @@
       ],
       "created_at": "2026-12-18T09:01:39+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3129,86 +3209,6 @@
         "Rated for over 2000 recharge cycles for long-term use"
       ],
       "created_at": "2026-12-13T15:01:38+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1570,
-      "asin": "B0FH57WQVF",
-      "en_title": "1000X Handheld Digital Microscope for Kids STEM Educational Toy",
-      "category": "Toys & Games",
-      "bullets": [
-        "High-magnification 1000X zoom for detailed scientific discovery",
-        "Built-in 2.4-inch screen with 4K photo and video capabilities",
-        "Portable handheld design perfect for curious kids and outdoor exploration"
-      ],
-      "created_at": "2026-12-13T15:01:36+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1569,
-      "asin": "B0F8TYYLBG",
-      "en_title": "Galaxy Projector & White Noise Machine",
-      "category": "Home",
-      "bullets": [
-        "Features 28 soothing sounds to help you sleep",
-        "Solar system space planetarium night light",
-        "Great room decor for bedrooms"
-      ],
-      "created_at": "2026-12-13T15:01:35+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1566,
-      "asin": "B0GZ4Z6QWM",
-      "en_title": "ACE COMBAT 8: WINGS OF THEVE for PS5 and Xbox Series X",
-      "category": "Toys & Games",
-      "bullets": [
-        "Available for PlayStation 5 and Xbox Series X",
-        "Comes with free shipping from Amazon",
-        "Experience thrilling flight combat action"
-      ],
-      "created_at": "2026-12-13T12:01:14+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1567,
-      "asin": "B0FFTKYKZC",
-      "en_title": "Turok Trilogy Bundle for PlayStation 5 or Nintendo Switch",
-      "category": "Toys & Games",
-      "bullets": [
-        "Experience the classic Turok trilogy in one convenient bundle.",
-        "Available for both PlayStation 5 and Nintendo Switch platforms.",
-        "Enjoy fast, free shipping options available through Amazon."
-      ],
-      "created_at": "2026-12-13T12:01:14+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1563,
-      "asin": "B0FYR759TB",
-      "en_title": "Monster Hunter Stories 3: Twisted Reflection for Nintendo Switch 2",
-      "category": "Toys & Games",
-      "bullets": [
-        "Available for Nintendo Switch 2",
-        "Shipped with free shipping",
-        "Grab it on Amazon today"
-      ],
-      "created_at": "2026-12-13T12:01:13+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
