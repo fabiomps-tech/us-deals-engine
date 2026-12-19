@@ -1,18 +1,131 @@
 {
-  "updated_et": "2026-12-18T16:03-05:00",
+  "updated_et": "2026-12-18T19:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    800,
     776,
     721,
     720,
     719
   ],
   "seen": [
+    800,
     776,
-    721,
-    720
+    721
   ],
   "deals": [
+    {
+      "n": 1891,
+      "asin": "B0HGHM51CR",
+      "en_title": "Ferrero Rocher Golden Stars Mix Chocolates, 10 Count",
+      "category": "Kitchen",
+      "bullets": [
+        "Individually wrapped star-shaped filled chocolates",
+        "Features milk, dark, and caramel varieties",
+        "Contains 10 pieces with a 4 oz total weight"
+      ],
+      "created_at": "2026-12-19T00:02:03+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1889,
+      "asin": "B0FY4R1VL6",
+      "en_title": "Lavezee Outdoor 13.3-Inch Metal Garden Goose Statue with Solar Light",
+      "category": "Outdoors",
+      "bullets": [
+        "Features a built-in solar light for nighttime illumination",
+        "Made from durable metal for outdoor garden use",
+        "Compact 13.3-inch size fits nicely on any porch"
+      ],
+      "created_at": "2026-12-19T00:01:59+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1887,
+      "asin": "B0GHQ43F73",
+      "en_title": "Hoikwo Solar Flame Fence Post Cap Lights 8-Pack",
+      "category": "Outdoors",
+      "bullets": [
+        "Features dual light modes including a flickering flame effect",
+        "Fits 4x4 or 5x5 vinyl PVC and 3.5x3.5 wooden deck railings",
+        "Convenient 8-pack for your outdoor fence and posts"
+      ],
+      "created_at": "2026-12-19T00:01:58+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1888,
+      "asin": "B07NWWHK1J",
+      "en_title": "Amazon Basics 24-Pack Rechargeable AA NiMH Batteries",
+      "category": "Tech",
+      "bullets": [
+        "24-pack of high-capacity AA rechargeable batteries",
+        "Reliable 2400 mAh power output for your devices",
+        "Convenient rechargeable design for repeated use"
+      ],
+      "created_at": "2026-12-19T00:01:58+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1885,
+      "asin": "B0GZ3LH5VX",
+      "en_title": "L’AGRATY 2-Pack Machine Washable Outdoor Chair Cushions 24x24-inch",
+      "category": "Outdoors",
+      "bullets": [
+        "Includes two large 24x24-inch cushions with backrests",
+        "Waterproof and fade-resistant fabric for patio use",
+        "Machine washable covers for easy maintenance"
+      ],
+      "created_at": "2026-12-19T00:01:56+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1886,
+      "asin": "B0HGFMS81N",
+      "en_title": "Lolalet Musical Unicorn Storage Box with 5 Jewelry Pieces",
+      "category": "Toys & Games",
+      "bullets": [
+        "Features a delightful spinning unicorn doll",
+        "Includes 5 matching jewelry pieces",
+        "Hand-cranked musical design"
+      ],
+      "created_at": "2026-12-19T00:01:56+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1884,
+      "asin": "B0FS6CTSD4",
+      "en_title": "Kistore Womens V Neck Vertical Stripe 3/4 Sleeve Tunic Top",
+      "category": "Fashion",
+      "bullets": [
+        "V-neck design with artsy vertical stripes",
+        "Lightweight 3/4 length sleeve tunic",
+        "Versatile for casual or business wear"
+      ],
+      "created_at": "2026-12-19T00:01:52+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
     {
       "n": 1875,
       "asin": "B0GT95HWH3",
@@ -26,7 +139,7 @@
       "created_at": "2026-12-18T21:01:30+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -42,7 +155,7 @@
       "created_at": "2026-12-18T21:01:26+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -58,7 +171,7 @@
       "created_at": "2026-12-18T20:51:25+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -74,7 +187,7 @@
       "created_at": "2026-12-18T20:51:23+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -90,7 +203,7 @@
       "created_at": "2026-12-18T20:51:23+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +219,7 @@
       "created_at": "2026-12-18T20:51:19+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -489,7 +602,7 @@
       ],
       "created_at": "2026-12-18T00:01:57+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -505,7 +618,7 @@
       ],
       "created_at": "2026-12-18T00:01:56+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -521,7 +634,7 @@
       ],
       "created_at": "2026-12-18T00:01:55+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -537,7 +650,7 @@
       ],
       "created_at": "2026-12-18T00:01:55+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -553,7 +666,7 @@
       ],
       "created_at": "2026-12-18T00:01:54+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -569,7 +682,7 @@
       ],
       "created_at": "2026-12-18T00:01:52+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -585,7 +698,7 @@
       ],
       "created_at": "2026-12-18T00:01:50+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -601,7 +714,7 @@
       ],
       "created_at": "2026-12-18T00:01:48+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -617,7 +730,7 @@
       ],
       "created_at": "2026-12-18T00:01:45+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -633,7 +746,7 @@
       ],
       "created_at": "2026-12-18T00:01:44+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3096,118 +3209,6 @@
         "Clip the 25% off coupon for extra savings"
       ],
       "created_at": "2026-12-13T06:01:33+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1555,
-      "asin": "B06XK2M3H3",
-      "en_title": "Oral-B 3D White Manual Toothbrush 4-Pack",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Soft bristle manual toothbrushes for adults",
-        "Stain eraser design helps whiten teeth",
-        "Convenient 4-pack for daily use"
-      ],
-      "created_at": "2026-12-13T03:01:33+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1556,
-      "asin": "B08S8QNW2K",
-      "en_title": "Crest Plus Scope Active Fresh Toothpaste 8-Pack",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Includes eight 5.5oz tubes of toothpaste",
-        "Fights cavities and helps whiten teeth",
-        "Combines fluoride with Scope freshness"
-      ],
-      "created_at": "2026-12-13T03:01:33+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1553,
-      "asin": "B00SMS3KZO",
-      "en_title": "BLACK+DECKER 4-Slice Toaster",
-      "category": "Kitchen",
-      "bullets": [
-        "Features extra-wide slots for bagels and thick breads",
-        "Self-centering guides for even toasting",
-        "Available in a sleek black finish"
-      ],
-      "created_at": "2026-12-13T03:01:27+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1551,
-      "asin": "B0CGY4YRSJ",
-      "en_title": "LEGO Technic Mack LR Electric Garbage Truck 42167",
-      "category": "Toys & Games",
-      "bullets": [
-        "503-piece building set for kids and adults",
-        "Side-loading arm grabs, lifts, and tips the bin",
-        "Features working steering and authentic details"
-      ],
-      "created_at": "2026-12-13T03:01:04+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1549,
-      "asin": "B0CZW9KJ2V",
-      "en_title": "Goliath Power Saber Energy Blade Green",
-      "category": "Toys & Games",
-      "bullets": [
-        "First ever automatic extending and retracting blade",
-        "Fun green energy blade design",
-        "Great action toy for kids"
-      ],
-      "created_at": "2026-12-13T00:01:34+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1550,
-      "asin": "B0HJ9YNK68",
-      "en_title": "STANLEY Flowstate Spring Bottle, 20 oz, Shadow Green",
-      "category": "Kitchen",
-      "bullets": [
-        "Capacity of 20 oz for your daily hydration needs",
-        "Features the Shadow Green Night Sky colorway",
-        "Equipped with the convenient Flowstate design"
-      ],
-      "created_at": "2026-12-13T00:01:34+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1548,
-      "asin": "B07X6VT5DX",
-      "en_title": "3-Pack Rubbermaid Brilliance Food Storage Containers",
-      "category": "Kitchen",
-      "bullets": [
-        "BPA-free food storage containers with lids and trays",
-        "Airtight design helps keep food fresh",
-        "Convenient 3-pack includes 6 total pieces"
-      ],
-      "created_at": "2026-12-13T00:01:27+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
