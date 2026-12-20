@@ -1,13 +1,12 @@
 {
-  "updated_et": "2026-12-19T22:02-05:00",
+  "updated_et": "2026-12-20T01:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     853,
     851,
     809,
     801,
-    800,
-    776
+    800
   ],
   "seen": [
     853,
@@ -15,6 +14,22 @@
     809
   ],
   "deals": [
+    {
+      "n": 1954,
+      "asin": "B0H1T54LC6",
+      "en_title": "Marsupilami 2: Salsa Palombia for Nintendo Switch",
+      "category": "Toys & Games",
+      "bullets": [
+        "Available for the Nintendo Switch platform",
+        "Eligible for free shipping with Prime or on orders of $35 or more",
+        "Fun platforming gameplay for Nintendo Switch owners"
+      ],
+      "created_at": "2026-12-20T06:01:28+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 1951,
       "asin": "B00G5DIXJQ",
@@ -108,7 +123,7 @@
       "created_at": "2026-12-19T21:01:40+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -427,7 +442,7 @@
       ],
       "created_at": "2026-12-19T06:01:32+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -443,7 +458,7 @@
       ],
       "created_at": "2026-12-19T06:01:29+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3194,22 +3209,6 @@
         "Reliable original design for everyday writing needs"
       ],
       "created_at": "2026-12-14T03:01:09+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1605,
-      "asin": "B0D5SM3K4Q",
-      "en_title": "Astro Bot (PS5)",
-      "category": "Toys & Games",
-      "bullets": [
-        "Available for PS5",
-        "Free shipping with Prime or on orders of $35 or more",
-        "Find this deal directly on Amazon"
-      ],
-      "created_at": "2026-12-14T03:00:56+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
