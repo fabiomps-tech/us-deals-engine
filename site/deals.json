@@ -1,7 +1,8 @@
 {
-  "updated_et": "2026-12-19T19:02-05:00",
+  "updated_et": "2026-12-19T22:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    853,
     851,
     809,
     801,
@@ -9,11 +10,75 @@
     776
   ],
   "seen": [
+    853,
     851,
-    809,
-    801
+    809
   ],
   "deals": [
+    {
+      "n": 1951,
+      "asin": "B00G5DIXJQ",
+      "en_title": "National Tree Company 4ft North Valley Spruce Mini Tree",
+      "category": "Home",
+      "bullets": [
+        "4-foot artificial green mini Christmas tree",
+        "Features 307 branch tips for a full look",
+        "Includes a sturdy base stand"
+      ],
+      "created_at": "2026-12-20T03:01:49+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1950,
+      "asin": "B00MS7VNXQ",
+      "en_title": "National Tree Company 4.5ft Pre-Lit Spruce Christmas Tree",
+      "category": "Home",
+      "bullets": [
+        "Stunning 4.5-foot artificial North Valley spruce design",
+        "Pre-lit with 200 clear lights for easy holiday decorating",
+        "Includes 398 branch tips and a sturdy base stand"
+      ],
+      "created_at": "2026-12-20T03:01:46+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1947,
+      "asin": "B0HS11GWL4",
+      "en_title": "Fshyos 2 Pack Portable Folding Stools",
+      "category": "Outdoors",
+      "bullets": [
+        "Comes in a convenient 2 pack",
+        "Collapsible design for easy transport",
+        "Compact 14.2-inch seating height"
+      ],
+      "created_at": "2026-12-20T03:01:44+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1946,
+      "asin": "B014VBIEZQ",
+      "en_title": "Amazon Essentials 4-Piece Packing Cubes - Gray",
+      "category": "Home",
+      "bullets": [
+        "Includes small, medium, large, and slim sizes",
+        "Helps organize your luggage efficiently",
+        "Durable gray fabric construction"
+      ],
+      "created_at": "2026-12-20T03:01:43+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 1938,
       "asin": "B0GXVJMRTG",
@@ -59,7 +124,7 @@
       "created_at": "2026-12-19T21:01:40+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -75,7 +140,7 @@
       "created_at": "2026-12-19T21:00:59+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -91,7 +156,7 @@
       "created_at": "2026-12-19T18:01:28+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -107,7 +172,7 @@
       "created_at": "2026-12-19T18:01:27+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -394,7 +459,7 @@
       ],
       "created_at": "2026-12-19T03:01:32+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -410,7 +475,7 @@
       ],
       "created_at": "2026-12-19T03:01:26+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -426,7 +491,7 @@
       ],
       "created_at": "2026-12-19T03:01:08+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3145,70 +3210,6 @@
         "Find this deal directly on Amazon"
       ],
       "created_at": "2026-12-14T03:00:56+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1604,
-      "asin": "B0GMLLHCQR",
-      "en_title": "Metal Gear Solid: Master Collection Vol. 2 for PS5",
-      "category": "Toys & Games",
-      "bullets": [
-        "Available for PlayStation 5",
-        "Free shipping included",
-        "Part of the Master Collection"
-      ],
-      "created_at": "2026-12-14T03:00:48+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1603,
-      "asin": "B0HC8FV8G2",
-      "en_title": "The Children's Place Mommy and Me Matching Christmas Pajamas",
-      "category": "Fashion",
-      "bullets": [
-        "Festive matching holiday pajamas",
-        "Available in multiple sizes",
-        "Timed deal ending at midnight PST"
-      ],
-      "created_at": "2026-12-14T00:01:36+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1602,
-      "asin": "B0FQY8RGQ6",
-      "en_title": "Hyrule Warriors: Age of Imprisonment for Nintendo Switch 2",
-      "category": "Toys & Games",
-      "bullets": [
-        "Experience an epic adventure on the Nintendo Switch 2",
-        "Engage in intense battles within the Hyrule universe",
-        "Enjoy free shipping on your order today"
-      ],
-      "created_at": "2026-12-14T00:01:09+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1601,
-      "asin": "B0DK87842T",
-      "en_title": "Arm & Hammer Free & Clear Liquid Laundry Detergent",
-      "category": "Home",
-      "bullets": [
-        "170-oz size for up to 170 loads",
-        "Free & clear formula for sensitive skin",
-        "Available with clip coupon and Subscribe & Save options"
-      ],
-      "created_at": "2026-12-14T00:01:07+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
