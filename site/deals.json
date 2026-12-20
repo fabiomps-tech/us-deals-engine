@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-20T13:02-05:00",
+  "updated_et": "2026-12-20T16:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     855,
@@ -13,6 +13,86 @@
     851
   ],
   "deals": [
+    {
+      "n": 1990,
+      "asin": "B01L21KGHM",
+      "en_title": "Lee Kum Kee Gluten Free Soy Sauce 64 oz",
+      "category": "Kitchen",
+      "bullets": [
+        "Gluten-free and vegan formula",
+        "Rich umami flavor profile",
+        "Great for marinades and stir-frying"
+      ],
+      "created_at": "2026-12-20T21:01:56+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1987,
+      "asin": "B00DH22K56",
+      "en_title": "Paula's Choice Retinol Skin-Smoothing Body Lotion",
+      "category": "Health & Beauty",
+      "bullets": [
+        "4 fl oz anti-aging body moisturizer",
+        "Formulated with shea butter, vitamin C and E",
+        "Suitable for all skin types"
+      ],
+      "created_at": "2026-12-20T21:01:50+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1981,
+      "asin": "B0CGFCC193",
+      "en_title": "Persona 3 Reload: Standard Edition - PlayStation 5",
+      "category": "Toys & Games",
+      "bullets": [
+        "Standard Edition for PlayStation 5",
+        "Experience the critically acclaimed RPG",
+        "Enhanced graphics and modern quality-of-life features"
+      ],
+      "created_at": "2026-12-20T21:01:44+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1982,
+      "asin": "B0FKNJHYR9",
+      "en_title": "Persona 3 Reload: Launch Edition for Nintendo Switch 2",
+      "category": "Toys & Games",
+      "bullets": [
+        "Launch Edition available for Nintendo Switch 2",
+        "Experience the critically acclaimed RPG",
+        "Get it now and check today's price"
+      ],
+      "created_at": "2026-12-20T21:01:44+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1983,
+      "asin": "B0H2K3HQFS",
+      "en_title": "Sonic Frontiers: Definitive Edition - Nintendo Switch 2",
+      "category": "Toys & Games",
+      "bullets": [
+        "Definitive Edition for Nintendo Switch 2",
+        "Fast-paced open-zone platforming action",
+        "Immersive gameplay experience"
+      ],
+      "created_at": "2026-12-20T21:01:44+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 1973,
       "asin": "B0HQ76L2P6",
@@ -42,7 +122,7 @@
       "created_at": "2026-12-20T15:01:50+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -58,7 +138,7 @@
       "created_at": "2026-12-20T15:01:22+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -74,7 +154,7 @@
       "created_at": "2026-12-20T09:01:43+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -90,7 +170,7 @@
       "created_at": "2026-12-20T09:01:43+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +186,7 @@
       "created_at": "2026-12-20T09:01:36+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -217,7 +297,7 @@
       ],
       "created_at": "2026-12-19T21:01:40+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -233,7 +313,7 @@
       ],
       "created_at": "2026-12-19T21:01:40+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -249,7 +329,7 @@
       ],
       "created_at": "2026-12-19T21:01:40+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -265,7 +345,7 @@
       ],
       "created_at": "2026-12-19T21:00:59+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3128,86 +3208,6 @@
         "Ergonomic S-curve straps for comfort"
       ],
       "created_at": "2026-12-14T12:01:17+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1630,
-      "asin": "B09B7NQT2K",
-      "en_title": "4-Pk Govee A19 Color Changing Smart Light Bulbs",
-      "category": "Tech",
-      "bullets": [
-        "4-pack of A19 E26 base color changing LED smart light bulbs",
-        "Delivers bright illumination at 800 lumens per bulb",
-        "Easily control lighting colors and settings with smart features"
-      ],
-      "created_at": "2026-12-14T09:01:17+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1624,
-      "asin": "B0G2MVQ9CC",
-      "en_title": "Tides of Tomorrow - PlayStation 5",
-      "category": "Tech",
-      "bullets": [
-        "Available for PlayStation 5",
-        "Free shipping with Prime",
-        "Eligible for free delivery on qualifying orders"
-      ],
-      "created_at": "2026-12-14T06:01:29+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1626,
-      "asin": "B083L8RNJR",
-      "en_title": "TOLOCO Deep Tissue Massage Gun",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Deep tissue muscle relief",
-        "Back massager for daily recovery",
-        "Easy to use at home or the gym"
-      ],
-      "created_at": "2026-12-14T06:01:29+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1627,
-      "asin": "B0DCB6NPWV",
-      "en_title": "PinAmigos 17IN Heavy Duty Roasting Pan with Rack",
-      "category": "Kitchen",
-      "bullets": [
-        "Fits up to 25 lbs for large holiday turkeys and meats",
-        "Nonstick finish for easy food release and cleanup",
-        "Dishwasher safe for effortless post-meal maintenance"
-      ],
-      "created_at": "2026-12-14T06:01:29+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1623,
-      "asin": "B0HF7BSCDN",
-      "en_title": "1MORE S20 Ultra Open-Ear Clip-On Wireless Bluetooth Headphones",
-      "category": "Tech",
-      "bullets": [
-        "Open-ear clip-on design with a secure and ultra-comfortable fit for running and workouts",
-        "Equipped with 11mm drivers for powerful bass and Hi-Res LDAC audio",
-        "Features 40 hours of total battery and a 4-mic clear call system"
-      ],
-      "created_at": "2026-12-14T06:01:28+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
