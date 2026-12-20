@@ -1,11 +1,10 @@
 {
-  "updated_et": "2026-12-20T07:02-05:00",
+  "updated_et": "2026-12-20T10:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     853,
     851,
-    809,
-    801
+    809
   ],
   "seen": [
     853,
@@ -13,6 +12,54 @@
     809
   ],
   "deals": [
+    {
+      "n": 1973,
+      "asin": "B0HQ76L2P6",
+      "en_title": "Scarlet Darkness Women's Mesh Maxi Dress",
+      "category": "Fashion",
+      "bullets": [
+        "Features a flattering ruched stretch waist and lining",
+        "Charming tie bust detail for a stylish wedding guest look",
+        "Includes a coupon and promo code for an extra discount"
+      ],
+      "created_at": "2026-12-20T15:01:51+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1972,
+      "asin": "B0F8HYQ1GV",
+      "en_title": "Scarlet Darkness Floral Corset Maxi Dress",
+      "category": "Fashion",
+      "bullets": [
+        "Features a smocked back and flowy chiffon fabric",
+        "Includes convenient pockets and a fully lined interior",
+        "Great choice for weddings and summer events"
+      ],
+      "created_at": "2026-12-20T15:01:50+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 1971,
+      "asin": "B014EUQOGK",
+      "en_title": "Logitech K400 Plus Wireless Touch TV Keyboard",
+      "category": "Tech",
+      "bullets": [
+        "Built-in touchpad for effortless navigation",
+        "Designed for PC-connected TVs and HTPC setups",
+        "Compatible with Windows, Android, and Chrome OS"
+      ],
+      "created_at": "2026-12-20T15:01:22+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 1964,
       "asin": "B0FMS5Y2GK",
@@ -74,7 +121,7 @@
       "created_at": "2026-12-20T09:01:36+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -90,7 +137,7 @@
       "created_at": "2026-12-20T06:01:28+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +153,7 @@
       "created_at": "2026-12-20T03:01:49+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -297,7 +344,7 @@
       ],
       "created_at": "2026-12-19T15:01:48+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -313,7 +360,7 @@
       ],
       "created_at": "2026-12-19T15:01:44+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -329,7 +376,7 @@
       ],
       "created_at": "2026-12-19T15:01:44+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -345,7 +392,7 @@
       ],
       "created_at": "2026-12-19T15:01:44+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -361,7 +408,7 @@
       ],
       "created_at": "2026-12-19T15:01:44+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -377,7 +424,7 @@
       ],
       "created_at": "2026-12-19T15:01:41+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -393,7 +440,7 @@
       ],
       "created_at": "2026-12-19T15:01:40+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3166,48 +3213,48 @@
       "gift": true
     },
     {
-      "n": 1618,
-      "asin": "B0H83FQLMM",
-      "en_title": "Fuutreo 24 Pack Christmas Felt Hanging Ornaments",
+      "n": 921,
+      "asin": "B0080K3CHA",
+      "en_title": "You Can't Make This Stuff Up by Lee Gutkind",
+      "category": "Office",
+      "bullets": [
+        "Complete guide to writing creative nonfiction",
+        "Covers memoir and literary journalism",
+        "Written by expert author Lee Gutkind"
+      ],
+      "created_at": "2026-12-05T20:40:16+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 857,
+      "asin": "B0H1MPFFT9",
+      "en_title": "AUSELILY Women's Long Sleeve Mock Turtleneck Sweatshirt",
+      "category": "Fashion",
+      "bullets": [
+        "Features a comfortable mock turtleneck design",
+        "Long sleeve style perfect for cooler weather",
+        "Available with a special promo code discount on Amazon"
+      ],
+      "created_at": "2026-12-04T18:07:39+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 855,
+      "asin": "B0H5VTZRPS",
+      "en_title": "200FT Permanent Outdoor LED Lights",
       "category": "Home",
       "bullets": [
-        "Includes 24 Christmas felt hanging ornaments",
-        "Each ornament measures 3.15 inches",
-        "Great for holiday tree and home decorations"
+        "Features 72 LED RGB eave lights with IP67 waterproof design",
+        "Convenient control via included remote and mobile app",
+        "Clip the product page coupon and use the promo code at checkout"
       ],
-      "created_at": "2026-12-14T06:01:25+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1612,
-      "asin": "B0G5SP6TLW",
-      "en_title": "King of Tokyo: Limited Edition - Nintendo Switch",
-      "category": "Toys & Games",
-      "bullets": [
-        "Limited edition version for Nintendo Switch",
-        "Exciting monster-battling gameplay",
-        "Free shipping options available"
-      ],
-      "created_at": "2026-12-14T03:01:42+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1611,
-      "asin": "B0FMS88KP6",
-      "en_title": "LEGO Star Wars Clone Shock Trooper Mech",
-      "category": "Toys & Games",
-      "bullets": [
-        "Includes a clone minifigure for action-packed pretend play",
-        "151 pieces designed for boys and girls ages 6 and up",
-        "Fun building toy and great gift idea for kids"
-      ],
-      "created_at": "2026-12-14T03:01:39+00:00",
+      "created_at": "2026-12-04T18:07:33+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
