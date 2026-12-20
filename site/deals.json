@@ -1,12 +1,11 @@
 {
-  "updated_et": "2026-12-20T04:02-05:00",
+  "updated_et": "2026-12-20T07:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     853,
     851,
     809,
-    801,
-    800
+    801
   ],
   "seen": [
     853,
@@ -410,7 +409,7 @@
       ],
       "created_at": "2026-12-19T12:01:58+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
