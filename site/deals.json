@@ -1,11 +1,10 @@
 {
-  "updated_et": "2026-12-21T07:02-05:00",
+  "updated_et": "2026-12-21T10:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     921,
     857,
-    855,
-    853
+    855
   ],
   "seen": [
     921,
@@ -13,6 +12,38 @@
     855
   ],
   "deals": [
+    {
+      "n": 2017,
+      "asin": "B08M5V2KKP",
+      "en_title": "Teacher Created Resources Oh Happy Day Hanging Paper Lanterns 6-Pack",
+      "category": "Office",
+      "bullets": [
+        "Includes a 6-pack of 8-inch hanging paper lanterns",
+        "Part of the Oh Happy Day classroom decor collection",
+        "Great for adding bright color to classrooms or parties"
+      ],
+      "created_at": "2026-12-21T15:02:10+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2016,
+      "asin": "B0FW8BGNFZ",
+      "en_title": "Disney Winnie the Pooh Scented Comfeez Weighted Plush",
+      "category": "Toys & Games",
+      "bullets": [
+        "Features a gentle ginger scent for added comfort",
+        "Made with ultra-soft plush materials for cuddling",
+        "Weighted design makes it a cozy companion"
+      ],
+      "created_at": "2026-12-21T15:02:09+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2015,
       "asin": "B0FWDZTTZK",
@@ -90,7 +121,7 @@
       "created_at": "2026-12-21T06:01:40+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +137,7 @@
       "created_at": "2026-12-21T06:01:07+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -297,7 +328,7 @@
       ],
       "created_at": "2026-12-20T15:01:51+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -313,7 +344,7 @@
       ],
       "created_at": "2026-12-20T15:01:50+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -329,7 +360,7 @@
       ],
       "created_at": "2026-12-20T15:01:22+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3182,32 +3213,48 @@
       "gift": true
     },
     {
-      "n": 1658,
-      "asin": "B0C3ZTKRGX",
-      "en_title": "TOSY Flying Disc with RGB LEDs",
-      "category": "Outdoors",
+      "n": 973,
+      "asin": "B0GVYYS286",
+      "en_title": "Eraser 4K Ultra HD + Digital",
+      "category": "Tech",
       "bullets": [
-        "Features 16 million colors of RGB LEDs",
-        "Rechargeable design with smart modes",
-        "Official 175g weight and waterproof build"
+        "Includes 4K Ultra HD and digital formats",
+        "Shipped free by Amazon",
+        "Sold by GRUV via Amazon"
       ],
-      "created_at": "2026-12-14T21:01:30+00:00",
+      "created_at": "2026-12-06T12:08:29+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
       "gift": true
     },
     {
-      "n": 1657,
-      "asin": "B0FN838R9P",
-      "en_title": "Minikey Smart Solar Bird Feeder with 3K HD AI Camera",
+      "n": 945,
+      "asin": "B0CM37ZZLK",
+      "en_title": "Amazon Basics Soft & Strong 2-Ply Toilet Paper, 30 Ultra Rolls",
+      "category": "Home",
+      "bullets": [
+        "30 ultra rolls of 2-ply toilet paper",
+        "Soft and strong everyday essential",
+        "Extra savings available with Subscribe and Save"
+      ],
+      "created_at": "2026-12-06T02:26:53+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 944,
+      "asin": "B07GSQQTWQ",
+      "en_title": "Scotchgard Outdoor Water Shield Spray 10.5 oz 2-Pack",
       "category": "Outdoors",
       "bullets": [
-        "Equipped with a clear 3K HD AI camera for detailed viewing",
-        "Features built-in AI bird identification technology",
-        "Powered by solar energy with free shipping included"
+        "Two 10.5 oz cans of water repellent spray",
+        "Ideal for outerwear, tents, and backpacks",
+        "Compatible with canvas, polyester, and nylon"
       ],
-      "created_at": "2026-12-14T21:01:12+00:00",
+      "created_at": "2026-12-06T02:26:13+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
