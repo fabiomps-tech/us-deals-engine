@@ -1,17 +1,130 @@
 {
-  "updated_et": "2026-12-21T10:02-05:00",
+  "updated_et": "2026-12-21T13:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    944,
     921,
     857,
     855
   ],
   "seen": [
+    944,
     921,
-    857,
-    855
+    857
   ],
   "deals": [
+    {
+      "n": 2024,
+      "asin": "B0HJHNZ2RX",
+      "en_title": "GRACE KARIN Work Business Midi 3/4 Sleeve Dress",
+      "category": "Fashion",
+      "bullets": [
+        "Features professional 3/4 sleeves",
+        "Classic midi length design",
+        "Use promo code at checkout"
+      ],
+      "created_at": "2026-12-21T18:02:03+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2025,
+      "asin": "B0D7Q1H4XW",
+      "en_title": "GRACE KARIN Women's Lightweight Button Down Cardigan",
+      "category": "Fashion",
+      "bullets": [
+        "Lightweight casual open front cardigan design",
+        "Features button down closure and crochet top details",
+        "Use promo code MDBCOJ9X at checkout for savings"
+      ],
+      "created_at": "2026-12-21T18:02:03+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2023,
+      "asin": "B0HPFWL4BV",
+      "en_title": "GRACE KARIN Women's Sleeveless Maxi Bodycon Dress",
+      "category": "Fashion",
+      "bullets": [
+        "Sleeveless maxi bodycon design",
+        "Ideal for wedding guests",
+        "Available via Amazon"
+      ],
+      "created_at": "2026-12-21T18:02:02+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2020,
+      "asin": "B0D8LCG1PH",
+      "en_title": "G-GRADUAL Men's Golf Polo Shirt Dry Fit Short Sleeve",
+      "category": "Fashion",
+      "bullets": [
+        "Dry fit moisture wicking performance fabric",
+        "Short sleeve design for maximum comfort",
+        "Great for golf and everyday wear"
+      ],
+      "created_at": "2026-12-21T18:01:53+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2022,
+      "asin": "B00IO29CI2",
+      "en_title": "Trident White Peppermint Sugar-Free Chewing Gum, 9 Packs of 16",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Includes 9 packs with 16 pieces each for 144 total pieces",
+        "Refreshing peppermint flavor for long-lasting freshness",
+        "Sugar-free formula perfect for on-the-go snacking"
+      ],
+      "created_at": "2026-12-21T18:01:53+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2019,
+      "asin": "B0GH6Q6Z7Z",
+      "en_title": "Ekouaer Womens Athletic Romper Dress with Shorts Underneath",
+      "category": "Fashion",
+      "bullets": [
+        "Athletic romper dress design",
+        "Features shorts underneath",
+        "Perfect for summer wear"
+      ],
+      "created_at": "2026-12-21T18:01:52+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2018,
+      "asin": "B0B13B135P",
+      "en_title": "Bella 2-Slice Toaster with Extra Wide Slots, White",
+      "category": "Kitchen",
+      "bullets": [
+        "Features extra wide slots for various breads",
+        "Comes with a removable crumb tray for easy cleaning",
+        "Clean white design fits nicely on any countertop"
+      ],
+      "created_at": "2026-12-21T15:02:12+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
     {
       "n": 2017,
       "asin": "B08M5V2KKP",
@@ -25,7 +138,7 @@
       "created_at": "2026-12-21T15:02:10+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -41,7 +154,7 @@
       "created_at": "2026-12-21T15:02:09+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -57,7 +170,7 @@
       "created_at": "2026-12-21T12:02:29+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -73,7 +186,7 @@
       "created_at": "2026-12-21T09:01:35+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -89,7 +202,7 @@
       "created_at": "2026-12-21T06:01:44+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -105,7 +218,7 @@
       "created_at": "2026-12-21T06:01:43+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -3095,118 +3208,6 @@
         "Compatible with most 3D printers"
       ],
       "created_at": "2026-12-15T00:01:24+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1668,
-      "asin": "B0BZFCRLDW",
-      "en_title": "Sonic Origins Plus - PlayStation 5",
-      "category": "Toys & Games",
-      "bullets": [
-        "Compatible with PlayStation 5",
-        "Free shipping available with Prime",
-        "Classic gaming collection"
-      ],
-      "created_at": "2026-12-15T00:01:02+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1669,
-      "asin": "B0HJ597T37",
-      "en_title": "Ekouaer Women's 2-Piece Short-Sleeve Ruffle Pajama Set",
-      "category": "Fashion",
-      "bullets": [
-        "Soft and comfortable fabric for a great night's sleep",
-        "Cute ruffle detailing adds a stylish touch to loungewear",
-        "Two-piece set includes a short-sleeve top and matching shorts"
-      ],
-      "created_at": "2026-12-15T00:01:02+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1666,
-      "asin": "B0FKB6WQCM",
-      "en_title": "ANOEPUY 4-Pack Adjustable Stocking & Garland Holders",
-      "category": "Home",
-      "bullets": [
-        "Versatile 2-in-1 design for stockings and garland",
-        "Adjustable durable hooks fit various mantle sizes",
-        "Features anti-slip pads to protect surfaces"
-      ],
-      "created_at": "2026-12-14T21:01:42+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1662,
-      "asin": "B00A8DJ06O",
-      "en_title": "Melissa & Doug Take-Along Show-Horse Stable Wooden Barn Set",
-      "category": "Toys & Games",
-      "bullets": [
-        "Includes 8 detailed horse toys and an informative breed guide",
-        "Wooden barn toy features a convenient built-in carry handle",
-        "Inspires imaginative pretend play, storytelling, and early learning"
-      ],
-      "created_at": "2026-12-14T21:01:38+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1661,
-      "asin": "B0HGLNSSDC",
-      "en_title": "ProCase Hard Shell Single Watch Travel Case",
-      "category": "Fashion",
-      "bullets": [
-        "Hard shell portable watch storage box",
-        "Fits luxury watches and smartwatches up to 50mm",
-        "Includes convenient carabiner clip"
-      ],
-      "created_at": "2026-12-14T21:01:35+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1659,
-      "asin": "B0DDL1FC2J",
-      "en_title": "TOSY Flying Ring with RGB LEDs",
-      "category": "Toys & Games",
-      "bullets": [
-        "Equipped with 36 multicolor RGB LEDs for a super bright light-up effect",
-        "Safe, soft, and waterproof design perfect for the pool or beach",
-        "Lightweight flying disc great for kids and teens as a gift"
-      ],
-      "created_at": "2026-12-14T21:01:32+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1660,
-      "asin": "B0CXH14PPD",
-      "en_title": "Razer BlackShark V2 X Wired PlayStation Gaming Headset",
-      "category": "Tech",
-      "bullets": [
-        "Wired gaming headset built for PlayStation",
-        "Designed in a sleek black finish",
-        "Reliable wired connection for gaming"
-      ],
-      "created_at": "2026-12-14T21:01:32+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
