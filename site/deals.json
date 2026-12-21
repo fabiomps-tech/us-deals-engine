@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-21T13:02-05:00",
+  "updated_et": "2026-12-21T16:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     944,
@@ -13,6 +13,54 @@
     857
   ],
   "deals": [
+    {
+      "n": 2029,
+      "asin": "B0FC6P73S2",
+      "en_title": "Steak Knives Set of 8, 4.7 Inch Dishwasher Safe Table Knives",
+      "category": "Kitchen",
+      "bullets": [
+        "Includes a set of 8 steak knives with 4.7 inch blades",
+        "Conveniently dishwasher safe for easy cleanup",
+        "Use code at checkout for special savings"
+      ],
+      "created_at": "2026-12-21T21:02:05+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2027,
+      "asin": "B07YFBDDSL",
+      "en_title": "Plano EDGE 3600 Premium Tackle Utility Box",
+      "category": "Outdoors",
+      "bullets": [
+        "Rust-resistant and waterproof design",
+        "Clear lid for quick content visibility",
+        "Customizable tackle protection and organization"
+      ],
+      "created_at": "2026-12-21T21:02:03+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2026,
+      "asin": "B0HGR4SDYC",
+      "en_title": "AOC 2.4GHz Wireless Gaming Headset for PS5, PS4, PC, and Switch",
+      "category": "Tech",
+      "bullets": [
+        "2.4GHz wireless connection for gaming",
+        "Compatible with PS5, PS4, PC, and Switch",
+        "Long 45-hour battery life"
+      ],
+      "created_at": "2026-12-21T21:02:02+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2024,
       "asin": "B0HJHNZ2RX",
@@ -74,7 +122,7 @@
       "created_at": "2026-12-21T18:01:53+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -90,7 +138,7 @@
       "created_at": "2026-12-21T18:01:53+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +154,7 @@
       "created_at": "2026-12-21T18:01:52+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -361,7 +409,7 @@
       ],
       "created_at": "2026-12-20T21:01:56+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -377,7 +425,7 @@
       ],
       "created_at": "2026-12-20T21:01:50+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -393,7 +441,7 @@
       ],
       "created_at": "2026-12-20T21:01:44+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -409,7 +457,7 @@
       ],
       "created_at": "2026-12-20T21:01:44+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -425,7 +473,7 @@
       ],
       "created_at": "2026-12-20T21:01:44+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3160,54 +3208,6 @@
         "Convenient 8-pack of 12 oz bottles"
       ],
       "created_at": "2026-12-15T03:01:40+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1675,
-      "asin": "B0HHS712YS",
-      "en_title": "Novilla 2 Inch California King Gel Memory Foam Mattress Topper",
-      "category": "Home",
-      "bullets": [
-        "Adds extra cushion to your existing mattress",
-        "Features 2 inch gel memory foam for added comfort",
-        "California King size sold and shipped by Amazon"
-      ],
-      "created_at": "2026-12-15T03:01:28+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1671,
-      "asin": "B0CF1XS8TC",
-      "en_title": "Creality Hyper ABS Filament 1.75mm Black 1KG",
-      "category": "Tech",
-      "bullets": [
-        "High-speed printing up to 350mm/s",
-        "Heat-resistant with high impact strength",
-        "Precise +/-0.05mm dimensional accuracy"
-      ],
-      "created_at": "2026-12-15T00:01:25+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1670,
-      "asin": "B0FRQ8GRKV",
-      "en_title": "Creality Hyper ABS Filament 2-Pack 2KG Black & White",
-      "category": "Tech",
-      "bullets": [
-        "Includes two 1KG spools in black and white",
-        "High-performance Hyper ABS material",
-        "Compatible with most 3D printers"
-      ],
-      "created_at": "2026-12-15T00:01:24+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
