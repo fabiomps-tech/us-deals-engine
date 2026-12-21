@@ -1,12 +1,11 @@
 {
-  "updated_et": "2026-12-21T04:02-05:00",
+  "updated_et": "2026-12-21T07:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     921,
     857,
     855,
-    853,
-    851
+    853
   ],
   "seen": [
     921,
@@ -14,6 +13,22 @@
     855
   ],
   "deals": [
+    {
+      "n": 2015,
+      "asin": "B0FWDZTTZK",
+      "en_title": "LEGO Botanicals Purple Flower Arrangement Puzzle",
+      "category": "Toys & Games",
+      "bullets": [
+        "Features 1001 pieces for a fun building experience",
+        "Completed puzzle measures 30.38 by 22.39 inches",
+        "Includes a poster and makes a great gift"
+      ],
+      "created_at": "2026-12-21T12:02:29+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2012,
       "asin": "B0DP6F28DX",
@@ -107,7 +122,7 @@
       "created_at": "2026-12-21T03:01:40+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -3193,22 +3208,6 @@
         "Powered by solar energy with free shipping included"
       ],
       "created_at": "2026-12-14T21:01:12+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1655,
-      "asin": "B0HKSN5D87",
-      "en_title": "Damipow Boys Christmas Hawaiian Shirt",
-      "category": "Fashion",
-      "bullets": [
-        "Short sleeve holiday themed shirt for boys ages 6 to 14 years",
-        "Features festive Santa designs for Christmas celebrations",
-        "Use promo code at checkout for the discounted deal price"
-      ],
-      "created_at": "2026-12-14T18:01:41+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
