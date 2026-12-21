@@ -1,13 +1,12 @@
 {
-  "updated_et": "2026-12-20T22:02-05:00",
+  "updated_et": "2026-12-21T01:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     921,
     857,
     855,
     853,
-    851,
-    809
+    851
   ],
   "seen": [
     921,
@@ -15,6 +14,70 @@
     855
   ],
   "deals": [
+    {
+      "n": 2009,
+      "asin": "B07XL4VHJC",
+      "en_title": "HOME GROWN 5 Herb Indoor Garden Starter Kit",
+      "category": "Home",
+      "bullets": [
+        "Includes 5 popular herb varieties to grow at home",
+        "Great gardening gift for the holidays",
+        "Complete indoor starter kit for easy growing"
+      ],
+      "created_at": "2026-12-21T06:01:44+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2008,
+      "asin": "B07DW1J5BV",
+      "en_title": "Coffee Gator 6-Cup Aluminum Moka Pot with 2 Cups",
+      "category": "Kitchen",
+      "bullets": [
+        "6-cup 12oz capacity for classic stovetop espresso",
+        "Includes two stainless-steel cups",
+        "Stylish matte grey aluminum finish"
+      ],
+      "created_at": "2026-12-21T06:01:43+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2006,
+      "asin": "B0GLP82GDQ",
+      "en_title": "FAO Schwarz 22-Inch Golden Retriever Adopt-A-Pet Plush",
+      "category": "Toys & Games",
+      "bullets": [
+        "Large 22-inch plush golden retriever",
+        "Part of the popular Adopt-A-Pets collection",
+        "Soft and cuddly design for kids"
+      ],
+      "created_at": "2026-12-21T06:01:40+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2004,
+      "asin": "B0HC2WRGTW",
+      "en_title": "Wegear 3-in-1 10,000mAh 30W Dual USB-C Power Bank",
+      "category": "Tech",
+      "bullets": [
+        "Combines a 10,000mAh power bank, foldable wall plug, and detachable USB-C cable",
+        "Dual USB-C ports with 30W output for fast charging on the go",
+        "All-in-one portable charger design in black"
+      ],
+      "created_at": "2026-12-21T06:01:07+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2001,
       "asin": "8325346868",
@@ -60,7 +123,7 @@
       "created_at": "2026-12-21T03:01:31+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -76,7 +139,7 @@
       "created_at": "2026-12-21T03:01:08+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -92,7 +155,7 @@
       "created_at": "2026-12-21T03:01:04+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -108,7 +171,7 @@
       "created_at": "2026-12-21T00:40:16+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -315,7 +378,7 @@
       ],
       "created_at": "2026-12-20T06:01:28+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3146,70 +3209,6 @@
         "Great butter stick stress relief toy"
       ],
       "created_at": "2026-12-14T18:01:39+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1653,
-      "asin": "B0HKS4LTDB",
-      "en_title": "Avidlove Mesh Lace Teddy Lingerie Set 2-Piece",
-      "category": "Fashion",
-      "bullets": [
-        "Includes a two-piece mesh lace teddy set",
-        "Features delicate lace detailing",
-        "Available via Amazon"
-      ],
-      "created_at": "2026-12-14T18:01:38+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1652,
-      "asin": "B0BS3FL2KK",
-      "en_title": "FDTEK 22-Outlet Surge Protector Power Strip with 6 USB Ports",
-      "category": "Tech",
-      "bullets": [
-        "Features 22 AC outlets for all your devices",
-        "Includes 6 USB fast-charging ports",
-        "Heavy-duty 6.5-foot extension cord"
-      ],
-      "created_at": "2026-12-14T18:01:30+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1651,
-      "asin": "B00JM5G05I",
-      "en_title": "Melissa & Doug Alphabet Wooden Lacing Cards",
-      "category": "Toys & Games",
-      "bullets": [
-        "Includes 26 wooden cards and laces",
-        "Shipped and sold by Amazon",
-        "Great educational activity for kids"
-      ],
-      "created_at": "2026-12-14T18:01:26+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1650,
-      "asin": "B0HKFTFQZG",
-      "en_title": "SUMLGT 6-Pack Individual Electric Food Warming Mats",
-      "category": "Kitchen",
-      "bullets": [
-        "Includes 6 individual 6.38-inch silicone food heating pads",
-        "Features 3 temperature settings to keep dishes warm",
-        "Built-in 1, 2, and 4 hour timer for convenience"
-      ],
-      "created_at": "2026-12-14T18:01:22+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
