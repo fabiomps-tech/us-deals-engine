@@ -1,13 +1,12 @@
 {
-  "updated_et": "2026-12-21T22:01-05:00",
+  "updated_et": "2026-12-22T01:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     973,
     945,
     944,
     921,
-    857,
-    855
+    857
   ],
   "seen": [
     973,
@@ -15,6 +14,118 @@
     944
   ],
   "deals": [
+    {
+      "n": 2052,
+      "asin": "B0BTDRQLD3",
+      "en_title": "Quilted Northern Ultra Plush Toilet Paper, 18 Mega Rolls",
+      "category": "Home",
+      "bullets": [
+        "18 mega rolls equal 72 regular rolls",
+        "Ultra plush design for comfortable everyday use",
+        "Stock up and save with subscribe and save"
+      ],
+      "created_at": "2026-12-22T06:01:44+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2050,
+      "asin": "B0C18W7PXJ",
+      "en_title": "Star Wars Shatterpoint Jedi Hunters Squad Pack",
+      "category": "Toys & Games",
+      "bullets": [
+        "Strategy game for kids and adults ages 14 and up",
+        "Engaging 2-player tabletop miniature gaming experience",
+        "Features a 90-minute average playtime per session"
+      ],
+      "created_at": "2026-12-22T06:01:42+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2051,
+      "asin": "B0GH2SV5Z1",
+      "en_title": "Ms. Rachel Sing & Learn Tractor",
+      "category": "Toys & Games",
+      "bullets": [
+        "Includes interactive tractor with sounds",
+        "Comes with Ms. Rachel figure and trailer",
+        "Features a reversible corn tray"
+      ],
+      "created_at": "2026-12-22T06:01:42+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2048,
+      "asin": "B000BGT6LW",
+      "en_title": "GUND Sesame Street Ernie 13.5-Inch Muppet Plush Toy",
+      "category": "Toys & Games",
+      "bullets": [
+        "Classic Sesame Street Ernie plush toy",
+        "Measures 13.5 inches tall",
+        "Soft and huggable Muppet design"
+      ],
+      "created_at": "2026-12-22T06:01:33+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2049,
+      "asin": "B0F7P89VZJ",
+      "en_title": "Every Man Jack Deadpool Body Wash Gift Set 2-Pack",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Deadpool Hawt Sauce scent for men",
+        "Convenient 2-pack bundle",
+        "Eligible for Subscribe & Save discounts"
+      ],
+      "created_at": "2026-12-22T06:01:33+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2045,
+      "asin": "B0FD81MJQC",
+      "en_title": "FoodSaver Vacuum Sealer Bags Multipack 5-Pack (Pack of 2)",
+      "category": "Kitchen",
+      "bullets": [
+        "Includes two 5-pack multipacks",
+        "Beats the price of the Costco bundle",
+        "Great value compared to single packs"
+      ],
+      "created_at": "2026-12-22T06:01:31+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2044,
+      "asin": "B0H6N5L2MW",
+      "en_title": "HYLEORY Heated Electric Throw Blanket 50x60 in 5 Colors",
+      "category": "Home",
+      "bullets": [
+        "Measures 50 by 60 inches",
+        "Features 9 adjustable heat levels",
+        "Available in 5 different colors"
+      ],
+      "created_at": "2026-12-22T06:01:14+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
     {
       "n": 2042,
       "asin": "B0FK5PDG4Z",
@@ -28,7 +139,7 @@
       "created_at": "2026-12-22T03:01:35+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -44,7 +155,7 @@
       "created_at": "2026-12-22T03:01:32+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -60,7 +171,7 @@
       "created_at": "2026-12-22T03:01:31+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -76,7 +187,7 @@
       "created_at": "2026-12-22T00:01:38+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -92,7 +203,7 @@
       "created_at": "2026-12-22T00:01:33+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -108,7 +219,7 @@
       "created_at": "2026-12-22T00:01:31+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -363,7 +474,7 @@
       ],
       "created_at": "2026-12-21T06:01:44+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -379,7 +490,7 @@
       ],
       "created_at": "2026-12-21T06:01:43+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -395,7 +506,7 @@
       ],
       "created_at": "2026-12-21T06:01:40+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -411,7 +522,7 @@
       ],
       "created_at": "2026-12-21T06:01:07+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3098,118 +3209,6 @@
         "Suitable for fireplaces, fire pits, and outdoor grills"
       ],
       "created_at": "2026-12-15T13:50:13+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1698,
-      "asin": "B0F7HMVKKF",
-      "en_title": "HORLIMER 3-Piece 12.2-Inch Lighted Christmas Gnomes",
-      "category": "Home",
-      "bullets": [
-        "Set of 3 light-up Swedish Santa gnome plush figures",
-        "Measures 12.2 inches tall for cozy holiday display",
-        "Save 50% off using coupon code YGU0LR7O"
-      ],
-      "created_at": "2026-12-15T13:50:13+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1696,
-      "asin": "B00WEBVM5U",
-      "en_title": "Johnson's Baby Oil Enriched with Shea & Cocoa Butter, 20 fl. oz",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Enriched with shea and cocoa butter to lock in moisture.",
-        "Hypoallergenic formula is gentle on sensitive skin.",
-        "Large 20 fluid ounce bottle for long-lasting use."
-      ],
-      "created_at": "2026-12-15T13:50:12+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1695,
-      "asin": "B09JJZ6692",
-      "en_title": "Reese's Milk Chocolate Peanut Butter Cups Pantry Pack 25-Ct",
-      "category": "Kitchen",
-      "bullets": [
-        "25 snack size snack packs included",
-        "Made with milk chocolate and peanut butter",
-        "Convenient pantry pack packaging"
-      ],
-      "created_at": "2026-12-15T13:50:10+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1693,
-      "asin": "B08LJVNW82",
-      "en_title": "Amazon Grocery 90% Lean 10% Fat Ground Beef 1 lb",
-      "category": "Kitchen",
-      "bullets": [
-        "Convenient 1 lb package of 90% lean and 10% fat ground beef",
-        "Qualifies for free shipping on orders of $25 or more with Prime",
-        "Order limit of up to 5 items per purchase"
-      ],
-      "created_at": "2026-12-15T13:03:45+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1692,
-      "asin": "B0HC38BWZ7",
-      "en_title": "4-in-2 Multi Charging Cable for iPhone, Apple Watch & USB-C Devices",
-      "category": "Tech",
-      "bullets": [
-        "Features versatile USB-C, Lightning, and Micro USB connectors",
-        "Generous 5ft length for flexible charging at home or in the car",
-        "Streamlines your setup by charging multiple devices with one cable"
-      ],
-      "created_at": "2026-12-15T13:03:39+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1690,
-      "asin": "B0FLCX9VJJ",
-      "en_title": "SCODI Men's Athletic Short Sleeve Golf Polo Shirt",
-      "category": "Fashion",
-      "bullets": [
-        "Moisture-wicking and quick-drying fabric",
-        "Stretchy, soft material for maximum comfort",
-        "Perfect for golf, tennis, and outdoor activities"
-      ],
-      "created_at": "2026-12-15T13:03:35+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1689,
-      "asin": "B07NXG4NV9",
-      "en_title": "Amazon Basics 24-Pack AAA Rechargeable Batteries",
-      "category": "Tech",
-      "bullets": [
-        "24-pack of AAA rechargeable NiMH batteries",
-        "800 mAh capacity and 1.2V",
-        "Pre-charged and can be recharged up to 1000 times"
-      ],
-      "created_at": "2026-12-15T12:01:44+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
