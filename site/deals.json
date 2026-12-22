@@ -1,11 +1,10 @@
 {
-  "updated_et": "2026-12-22T07:14-05:00",
+  "updated_et": "2026-12-22T10:03-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     973,
     945,
-    944,
-    921
+    944
   ],
   "seen": [
     973,
@@ -13,6 +12,38 @@
     944
   ],
   "deals": [
+    {
+      "n": 2073,
+      "asin": "B0HDN1D2PV",
+      "en_title": "Floor Cleaning Sheets Multi-surface Cleaner 30 Count",
+      "category": "Home",
+      "bullets": [
+        "Concentrated cleaning solution for everyday mopping",
+        "Helps tackle everyday dust, footprints, and kitchen grease",
+        "Leaves your floors looking fresh and clean"
+      ],
+      "created_at": "2026-12-22T15:01:53+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2072,
+      "asin": "B0GJ54TC4V",
+      "en_title": "Stouchi Mac Mini Dock Stand with NVMe SATA SSD Enclosure",
+      "category": "Tech",
+      "bullets": [
+        "Includes built-in NVMe SATA SSD enclosure",
+        "Delivers 10Gbps high-speed data transfer",
+        "Features easy power button and USB-A 10Gbps ports"
+      ],
+      "created_at": "2026-12-22T15:01:52+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2062,
       "asin": "B0CKZ46B2B",
@@ -90,7 +121,7 @@
       "created_at": "2026-12-22T06:01:42+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +137,7 @@
       "created_at": "2026-12-22T06:01:33+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -425,7 +456,7 @@
       ],
       "created_at": "2026-12-21T15:02:12+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -441,7 +472,7 @@
       ],
       "created_at": "2026-12-21T15:02:10+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -457,7 +488,7 @@
       ],
       "created_at": "2026-12-21T15:02:09+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3182,32 +3213,48 @@
       "gift": true
     },
     {
-      "n": 1701,
-      "asin": "B0F4XL8M53",
-      "en_title": "G Gradual Men's Athletic Workout T-Shirts",
-      "category": "Fashion",
+      "n": 1019,
+      "asin": "B0C6SS643H",
+      "en_title": "SONGMICS 50-Pack Velvet Pants Hangers with Clips",
+      "category": "Home",
       "bullets": [
-        "Moisture wicking fabric to keep you dry",
-        "Designed for athletic workouts and running",
-        "Promo code required for discount at checkout"
+        "50-pack of velvet hangers with adjustable clips",
+        "Shipped and sold by Amazon with free shipping",
+        "About 52 cents per hanger for great value"
       ],
-      "created_at": "2026-12-15T13:50:19+00:00",
+      "created_at": "2026-12-07T02:39:35+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
       "gift": true
     },
     {
-      "n": 1700,
-      "asin": "B0H5K2NFCL",
-      "en_title": "Dntorx Christmas Wreath Sash 2-Pack",
+      "n": 997,
+      "asin": "B0GVJDMDN6",
+      "en_title": "GIDEON 3-Outlet Voltage Protector Surge Protector",
       "category": "Home",
       "bullets": [
-        "Includes two plaid wreath sashes",
-        "Designed for front door holiday decor",
-        "Festive style for the Christmas season"
+        "3-outlet plug-in surge protector for appliances",
+        "120V 15A 1875W wall outlet capacity",
+        "Over and under voltage protection with delay timer"
       ],
-      "created_at": "2026-12-15T13:50:18+00:00",
+      "created_at": "2026-12-06T20:41:24+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 996,
+      "asin": "B0CDRDK6MR",
+      "en_title": "Candle Warmer Lamp with Timer",
+      "category": "Home",
+      "bullets": [
+        "Features a built-in timer for convenience",
+        "Great Christmas gift option for women",
+        "Safely warms candles without an open flame"
+      ],
+      "created_at": "2026-12-06T20:41:20+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
