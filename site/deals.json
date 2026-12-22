@@ -1,18 +1,83 @@
 {
-  "updated_et": "2026-12-21T16:02-05:00",
+  "updated_et": "2026-12-21T19:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    945,
     944,
     921,
     857,
     855
   ],
   "seen": [
+    945,
     944,
-    921,
-    857
+    921
   ],
   "deals": [
+    {
+      "n": 2038,
+      "asin": "B0DXTRQ1ZJ",
+      "en_title": "WPW 3-Pack 21oz Portable 8-in-1 Fire Extinguisher",
+      "category": "Home",
+      "bullets": [
+        "3-pack of portable 21oz water based fire extinguishers",
+        "Large volume 620ml capacity for each extinguisher",
+        "Upgraded solution for A, B, C, and K fires with wall mount"
+      ],
+      "created_at": "2026-12-22T00:01:38+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2036,
+      "asin": "B0FHF41S5G",
+      "en_title": "SunnyMelody Women's V Neck Striped Pullover Sweater",
+      "category": "Fashion",
+      "bullets": [
+        "Loose fit design for everyday comfort",
+        "Stylish V neck and long sleeves",
+        "Lightweight and cozy fall sweater"
+      ],
+      "created_at": "2026-12-22T00:01:33+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2035,
+      "asin": "B0HNW7WBJS",
+      "en_title": "COSLUS E50 Professional Electric Nail Drill, Pink",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Reaches up to 35000 RPM for fast and efficient e-file performance",
+        "Features a clear LED display and upgraded steady power",
+        "Suitable for acrylic, gel, and natural nails with easy-to-use controls"
+      ],
+      "created_at": "2026-12-22T00:01:31+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2034,
+      "asin": "B0H3JP7XBD",
+      "en_title": "Giant 18-Inch RGB Wall Clock",
+      "category": "Home",
+      "bullets": [
+        "Features 5 adjustable dimming levels",
+        "Syncs with your phone twice a day for precision timekeeping",
+        "Bold theater-style RGB design"
+      ],
+      "created_at": "2026-12-22T00:01:28+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2029,
       "asin": "B0FC6P73S2",
@@ -58,7 +123,7 @@
       "created_at": "2026-12-21T21:02:02+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -74,7 +139,7 @@
       "created_at": "2026-12-21T18:02:03+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -90,7 +155,7 @@
       "created_at": "2026-12-21T18:02:03+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +171,7 @@
       "created_at": "2026-12-21T18:02:02+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -3144,70 +3209,6 @@
         "Available now at Amazon"
       ],
       "created_at": "2026-12-15T09:01:18+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1685,
-      "asin": "B074MX8VN5",
-      "en_title": "Amazon Basics 500W Portable Mini Space Heater",
-      "category": "Home",
-      "bullets": [
-        "Fast heating 500W ceramic design ideal for office desks and indoor use",
-        "Built-in tip-over protection for added safety during use",
-        "Lightweight 1.4 lb construction for easy portability"
-      ],
-      "created_at": "2026-12-15T09:01:18+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1683,
-      "asin": "B01BRGU8R0",
-      "en_title": "Amazon Basics Stainless Steel Scissors, 3-Pack",
-      "category": "Office",
-      "bullets": [
-        "Multipurpose stainless steel scissors",
-        "Convenient 3-pack with multicolor handles",
-        "Eligible for free shipping with Prime"
-      ],
-      "created_at": "2026-12-15T09:01:14+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1678,
-      "asin": "B0F9J1LLSS",
-      "en_title": "The North Face Jester Laptop Pack",
-      "category": "Outdoors",
-      "bullets": [
-        "Features a dedicated laptop sleeve for commuters",
-        "Water-repellent finish for everyday weather protection",
-        "Spacious 28L capacity with free shipping available"
-      ],
-      "created_at": "2026-12-15T03:01:43+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1677,
-      "asin": "B07RK366J3",
-      "en_title": "BODYARMOR Strawberry Banana Sports Drink, 12 Oz 8-Pack",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Electrolyte-packed sports drink",
-        "Delicious strawberry banana flavor",
-        "Convenient 8-pack of 12 oz bottles"
-      ],
-      "created_at": "2026-12-15T03:01:40+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
