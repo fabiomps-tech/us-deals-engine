@@ -1,7 +1,8 @@
 {
-  "updated_et": "2026-12-21T19:02-05:00",
+  "updated_et": "2026-12-21T22:01-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    973,
     945,
     944,
     921,
@@ -9,11 +10,59 @@
     855
   ],
   "seen": [
+    973,
     945,
-    944,
-    921
+    944
   ],
   "deals": [
+    {
+      "n": 2042,
+      "asin": "B0FK5PDG4Z",
+      "en_title": "Squishmallows Peanuts 8in Snoopy & Woodstock BBQ Americana Plush",
+      "category": "Toys & Games",
+      "bullets": [
+        "Official Jazwares plush",
+        "Features Snoopy and Woodstock",
+        "Fun BBQ Americana design"
+      ],
+      "created_at": "2026-12-22T03:01:35+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2041,
+      "asin": "B0797KS7T8",
+      "en_title": "Fruit of the Loom Boys Cotton Undershirts Tanks 7-Pack",
+      "category": "Fashion",
+      "bullets": [
+        "Made with comfortable cotton",
+        "Convenient 7-pack value",
+        "Available in sizes XS to XL"
+      ],
+      "created_at": "2026-12-22T03:01:32+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2040,
+      "asin": "B0HDNZBPY7",
+      "en_title": "FYBITBO Toddler Baby Girl Christmas Outfit",
+      "category": "Fashion",
+      "bullets": [
+        "Festive goose shirt and pants set",
+        "Available in green or red options",
+        "Comfortable winter clothing for toddlers"
+      ],
+      "created_at": "2026-12-22T03:01:31+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2038,
       "asin": "B0DXTRQ1ZJ",
@@ -75,7 +124,7 @@
       "created_at": "2026-12-22T00:01:28+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -91,7 +140,7 @@
       "created_at": "2026-12-21T21:02:05+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -107,7 +156,7 @@
       "created_at": "2026-12-21T21:02:03+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -378,7 +427,7 @@
       ],
       "created_at": "2026-12-21T03:01:40+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -394,7 +443,7 @@
       ],
       "created_at": "2026-12-21T03:01:40+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -410,7 +459,7 @@
       ],
       "created_at": "2026-12-21T03:01:31+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -426,7 +475,7 @@
       ],
       "created_at": "2026-12-21T03:01:08+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -442,7 +491,7 @@
       ],
       "created_at": "2026-12-21T03:01:04+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -458,7 +507,7 @@
       ],
       "created_at": "2026-12-21T00:40:16+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3161,54 +3210,6 @@
         "Pre-charged and can be recharged up to 1000 times"
       ],
       "created_at": "2026-12-15T12:01:44+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1688,
-      "asin": "B09KSXF1GP",
-      "en_title": "Carhartt Men's Iconic K288 Logo Sweatshirt",
-      "category": "Fashion",
-      "bullets": [
-        "Genuine Carhartt men's logo sweatshirt",
-        "Available in Malt and Dusty Olive colors",
-        "Comfortable everyday classic style"
-      ],
-      "created_at": "2026-12-15T12:01:30+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1686,
-      "asin": "B0FPR1C53Q",
-      "en_title": "High-Speed Plasma Ion Hair Dryer",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Powered by a lightweight high-speed BLDC motor",
-        "Plasma ion technology helps reduce frizz and static",
-        "Smart temperature control prevents heat damage"
-      ],
-      "created_at": "2026-12-15T09:01:19+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1684,
-      "asin": "B0H63BSHN5",
-      "en_title": "Grime II: Definitive Edition - PlayStation 5",
-      "category": "Tech",
-      "bullets": [
-        "Definitive Edition for PlayStation 5",
-        "Engaging action adventure gameplay",
-        "Available now at Amazon"
-      ],
-      "created_at": "2026-12-15T09:01:18+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
