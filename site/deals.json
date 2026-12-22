@@ -1,17 +1,98 @@
 {
-  "updated_et": "2026-12-22T10:03-05:00",
+  "updated_et": "2026-12-22T13:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    996,
     973,
     945,
     944
   ],
   "seen": [
+    996,
     973,
-    945,
-    944
+    945
   ],
   "deals": [
+    {
+      "n": 2082,
+      "asin": "B0H2DZT4H5",
+      "en_title": "12-in-1 Christmas Projector Lights Outdoor",
+      "category": "Outdoors",
+      "bullets": [
+        "Features 12 HD holiday patterns including Santa and snowflakes",
+        "Waterproof design for versatile outdoor and indoor use",
+        "Creates 3D dynamic holiday decorations for yards and windows"
+      ],
+      "created_at": "2026-12-22T18:01:54+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2081,
+      "asin": "B0H68YCT1G",
+      "en_title": "Soothfeel Men's Long Sleeve Workout Shirt",
+      "category": "Fashion",
+      "bullets": [
+        "Lightweight and breathable design",
+        "Moisture wicking fabric keeps you dry",
+        "Comfortable raglan sleeves for active movement"
+      ],
+      "created_at": "2026-12-22T18:01:49+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2079,
+      "asin": "B0G24Z6W1K",
+      "en_title": "BlenderBottle Sport Flip Stainless Steel Shaker Bottle 24 oz",
+      "category": "Kitchen",
+      "bullets": [
+        "24 oz capacity in grey and white",
+        "Insulated stainless steel design",
+        "Features a convenient sport flip lid"
+      ],
+      "created_at": "2026-12-22T18:01:34+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2078,
+      "asin": "B0HST9XCCV",
+      "en_title": "CXK Bone Conduction Bluetooth Headphones with Mic",
+      "category": "Tech",
+      "bullets": [
+        "Open-ear design keeps you aware of surroundings during workouts",
+        "IPX7 waterproof rating ideal for running, cycling, and walking",
+        "Enjoy up to 10 hours of continuous playtime on a single charge"
+      ],
+      "created_at": "2026-12-22T18:01:21+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2076,
+      "asin": "B0HCTGWNVM",
+      "en_title": "Avidlove Women's Christmas Santa Bodysuit Lingerie",
+      "category": "Fashion",
+      "bullets": [
+        "Festive sexy Santa design",
+        "Comfortable women's bodysuit style",
+        "Special promo code available"
+      ],
+      "created_at": "2026-12-22T18:01:11+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2073,
       "asin": "B0HDN1D2PV",
@@ -41,7 +122,7 @@
       "created_at": "2026-12-22T15:01:52+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -57,7 +138,7 @@
       "created_at": "2026-12-22T12:01:54+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -73,7 +154,7 @@
       "created_at": "2026-12-22T12:01:54+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -89,7 +170,7 @@
       "created_at": "2026-12-22T06:01:44+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -105,7 +186,7 @@
       "created_at": "2026-12-22T06:01:42+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -360,7 +441,7 @@
       ],
       "created_at": "2026-12-21T18:02:03+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -376,7 +457,7 @@
       ],
       "created_at": "2026-12-21T18:02:03+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -392,7 +473,7 @@
       ],
       "created_at": "2026-12-21T18:02:02+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -408,7 +489,7 @@
       ],
       "created_at": "2026-12-21T18:01:53+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -424,7 +505,7 @@
       ],
       "created_at": "2026-12-21T18:01:53+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -440,7 +521,7 @@
       ],
       "created_at": "2026-12-21T18:01:52+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3127,86 +3208,6 @@
         "Perfect 8-inch size for cuddling"
       ],
       "created_at": "2026-12-15T18:01:40+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1708,
-      "asin": "B0H3VKFRJ6",
-      "en_title": "RXLUY 14C28N Full Tang Tactical Survival Knife with Kydex Sheath",
-      "category": "Outdoors",
-      "bullets": [
-        "Durable 14C28N steel blade with full tang construction",
-        "Ergonomic G10 fiberglass handle for a secure grip",
-        "Includes adjustable Kydex belt clip for easy carry"
-      ],
-      "created_at": "2026-12-15T15:01:43+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1706,
-      "asin": "B0FSZ6KVNT",
-      "en_title": "Jubilora 25-Inch Aluminum Wind Chimes - Black",
-      "category": "Home",
-      "bullets": [
-        "Crafted from durable metal and reinforced nylon rope",
-        "Resistant to corrosion, rust, and everyday wear",
-        "Produces soothing melodies for your outdoor space"
-      ],
-      "created_at": "2026-12-15T15:01:35+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1705,
-      "asin": "B0H7B1QCQG",
-      "en_title": "EMMIOL Women's Oversized Striped Y2K Long Sleeve Casual Shirt",
-      "category": "Fashion",
-      "bullets": [
-        "Trendy oversized baggy fit for a relaxed Y2K streetwear look",
-        "Versatile long sleeve design perfect for autumn layering",
-        "Save extra with coupon code CNUUF38T at checkout"
-      ],
-      "created_at": "2026-12-15T13:50:24+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1702,
-      "asin": "B0G2SZZ6TR",
-      "en_title": "LEGO Fortnite Battle Bus Building Kit 77081",
-      "category": "Toys & Games",
-      "bullets": [
-        "Includes 1230 pieces for an immersive building experience",
-        "Inspired by the popular Fortnite game universe",
-        "Qualifies for an Amazon promotional credit with qualifying filler"
-      ],
-      "created_at": "2026-12-15T13:50:21+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1703,
-      "asin": "B0043RSSHI",
-      "en_title": "Melissa & Doug Classic Wooden Christmas Nativity Set",
-      "category": "Toys & Games",
-      "bullets": [
-        "Includes a sturdy wooden stable and 11 figures",
-        "Classic holiday design from Melissa & Doug",
-        "Shipped and sold directly by Amazon"
-      ],
-      "created_at": "2026-12-15T13:50:21+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
