@@ -1,12 +1,11 @@
 {
-  "updated_et": "2026-12-22T04:01-05:00",
+  "updated_et": "2026-12-22T07:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     973,
     945,
     944,
-    921,
-    857
+    921
   ],
   "seen": [
     973,
@@ -14,6 +13,38 @@
     944
   ],
   "deals": [
+    {
+      "n": 2062,
+      "asin": "B0CKZ46B2B",
+      "en_title": "NIIMBOT B1 Bluetooth Label Maker with Tape",
+      "category": "Office",
+      "bullets": [
+        "Portable 2-inch thermal label printer",
+        "Convenient Bluetooth connectivity",
+        "Includes tape to start labeling right away"
+      ],
+      "created_at": "2026-12-22T12:01:54+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2064,
+      "asin": "B079YXXB37",
+      "en_title": "Ito En Matcha Green Tea Japanese Matcha Powder 12 Oz",
+      "category": "Kitchen",
+      "bullets": [
+        "Authentic Japanese matcha powder",
+        "Large 12-ounce value size",
+        "Eligible for Subscribe & Save discounts"
+      ],
+      "created_at": "2026-12-22T12:01:54+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2052,
       "asin": "B0BTDRQLD3",
@@ -91,7 +122,7 @@
       "created_at": "2026-12-22T06:01:33+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -107,7 +138,7 @@
       "created_at": "2026-12-22T06:01:31+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -3177,38 +3208,6 @@
         "Festive style for the Christmas season"
       ],
       "created_at": "2026-12-15T13:50:18+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1699,
-      "asin": "B004Z4MNGQ",
-      "en_title": "Johnson's Baby Powder with Aloe & Vitamin E, 9 oz",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Naturally derived cornstarch formula",
-        "Hypoallergenic and gentle on skin",
-        "Infused with soothing aloe and vitamin E"
-      ],
-      "created_at": "2026-12-15T13:50:15+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1697,
-      "asin": "B0C9Q9Z4Y6",
-      "en_title": "Fireproof Hearth Mat and Grill Pad",
-      "category": "Outdoors",
-      "bullets": [
-        "Measures 26 by 46 inches for versatile placement",
-        "Fire resistant rectangle design protects decks and patios",
-        "Suitable for fireplaces, fire pits, and outdoor grills"
-      ],
-      "created_at": "2026-12-15T13:50:13+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
