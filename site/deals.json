@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-22T13:02-05:00",
+  "updated_et": "2026-12-22T16:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     996,
@@ -13,6 +13,70 @@
     945
   ],
   "deals": [
+    {
+      "n": 2088,
+      "asin": "B0FFTCJR4W",
+      "en_title": "Hot Wheels City Shark Chomp Beach Playset",
+      "category": "Toys & Games",
+      "bullets": [
+        "Exciting shark attack theme",
+        "Fun beach playset design",
+        "Great for imaginative play"
+      ],
+      "created_at": "2026-12-22T21:01:34+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2085,
+      "asin": "B0FDHZZF6C",
+      "en_title": "Hudson Baby Unisex Cotton Flannel Burp Cloths 7-Pack",
+      "category": "Home",
+      "bullets": [
+        "Made with 100 percent cotton flannel",
+        "Comes in a convenient 7-pack value set",
+        "Soft and gentle on baby sensitive skin"
+      ],
+      "created_at": "2026-12-22T21:01:32+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2084,
+      "asin": "B0HJZKM5S2",
+      "en_title": "Acer Mac mini Dock Hub with NVMe SSD Enclosure",
+      "category": "Tech",
+      "bullets": [
+        "Features built-in NVMe SSD enclosure for extra storage",
+        "Supports stunning 4K144Hz video output",
+        "Fast 10Gbps data transfer speeds"
+      ],
+      "created_at": "2026-12-22T21:01:30+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2083,
+      "asin": "B089B7KYCY",
+      "en_title": "Natural Farm Dog Bully Sticks - Select Sizes & Counts",
+      "category": "Pets",
+      "bullets": [
+        "All-natural chew treats for dogs",
+        "Available in various lengths and pack sizes",
+        "Eligible for Subscribe & Save discounts"
+      ],
+      "created_at": "2026-12-22T21:01:28+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2082,
       "asin": "B0H2DZT4H5",
@@ -58,7 +122,7 @@
       "created_at": "2026-12-22T18:01:34+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -74,7 +138,7 @@
       "created_at": "2026-12-22T18:01:21+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -90,7 +154,7 @@
       "created_at": "2026-12-22T18:01:11+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +170,7 @@
       "created_at": "2026-12-22T15:01:53+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -393,7 +457,7 @@
       ],
       "created_at": "2026-12-21T21:02:05+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -409,7 +473,7 @@
       ],
       "created_at": "2026-12-21T21:02:03+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -425,7 +489,7 @@
       ],
       "created_at": "2026-12-21T21:02:02+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3144,70 +3208,6 @@
         "Provides beautiful, decorative coverage for your tree stand."
       ],
       "created_at": "2026-12-16T00:01:34+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1717,
-      "asin": "B0D9Y2ZC2P",
-      "en_title": "SWISSWELL Mens Waterproof Packable Windbreaker Jacket",
-      "category": "Fashion",
-      "bullets": [
-        "Durable waterproof and windproof coating for light to moderate rain",
-        "Lightweight 12 oz design with breathable mesh lining",
-        "Packable construction available in sizes S through 6XL"
-      ],
-      "created_at": "2026-12-16T00:01:08+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1716,
-      "asin": "B08SL1YFJ1",
-      "en_title": "Afun Heavy Duty Cotton Canvas Chef Apron",
-      "category": "Kitchen",
-      "bullets": [
-        "Made with 16-ounce cotton canvas",
-        "Features oversized pockets for convenience",
-        "Designed with a comfortable cross back"
-      ],
-      "created_at": "2026-12-15T21:01:35+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1715,
-      "asin": "B0GS9111WK",
-      "en_title": "Ladies High Waisted Underwear 10-Pack",
-      "category": "Fashion",
-      "bullets": [
-        "High waisted design for comfortable fit",
-        "Available in size XXL and 3XL",
-        "Buy one get one 50 percent off deal"
-      ],
-      "created_at": "2026-12-15T21:01:32+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1712,
-      "asin": "B0D4F6HHHS",
-      "en_title": "Squishmallows Original Sanrio 8in Hello Kitty and Pompompurin 2-Pack",
-      "category": "Toys & Games",
-      "bullets": [
-        "Authentic Squishmallows Sanrio design",
-        "Includes both Hello Kitty and Pompompurin",
-        "Perfect 8-inch size for cuddling"
-      ],
-      "created_at": "2026-12-15T18:01:40+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
