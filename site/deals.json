@@ -1,7 +1,8 @@
 {
-  "updated_et": "2026-12-22T19:02-05:00",
+  "updated_et": "2026-12-22T21:58-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    1019,
     997,
     996,
     973,
@@ -9,11 +10,75 @@
     944
   ],
   "seen": [
+    1019,
     997,
-    996,
-    973
+    996
   ],
   "deals": [
+    {
+      "n": 2105,
+      "asin": "B0F8Q5DSJ9",
+      "en_title": "RADIXIUM Motion Sensor LED Night Light for Door Lock",
+      "category": "Home",
+      "bullets": [
+        "Automatic on and off infrared motion sensor",
+        "Wireless and battery operated for easy placement",
+        "Includes magnetic, adhesive, and screw 3-way mount options"
+      ],
+      "created_at": "2026-12-23T02:58:16+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2104,
+      "asin": "B0DH29CT95",
+      "en_title": "Outlet Spacer & Flush Fit Device Leveling Plates",
+      "category": "Home",
+      "bullets": [
+        "Designed to help fix loose electrical outlets",
+        "Helps level outlets and switches easily",
+        "Available on Amazon with promo code 7VKQRDN5"
+      ],
+      "created_at": "2026-12-23T02:58:14+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2099,
+      "asin": "B08Z1PCHQ5",
+      "en_title": "VICE Golf Crew Cap Blue Unisex",
+      "category": "Fashion",
+      "bullets": [
+        "Unisex design fits most",
+        "Stylish blue golf cap",
+        "Free shipping available"
+      ],
+      "created_at": "2026-12-23T02:58:05+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2097,
+      "asin": "B0HMS1RG92",
+      "en_title": "100' POOFZY RGB+IC Smart Permanent Outdoor Eave Lights",
+      "category": "Outdoors",
+      "bullets": [
+        "100 foot length for extended coverage",
+        "RGB+IC smart permanent outdoor eave lights",
+        "Includes eCoupon savings at checkout"
+      ],
+      "created_at": "2026-12-23T02:57:45+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2094,
       "asin": "B0F8GRZJGR",
@@ -59,7 +124,7 @@
       "created_at": "2026-12-23T00:01:46+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -75,7 +140,7 @@
       "created_at": "2026-12-23T00:01:42+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -91,7 +156,7 @@
       "created_at": "2026-12-23T00:01:41+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -107,7 +172,7 @@
       "created_at": "2026-12-22T21:01:34+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -3145,70 +3210,6 @@
         "Convenient 48-tablet pack for your medicine cabinet"
       ],
       "created_at": "2026-12-16T12:01:45+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1737,
-      "asin": "B07YX4QXQ4",
-      "en_title": "Mucinex Sinus-Max Severe Congestion & Pain",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Severe congestion and pain relief",
-        "Day and night formula pack",
-        "Save with Subscribe & Save and coupons"
-      ],
-      "created_at": "2026-12-16T12:01:42+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1736,
-      "asin": "B00CJ8LHG2",
-      "en_title": "Duncan Hines Brownie Mix, Milk Chocolate or Chewy Fudge, 18 oz",
-      "category": "Kitchen",
-      "bullets": [
-        "Choose between rich Milk Chocolate or Chewy Fudge flavors",
-        "Easy to prepare for a quick homemade dessert",
-        "Save more with Subscribe & Save and the on-page coupon"
-      ],
-      "created_at": "2026-12-16T12:01:39+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1735,
-      "asin": "B0FVYBPSWY",
-      "en_title": "Queen Ultra Soft Mattress Topper Dark Gray",
-      "category": "Home",
-      "bullets": [
-        "Bamboo-derived rayon blend cover",
-        "Deep pockets fit 8 to 20 inch mattresses",
-        "Extra cushioning for added comfort"
-      ],
-      "created_at": "2026-12-16T09:01:28+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1733,
-      "asin": "B0HQ476XQT",
-      "en_title": "AI Voice Recorder with Transcription & Summarization, 64GB",
-      "category": "Tech",
-      "bullets": [
-        "Built-in 64GB of storage for all your recordings",
-        "Convenient app control for easy management",
-        "Secure magnetic housing design"
-      ],
-      "created_at": "2026-12-16T09:01:11+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
