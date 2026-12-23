@@ -1,17 +1,34 @@
 {
-  "updated_et": "2026-12-23T10:02-05:00",
+  "updated_et": "2026-12-23T13:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    1020,
     1019,
     997,
     996
   ],
   "seen": [
+    1020,
     1019,
-    997,
-    996
+    997
   ],
   "deals": [
+    {
+      "n": 2152,
+      "asin": "B0FD8MGTZR",
+      "en_title": "DOBEL Relax & Sleep Supplement - 60 Tablets",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Melatonin free formula with magnesium glycinate and ashwagandha",
+        "Contains GABA and 5-HTP for evening calm",
+        "Non-habit forming support for deep sleep"
+      ],
+      "created_at": "2026-12-23T18:01:53+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2146,
       "asin": "B0G8J5WJT6",
@@ -105,7 +122,7 @@
       "created_at": "2026-12-23T11:53:17+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -408,7 +425,7 @@
       ],
       "created_at": "2026-12-22T18:01:54+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -424,7 +441,7 @@
       ],
       "created_at": "2026-12-22T18:01:49+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -440,7 +457,7 @@
       ],
       "created_at": "2026-12-22T18:01:34+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -456,7 +473,7 @@
       ],
       "created_at": "2026-12-22T18:01:21+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -472,7 +489,7 @@
       ],
       "created_at": "2026-12-22T18:01:11+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3191,22 +3208,6 @@
         "Features a reliable liner lock and deep reversible clip"
       ],
       "created_at": "2026-12-16T18:01:39+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1753,
-      "asin": "B0FH2CW591",
-      "en_title": "Minetom 12 Pack Warm White Battery-Operated Fairy String Lights",
-      "category": "Home",
-      "bullets": [
-        "Includes 12 individual strands of warm white fairy lights",
-        "Features 8 different lighting modes for custom ambiance",
-        "Waterproof silver wire design perfect for DIY projects"
-      ],
-      "created_at": "2026-12-16T18:01:33+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
