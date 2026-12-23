@@ -1,18 +1,99 @@
 {
-  "updated_et": "2026-12-22T16:02-05:00",
+  "updated_et": "2026-12-22T19:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    997,
     996,
     973,
     945,
     944
   ],
   "seen": [
+    997,
     996,
-    973,
-    945
+    973
   ],
   "deals": [
+    {
+      "n": 2094,
+      "asin": "B0F8GRZJGR",
+      "en_title": "6-Pack Storage Organizer Containers with Lids and Handles",
+      "category": "Home",
+      "bullets": [
+        "Includes six see-through storage containers",
+        "Designed with convenient lids and handles",
+        "Qualifies for free shipping on Amazon"
+      ],
+      "created_at": "2026-12-23T00:01:56+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2093,
+      "asin": "B0H8SJ1PHT",
+      "en_title": "Bridika Waterproof Rechargeable Heated Gloves",
+      "category": "Outdoors",
+      "bullets": [
+        "Equipped with a 3000mAh rechargeable battery for lasting warmth",
+        "Features 3 adjustable heat levels to suit your comfort",
+        "Waterproof design with an anti-slip palm for a secure grip"
+      ],
+      "created_at": "2026-12-23T00:01:55+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2092,
+      "asin": "B0H361Y943",
+      "en_title": "Young Master 110 CFM Bathroom Exhaust Fan with Light",
+      "category": "Home",
+      "bullets": [
+        "Powerful 110 CFM airflow for moisture and odor control",
+        "Features a bright 1300LM light with 5CCT options",
+        "Ultra-quiet operation at only 1.0 Sones"
+      ],
+      "created_at": "2026-12-23T00:01:46+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2091,
+      "asin": "B0GMQGKH6D",
+      "en_title": "Alliwise Citrus Bergamot & Aged Garlic Extract",
+      "category": "Health & Beauty",
+      "bullets": [
+        "1160mg formula per serving",
+        "Supports heart and circulation",
+        "Odorless and fermented black garlic"
+      ],
+      "created_at": "2026-12-23T00:01:42+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2090,
+      "asin": "B0HPG3X4J5",
+      "en_title": "wepvo Mini Portable Projector with Wi-Fi and Bluetooth",
+      "category": "Tech",
+      "bullets": [
+        "Connects wirelessly via Wi-Fi and Bluetooth",
+        "Compatible with your smartphone for easy streaming",
+        "Includes a convenient remote control"
+      ],
+      "created_at": "2026-12-23T00:01:41+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2088,
       "asin": "B0FFTCJR4W",
@@ -42,7 +123,7 @@
       "created_at": "2026-12-22T21:01:32+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -58,7 +139,7 @@
       "created_at": "2026-12-22T21:01:30+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -74,7 +155,7 @@
       "created_at": "2026-12-22T21:01:28+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -90,7 +171,7 @@
       "created_at": "2026-12-22T18:01:54+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +187,7 @@
       "created_at": "2026-12-22T18:01:49+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -393,7 +474,7 @@
       ],
       "created_at": "2026-12-22T00:01:38+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -409,7 +490,7 @@
       ],
       "created_at": "2026-12-22T00:01:33+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -425,7 +506,7 @@
       ],
       "created_at": "2026-12-22T00:01:31+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -441,7 +522,7 @@
       ],
       "created_at": "2026-12-22T00:01:28+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3128,86 +3209,6 @@
         "Secure magnetic housing design"
       ],
       "created_at": "2026-12-16T09:01:11+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1726,
-      "asin": "B0H767VDNK",
-      "en_title": "Lenovo 16-inch Commuter Backpack B10",
-      "category": "Tech",
-      "bullets": [
-        "Fits laptops up to 16 inches securely",
-        "Water-resistant 30L design with 6 compartments",
-        "Includes anti-theft pocket and luggage strap"
-      ],
-      "created_at": "2026-12-16T03:01:35+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1725,
-      "asin": "B0H6X5X1HH",
-      "en_title": "wegear 100W GaN USB C Charger Block 3-Port Slim Wall Charger",
-      "category": "Tech",
-      "bullets": [
-        "Features 100W power delivery for fast charging",
-        "Equipped with 3 ports for multiple devices",
-        "Slim and foldable design for easy travel"
-      ],
-      "created_at": "2026-12-16T03:01:34+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1724,
-      "asin": "B01KQ9EPBY",
-      "en_title": "SpaghettiOs Super Mario Bros Canned Pasta with Meatballs 15.6 oz 12-Pa",
-      "category": "Kitchen",
-      "bullets": [
-        "Pack of twelve 15.6 oz cans",
-        "Features fun Super Mario Bros shapes",
-        "Includes delicious meatballs"
-      ],
-      "created_at": "2026-12-16T03:01:29+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1723,
-      "asin": "B009LJO3R2",
-      "en_title": "Campbell's Condensed Vegan Tomato Soup, 10.75 Oz Can (Pack of 4)",
-      "category": "Kitchen",
-      "bullets": [
-        "Pack of four 10.75-ounce cans",
-        "Condensed vegan tomato soup",
-        "Convenient pantry staple"
-      ],
-      "created_at": "2026-12-16T03:01:27+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1721,
-      "asin": "B0H2L1X7VY",
-      "en_title": "SeasonBliss 36-Inch White Faux Fur Christmas Tree Skirt",
-      "category": "Home",
-      "bullets": [
-        "Perfect for small Christmas trees between 4 and 7.5 feet tall.",
-        "Elegant white faux fur design featuring delicate snowflake details.",
-        "Provides beautiful, decorative coverage for your tree stand."
-      ],
-      "created_at": "2026-12-16T00:01:34+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
