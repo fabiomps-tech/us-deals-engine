@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-22T21:58-05:00",
+  "updated_et": "2026-12-22T22:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1019,
@@ -491,7 +491,7 @@
       ],
       "created_at": "2026-12-22T03:01:35+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -507,7 +507,7 @@
       ],
       "created_at": "2026-12-22T03:01:32+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -523,7 +523,7 @@
       ],
       "created_at": "2026-12-22T03:01:31+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
