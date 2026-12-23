@@ -1,13 +1,12 @@
 {
-  "updated_et": "2026-12-22T22:02-05:00",
+  "updated_et": "2026-12-23T01:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1019,
     997,
     996,
     973,
-    945,
-    944
+    945
   ],
   "seen": [
     1019,
@@ -15,6 +14,22 @@
     996
   ],
   "deals": [
+    {
+      "n": 2118,
+      "asin": "B0CBPNWCVS",
+      "en_title": "Logitech MK540 Advanced Wireless Keyboard and Mouse Combo",
+      "category": "Tech",
+      "bullets": [
+        "Full-size keyboard with quiet keys and number pad",
+        "Includes a comfortable integrated palm rest",
+        "Comes with a full-size ambidextrous mouse"
+      ],
+      "created_at": "2026-12-23T06:01:51+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2105,
       "asin": "B0F8Q5DSJ9",
@@ -108,7 +123,7 @@
       "created_at": "2026-12-23T00:01:55+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -379,7 +394,7 @@
       ],
       "created_at": "2026-12-22T06:01:44+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -395,7 +410,7 @@
       ],
       "created_at": "2026-12-22T06:01:42+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -411,7 +426,7 @@
       ],
       "created_at": "2026-12-22T06:01:42+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -427,7 +442,7 @@
       ],
       "created_at": "2026-12-22T06:01:33+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -443,7 +458,7 @@
       ],
       "created_at": "2026-12-22T06:01:33+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -459,7 +474,7 @@
       ],
       "created_at": "2026-12-22T06:01:31+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -475,7 +490,7 @@
       ],
       "created_at": "2026-12-22T06:01:14+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3194,22 +3209,6 @@
         "Adjustable shelves for custom organization"
       ],
       "created_at": "2026-12-16T15:01:11+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1738,
-      "asin": "B0F2JM2ZQS",
-      "en_title": "Mucinex DM 12Hr Max Strength Chest Congestion & Cough Medicine, 48 Tab",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Provides 12-hour relief for chest congestion and cough",
-        "Max strength formula for effective symptom management",
-        "Convenient 48-tablet pack for your medicine cabinet"
-      ],
-      "created_at": "2026-12-16T12:01:45+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
