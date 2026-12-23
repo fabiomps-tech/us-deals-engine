@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-23T13:02-05:00",
+  "updated_et": "2026-12-23T16:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1020,
@@ -14,6 +14,150 @@
   ],
   "deals": [
     {
+      "n": 2164,
+      "asin": "B0CMFH83QM",
+      "en_title": "Hello Kitty Pave Crystal Pendant Necklace",
+      "category": "Fashion",
+      "bullets": [
+        "Official Sanrio licensed product",
+        "Features sparkling pave crystals",
+        "Classic Hello Kitty pendant design"
+      ],
+      "created_at": "2026-12-23T21:01:39+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2165,
+      "asin": "B0FMK9RZH1",
+      "en_title": "Arboleaf Digital Smart Scale with 14 Metrics",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Measures body weight, fat, and muscle mass",
+        "Tracks 14 essential health metrics in app",
+        "High-precision digital bathroom scale with BIA"
+      ],
+      "created_at": "2026-12-23T21:01:39+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2163,
+      "asin": "B0FNMR1R97",
+      "en_title": "YOUNG MASTER 48-inch Large Inflatable Snow Tube",
+      "category": "Outdoors",
+      "bullets": [
+        "Large 48-inch size perfect for both kids and adults",
+        "Built with durable, wear-resistant material",
+        "Includes reinforced handles and a detachable tow strap"
+      ],
+      "created_at": "2026-12-23T21:01:38+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2161,
+      "asin": "B0GH5BPMMZ",
+      "en_title": "Thick Soft Baby Play Mat",
+      "category": "Toys & Games",
+      "bullets": [
+        "Generous 71 by 59 inch size for plenty of play space",
+        "Thick foam padding for a soft and comfortable floor",
+        "Great for tummy time and compatible with playpens"
+      ],
+      "created_at": "2026-12-23T21:01:33+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2159,
+      "asin": "B0DX793MV8",
+      "en_title": "Nuzzle Pillow Standard Adjustable Neck Pillow",
+      "category": "Home",
+      "bullets": [
+        "Adjustable design for personalized support",
+        "Soft, luxury hotel-quality comfort",
+        "Designed for neck and head alignment"
+      ],
+      "created_at": "2026-12-23T21:01:29+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2160,
+      "asin": "B0F6CBPWVY",
+      "en_title": "ColorfulLaVie Wooden Bird House w/ Copper Guard",
+      "category": "Outdoors",
+      "bullets": [
+        "Fully assembled wooden bird house",
+        "Features a protective copper guard",
+        "Includes a convenient front door opening"
+      ],
+      "created_at": "2026-12-23T21:01:29+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2158,
+      "asin": "B0HJ4BZQ92",
+      "en_title": "Lomesion 3-in-1 Jar, Bottle, and Can Tab Opener",
+      "category": "Kitchen",
+      "bullets": [
+        "Opens jars, bottles, and pop-top cans with ease",
+        "Ergonomic design helps those with weak hands",
+        "Multi-purpose tool saves space in your kitchen drawer"
+      ],
+      "created_at": "2026-12-23T21:01:26+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 2157,
+      "asin": "B0HR4MK67F",
+      "en_title": "Ekouaer Women's Short Sleeve Business Casual Tunic",
+      "category": "Fashion",
+      "bullets": [
+        "Versatile business casual design",
+        "Comfortable short sleeve fit",
+        "Perfect for lounging or work"
+      ],
+      "created_at": "2026-12-23T21:01:16+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 2155,
+      "asin": "B0H2586W49",
+      "en_title": "GRACE KARIN Women's Floral V-Neck Long Sleeve Maxi Dress",
+      "category": "Fashion",
+      "bullets": [
+        "Floral V-neck long sleeve design",
+        "Great option for fall or as a wedding guest dress",
+        "Free shipping available"
+      ],
+      "created_at": "2026-12-23T21:01:08+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
+    {
       "n": 2152,
       "asin": "B0FD8MGTZR",
       "en_title": "DOBEL Relax & Sleep Supplement - 60 Tablets",
@@ -26,7 +170,7 @@
       "created_at": "2026-12-23T18:01:53+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -42,7 +186,7 @@
       "created_at": "2026-12-23T15:02:03+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -58,7 +202,7 @@
       "created_at": "2026-12-23T15:02:03+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -74,7 +218,7 @@
       "created_at": "2026-12-23T15:02:03+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -90,7 +234,7 @@
       "created_at": "2026-12-23T15:01:57+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +250,7 @@
       "created_at": "2026-12-23T15:01:57+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -361,7 +505,7 @@
       ],
       "created_at": "2026-12-22T21:01:34+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -377,7 +521,7 @@
       ],
       "created_at": "2026-12-22T21:01:32+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -393,7 +537,7 @@
       ],
       "created_at": "2026-12-22T21:01:30+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -409,7 +553,7 @@
       ],
       "created_at": "2026-12-22T21:01:28+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3064,150 +3208,6 @@
         "Plugin design, not cordless for steady power"
       ],
       "created_at": "2026-12-17T00:01:38+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1764,
-      "asin": "B0GS9C74W6",
-      "en_title": "Starbucks by Nespresso Vertuo Peppermint Mocha 30-Ct",
-      "category": "Kitchen",
-      "bullets": [
-        "30-count pack of Peppermint Mocha coffee pods",
-        "Made for Nespresso Vertuo machines",
-        "Extra savings available with coupons and Subscribe & Save"
-      ],
-      "created_at": "2026-12-17T00:01:12+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1761,
-      "asin": "B00JUM3XM6",
-      "en_title": "Hanes Men's Pullover EcoSmart Hooded Sweatshirt",
-      "category": "Fashion",
-      "bullets": [
-        "Made with EcoSmart fleece for cozy warmth",
-        "Classic pullover hooded sweatshirt design",
-        "Comfortable everyday wear for men"
-      ],
-      "created_at": "2026-12-16T21:01:38+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1762,
-      "asin": "B07VH667FV",
-      "en_title": "ARM & HAMMER Plus OxiClean Odor Blasters Detergent Paks, 42 Ct",
-      "category": "Home",
-      "bullets": [
-        "Fights tough odors and stains",
-        "Convenient 42 count detergent paks",
-        "Eligible for Subscribe and Save discounts"
-      ],
-      "created_at": "2026-12-16T21:01:38+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1760,
-      "asin": "B0CVM9YJS5",
-      "en_title": "Persil Original Ultra Pacs Laundry Detergent, 100 Count",
-      "category": "Home",
-      "bullets": [
-        "Powerful stain-fighting formula",
-        "Convenient pre-measured pacs",
-        "Suitable for all washing machines"
-      ],
-      "created_at": "2026-12-16T21:01:37+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1759,
-      "asin": "B0GJ6W7X9B",
-      "en_title": "Finish Ultimate Quantum Dishwasher Pods 47ct",
-      "category": "Kitchen",
-      "bullets": [
-        "Fresh scent dishwasher detergent pods",
-        "Contains 47 counts per pack",
-        "Eligible for Subscribe and Save and page coupon"
-      ],
-      "created_at": "2026-12-16T21:01:36+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1757,
-      "asin": "B07PK2F4R2",
-      "en_title": "Cincom Corded Electric Air Compression Leg Massager Pair",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Targets both calf and foot areas for soothing relief",
-        "Includes two extensions for a customizable fit",
-        "Easy-to-use corded design for consistent power"
-      ],
-      "created_at": "2026-12-16T21:01:20+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1756,
-      "asin": "B00LHSAARW",
-      "en_title": "Rayovac AA Batteries 60-Count Pack",
-      "category": "Tech",
-      "bullets": [
-        "60-count pack of AA batteries",
-        "Eligible for Subscribe and Save",
-        "Clip the available coupon for extra savings"
-      ],
-      "created_at": "2026-12-16T21:01:09+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1755,
-      "asin": "B0H4JJC2S9",
-      "en_title": "Lyeasw Durable Resin Garden Dragonfly Statue with Glowing Wings",
-      "category": "Outdoors",
-      "bullets": [
-        "Durable resin construction built for outdoor weather",
-        "Beautiful colorful wings that feature a glowing design",
-        "Perfect decorative accent for yards, patios, and flower beds"
-      ],
-      "created_at": "2026-12-16T18:01:50+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1754,
-      "asin": "B0FLP9VB8K",
-      "en_title": "KEXMO Folding Pocket Knife with D2 Steel Blade and G10 Handle",
-      "category": "Outdoors",
-      "bullets": [
-        "Durable 3.46 inch D2 steel blade with 58-60HRC hardness",
-        "Non-slip ergonomic textured G10 handle for a secure grip",
-        "Features a reliable liner lock and deep reversible clip"
-      ],
-      "created_at": "2026-12-16T18:01:39+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
