@@ -1,11 +1,10 @@
 {
-  "updated_et": "2026-12-23T07:02-05:00",
+  "updated_et": "2026-12-23T10:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1019,
     997,
-    996,
-    973
+    996
   ],
   "seen": [
     1019,
@@ -13,6 +12,86 @@
     996
   ],
   "deals": [
+    {
+      "n": 2146,
+      "asin": "B0G8J5WJT6",
+      "en_title": "Cottagecore Floral Chiffon Midi Dress",
+      "category": "Fashion",
+      "bullets": [
+        "Chiffon fabric with a square neck and smocked bodice",
+        "Features convenient side pockets",
+        "Ideal for daily wear, Easter, or a tea party"
+      ],
+      "created_at": "2026-12-23T15:02:03+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2147,
+      "asin": "B0HPX7HQ1R",
+      "en_title": "Scarlet Darkness Women's Halter Corset Mini Dress",
+      "category": "Fashion",
+      "bullets": [
+        "Features a flattering V-neck with a stylish layered ruffle hem.",
+        "Convenient side pockets for your essentials.",
+        "Adjustable lacing and smocked back for a perfect fit."
+      ],
+      "created_at": "2026-12-23T15:02:03+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2148,
+      "asin": "B0F8Q65NRD",
+      "en_title": "4-in-1 Multi Charging Cable 2-Pack",
+      "category": "Tech",
+      "bullets": [
+        "Versatile 4-in-1 design with USB-C, Lightning, and Micro USB",
+        "Generous 5FT length for comfortable use anywhere",
+        "Perfect for charging multiple devices at home, office, or on the go"
+      ],
+      "created_at": "2026-12-23T15:02:03+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2144,
+      "asin": "B0G52MJ3C2",
+      "en_title": "Scarlet Darkness Smocked Floral Sundress",
+      "category": "Fashion",
+      "bullets": [
+        "Smocked bodice with sweetheart neckline",
+        "Features convenient pockets and dual ruffle hem",
+        "Includes adjustable straps for a custom fit"
+      ],
+      "created_at": "2026-12-23T15:01:57+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2145,
+      "asin": "B0C7D49YWV",
+      "en_title": "Hello Kitty Passport Cover (Official Sanrio License)",
+      "category": "Fashion",
+      "bullets": [
+        "Officially licensed Sanrio Hello Kitty design",
+        "Stylish way to protect your travel documents",
+        "Perfect accessory for any Sanrio fan"
+      ],
+      "created_at": "2026-12-23T15:01:57+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2132,
       "asin": "B015Z9JKTW",
@@ -42,7 +121,7 @@
       "created_at": "2026-12-23T11:53:12+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -58,7 +137,7 @@
       "created_at": "2026-12-23T11:53:12+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -74,7 +153,7 @@
       "created_at": "2026-12-23T11:53:10+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -90,7 +169,7 @@
       "created_at": "2026-12-23T11:52:42+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +185,7 @@
       "created_at": "2026-12-23T06:01:51+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -409,7 +488,7 @@
       ],
       "created_at": "2026-12-22T15:01:53+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -425,7 +504,7 @@
       ],
       "created_at": "2026-12-22T15:01:52+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3134,80 +3213,32 @@
       "gift": true
     },
     {
-      "n": 1752,
-      "asin": "B0FWF7RZB2",
-      "en_title": "LEGO Ideas Italian Riviera Puzzle, 1000 Pieces",
-      "category": "Toys & Games",
+      "n": 1045,
+      "asin": "B0GQSGMZRX",
+      "en_title": "Solati All-Metal Cordless Beard Trimmer & Hair Clipper",
+      "category": "Health & Beauty",
       "bullets": [
-        "Features a beautiful Italian Riviera coastal scene",
-        "Contains 1000 high-quality puzzle pieces",
-        "Finished size measures 26.75 by 19.75 inches"
+        "Features a durable all-metal body and smart LED display",
+        "Convenient Type-C rechargeable design for easy power-ups",
+        "Includes 4 guide combs for versatile grooming options"
       ],
-      "created_at": "2026-12-16T15:01:38+00:00",
+      "created_at": "2026-12-07T13:44:28+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
       "gift": true
     },
     {
-      "n": 1751,
-      "asin": "B0GXDDMXNF",
-      "en_title": "GRAPENT High Waisted Cuffed Ripped Denim Jean Shorts",
-      "category": "Fashion",
+      "n": 1043,
+      "asin": "B0HD6T8XP8",
+      "en_title": "Rechargeable Magnetic Hand Warmers 2-Pack",
+      "category": "Outdoors",
       "bullets": [
-        "High-waisted fit with a 4-inch inseam",
-        "Trendy cuffed hem and ripped details",
-        "Stretchy casual denim material"
+        "Magnetic 2-pack design with 3 adjustable heat levels",
+        "Clear digital screen display with 6000mAh battery life",
+        "Portable pocket heaters perfect for camping and outdoor gifts"
       ],
-      "created_at": "2026-12-16T15:01:37+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1749,
-      "asin": "B0FZT17LVC",
-      "en_title": "Vetinee Women's High Waisted Wide Leg Leopard Print Barrel Jeans",
-      "category": "Fashion",
-      "bullets": [
-        "Trendy wide-leg silhouette with a bold leopard print pattern",
-        "Comfortable high-waisted fit with an adjustable drawstring",
-        "Made with stretchy denim fabric for all-day comfort"
-      ],
-      "created_at": "2026-12-16T15:01:35+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1748,
-      "asin": "B0G5B77ZJQ",
-      "en_title": "Mattel Marvel Avengers: Doomsday Doctor Doom 12-Inch Feature Plush",
-      "category": "Toys & Games",
-      "bullets": [
-        "Features authentic lights and sounds",
-        "Soft plush body with detailed vinyl head",
-        "Large 12-inch stylized collectible design"
-      ],
-      "created_at": "2026-12-16T15:01:34+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1747,
-      "asin": "B0GYPT4LX7",
-      "en_title": "Mens Ratchet Leather Belt 2-Pack with Adjustable Slide Buckle",
-      "category": "Fashion",
-      "bullets": [
-        "Precision fit with 1/5-inch micro-adjustments",
-        "Convenient easy one-hand operation",
-        "Comes in a convenient 2-pack set"
-      ],
-      "created_at": "2026-12-16T15:01:33+00:00",
+      "created_at": "2026-12-07T13:44:26+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
@@ -3720,6 +3751,22 @@
         "Designed for kids ages 4 and up"
       ],
       "created_at": "2026-11-29T17:54:49+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1020,
+      "asin": "B0015UWVKQ",
+      "en_title": "Powerbuilt 1/2-inch Drive Axle Nut Socket, 36mm",
+      "category": "Tools",
+      "bullets": [
+        "1/2-inch drive 36mm 6 point extra deep axle nut socket",
+        "Great deal on Amazon right now",
+        "Free shipping with Prime or on orders of $35 or more"
+      ],
+      "created_at": "2026-12-07T02:40:10+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
