@@ -1,12 +1,11 @@
 {
-  "updated_et": "2026-12-23T04:02-05:00",
+  "updated_et": "2026-12-23T06:53-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1019,
     997,
     996,
-    973,
-    945
+    973
   ],
   "seen": [
     1019,
@@ -14,6 +13,86 @@
     996
   ],
   "deals": [
+    {
+      "n": 2132,
+      "asin": "B015Z9JKTW",
+      "en_title": "Bedtime Originals Sasha Plush Bunny",
+      "category": "Toys & Games",
+      "bullets": [
+        "Measures approximately 13 inches tall",
+        "Made from 100 percent polyester",
+        "Machine washable for easy cleaning"
+      ],
+      "created_at": "2026-12-23T11:53:17+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2129,
+      "asin": "B09FY2P6MY",
+      "en_title": "96FT Outdoor RGB Color Changing String Lights",
+      "category": "Outdoors",
+      "bullets": [
+        "96 feet of outdoor string lights with vibrant RGB colors",
+        "IP65 waterproof rating designed for outdoor use",
+        "Includes voice control and a remote for easy lighting adjustments"
+      ],
+      "created_at": "2026-12-23T11:53:12+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2130,
+      "asin": "B0GX1VWYGV",
+      "en_title": "GKBK Women's 3/4 Sleeve Ribbed Knit Scoop Neck Top",
+      "category": "Fashion",
+      "bullets": [
+        "Features a classic scoop neckline",
+        "Soft ribbed knit fabric with slim fit",
+        "Easy to pair with jeans or workwear"
+      ],
+      "created_at": "2026-12-23T11:53:12+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2128,
+      "asin": "B0DJ19M6KK",
+      "en_title": "LEGO Star Wars Brick-Built Star Wars Logo 75407",
+      "category": "Toys & Games",
+      "bullets": [
+        "Features the iconic brick-built Star Wars logo design",
+        "Available to shop at major retailers like Best Buy and Walmart",
+        "Fun collectible building set for fans of the franchise"
+      ],
+      "created_at": "2026-12-23T11:53:10+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2124,
+      "asin": "B0B784W8TK",
+      "en_title": "Nintendo Animal Crossing Kids Insulated Lunch Box",
+      "category": "Toys & Games",
+      "bullets": [
+        "Features fun Nintendo Animal Crossing design",
+        "Insulated interior helps keep food fresh",
+        "Great lunch box for kids on the go"
+      ],
+      "created_at": "2026-12-23T11:52:42+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2118,
       "asin": "B0CBPNWCVS",
@@ -43,7 +122,7 @@
       "created_at": "2026-12-23T02:58:16+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -59,7 +138,7 @@
       "created_at": "2026-12-23T02:58:14+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -75,7 +154,7 @@
       "created_at": "2026-12-23T02:58:05+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -91,7 +170,7 @@
       "created_at": "2026-12-23T02:57:45+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -107,7 +186,7 @@
       "created_at": "2026-12-23T00:01:56+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -3129,86 +3208,6 @@
         "Comes in a convenient 2-pack set"
       ],
       "created_at": "2026-12-16T15:01:33+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1742,
-      "asin": "B0DNMM94QV",
-      "en_title": "Leafigure 2-Pack Biker Shorts with Pockets",
-      "category": "Fashion",
-      "bullets": [
-        "Convenient side pockets for your essentials",
-        "Comfortable 6-inch inseam length",
-        "Soft, stretchy polyester blend fabric"
-      ],
-      "created_at": "2026-12-16T15:01:31+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1744,
-      "asin": "B0H82V9S8S",
-      "en_title": "CADITEX Women's Tummy Control Leggings",
-      "category": "Fashion",
-      "bullets": [
-        "Buttery soft fabric for all-day comfort",
-        "4-way stretch material moves with you",
-        "High-waist design for tummy control"
-      ],
-      "created_at": "2026-12-16T15:01:31+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1746,
-      "asin": "B0FKSV82KZ",
-      "en_title": "Fleece Lined Joggers with Pockets",
-      "category": "Fashion",
-      "bullets": [
-        "High-density fleece lining for warmth",
-        "Convenient pockets for your essentials",
-        "Available with a special 40 percent discount code"
-      ],
-      "created_at": "2026-12-16T15:01:31+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1741,
-      "asin": "B0H6RR7946",
-      "en_title": "12-Pack Borosilicate Glass Meal Prep Containers with Snap Lock Lids",
-      "category": "Kitchen",
-      "bullets": [
-        "Durable borosilicate glass handles extreme temperature changes",
-        "Leak-proof snap lock lids keep your food fresh and secure",
-        "BPA-free construction for healthy and safe meal storage"
-      ],
-      "created_at": "2026-12-16T15:01:29+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1740,
-      "asin": "B0030BEPPW",
-      "en_title": "Honey-Can-Do 5-Tier Adjustable Chrome Shelving Unit",
-      "category": "Home",
-      "bullets": [
-        "Heavy-duty storage for tools and bins",
-        "Spacious 36x72x14 inch dimensions",
-        "Adjustable shelves for custom organization"
-      ],
-      "created_at": "2026-12-16T15:01:11+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
