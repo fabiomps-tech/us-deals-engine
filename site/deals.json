@@ -1,18 +1,115 @@
 {
-  "updated_et": "2026-12-23T16:02-05:00",
+  "updated_et": "2026-12-23T18:54-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    1043,
     1020,
     1019,
     997,
     996
   ],
   "seen": [
+    1043,
     1020,
-    1019,
-    997
+    1019
   ],
   "deals": [
+    {
+      "n": 2173,
+      "asin": "B0FLDC7CYF",
+      "en_title": "Homemate 36x27 Orthopedic Pet Bed with Toy",
+      "category": "Pets",
+      "bullets": [
+        "Generous 36-inch by 27-inch orthopedic pet bed size",
+        "Comes with a bonus toy for your pet",
+        "Features a removable washable cover and non-slip bottom"
+      ],
+      "created_at": "2026-12-23T23:53:36+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2172,
+      "asin": "B0HGRB77NQ",
+      "en_title": "KEXIN 128GB Micro SD Card A2 V30 U3 with SD Adapter",
+      "category": "Tech",
+      "bullets": [
+        "Delivers read speeds up to 160MB/s for fast file transfers",
+        "Supports 4K UHD and Full HD video recording and playback",
+        "Includes an SD adapter and works with Android phones and tablets"
+      ],
+      "created_at": "2026-12-23T23:53:35+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2171,
+      "asin": "B0DDTJZ85D",
+      "en_title": "Personalized 3-Pack 18-Inch Christmas Stockings",
+      "category": "Home",
+      "bullets": [
+        "Includes a convenient 3-pack of large classic stockings",
+        "Features built-in hanging loops for easy display",
+        "Spacious design measuring over 16 inches long for treats and candy"
+      ],
+      "created_at": "2026-12-23T23:53:34+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2169,
+      "asin": "B074H7L85Y",
+      "en_title": "365 Organic Original Soymilk 32 oz",
+      "category": "Kitchen",
+      "bullets": [
+        "Made with organic soybeans",
+        "Convenient 32 fluid ounce size",
+        "Save more with Subscribe and Save or bulk offers"
+      ],
+      "created_at": "2026-12-23T23:53:33+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2166,
+      "asin": "B01FBW3UNA",
+      "en_title": "Progresso Classic Chicken Broth 32-Oz",
+      "category": "Kitchen",
+      "bullets": [
+        "32-ounce carton of classic chicken broth",
+        "Great for soups and favorite recipes",
+        "Convenient pantry staple for cooking"
+      ],
+      "created_at": "2026-12-23T23:53:13+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2167,
+      "asin": "B0DHLHBGSF",
+      "en_title": "LEGO Art LOVE Building Set (31214)",
+      "category": "Toys & Games",
+      "bullets": [
+        "791-piece creative building set",
+        "Stylish home décor piece",
+        "Perfect gift idea for couples"
+      ],
+      "created_at": "2026-12-23T23:53:13+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2164,
       "asin": "B0CMFH83QM",
@@ -26,7 +123,7 @@
       "created_at": "2026-12-23T21:01:39+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -42,7 +139,7 @@
       "created_at": "2026-12-23T21:01:39+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -58,7 +155,7 @@
       "created_at": "2026-12-23T21:01:38+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -74,7 +171,7 @@
       "created_at": "2026-12-23T21:01:33+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -90,7 +187,7 @@
       "created_at": "2026-12-23T21:01:29+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +203,7 @@
       "created_at": "2026-12-23T21:01:29+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -3112,102 +3209,6 @@
         "Made with soft bamboo material for comfort"
       ],
       "created_at": "2026-12-17T03:01:29+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1769,
-      "asin": "B08DK9PG4Z",
-      "en_title": "Melissa & Doug Vroom & Zoom Interactive Wooden Dashboard",
-      "category": "Toys & Games",
-      "bullets": [
-        "Interactive wooden steering wheel toy",
-        "Features a realistic dashboard design",
-        "Great for racing car role play"
-      ],
-      "created_at": "2026-12-17T03:01:26+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1770,
-      "asin": "B0H7RHDZ7B",
-      "en_title": "EGO Power+ 21-Inch Single-Stage Snow Blower",
-      "category": "Outdoors",
-      "bullets": [
-        "Peak Power technology handles tough winter conditions",
-        "Includes two 4Ah batteries and a 320W charger",
-        "Convenient single-stage cordless snow blowing"
-      ],
-      "created_at": "2026-12-17T03:01:26+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1768,
-      "asin": "B0FN6NKZGT",
-      "en_title": "Keurig My K-Cup Universal Reusable Coffee Filter",
-      "category": "Kitchen",
-      "bullets": [
-        "Designed and approved by Keurig",
-        "Brew your favorite ground coffee",
-        "Compatible with select Keurig brewers"
-      ],
-      "created_at": "2026-12-17T03:01:24+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1767,
-      "asin": "B0DX6RVJF7",
-      "en_title": "NULLTONEX Thermal Shipping Label Printer 4x6 Bluetooth",
-      "category": "Office",
-      "bullets": [
-        "Uses direct thermal technology with no ink or toner needed",
-        "Delivers crisp 203 DPI resolution for clear labels",
-        "Wireless Bluetooth printing compatible with major platforms"
-      ],
-      "created_at": "2026-12-17T03:01:19+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1766,
-      "asin": "B08K63PQGB",
-      "en_title": "3-Pk 17-Oz Fusion Select Popping Boba Pearls",
-      "category": "Kitchen",
-      "bullets": [
-        "Includes strawberry, mango, and passion fruit flavors",
-        "Comes in a convenient 3-pack of 17-ounce containers",
-        "Fun addition to your favorite drinks and desserts"
-      ],
-      "created_at": "2026-12-17T03:00:53+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1765,
-      "asin": "B01BZOKLOO",
-      "en_title": "Nekteck Shiatsu Neck Massager with Heat",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Shiatsu kneading massage for neck, back, and shoulders",
-        "Includes soothing heat function for pain relief",
-        "Plugin design, not cordless for steady power"
-      ],
-      "created_at": "2026-12-17T00:01:38+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
