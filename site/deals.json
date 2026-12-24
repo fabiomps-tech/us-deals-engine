@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-24T01:01-05:00",
+  "updated_et": "2026-12-24T04:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1045,
@@ -14,6 +14,38 @@
     1020
   ],
   "deals": [
+    {
+      "n": 2192,
+      "asin": "B06XH2ZDTM",
+      "en_title": "Bonsai Tree Kit for Beginners - 4 Species Starter Kit",
+      "category": "Home",
+      "bullets": [
+        "Complete 4 species starter kit for beginners and plant lovers",
+        "Everything you need to grow your own bonsai at home",
+        "Makes a thoughtful and unique gift for nature enthusiasts"
+      ],
+      "created_at": "2026-12-24T09:01:47+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2191,
+      "asin": "B0GGGLZYSS",
+      "en_title": "UGREEN 45W 6-in-1 Universal Travel Adapter",
+      "category": "Tech",
+      "bullets": [
+        "Features 2 USB-C ports, 2 USB-A ports, and 2 AC outlets",
+        "Compact 45W GaN design for fast charging on the go",
+        "Universal travel adapter for international use"
+      ],
+      "created_at": "2026-12-24T09:01:34+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2190,
       "asin": "B0GYJZWB81",
@@ -91,7 +123,7 @@
       "created_at": "2026-12-24T03:01:34+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -107,7 +139,7 @@
       "created_at": "2026-12-24T03:01:12+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -3177,38 +3209,6 @@
         "Includes a clear shield and is fully washable"
       ],
       "created_at": "2026-12-17T15:01:23+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1796,
-      "asin": "B0G3X52YGH",
-      "en_title": "Cordless Automatic Curling Iron",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Beginner-friendly automatic rotation",
-        "Safe anti-scald design with adjustable temperature",
-        "Rechargeable and dual-voltage for travel"
-      ],
-      "created_at": "2026-12-17T15:01:21+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1794,
-      "asin": "B0CMHLZZGT",
-      "en_title": "Trakiom Universal Tripod Clamp Rest Head for Monopods",
-      "category": "Tech",
-      "bullets": [
-        "Compatible with both 1/4\" and 3/8\" screw holes",
-        "Lightweight construction for easy carrying",
-        "Versatile saddle mount for outdoor photography"
-      ],
-      "created_at": "2026-12-17T15:01:20+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
