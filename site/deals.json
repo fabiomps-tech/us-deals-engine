@@ -1,11 +1,10 @@
 {
-  "updated_et": "2026-12-24T07:02-05:00",
+  "updated_et": "2026-12-24T10:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1045,
     1043,
-    1020,
-    1019
+    1020
   ],
   "seen": [
     1045,
@@ -13,6 +12,86 @@
     1020
   ],
   "deals": [
+    {
+      "n": 2207,
+      "asin": "B0FKBDVQJ8",
+      "en_title": "Walifrey Plus Size Fleece Lined Leggings",
+      "category": "Fashion",
+      "bullets": [
+        "Warm thermal lining for cold weather",
+        "Designed for all-day cozy comfort",
+        "Plus size fit for women"
+      ],
+      "created_at": "2026-12-24T15:02:14+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2206,
+      "asin": "B0H86XW8QS",
+      "en_title": "Rectangle Arc Frame Reading Glasses with Spring Hinges",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Rectangle arc frame design suitable for men and women",
+        "Equipped with comfortable spring hinges",
+        "Great for reading books, watching TV, and using mobile phones"
+      ],
+      "created_at": "2026-12-24T15:02:09+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2204,
+      "asin": "B0GHPL91VF",
+      "en_title": "180 Loads Laundry Sheets Detergent",
+      "category": "Home",
+      "bullets": [
+        "Provides 180 loads of laundry cleaning power",
+        "Convenient sheet form of laundry detergent",
+        "Easy to use for everyday laundry loads"
+      ],
+      "created_at": "2026-12-24T15:01:59+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2202,
+      "asin": "B0H1L71ZJ8",
+      "en_title": "Men's Heated Vest with 16000mAh Battery and 15 Heating Zones",
+      "category": "Fashion",
+      "bullets": [
+        "15 heating zones with 3 adjustable levels",
+        "Includes a 16000mAh battery for up to 12h runtime",
+        "Convenient machine washable design for outdoor use"
+      ],
+      "created_at": "2026-12-24T15:01:53+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2201,
+      "asin": "B0F1N75Q79",
+      "en_title": "Scarlet Darkness Ruched Bust Corset Mini Dress with Pockets",
+      "category": "Fashion",
+      "bullets": [
+        "Features a flattering ruched bust and tie square neck",
+        "Includes convenient pockets and an adjustable strap design",
+        "Comfortable smocked back with a layered A-line hem"
+      ],
+      "created_at": "2026-12-24T15:01:34+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2195,
       "asin": "B0FS1WQ9WW",
@@ -42,7 +121,7 @@
       "created_at": "2026-12-24T12:01:51+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -58,7 +137,7 @@
       "created_at": "2026-12-24T12:01:51+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -74,7 +153,7 @@
       "created_at": "2026-12-24T12:01:51+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -90,7 +169,7 @@
       "created_at": "2026-12-24T09:01:47+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +185,7 @@
       "created_at": "2026-12-24T09:01:34+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -489,7 +568,7 @@
       ],
       "created_at": "2026-12-23T15:02:03+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -505,7 +584,7 @@
       ],
       "created_at": "2026-12-23T15:02:03+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -521,7 +600,7 @@
       ],
       "created_at": "2026-12-23T15:02:03+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -537,7 +616,7 @@
       ],
       "created_at": "2026-12-23T15:01:57+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -553,7 +632,7 @@
       ],
       "created_at": "2026-12-23T15:01:57+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3134,86 +3213,6 @@
       "gift": true
     },
     {
-      "n": 1805,
-      "asin": "B0HJB42Q2X",
-      "en_title": "STANLEY IceFlow 2.0 Flip Straw Tumbler, 30 oz, Rouge Bows",
-      "category": "Kitchen",
-      "bullets": [
-        "Convenient flip straw design for easy hydration on the go",
-        "Generous 30 oz capacity keeps your favorite drinks cold",
-        "Features a stylish Rouge Bows pattern for a unique look"
-      ],
-      "created_at": "2026-12-17T18:01:29+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1806,
-      "asin": "B000SHMQW0",
-      "en_title": "illy Intenso Ground Espresso Coffee, Bold Roast, 8.8 Oz",
-      "category": "Kitchen",
-      "bullets": [
-        "Intense, robust and full flavored bold roast espresso",
-        "Features delightful notes of deep cocoa",
-        "Made with 100% Arabica coffee and no preservatives"
-      ],
-      "created_at": "2026-12-17T18:01:29+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1807,
-      "asin": "B00JG92XW4",
-      "en_title": "Wilson Championship Extra Duty Tennis Balls, 4-Pack",
-      "category": "Outdoors",
-      "bullets": [
-        "Durable extra duty felt for long-lasting performance",
-        "Designed for high-quality play on all court surfaces",
-        "Convenient four-pack ensures you have plenty of fresh balls"
-      ],
-      "created_at": "2026-12-17T18:01:29+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1808,
-      "asin": "B0GWFGGLGR",
-      "en_title": "Black Flag Flea and Tick Killer Yard Treatment, 32 Oz, 3 Pack",
-      "category": "Outdoors",
-      "bullets": [
-        "Flea and tick killer concentrate yard treatment",
-        "Comes in a convenient 3 pack",
-        "Each bottle contains 32 ounces"
-      ],
-      "created_at": "2026-12-17T18:01:29+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1803,
-      "asin": "B0GGRV8KP2",
-      "en_title": "Bluvol SonicDry H10 Apex Travel Hair Dryer",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Ultra-lightweight design weighing only 0.74lb",
-        "Quiet 56dB operation with powerful 10,000 RPM motor",
-        "Advanced Ionic AquaGlow and LightFlow technology"
-      ],
-      "created_at": "2026-12-17T18:01:27+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
       "n": 1045,
       "asin": "B0GQSGMZRX",
       "en_title": "Solati All-Metal Cordless Beard Trimmer & Hair Clipper",
@@ -3222,6 +3221,54 @@
         "Features a durable all-metal body and smart LED display",
         "Convenient Type-C rechargeable design for easy power-ups",
         "Includes 4 guide combs for versatile grooming options"
+      ],
+      "created_at": "2026-12-07T13:44:28+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1046,
+      "asin": "B0GQXJNFY7",
+      "en_title": "Vitamin D3 K2 Supplement 10000 IU + K2 MK7 120ct",
+      "category": "Health & Beauty",
+      "bullets": [
+        "10000 IU Vitamin D3 with K2 MK7 200mcg",
+        "Formulated with coconut oil",
+        "Contains 120 count per bottle"
+      ],
+      "created_at": "2026-12-07T13:44:28+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1047,
+      "asin": "B0H7HTT475",
+      "en_title": "Soft Chenille Non Slip Stair Treads 12-Pack",
+      "category": "Home",
+      "bullets": [
+        "Made with soft chenille material",
+        "Designed for wooden steps",
+        "Non-slip design for safety"
+      ],
+      "created_at": "2026-12-07T13:44:28+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1048,
+      "asin": "B0HCZDPJMF",
+      "en_title": "Stelle Women's Fleece Lined Wide Leg Sweatpants",
+      "category": "Fashion",
+      "bullets": [
+        "Cozy fleece-lined interior",
+        "Convenient side pockets",
+        "Comfortable high-waisted fit"
       ],
       "created_at": "2026-12-07T13:44:28+00:00",
       "badge": "Hot deal",
