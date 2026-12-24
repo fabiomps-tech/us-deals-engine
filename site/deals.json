@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-24T13:02-05:00",
+  "updated_et": "2026-12-24T16:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1046,
@@ -13,6 +13,70 @@
     1043
   ],
   "deals": [
+    {
+      "n": 2221,
+      "asin": "B0FPSW2433",
+      "en_title": "Disney Stitch Crystal Pave Bag Charm Keychain",
+      "category": "Fashion",
+      "bullets": [
+        "Features a cute Disney Stitch design",
+        "Adorned with sparkling cluster pavé crystals",
+        "Qualifies for free shipping with Prime"
+      ],
+      "created_at": "2026-12-24T21:01:43+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2219,
+      "asin": "B09KT67BL1",
+      "en_title": "HomeHacks 2-Pack Large Collapsible Clothes Hamper",
+      "category": "Home",
+      "bullets": [
+        "Waterproof freestanding design",
+        "Reinforced handles for easy carrying",
+        "Comes in a convenient 2-pack"
+      ],
+      "created_at": "2026-12-24T21:01:36+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2217,
+      "asin": "B0H83JXNBG",
+      "en_title": "Leapstride Fleece Lined Thermal High Waisted Leggings",
+      "category": "Fashion",
+      "bullets": [
+        "Fleece lined thermal design for cold weather warmth",
+        "High waisted tummy control fit for all-day support",
+        "Seamless front design offers a smooth look and feel"
+      ],
+      "created_at": "2026-12-24T21:01:31+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2216,
+      "asin": "B0HDW74M2T",
+      "en_title": "ZAGG Glass Elite Screen Protector for Samsung Galaxy S26 FE / S25 FE",
+      "category": "Tech",
+      "bullets": [
+        "Compatible with Samsung Galaxy S26 FE and S25 FE",
+        "Eligible for free shipping with Prime or on orders of $35 or more",
+        "Matches the lowest price on record in the last 90 days"
+      ],
+      "created_at": "2026-12-24T21:01:27+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2208,
       "asin": "B0HP99CB2D",
@@ -58,7 +122,7 @@
       "created_at": "2026-12-24T15:02:09+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -74,7 +138,7 @@
       "created_at": "2026-12-24T15:01:59+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -90,7 +154,7 @@
       "created_at": "2026-12-24T15:01:53+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +170,7 @@
       "created_at": "2026-12-24T15:01:34+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -425,7 +489,7 @@
       ],
       "created_at": "2026-12-23T21:01:39+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -441,7 +505,7 @@
       ],
       "created_at": "2026-12-23T21:01:39+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -457,7 +521,7 @@
       ],
       "created_at": "2026-12-23T21:01:38+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -473,7 +537,7 @@
       ],
       "created_at": "2026-12-23T21:01:33+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -489,7 +553,7 @@
       ],
       "created_at": "2026-12-23T21:01:29+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -505,7 +569,7 @@
       ],
       "created_at": "2026-12-23T21:01:29+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -521,7 +585,7 @@
       ],
       "created_at": "2026-12-23T21:01:26+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -537,7 +601,7 @@
       ],
       "created_at": "2026-12-23T21:01:16+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -553,7 +617,7 @@
       ],
       "created_at": "2026-12-23T21:01:08+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3144,70 +3208,6 @@
         "Folds down for easy use"
       ],
       "created_at": "2026-12-17T21:01:31+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1817,
-      "asin": "B0HFJ2D9YH",
-      "en_title": "3-Pack Women's & Girls' DIY Novelty Socks",
-      "category": "Fashion",
-      "bullets": [
-        "Includes 3 pairs of socks in various colors",
-        "Comes with 24 fun snap-on charms for DIY styling",
-        "Packaged in a gift box for easy giving"
-      ],
-      "created_at": "2026-12-17T21:01:23+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1812,
-      "asin": "B0HKRTJNW8",
-      "en_title": "MISERWE Height Adjustable Candle Warmer Lamp with Timer",
-      "category": "Home",
-      "bullets": [
-        "Features a stylish pebble glass shade and wooden base",
-        "Uses top-down radiant heat with an easy-turn rotary knob",
-        "Includes a built-in automatic cycle and height adjustment"
-      ],
-      "created_at": "2026-12-17T18:01:33+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1811,
-      "asin": "B0GWCW3FMH",
-      "en_title": "MUJERBAY Portable Carpet and Upholstery Cleaner",
-      "category": "Home",
-      "bullets": [
-        "Portable spot and stain cleaner",
-        "Easy to move with universal wheels",
-        "Features 1.18-inch deep cleaning"
-      ],
-      "created_at": "2026-12-17T18:01:32+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1810,
-      "asin": "B0HCVHRTYY",
-      "en_title": "Nelko 2-in-1 Label Maker & Sticker Printer",
-      "category": "Office",
-      "bullets": [
-        "Functions as both a label maker and a mini sticker printer",
-        "Comes with 3 rolls and includes 2 paper types",
-        "Fun orange color for everyday organizing and crafting"
-      ],
-      "created_at": "2026-12-17T18:01:31+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
