@@ -1,13 +1,12 @@
 {
-  "updated_et": "2026-12-23T22:02-05:00",
+  "updated_et": "2026-12-24T01:01-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1045,
     1043,
     1020,
     1019,
-    997,
-    996
+    997
   ],
   "seen": [
     1045,
@@ -15,6 +14,38 @@
     1020
   ],
   "deals": [
+    {
+      "n": 2190,
+      "asin": "B0GYJZWB81",
+      "en_title": "Cordless LED Red Light Therapy Mask for Face and Neck",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Features 850nm infrared and 630nm red light",
+        "Convenient cordless design for home or travel",
+        "Ideal for facial skin care routines"
+      ],
+      "created_at": "2026-12-24T06:01:32+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2189,
+      "asin": "B0H87RHPYR",
+      "en_title": "LED Light Therapy Mask for Face",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Helps target facial wrinkles and acne",
+        "Supports relaxation of muscle tissue",
+        "Temporarily increases local blood circulation"
+      ],
+      "created_at": "2026-12-24T06:01:29+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2188,
       "asin": "B0D4991JDH",
@@ -92,7 +123,7 @@
       "created_at": "2026-12-24T03:01:10+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -108,7 +139,7 @@
       "created_at": "2026-12-23T23:53:36+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -523,7 +554,7 @@
       ],
       "created_at": "2026-12-23T06:01:51+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3178,38 +3209,6 @@
         "Versatile saddle mount for outdoor photography"
       ],
       "created_at": "2026-12-17T15:01:20+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1783,
-      "asin": "B0BZJPXBL7",
-      "en_title": "Amazon Grocery Canned Whole Kernel Corn, 15.25-Oz",
-      "category": "Kitchen",
-      "bullets": [
-        "Convenient 15.25-ounce size",
-        "Whole kernel corn ready to use",
-        "Great pantry staple for meals"
-      ],
-      "created_at": "2026-12-17T12:00:52+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1780,
-      "asin": "B007S7OOJQ",
-      "en_title": "McCormick Brown Gravy Mix 0.87 oz Pack of 24",
-      "category": "Kitchen",
-      "bullets": [
-        "Convenient pack of 24 individual packets",
-        "Rich and savory brown gravy flavor",
-        "Easy to prepare for homemade meals"
-      ],
-      "created_at": "2026-12-17T09:01:39+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
