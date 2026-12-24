@@ -1,18 +1,35 @@
 {
-  "updated_et": "2026-12-24T16:02-05:00",
+  "updated_et": "2026-12-24T18:50-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    1047,
     1046,
     1045,
     1043,
     1020
   ],
   "seen": [
+    1047,
     1046,
-    1045,
-    1043
+    1045
   ],
   "deals": [
+    {
+      "n": 2223,
+      "asin": "B09SQ7QTJ6",
+      "en_title": "Sylvania LED Flood BR30 Light Bulb 12 Pack",
+      "category": "Home",
+      "bullets": [
+        "Energy efficient 9W design replaces 65W bulbs",
+        "Dimmable soft white 2700K lighting with 650 lumens",
+        "Long-lasting 10-year lifespan in a convenient 12 pack"
+      ],
+      "created_at": "2026-12-24T23:49:22+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2221,
       "asin": "B0FPSW2433",
@@ -106,7 +123,7 @@
       "created_at": "2026-12-24T15:02:14+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -3192,22 +3209,6 @@
         "Fun Fortnite gift idea for boys and girls"
       ],
       "created_at": "2026-12-18T00:01:44+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1818,
-      "asin": "B0HVHJ5MVJ",
-      "en_title": "KOCWELL 5-Piece Bamboo Drawer Organizer with Knife Block",
-      "category": "Kitchen",
-      "bullets": [
-        "Natural bamboo construction",
-        "Includes 5 space-saving boxes and 1 knife block",
-        "Folds down for easy use"
-      ],
-      "created_at": "2026-12-17T21:01:31+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
