@@ -1,7 +1,8 @@
 {
-  "updated_et": "2026-12-23T19:02-05:00",
+  "updated_et": "2026-12-23T22:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    1045,
     1043,
     1020,
     1019,
@@ -9,11 +10,91 @@
     996
   ],
   "seen": [
+    1045,
     1043,
-    1020,
-    1019
+    1020
   ],
   "deals": [
+    {
+      "n": 2188,
+      "asin": "B0D4991JDH",
+      "en_title": "JcBlaon Outlet Extender Surge Protector with USB Ports",
+      "category": "Tech",
+      "bullets": [
+        "Features 6 AC outlet splitters for multiple devices",
+        "Includes 4 USB ports including 2 USB-C options",
+        "3-sided multi-plug wall adapter design"
+      ],
+      "created_at": "2026-12-24T03:01:48+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2186,
+      "asin": "B0FHGVC578",
+      "en_title": "Men's Fleece-Lined Winter Sweatpants (Tall Sizes)",
+      "category": "Fashion",
+      "bullets": [
+        "Cozy fleece-lined interior for winter warmth",
+        "Available in multiple tall inseam options",
+        "Comfortable jogger style for everyday wear"
+      ],
+      "created_at": "2026-12-24T03:01:46+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2185,
+      "asin": "B0DGWVZR41",
+      "en_title": "Jogrytece 3-in-1 Multi Charging Cable 100W, 4FT",
+      "category": "Tech",
+      "bullets": [
+        "100W fast charging capacity",
+        "Convenient 3-in-1 multi cable design",
+        "Standard 4-foot length for easy reach"
+      ],
+      "created_at": "2026-12-24T03:01:34+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2184,
+      "asin": "B0GX5PF6R8",
+      "en_title": "Kate Kasin Women's Floral Smocked Maxi Dress",
+      "category": "Fashion",
+      "bullets": [
+        "Features a flowy sundress style with convenient pockets",
+        "Designed with an elastic smocked bodice and spaghetti straps",
+        "Casual sleeveless and backless look for warm summer days"
+      ],
+      "created_at": "2026-12-24T03:01:12+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2183,
+      "asin": "B0HCC3DYHR",
+      "en_title": "Avidlove Christmas Velvet Crop Top & Mini Skirt Set",
+      "category": "Fashion",
+      "bullets": [
+        "Includes velvet crop top and mini skirt",
+        "Available in 3 colors",
+        "Festive holiday outfit design"
+      ],
+      "created_at": "2026-12-24T03:01:10+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2173,
       "asin": "B0FLDC7CYF",
@@ -43,7 +124,7 @@
       "created_at": "2026-12-23T23:53:35+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -59,7 +140,7 @@
       "created_at": "2026-12-23T23:53:34+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -75,7 +156,7 @@
       "created_at": "2026-12-23T23:53:33+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -91,7 +172,7 @@
       "created_at": "2026-12-23T23:53:13+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -107,7 +188,7 @@
       "created_at": "2026-12-23T23:53:13+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -458,7 +539,7 @@
       ],
       "created_at": "2026-12-23T02:58:16+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -474,7 +555,7 @@
       ],
       "created_at": "2026-12-23T02:58:14+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -490,7 +571,7 @@
       ],
       "created_at": "2026-12-23T02:58:05+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -506,7 +587,7 @@
       ],
       "created_at": "2026-12-23T02:57:45+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3129,86 +3210,6 @@
         "Easy to prepare for homemade meals"
       ],
       "created_at": "2026-12-17T09:01:39+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1779,
-      "asin": "B0GY5YZBKF",
-      "en_title": "Gold Bond 24-Hour Hydrating Body Lotion 14-Oz",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Provides 24-hour hydration for dry skin",
-        "Formulated with shea butter and cocoa butter",
-        "Available in multiple scented options"
-      ],
-      "created_at": "2026-12-17T09:01:20+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1778,
-      "asin": "B0C7CL7TGQ",
-      "en_title": "FIT KING Cordless Hand Massager with Heat",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Features soothing heat and a touch screen",
-        "Cordless and portable design for easy use anywhere",
-        "Includes 3 adjustable massage modes"
-      ],
-      "created_at": "2026-12-17T06:01:24+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1777,
-      "asin": "B0H9Z71PJK",
-      "en_title": "NBA 2K27 - PlayStation 5",
-      "category": "Toys & Games",
-      "bullets": [
-        "Experience realistic basketball gameplay on your PlayStation 5",
-        "Current price is at the lowest in the past 30 days",
-        "Add the latest installment to your gaming library"
-      ],
-      "created_at": "2026-12-17T06:01:21+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1776,
-      "asin": "B0FK18M2MH",
-      "en_title": "Masters of the Universe 2026 Skeletor Mask with 10 Sounds",
-      "category": "Toys & Games",
-      "bullets": [
-        "Features 10 unique sound effects",
-        "Designed for the 2026 movie look",
-        "Great for fans and costume play"
-      ],
-      "created_at": "2026-12-17T06:01:17+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1772,
-      "asin": "B0HFVTKXN9",
-      "en_title": "LC-dolida Bluetooth 5.4 Sleep Mask with Headphones",
-      "category": "Tech",
-      "bullets": [
-        "Equipped with Bluetooth 5.4 connectivity",
-        "Features built-in ultra-thin stereo speakers",
-        "Made with soft bamboo material for comfort"
-      ],
-      "created_at": "2026-12-17T03:01:29+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
