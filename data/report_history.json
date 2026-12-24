@@ -924,5 +924,106 @@
     ]
    }
   }
+ },
+ "2026-12-24": {
+  "deals_new_24h": 46,
+  "shorts_sent": 0,
+  "views": {
+   "-3CCyXdWKjA": 180,
+   "-8frGDD9FcU": 221,
+   "-ET8LgPO6Mg": 3,
+   "-gxvIJr01bU": 7,
+   "0fla3eYhxb0": 156,
+   "2JLqghgx_8E": 1,
+   "3BiKLJA-lDI": 14,
+   "41cwpE9Ot1Q": 132,
+   "525qhNm4tqA": 2,
+   "6TPVWgcAk98": 5,
+   "9_IyRabFG4w": 2,
+   "9nGPgLJleHU": 191,
+   "A26o3RN_fIY": 54,
+   "BT6oWzoNpA4": 0,
+   "BnHn1hRb2SY": 7,
+   "Bw15IWs0A0g": 171,
+   "CMeDoMnKZvU": 0,
+   "CVgiN9Hb-Y8": 0,
+   "CzHEXD-y1AQ": 0,
+   "DRo7Hgv4Zzs": 2,
+   "FXTxEExNJVQ": 174,
+   "IMpow0_g2p0": 98,
+   "IwBVgXIPcxs": 3,
+   "L4IBS0018Jg": 4,
+   "PFg8manJD5g": 49,
+   "QHtaniSTe-M": 9,
+   "QLJtDRKG_SA": 171,
+   "QqyvAi6KNaY": 0,
+   "RpN1KEJCHaI": 211,
+   "S6Saicbkr7E": 0,
+   "SILI9JdBAhU": 137,
+   "VMn0Qj_YV-c": 0,
+   "WmNbGOo-EpE": 10,
+   "XiWcd22pJzM": 14,
+   "XnJgQipgqxM": 27,
+   "XpIgqh2XSXw": 2,
+   "YaO6UtAwsQ4": 186,
+   "_roTA5VP0sY": 2,
+   "_vW11b5o_68": 0,
+   "b6q1MshILX4": 15,
+   "bUUfcczGP1s": 166,
+   "btRrSMG7-iI": 352,
+   "cVPjifuAmzc": 43,
+   "eEcjQgp6TZE": 205,
+   "eFNzpWuz8LA": 176,
+   "hSxan61qkP0": 194,
+   "iBqsOgw3J_s": 15,
+   "jP-QD5lcrv0": 4,
+   "jRf8cJdwkOc": 197,
+   "kPl5RMXgp64": 14,
+   "ldQS5_rL6QA": 8,
+   "mO18eVpSa2c": 138,
+   "mcxPNE47w6I": 176,
+   "pvwNWrimW3Y": 188,
+   "q6L_8ltyGEg": 234,
+   "rkQWTckvSO4": 160,
+   "s7yyrTHnzO4": 1,
+   "sfED06Wwn_8": 41,
+   "st6J4cyOL5c": 0,
+   "sxTubLKweAY": 131,
+   "trmuHweDbv0": 0,
+   "ui4Rm6lYS8w": 77,
+   "vSoe2hsTgyk": 2,
+   "wWKKFY4GXME": 0,
+   "wsOUmwEq6jw": 3,
+   "x4TfdshUVFc": 1,
+   "xV2QUqYP_XA": 1,
+   "xqKUPFTzD_w": 0,
+   "xv_LyBcB4ak": 1,
+   "yLflVUAWzWc": 7,
+   "yLxuOvcF8Ts": 2,
+   "yVqoyt3KWIA": 240,
+   "yjQiWs5WCMw": 206
+  },
+  "site": {
+   "2026-12-23": {
+    "visits": 8,
+    "amazon_clicks": 0,
+    "refs": [
+     [
+      "(direct)",
+      8
+     ]
+    ]
+   },
+   "2026-12-24": {
+    "visits": 3,
+    "amazon_clicks": 0,
+    "refs": [
+     [
+      "(direct)",
+      3
+     ]
+    ]
+   }
+  }
  }
 }
