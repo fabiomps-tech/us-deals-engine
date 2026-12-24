@@ -1,17 +1,34 @@
 {
-  "updated_et": "2026-12-24T10:02-05:00",
+  "updated_et": "2026-12-24T13:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    1046,
     1045,
     1043,
     1020
   ],
   "seen": [
+    1046,
     1045,
-    1043,
-    1020
+    1043
   ],
   "deals": [
+    {
+      "n": 2208,
+      "asin": "B0HP99CB2D",
+      "en_title": "Ekouaer Women's Fall Matching Lounge Set with Pockets",
+      "category": "Fashion",
+      "bullets": [
+        "Two-piece fall matching lounge set",
+        "Convenient built-in pockets",
+        "Available via Amazon with a promo code"
+      ],
+      "created_at": "2026-12-24T18:01:28+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2207,
       "asin": "B0FKBDVQJ8",
@@ -105,7 +122,7 @@
       "created_at": "2026-12-24T12:01:51+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -552,7 +569,7 @@
       ],
       "created_at": "2026-12-23T18:01:53+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3191,22 +3208,6 @@
         "Fun orange color for everyday organizing and crafting"
       ],
       "created_at": "2026-12-17T18:01:31+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1809,
-      "asin": "B0D5GQZQBG",
-      "en_title": "BALEINE Non-Adhesive Drawer Shelf Liners 12'' x 20''",
-      "category": "Kitchen",
-      "bullets": [
-        "Non-adhesive design is easy to remove and reposition",
-        "Measures 12 inches by 20 feet for versatile use",
-        "Great for kitchen cabinets, drawers, and shelves"
-      ],
-      "created_at": "2026-12-17T18:01:30+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
