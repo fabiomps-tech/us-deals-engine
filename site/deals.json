@@ -1,18 +1,115 @@
 {
-  "updated_et": "2026-12-25T16:02-05:00",
+  "updated_et": "2026-12-25T18:36-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    1051,
     1050,
     1048,
     1047,
     1046
   ],
   "seen": [
+    1051,
     1050,
-    1048,
-    1047
+    1048
   ],
   "deals": [
+    {
+      "n": 2254,
+      "asin": "B0H9KDRYNT",
+      "en_title": "Novilla AiryFlow Graphene 14 Inch King Mattress",
+      "category": "Home",
+      "bullets": [
+        "Cooling memory foam with a thermal balance cover",
+        "3-zone lumbar support for targeted pressure relief",
+        "Motion isolation for a quiet and undisturbed night"
+      ],
+      "created_at": "2026-12-25T23:35:50+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": false
+    },
+    {
+      "n": 2255,
+      "asin": "B0D18369HV",
+      "en_title": "Nilla Wafers Vanilla Wafers, Family Size, 15 oz (Pack of 2)",
+      "category": "Kitchen",
+      "bullets": [
+        "Classic vanilla wafers in family size",
+        "Convenient 2-pack for sharing",
+        "Great for snacking and baking"
+      ],
+      "created_at": "2026-12-25T23:35:50+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": false
+    },
+    {
+      "n": 2256,
+      "asin": "B0GSGPS5NW",
+      "en_title": "Chefman Compact Countertop Microwave, 0.7 Cu Ft, 700W, Stainless",
+      "category": "Kitchen",
+      "bullets": [
+        "Compact 0.7 cubic foot design saves space",
+        "Powerful 700W heating performance",
+        "Sleek stainless steel exterior finish"
+      ],
+      "created_at": "2026-12-25T23:35:50+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": false
+    },
+    {
+      "n": 2257,
+      "asin": "B0785J41PZ",
+      "en_title": "Under Armour Men's Tech 2.0 Short-Sleeve T-Shirt",
+      "category": "Fashion",
+      "bullets": [
+        "Under Armour men's short-sleeve t-shirt",
+        "Red and graphite color design",
+        "Available in 3X-Large size"
+      ],
+      "created_at": "2026-12-25T23:35:50+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": false
+    },
+    {
+      "n": 2258,
+      "asin": "B0H33KCJ1S",
+      "en_title": "Uyiton iPhone 18 Pro Max Camera Lens Protector - Silver",
+      "category": "Tech",
+      "bullets": [
+        "Designed for iPhone 18 Pro Max",
+        "Metal frame glass cover",
+        "Silver finish"
+      ],
+      "created_at": "2026-12-25T23:35:50+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": false
+    },
+    {
+      "n": 2252,
+      "asin": "B0D14XHVNW",
+      "en_title": "2-Pack 35.3-Oz Nutella Hazelnut Spread",
+      "category": "Kitchen",
+      "bullets": [
+        "Two large 35.3-ounce jars",
+        "Delicious hazelnut spread with cocoa",
+        "Great for pantry stocking"
+      ],
+      "created_at": "2026-12-25T23:35:21+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": false
+    },
     {
       "n": 2251,
       "asin": "B0HJB5DWPB",
@@ -26,7 +123,7 @@
       "created_at": "2026-12-25T21:01:41+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": false
     },
     {
@@ -42,7 +139,7 @@
       "created_at": "2026-12-25T21:01:21+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": false
     },
     {
@@ -58,7 +155,7 @@
       "created_at": "2026-12-25T18:01:38+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": false
     },
     {
@@ -74,7 +171,7 @@
       "created_at": "2026-12-25T09:01:51+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": false
     },
     {
@@ -90,7 +187,7 @@
       "created_at": "2026-12-25T09:01:51+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": false
     },
     {
@@ -106,7 +203,7 @@
       "created_at": "2026-12-25T09:01:50+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": false
     },
     {
@@ -3112,102 +3209,6 @@
         "Great for science exploration"
       ],
       "created_at": "2026-12-19T18:01:27+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": false
-    },
-    {
-      "n": 1928,
-      "asin": "B0HJ8SBZJ2",
-      "en_title": "Baseus Security PrimeSentinel W1 Window 4K Camera",
-      "category": "Tech",
-      "bullets": [
-        "Features sharp 4K resolution for crystal-clear security monitoring",
-        "Designed specifically for window placement in your home",
-        "Available with a major 60% discount using the promo code"
-      ],
-      "created_at": "2026-12-19T17:57:07+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": false
-    },
-    {
-      "n": 1927,
-      "asin": "B0HF969S9R",
-      "en_title": "grace & stella Lip Balm Butter Trio Set",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Includes 3 lip balms and moisturizers in 1 convenient set",
-        "Features 3 delicious flavors: Vanilla Ice Cream, Toffee Apple, and Caramel Latte",
-        "Hydrating formula helps keep lips moisturized"
-      ],
-      "created_at": "2026-12-19T17:56:58+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": false
-    },
-    {
-      "n": 1923,
-      "asin": "B0HKHXVTTR",
-      "en_title": "Red Light Therapy LED Face Mask for Wrinkles and Acne",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Targets both wrinkles and acne for clear skin",
-        "Great for home, work, travel, and yoga use",
-        "Features a convenient coupon code for 67% off"
-      ],
-      "created_at": "2026-12-19T15:01:48+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": false
-    },
-    {
-      "n": 1918,
-      "asin": "B0FYNJPRG8",
-      "en_title": "Floral Corset Dress Summer Milkmaid Sundress",
-      "category": "Fashion",
-      "bullets": [
-        "Features a flattering floral corset design",
-        "Perfect for summer and warm weather outings",
-        "Save with clip coupon and promo code at checkout"
-      ],
-      "created_at": "2026-12-19T15:01:44+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": false
-    },
-    {
-      "n": 1919,
-      "asin": "B0GJ5KRB59",
-      "en_title": "GRACE KARIN Womens Summer Work Business Casual Midi Shirt Dress",
-      "category": "Fashion",
-      "bullets": [
-        "Ideal for summer work and business casual wear",
-        "Classic midi shirt dress design",
-        "Use promo code at checkout for special savings"
-      ],
-      "created_at": "2026-12-19T15:01:44+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": false
-    },
-    {
-      "n": 1920,
-      "asin": "B0H339MVSQ",
-      "en_title": "GRACE KARIN Womens Business Casual Lace Blouse",
-      "category": "Fashion",
-      "bullets": [
-        "Features elegant sheer lace long sleeves and a stylish ruffle V-neck",
-        "Great for work office outfits and formal dressy occasions",
-        "Available via Amazon with a special promo code at checkout"
-      ],
-      "created_at": "2026-12-19T15:01:44+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
