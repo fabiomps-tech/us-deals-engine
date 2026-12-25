@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-25T13:01-05:00",
+  "updated_et": "2026-12-25T16:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1050,
@@ -13,6 +13,38 @@
     1047
   ],
   "deals": [
+    {
+      "n": 2251,
+      "asin": "B0HJB5DWPB",
+      "en_title": "Apple iPhone 18 Pro Silicone Case with MagSafe - Olive",
+      "category": "Tech",
+      "bullets": [
+        "Lightweight silicone phone case",
+        "Built-in MagSafe compatibility",
+        "Smooth matte finish"
+      ],
+      "created_at": "2026-12-25T21:01:41+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": false
+    },
+    {
+      "n": 2250,
+      "asin": "B0D6RT162M",
+      "en_title": "Niorasen Merino Wool Blend Socks 3-Pairs",
+      "category": "Fashion",
+      "bullets": [
+        "Made with a blend of 50 percent merino wool, 30 percent nylon, 17 percent acrylic, and 3 percent elastane",
+        "Conveniently machine washable for easy care",
+        "Includes three pairs in various styles"
+      ],
+      "created_at": "2026-12-25T21:01:21+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": false
+    },
     {
       "n": 2249,
       "asin": "B0HL6Z9NCZ",
@@ -90,7 +122,7 @@
       "created_at": "2026-12-25T09:01:49+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": false
     },
     {
@@ -106,7 +138,7 @@
       "created_at": "2026-12-25T06:01:49+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": false
     },
     {
@@ -249,7 +281,7 @@
       ],
       "created_at": "2026-12-24T21:01:43+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": false
     },
@@ -265,7 +297,7 @@
       ],
       "created_at": "2026-12-24T21:01:38+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": false
     },
@@ -281,7 +313,7 @@
       ],
       "created_at": "2026-12-24T21:01:36+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": false
     },
@@ -297,7 +329,7 @@
       ],
       "created_at": "2026-12-24T21:01:31+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": false
     },
@@ -313,7 +345,7 @@
       ],
       "created_at": "2026-12-24T21:01:27+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": false
     },
@@ -329,7 +361,7 @@
       ],
       "created_at": "2026-12-24T18:02:04+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": false
     },
@@ -345,7 +377,7 @@
       ],
       "created_at": "2026-12-24T18:02:01+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": false
     },
@@ -361,7 +393,7 @@
       ],
       "created_at": "2026-12-24T18:01:51+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": false
     },
@@ -3174,38 +3206,6 @@
         "Features elegant sheer lace long sleeves and a stylish ruffle V-neck",
         "Great for work office outfits and formal dressy occasions",
         "Available via Amazon with a special promo code at checkout"
-      ],
-      "created_at": "2026-12-19T15:01:44+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": false
-    },
-    {
-      "n": 1921,
-      "asin": "B0H79F8XSF",
-      "en_title": "GRACE KARIN Women Long Sleeve Boho Ruffle Work Blouse",
-      "category": "Fashion",
-      "bullets": [
-        "Features a stylish long sleeve boho design",
-        "Chiffon fabric offers comfortable wear",
-        "Versatile for both work and casual outfits"
-      ],
-      "created_at": "2026-12-19T15:01:44+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": false
-    },
-    {
-      "n": 1922,
-      "asin": "B00HM2KVPS",
-      "en_title": "Flexzilla Garden Hose 5/8 in. x 75 ft.",
-      "category": "Outdoors",
-      "bullets": [
-        "Lightweight and all-weather design for easy handling",
-        "Durable and flexible construction",
-        "Leak-free connections for reliable watering"
       ],
       "created_at": "2026-12-19T15:01:44+00:00",
       "badge": "Hot deal",
