@@ -1,11 +1,10 @@
 {
-  "updated_et": "2026-12-25T07:02-05:00",
+  "updated_et": "2026-12-25T10:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1048,
     1047,
-    1046,
-    1045
+    1046
   ],
   "seen": [
     1048,
@@ -409,7 +408,7 @@
       ],
       "created_at": "2026-12-24T15:02:00+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": false
     },
@@ -425,7 +424,7 @@
       ],
       "created_at": "2026-12-24T15:01:59+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": false
     },
@@ -441,7 +440,7 @@
       ],
       "created_at": "2026-12-24T15:01:53+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": false
     },
@@ -457,7 +456,7 @@
       ],
       "created_at": "2026-12-24T15:01:34+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": false
     },
@@ -3208,6 +3207,54 @@
         "Promo code available for added savings"
       ],
       "created_at": "2026-12-19T15:01:41+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": false
+    },
+    {
+      "n": 1052,
+      "asin": "B0G62KNNXM",
+      "en_title": "YETI Roadie 48 Wheeled Cooler in Venom",
+      "category": "Outdoors",
+      "bullets": [
+        "Equipped with a retractable periscope handle for easy transport",
+        "Spacious 48 size designed to hold plenty of drinks and food",
+        "Features a striking Venom colorway for standout style"
+      ],
+      "created_at": "2026-12-07T13:44:43+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": false
+    },
+    {
+      "n": 1051,
+      "asin": "B0GLHZV5H2",
+      "en_title": "PDRN Marshmallow Whip Cleanser",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Deep cleansing foam for pore care",
+        "Helps manage excess oil and uneven skin tone",
+        "Low pH hydrating and nourishing face wash"
+      ],
+      "created_at": "2026-12-07T13:44:39+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": false
+    },
+    {
+      "n": 1050,
+      "asin": "B0HF4P3HYT",
+      "en_title": "Avidlove Women's Lace Open-Front Babydoll Lingerie Set",
+      "category": "Fashion",
+      "bullets": [
+        "Sheer heart-pattern mesh with lovely scalloped lace cups",
+        "Flattering open-front closure and playful ruffled hem",
+        "Comes complete with a matching thong"
+      ],
+      "created_at": "2026-12-07T13:44:35+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
