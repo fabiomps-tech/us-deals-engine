@@ -926,13 +926,14 @@
   }
  },
  "2026-12-24": {
-  "deals_new_24h": 46,
-  "shorts_sent": 0,
+  "deals_new_24h": 37,
+  "shorts_sent": 3,
   "views": {
    "-3CCyXdWKjA": 180,
    "-8frGDD9FcU": 221,
-   "-ET8LgPO6Mg": 3,
+   "-ET8LgPO6Mg": 2,
    "-gxvIJr01bU": 7,
+   "0MIuXXy7ZRE": 0,
    "0fla3eYhxb0": 156,
    "2JLqghgx_8E": 1,
    "3BiKLJA-lDI": 14,
@@ -948,8 +949,10 @@
    "CMeDoMnKZvU": 0,
    "CVgiN9Hb-Y8": 0,
    "CzHEXD-y1AQ": 0,
+   "D6F6kO1Bd_M": 0,
    "DRo7Hgv4Zzs": 2,
    "FXTxEExNJVQ": 174,
+   "GsHv3unm8LM": 0,
    "IMpow0_g2p0": 98,
    "IwBVgXIPcxs": 3,
    "L4IBS0018Jg": 4,
@@ -963,14 +966,14 @@
    "VMn0Qj_YV-c": 0,
    "WmNbGOo-EpE": 10,
    "XiWcd22pJzM": 14,
-   "XnJgQipgqxM": 27,
+   "XnJgQipgqxM": 29,
    "XpIgqh2XSXw": 2,
    "YaO6UtAwsQ4": 186,
    "_roTA5VP0sY": 2,
    "_vW11b5o_68": 0,
    "b6q1MshILX4": 15,
    "bUUfcczGP1s": 166,
-   "btRrSMG7-iI": 352,
+   "btRrSMG7-iI": 356,
    "cVPjifuAmzc": 43,
    "eEcjQgp6TZE": 205,
    "eFNzpWuz8LA": 176,
@@ -987,8 +990,8 @@
    "rkQWTckvSO4": 160,
    "s7yyrTHnzO4": 1,
    "sfED06Wwn_8": 41,
-   "st6J4cyOL5c": 0,
-   "sxTubLKweAY": 131,
+   "st6J4cyOL5c": 2,
+   "sxTubLKweAY": 132,
    "trmuHweDbv0": 0,
    "ui4Rm6lYS8w": 77,
    "vSoe2hsTgyk": 2,
@@ -997,7 +1000,7 @@
    "x4TfdshUVFc": 1,
    "xV2QUqYP_XA": 1,
    "xqKUPFTzD_w": 0,
-   "xv_LyBcB4ak": 1,
+   "xv_LyBcB4ak": 0,
    "yLflVUAWzWc": 7,
    "yLxuOvcF8Ts": 2,
    "yVqoyt3KWIA": 240,
@@ -1015,12 +1018,12 @@
     ]
    },
    "2026-12-24": {
-    "visits": 3,
+    "visits": 9,
     "amazon_clicks": 0,
     "refs": [
      [
       "(direct)",
-      3
+      9
      ]
     ]
    }
