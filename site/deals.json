@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-25T01:02-05:00",
+  "updated_et": "2026-12-25T04:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1048,
@@ -14,6 +14,70 @@
     1046
   ],
   "deals": [
+    {
+      "n": 2241,
+      "asin": "B0GFD1TLV5",
+      "en_title": "Lefant M5 Pro Robot Vacuum & Mop Combo",
+      "category": "Home",
+      "bullets": [
+        "Powerful 23000Pa suction with LiDAR navigation",
+        "120-day self-emptying and auto mop washing station",
+        "Ideal for pet hair, carpets, and advanced obstacle avoidance"
+      ],
+      "created_at": "2026-12-25T09:01:51+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": false
+    },
+    {
+      "n": 2242,
+      "asin": "B0FNMBRJ54",
+      "en_title": "Wyze Battery Video Doorbell 1536x1536 HD+",
+      "category": "Tech",
+      "bullets": [
+        "Sharp 1536x1536 HD+ video resolution",
+        "Wire-free or wired installation flexibility",
+        "Free shipping included with Amazon"
+      ],
+      "created_at": "2026-12-25T09:01:51+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": false
+    },
+    {
+      "n": 2240,
+      "asin": "B0H2HNXHQ4",
+      "en_title": "UBeesize 16x16x1 Washable HVAC Air Filter MERV 8",
+      "category": "Home",
+      "bullets": [
+        "Reusable and washable design for long-term use",
+        "MERV 8 rating for efficient home air filtration",
+        "Free shipping available with Amazon"
+      ],
+      "created_at": "2026-12-25T09:01:50+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": false
+    },
+    {
+      "n": 2239,
+      "asin": "B0H6HLRMZR",
+      "en_title": "Allewie Twin Metal Bed Frame with Victorian Iron-Art Headboard",
+      "category": "Home",
+      "bullets": [
+        "Features a classic Victorian iron-art headboard design",
+        "Sturdy metal frame construction in clean white",
+        "Free shipping included with your order"
+      ],
+      "created_at": "2026-12-25T09:01:49+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": false
+    },
     {
       "n": 2237,
       "asin": "B0FR1WH5VQ",
@@ -59,7 +123,7 @@
       "created_at": "2026-12-25T06:01:41+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": false
     },
     {
@@ -75,7 +139,7 @@
       "created_at": "2026-12-25T06:01:41+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": false
     },
     {
@@ -91,7 +155,7 @@
       "created_at": "2026-12-25T03:01:45+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": false
     },
     {
@@ -107,7 +171,7 @@
       "created_at": "2026-12-25T03:01:45+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": false
     },
     {
@@ -474,7 +538,7 @@
       ],
       "created_at": "2026-12-24T09:01:51+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": false
     },
@@ -490,7 +554,7 @@
       ],
       "created_at": "2026-12-24T09:01:47+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": false
     },
@@ -506,7 +570,7 @@
       ],
       "created_at": "2026-12-24T09:01:34+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": false
     },
@@ -3145,70 +3209,6 @@
         "Promo code available for added savings"
       ],
       "created_at": "2026-12-19T15:01:41+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": false
-    },
-    {
-      "n": 1916,
-      "asin": "B0HGM9C7RQ",
-      "en_title": "40x60 HD Monocular Telescope with Smartphone Adapter",
-      "category": "Outdoors",
-      "bullets": [
-        "Features 40x60 high-definition magnification for clear viewing",
-        "Includes a smartphone adapter for easy photo sharing",
-        "Available with a promo code and clip-on coupon offer"
-      ],
-      "created_at": "2026-12-19T15:01:40+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": false
-    },
-    {
-      "n": 1914,
-      "asin": "B0D48X1XRG",
-      "en_title": "CINCOM 6-Zone Air Compression Leg Massager Boots",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Features 6-zone full-leg compression design",
-        "Includes 11 pressure levels and 3 modes",
-        "Free shipping included with the deal"
-      ],
-      "created_at": "2026-12-19T15:01:15+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": false
-    },
-    {
-      "n": 1911,
-      "asin": "B0CN9T685Q",
-      "en_title": "The North Face Jester Everyday Laptop Backpack",
-      "category": "Outdoors",
-      "bullets": [
-        "28L commuter daypack with water-repellent finish",
-        "Includes a dedicated laptop sleeve for tech",
-        "Leather Brwn/Blk-NPF design in OSFA size"
-      ],
-      "created_at": "2026-12-19T12:01:58+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": false
-    },
-    {
-      "n": 1909,
-      "asin": "B0HFQBKPWL",
-      "en_title": "Hela: Harmony Edition - Nintendo Switch 2",
-      "category": "Toys & Games",
-      "bullets": [
-        "Latest release for Nintendo Switch 2",
-        "Engaging gameplay experience",
-        "Free shipping available with Prime"
-      ],
-      "created_at": "2026-12-19T09:01:30+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
