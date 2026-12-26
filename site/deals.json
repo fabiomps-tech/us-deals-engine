@@ -1,17 +1,82 @@
 {
-  "updated_et": "2026-12-26T10:02-05:00",
+  "updated_et": "2026-12-26T13:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    1076,
     1052,
     1051,
     1050
   ],
   "seen": [
+    1076,
     1052,
-    1051,
-    1050
+    1051
   ],
   "deals": [
+    {
+      "n": 2293,
+      "asin": "B0H873GP8H",
+      "en_title": "KINGJOY 66\" Auto Open Magnetic Phone Selfie Stick Tripod",
+      "category": "Tech",
+      "bullets": [
+        "Extends up to 66 inches for versatile shooting angles",
+        "Convenient auto open magnetic design for quick phone mounting",
+        "Compatible with both iPhone and Android devices"
+      ],
+      "created_at": "2026-12-26T18:01:27+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2294,
+      "asin": "B0BT7T3G4W",
+      "en_title": "Department 56 Disney Village Mickey and Minnie Figurine",
+      "category": "Home",
+      "bullets": [
+        "Features beloved Disney characters Mickey Mouse and Minnie",
+        "Compact 2.5-inch size fits easily into any holiday display",
+        "Crafted by Department 56 for the Disney Village collection"
+      ],
+      "created_at": "2026-12-26T18:01:27+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2290,
+      "asin": "B0G3QF13F9",
+      "en_title": "MAREE V Line Lifting Mask 2-Pack",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Includes 2 packs of 24K Gold double chin lifting masks",
+        "Formulated with collagen for neck lifting and tightening",
+        "Features targeted neck wrinkle patches"
+      ],
+      "created_at": "2026-12-26T18:01:24+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2289,
+      "asin": "B0GHGSQFZG",
+      "en_title": "MagSafe Power Bank 10000mAh Qi2",
+      "category": "Tech",
+      "bullets": [
+        "10000mAh capacity provides reliable backup power",
+        "Qi2 technology for fast wireless charging",
+        "Convenient MagSafe magnetic attachment"
+      ],
+      "created_at": "2026-12-26T18:01:23+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2282,
       "asin": "B0GK34HZDM",
@@ -57,7 +122,7 @@
       "created_at": "2026-12-26T15:01:35+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -73,7 +138,7 @@
       "created_at": "2026-12-26T15:01:30+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -89,7 +154,7 @@
       "created_at": "2026-12-26T15:01:30+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -105,7 +170,7 @@
       "created_at": "2026-12-26T15:01:30+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -312,7 +377,7 @@
       ],
       "created_at": "2026-12-25T18:01:38+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3143,70 +3208,6 @@
         "Green and flocked color design"
       ],
       "created_at": "2026-12-18T20:51:17+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1864,
-      "asin": "B0HM64V3P4",
-      "en_title": "Ski and Snowboard Goggles with Anti-Fog and UV400",
-      "category": "Outdoors",
-      "bullets": [
-        "Push-open ventilation for airflow control",
-        "Anti-fog and UV400 protection lenses",
-        "Over-glasses design with helmet compatibility"
-      ],
-      "created_at": "2026-12-18T20:51:17+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1860,
-      "asin": "B0CXQ5ZHWH",
-      "en_title": "CLIF Protein Energy Bars - Chocolate Chip and Cool Mint Chocolate",
-      "category": "Health & Beauty",
-      "bullets": [
-        "High-protein energy bars for sustained fuel",
-        "Available in delicious flavors like Cool Mint Chocolate",
-        "35% off coupon available for select Amazon accounts"
-      ],
-      "created_at": "2026-12-18T18:01:55+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1861,
-      "asin": "B0DX6ZP6K4",
-      "en_title": "KIRUNDO Women's 2-Piece Casual Summer Lounge Set",
-      "category": "Fashion",
-      "bullets": [
-        "Perfect for lounging or casual summer outings",
-        "Convenient two-piece matching set design",
-        "Stylish and comfortable fit for everyday wear"
-      ],
-      "created_at": "2026-12-18T18:01:55+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1862,
-      "asin": "B0H4VGGHCV",
-      "en_title": "MICHEL ROUEN Men's Long Sleeve Performance Polo",
-      "category": "Fashion",
-      "bullets": [
-        "Lightweight and moisture-wicking fabric",
-        "Breathable 4-way stretch for comfort",
-        "Classic 3-button long sleeve design"
-      ],
-      "created_at": "2026-12-18T18:01:55+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
