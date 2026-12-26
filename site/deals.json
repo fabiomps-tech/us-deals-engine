@@ -1,12 +1,11 @@
 {
-  "updated_et": "2026-12-26T04:01-05:00",
+  "updated_et": "2026-12-26T07:01-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1052,
     1051,
     1050,
-    1048,
-    1047
+    1048
   ],
   "seen": [
     1052,
@@ -14,6 +13,54 @@
     1050
   ],
   "deals": [
+    {
+      "n": 2274,
+      "asin": "B0C9FYN8GF",
+      "en_title": "NordVPN Standard 1-Year 10-Device Digital Code",
+      "category": "Tech",
+      "bullets": [
+        "Secure your entire home network with a single subscription",
+        "Protects up to 10 devices simultaneously",
+        "Compatible with Windows, macOS, iOS and more"
+      ],
+      "created_at": "2026-12-26T12:01:37+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2272,
+      "asin": "B0GY5M9P2W",
+      "en_title": "Assassin's Creed Black Flag Resynced Xbox Series X / PS5",
+      "category": "Tech",
+      "bullets": [
+        "Available for Xbox Series X and PS5",
+        "Physical disc edition",
+        "Free shipping available on Amazon"
+      ],
+      "created_at": "2026-12-26T12:01:32+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2273,
+      "asin": "B0H3X9XS4Z",
+      "en_title": "The Blood Of Dawnwalker - PS5",
+      "category": "Tech",
+      "bullets": [
+        "Physical edition for PlayStation 5",
+        "Engaging gameplay experience",
+        "Free shipping available on Amazon"
+      ],
+      "created_at": "2026-12-26T12:01:32+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2268,
       "asin": "B082F1QH7S",
@@ -75,7 +122,7 @@
       "created_at": "2026-12-25T23:35:50+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -91,7 +138,7 @@
       "created_at": "2026-12-25T23:35:21+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -107,7 +154,7 @@
       "created_at": "2026-12-25T21:01:41+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -3161,54 +3208,6 @@
         "Helps toddlers develop fine motor skills"
       ],
       "created_at": "2026-12-18T09:01:39+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1844,
-      "asin": "B0H3W27WY2",
-      "en_title": "Cat in the Hat: Rainy Day Mayhem - Nintendo Switch",
-      "category": "Toys & Games",
-      "bullets": [
-        "Features Cat in the Hat: Rainy Day Mayhem for Nintendo Switch",
-        "Includes an Amazon Exclusive sticker sheet",
-        "Eligible for free shipping with Prime"
-      ],
-      "created_at": "2026-12-18T06:01:27+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1841,
-      "asin": "B0G2T28DF9",
-      "en_title": "LEGO Animal Crossing Timmy & Tommy's Fun Day Out 77059",
-      "category": "Toys & Games",
-      "bullets": [
-        "Includes 513 pieces for a fun building experience",
-        "Designed for kids ages 10 and up",
-        "Great collectible toy for bedroom display"
-      ],
-      "created_at": "2026-12-18T03:01:41+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1836,
-      "asin": "B0DCJPKQ8S",
-      "en_title": "Bluetooth Calling Smart Watch with Alexa and Fitness Tracker",
-      "category": "Tech",
-      "bullets": [
-        "Make and answer calls directly from your wrist using Bluetooth",
-        "Built-in Alexa and a clear 1.85-inch HD screen",
-        "Tracks heart rate, sleep, and fitness activities"
-      ],
-      "created_at": "2026-12-18T03:01:38+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
