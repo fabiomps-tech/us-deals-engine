@@ -1,11 +1,10 @@
 {
-  "updated_et": "2026-12-26T07:01-05:00",
+  "updated_et": "2026-12-26T10:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1052,
     1051,
-    1050,
-    1048
+    1050
   ],
   "seen": [
     1052,
@@ -13,6 +12,134 @@
     1050
   ],
   "deals": [
+    {
+      "n": 2282,
+      "asin": "B0GK34HZDM",
+      "en_title": "Hallmark Keepsake Microsoft Halo UNSC Warthog Christmas Ornament",
+      "category": "Toys & Games",
+      "bullets": [
+        "Features the iconic UNSC Warthog from Microsoft Halo",
+        "Official Hallmark Keepsake holiday ornament",
+        "Free shipping available with Prime or on orders of $35 or more"
+      ],
+      "created_at": "2026-12-26T15:01:36+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2285,
+      "asin": "B0G3THX7H7",
+      "en_title": "Hallmark Keepsake Sony PlayStation Console Christmas Ornament",
+      "category": "Toys & Games",
+      "bullets": [
+        "Features Magic Light and Sound to illuminate and play video game sounds",
+        "Plays the iconic start-up sound of the classic console",
+        "Includes free shipping options for Prime members"
+      ],
+      "created_at": "2026-12-26T15:01:36+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2281,
+      "asin": "B0G3TJGNP2",
+      "en_title": "Hallmark Keepsake Nintendo Mario Kart Lakitu Christmas Ornament",
+      "category": "Toys & Games",
+      "bullets": [
+        "Features Nintendo Mario Kart Lakitu design",
+        "Hallmark Keepsake holiday ornament",
+        "Eligible for free shipping on Amazon"
+      ],
+      "created_at": "2026-12-26T15:01:35+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2278,
+      "asin": "B0H2YNDJTF",
+      "en_title": "COCOMARTS Women No Underwire Deep V Jelly Bra",
+      "category": "Fashion",
+      "bullets": [
+        "No underwire design for all-day comfort",
+        "Deep V style for versatile outfit pairing",
+        "Use promo code at checkout for savings"
+      ],
+      "created_at": "2026-12-26T15:01:30+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2279,
+      "asin": "B0FSZDNWWL",
+      "en_title": "COCOMARTS Jelly Bra No Underwire Seamless Push Up",
+      "category": "Fashion",
+      "bullets": [
+        "Seamless push up design for daily comfort",
+        "No underwire construction prevents digging",
+        "Available with a special checkout code"
+      ],
+      "created_at": "2026-12-26T15:01:30+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2280,
+      "asin": "B0FSJ7HT1J",
+      "en_title": "COCOMARTS Women's No Underwire Push Up Bra",
+      "category": "Fashion",
+      "bullets": [
+        "Features a comfortable no underwire design",
+        "Designed with a push up style",
+        "Available for a deal on Amazon using a promo code"
+      ],
+      "created_at": "2026-12-26T15:01:30+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2277,
+      "asin": "B0FNMCBB58",
+      "en_title": "COCOMARTS Women's No Underwire Push Up T-Shirt Bra",
+      "category": "Fashion",
+      "bullets": [
+        "Scalloped wireless seamless design",
+        "Full coverage support and lift",
+        "Comfortable no underwire fit"
+      ],
+      "created_at": "2026-12-26T15:01:29+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 2276,
+      "asin": "B000WLAVV0",
+      "en_title": "Campbell's Condensed Tomato Soup, 10.75-Oz",
+      "category": "Kitchen",
+      "bullets": [
+        "Classic condensed tomato soup",
+        "Convenient 10.75-ounce size",
+        "Eligible for Subscribe and Save"
+      ],
+      "created_at": "2026-12-26T15:01:18+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
     {
       "n": 2274,
       "asin": "B0C9FYN8GF",
@@ -26,7 +153,7 @@
       "created_at": "2026-12-26T12:01:37+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -42,7 +169,7 @@
       "created_at": "2026-12-26T12:01:32+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -58,7 +185,7 @@
       "created_at": "2026-12-26T12:01:32+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -74,7 +201,7 @@
       "created_at": "2026-12-26T03:02:03+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -90,7 +217,7 @@
       "created_at": "2026-12-25T23:35:50+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +233,7 @@
       "created_at": "2026-12-25T23:35:50+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -3086,128 +3213,16 @@
       "gift": true
     },
     {
-      "n": 1859,
-      "asin": "B004QTOJ0I",
-      "en_title": "Collection of Free Kindle eBooks",
-      "category": "Tech",
-      "bullets": [
-        "Download popular Kindle titles at no cost",
-        "Includes complete series bundles like Lust, Money & Murder",
-        "Enjoy multiple episodes of The Ravenglass Chronicles for free"
-      ],
-      "created_at": "2026-12-18T15:01:57+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1858,
-      "asin": "B0HDNMLH5Q",
-      "en_title": "GXCROR 3M Thinsulate Thermal Winter Gloves",
-      "category": "Outdoors",
-      "bullets": [
-        "Features high-quality 3M Thinsulate thermal insulation",
-        "Anti-slip design ideal for cycling and outdoor sports",
-        "Lightweight, slim fit perfect for layering in cool weather"
-      ],
-      "created_at": "2026-12-18T15:01:54+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1857,
-      "asin": "B0H82WJCX4",
-      "en_title": "Rrtizan Men's 12-Zone Heated Vest with 7.4V Battery Pack",
+      "n": 1077,
+      "asin": "B0HNZPWJCX",
+      "en_title": "Ekouaer Women's Silk Pajama Set with Tie Knot Tank Top",
       "category": "Fashion",
       "bullets": [
-        "Features 12 heated zones for warmth",
-        "Includes a 7.4V battery pack",
-        "Available via Amazon with free shipping"
+        "Soft silk pajama set featuring a stylish bow tie knot tank top.",
+        "Includes matching comfortable pajama pants for complete sleepwear.",
+        "Double savings available with clip coupon and promo code at checkout."
       ],
-      "created_at": "2026-12-18T15:01:53+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1856,
-      "asin": "B0005ZYSI0",
-      "en_title": "Try Me Yucatan Sunshine Habanero Pepper Sauce 5 Fl Oz",
-      "category": "Kitchen",
-      "bullets": [
-        "Features 5 fluid ounces of habanero pepper sauce",
-        "Comes in a single pack of 1",
-        "Eligible for free shipping with Prime or on orders of $35 or more"
-      ],
-      "created_at": "2026-12-18T15:01:51+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1850,
-      "asin": "B0HFHC4F91",
-      "en_title": "Ceramic Bud Vase, 4-Inch Flower Vase Gift Set",
-      "category": "Home",
-      "bullets": [
-        "Includes gift box and card with no wrapping needed",
-        "Features a lovely pink cherry blossom design",
-        "Compact 4-inch size perfect for small spaces"
-      ],
-      "created_at": "2026-12-18T15:01:49+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1853,
-      "asin": "B0HDNFMNMS",
-      "en_title": "GXCROR Lightweight Breathable Fleece Running Skull Cap",
-      "category": "Fashion",
-      "bullets": [
-        "Lightweight and breathable fleece material",
-        "Quick-drying with excellent sweat absorption",
-        "Stretch fit design perfect for wearing under helmets"
-      ],
-      "created_at": "2026-12-18T15:01:49+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1848,
-      "asin": "B074N8ZYLX",
-      "en_title": "40-Count Ruffles Original Potato Chips 1-Oz Bags",
-      "category": "Kitchen",
-      "bullets": [
-        "Includes forty convenient 1-ounce single-serve bags",
-        "Classic original Ruffles potato chips flavor",
-        "Eligible for Subscribe and Save ordering"
-      ],
-      "created_at": "2026-12-18T12:01:09+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1846,
-      "asin": "B0G2T2MZSW",
-      "en_title": "LEGO DUPLO Town Discovery Forest with Wild Animals",
-      "category": "Toys & Games",
-      "bullets": [
-        "Includes 131 pieces for preschool building",
-        "Sturdy build designed for pretend play",
-        "Helps toddlers develop fine motor skills"
-      ],
-      "created_at": "2026-12-18T09:01:39+00:00",
+      "created_at": "2026-12-08T04:29:03+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
@@ -3832,6 +3847,38 @@
         "Designed for kids ages 4 and up"
       ],
       "created_at": "2026-11-29T17:54:49+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1076,
+      "asin": "B0CRFS59BP",
+      "en_title": "MulWark 2 Pack Metric Tape Measure",
+      "category": "Tools",
+      "bullets": [
+        "Retractable measuring tape with easy-read 1/8 fractions",
+        "Both-side metal blade for convenient measuring",
+        "Features a magnetic hook and shockproof case"
+      ],
+      "created_at": "2026-12-08T04:29:03+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1078,
+      "asin": "B0GL89Y3ZM",
+      "en_title": "MulWark 63-Piece Impact Driver Bit Set with Magnetizer",
+      "category": "Tools",
+      "bullets": [
+        "Made from durable impact-rated S2 steel",
+        "Features convenient color-coded Torx bits",
+        "Includes a magnetizer for easy screw handling"
+      ],
+      "created_at": "2026-12-08T04:29:03+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
