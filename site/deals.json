@@ -1,12 +1,11 @@
 {
-  "updated_et": "2026-12-27T04:01-05:00",
+  "updated_et": "2026-12-27T07:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1078,
     1077,
     1076,
-    1052,
-    1051
+    1052
   ],
   "seen": [
     1078,
@@ -14,6 +13,22 @@
     1076
   ],
   "deals": [
+    {
+      "n": 2321,
+      "asin": "B0BG1Z1LQ1",
+      "en_title": "Dasique Blending Mood Cheek: 08 Blueberry Sorbet",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Four shades layer seamlessly for custom color intensity",
+        "Soft, blurred finish without caking or pore-clogging",
+        "Currently at a 90 day low price"
+      ],
+      "created_at": "2026-12-27T12:01:56+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2319,
       "asin": "B0CZLP9QXQ",
@@ -107,7 +122,7 @@
       "created_at": "2026-12-27T06:01:42+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -442,7 +457,7 @@
       ],
       "created_at": "2026-12-26T12:01:37+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -458,7 +473,7 @@
       ],
       "created_at": "2026-12-26T12:01:32+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -474,7 +489,7 @@
       ],
       "created_at": "2026-12-26T12:01:32+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3193,22 +3208,6 @@
         "Includes a 2-year protection plan"
       ],
       "created_at": "2026-12-19T03:01:26+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1893,
-      "asin": "B0GMZN1TBM",
-      "en_title": "Avidlove Women's Chiffon Capelet Shawl",
-      "category": "Fashion",
-      "bullets": [
-        "Sheer polyester chiffon fabric",
-        "Ideal cover up for evening dresses and weddings",
-        "Use promo code at checkout for savings"
-      ],
-      "created_at": "2026-12-19T03:01:08+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
