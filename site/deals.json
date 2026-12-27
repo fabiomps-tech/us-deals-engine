@@ -1,11 +1,10 @@
 {
-  "updated_et": "2026-12-27T07:02-05:00",
+  "updated_et": "2026-12-27T10:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1078,
     1077,
-    1076,
-    1052
+    1076
   ],
   "seen": [
     1078,
@@ -13,6 +12,22 @@
     1076
   ],
   "deals": [
+    {
+      "n": 2323,
+      "asin": "B0FK4MXSS3",
+      "en_title": "OLEVS Men's Square Skeleton Chronograph Watch",
+      "category": "Fashion",
+      "bullets": [
+        "Luxury casual square skeleton dial design",
+        "Multifunctional quartz movement with date display",
+        "Durable silicone and stainless steel construction"
+      ],
+      "created_at": "2026-12-27T15:01:37+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2321,
       "asin": "B0BG1Z1LQ1",
@@ -106,7 +121,7 @@
       "created_at": "2026-12-27T06:01:42+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -329,7 +344,7 @@
       ],
       "created_at": "2026-12-26T15:01:36+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -345,7 +360,7 @@
       ],
       "created_at": "2026-12-26T15:01:36+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -361,7 +376,7 @@
       ],
       "created_at": "2026-12-26T15:01:35+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -377,7 +392,7 @@
       ],
       "created_at": "2026-12-26T15:01:30+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -393,7 +408,7 @@
       ],
       "created_at": "2026-12-26T15:01:30+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -409,7 +424,7 @@
       ],
       "created_at": "2026-12-26T15:01:30+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -425,7 +440,7 @@
       ],
       "created_at": "2026-12-26T15:01:29+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -441,7 +456,7 @@
       ],
       "created_at": "2026-12-26T15:01:18+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3198,16 +3213,48 @@
       "gift": true
     },
     {
-      "n": 1895,
-      "asin": "B0DKFL1T33",
-      "en_title": "Neakasa Magic 1 Vacuum Garment Steamer",
+      "n": 1130,
+      "asin": "B0995PV4W4",
+      "en_title": "Dazzle Bright 360 LED Christmas Net Lights",
       "category": "Home",
       "bullets": [
-        "Features recycled steam technology",
-        "Smooths wrinkles in one glide",
-        "Includes a 2-year protection plan"
+        "Generous 12 feet by 5 feet net light size",
+        "Features 8 lighting modes for custom displays",
+        "Waterproof design with clear wire"
       ],
-      "created_at": "2026-12-19T03:01:26+00:00",
+      "created_at": "2026-12-08T18:02:03+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1128,
+      "asin": "B0HS7NWH99",
+      "en_title": "MAOKOT 4FT Prelit Artificial Christmas Tree with 70 LED Lights",
+      "category": "Home",
+      "bullets": [
+        "Features 70 LED multicolor warm white lights with remote",
+        "Includes 216 PVC branches and a foldable base",
+        "Great for home, office, party, and holiday decor"
+      ],
+      "created_at": "2026-12-08T18:01:39+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1106,
+      "asin": "B0DD2WLP66",
+      "en_title": "GRACE KARIN Women's Hooded Warm Winter Fleece Lined Parka",
+      "category": "Fashion",
+      "bullets": [
+        "Fleece-lined design provides maximum warmth in winter",
+        "Fixed hood with stylish faux fur trim keeps out the cold",
+        "Long length parka style offers extra coverage"
+      ],
+      "created_at": "2026-12-08T15:02:13+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
