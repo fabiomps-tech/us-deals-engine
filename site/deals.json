@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-27T01:02-05:00",
+  "updated_et": "2026-12-27T04:01-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1078,
@@ -14,6 +14,38 @@
     1076
   ],
   "deals": [
+    {
+      "n": 2319,
+      "asin": "B0CZLP9QXQ",
+      "en_title": "Vitamatic Lactase Enzyme 9000 ALU, 240 Count",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Provides 9000 ALU per tablet for dairy digestion",
+        "Comes in a convenient 240 count supply",
+        "Gluten free and made in the USA"
+      ],
+      "created_at": "2026-12-27T09:01:35+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2318,
+      "asin": "B0G3TKWFNJ",
+      "en_title": "Hallmark Keepsake Disney WALL-E Christmas Ornament Eve",
+      "category": "Home",
+      "bullets": [
+        "Features Eve from Disney's WALL-E",
+        "Official Hallmark Keepsake ornament",
+        "Eligible for free shipping with Prime"
+      ],
+      "created_at": "2026-12-27T09:01:08+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2317,
       "asin": "B0G2KJ8V5R",
@@ -91,7 +123,7 @@
       "created_at": "2026-12-27T06:01:41+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -107,7 +139,7 @@
       "created_at": "2026-12-27T06:01:40+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -3177,38 +3209,6 @@
         "Use promo code at checkout for savings"
       ],
       "created_at": "2026-12-19T03:01:08+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1891,
-      "asin": "B0HGHM51CR",
-      "en_title": "Ferrero Rocher Golden Stars Mix Chocolates, 10 Count",
-      "category": "Kitchen",
-      "bullets": [
-        "Individually wrapped star-shaped filled chocolates",
-        "Features milk, dark, and caramel varieties",
-        "Contains 10 pieces with a 4 oz total weight"
-      ],
-      "created_at": "2026-12-19T00:02:03+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1889,
-      "asin": "B0FY4R1VL6",
-      "en_title": "Lavezee Outdoor 13.3-Inch Metal Garden Goose Statue with Solar Light",
-      "category": "Outdoors",
-      "bullets": [
-        "Features a built-in solar light for nighttime illumination",
-        "Made from durable metal for outdoor garden use",
-        "Compact 13.3-inch size fits nicely on any porch"
-      ],
-      "created_at": "2026-12-19T00:01:59+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
