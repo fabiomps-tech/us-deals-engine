@@ -500,5 +500,26 @@
     "n": 1078,
     "voice": "en-US-GuyNeural",
     "uploaded_at": "2026-12-26T13:02:46+00:00"
+  },
+  "B0DD2WLP66": {
+    "youtube_id": "bXuFCEOYIpc",
+    "youtube_publish_at": "2026-12-27T12:00:00-05:00",
+    "n": 1106,
+    "voice": "en-US-GuyNeural",
+    "uploaded_at": "2026-12-27T13:02:39+00:00"
+  },
+  "B0HS7NWH99": {
+    "youtube_id": "rIyqALzmn2s",
+    "youtube_publish_at": "2026-12-27T18:00:00-05:00",
+    "n": 1128,
+    "voice": "en-US-GuyNeural",
+    "uploaded_at": "2026-12-27T13:02:40+00:00"
+  },
+  "B0995PV4W4": {
+    "youtube_id": "qxcbBxyjSdo",
+    "youtube_publish_at": "2026-12-27T21:00:00-05:00",
+    "n": 1130,
+    "voice": "en-US-GuyNeural",
+    "uploaded_at": "2026-12-27T13:02:42+00:00"
   }
 }
