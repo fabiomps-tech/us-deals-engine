@@ -1,7 +1,8 @@
 {
-  "updated_et": "2026-12-26T19:02-05:00",
+  "updated_et": "2026-12-26T22:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    1078,
     1077,
     1076,
     1052,
@@ -9,11 +10,27 @@
     1050
   ],
   "seen": [
+    1078,
     1077,
-    1076,
-    1052
+    1076
   ],
   "deals": [
+    {
+      "n": 2306,
+      "asin": "B0HBWP68SG",
+      "en_title": "Hahafelt 24 Pcs Pink Christmas Can Cooler Sleeves",
+      "category": "Kitchen",
+      "bullets": [
+        "Includes 24 pink Christmas can cooler sleeves",
+        "Designed to fit standard 12oz drink cans",
+        "Great festive covers for holiday parties"
+      ],
+      "created_at": "2026-12-27T03:01:48+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2303,
       "asin": "B09QPVMYP6",
@@ -107,7 +124,7 @@
       "created_at": "2026-12-26T18:01:27+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -3193,22 +3210,6 @@
         "Available in two fun colors: blue or pink"
       ],
       "created_at": "2026-12-18T21:01:30+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1873,
-      "asin": "B0DJY3RXMD",
-      "en_title": "FYY Extra Large Electric Food Warming Mat",
-      "category": "Kitchen",
-      "bullets": [
-        "Rapid and full surface heating with seven temperature levels",
-        "Convenient six-hour timer for effortless hosting",
-        "Portable silicone design ideal for countertops and buffet parties"
-      ],
-      "created_at": "2026-12-18T21:01:26+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
