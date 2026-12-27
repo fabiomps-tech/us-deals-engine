@@ -1,13 +1,12 @@
 {
-  "updated_et": "2026-12-26T22:02-05:00",
+  "updated_et": "2026-12-27T01:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1078,
     1077,
     1076,
     1052,
-    1051,
-    1050
+    1051
   ],
   "seen": [
     1078,
@@ -15,6 +14,102 @@
     1076
   ],
   "deals": [
+    {
+      "n": 2317,
+      "asin": "B0G2KJ8V5R",
+      "en_title": "LEGO Snowman Ornaments 168-Piece Building Set",
+      "category": "Toys & Games",
+      "bullets": [
+        "Includes 168 pieces for festive holiday building fun",
+        "Features built-in hanging rings for tree decoration",
+        "Suitable for girls and boys ages 6 and up"
+      ],
+      "created_at": "2026-12-27T06:01:46+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2316,
+      "asin": "B0FRDBF81V",
+      "en_title": "HORI HORIPAD Turbo Eevee Cottage Core Controller for Switch 2",
+      "category": "Tech",
+      "bullets": [
+        "Officially licensed by Nintendo and The Pokemon Company International",
+        "Featuring a charming Eevee Cottage Core design",
+        "Turbo functionality for enhanced gameplay"
+      ],
+      "created_at": "2026-12-27T06:01:44+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2313,
+      "asin": "B0D3DWX7SV",
+      "en_title": "14-Inch Under Cabinet Lights 2-Pack Motion Sensor",
+      "category": "Home",
+      "bullets": [
+        "Dual sensing probe combines light detection and motion detection",
+        "Features 88 LEDs with 3 color options and dimmable settings",
+        "Stick-on wireless rechargeable battery design for easy installation"
+      ],
+      "created_at": "2026-12-27T06:01:42+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2314,
+      "asin": "B0G3T9LMSS",
+      "en_title": "Hallmark Keepsake Disney Monsters, Inc. Christmas Ornament",
+      "category": "Home",
+      "bullets": [
+        "Features Mike and Sulley from Disney Monsters, Inc.",
+        "Hallmark Keepsake holiday Christmas tree ornament",
+        "Eligible for free shipping options on Amazon"
+      ],
+      "created_at": "2026-12-27T06:01:42+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2312,
+      "asin": "B0FXN2JWST",
+      "en_title": "Amazon Echo Dot (Newest Model, 2026 Release)",
+      "category": "Tech",
+      "bullets": [
+        "Newest 2026 release with advanced features",
+        "Built-in smart home hub for easy connectivity",
+        "Includes eero Built-in for better Wi-Fi"
+      ],
+      "created_at": "2026-12-27T06:01:41+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2308,
+      "asin": "B0CR6V2WSK",
+      "en_title": "Nike Men's Calm Mules, Black/Black",
+      "category": "Fashion",
+      "bullets": [
+        "Available in multiple sizes from 4 to 15",
+        "Classic all-black colorway for versatile wear",
+        "Easy slip-on mule design"
+      ],
+      "created_at": "2026-12-27T06:01:40+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2306,
       "asin": "B0HBWP68SG",
@@ -28,7 +123,7 @@
       "created_at": "2026-12-27T03:01:48+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -44,7 +139,7 @@
       "created_at": "2026-12-26T21:01:39+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -60,7 +155,7 @@
       "created_at": "2026-12-26T21:01:29+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -76,7 +171,7 @@
       "created_at": "2026-12-26T21:01:27+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -92,7 +187,7 @@
       "created_at": "2026-12-26T21:01:26+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -108,7 +203,7 @@
       "created_at": "2026-12-26T21:01:25+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -363,7 +458,7 @@
       ],
       "created_at": "2026-12-26T03:02:03+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3114,102 +3209,6 @@
         "Compact 13.3-inch size fits nicely on any porch"
       ],
       "created_at": "2026-12-19T00:01:59+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1887,
-      "asin": "B0GHQ43F73",
-      "en_title": "Hoikwo Solar Flame Fence Post Cap Lights 8-Pack",
-      "category": "Outdoors",
-      "bullets": [
-        "Features dual light modes including a flickering flame effect",
-        "Fits 4x4 or 5x5 vinyl PVC and 3.5x3.5 wooden deck railings",
-        "Convenient 8-pack for your outdoor fence and posts"
-      ],
-      "created_at": "2026-12-19T00:01:58+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1888,
-      "asin": "B07NWWHK1J",
-      "en_title": "Amazon Basics 24-Pack Rechargeable AA NiMH Batteries",
-      "category": "Tech",
-      "bullets": [
-        "24-pack of high-capacity AA rechargeable batteries",
-        "Reliable 2400 mAh power output for your devices",
-        "Convenient rechargeable design for repeated use"
-      ],
-      "created_at": "2026-12-19T00:01:58+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1885,
-      "asin": "B0GZ3LH5VX",
-      "en_title": "L’AGRATY 2-Pack Machine Washable Outdoor Chair Cushions 24x24-inch",
-      "category": "Outdoors",
-      "bullets": [
-        "Includes two large 24x24-inch cushions with backrests",
-        "Waterproof and fade-resistant fabric for patio use",
-        "Machine washable covers for easy maintenance"
-      ],
-      "created_at": "2026-12-19T00:01:56+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1886,
-      "asin": "B0HGFMS81N",
-      "en_title": "Lolalet Musical Unicorn Storage Box with 5 Jewelry Pieces",
-      "category": "Toys & Games",
-      "bullets": [
-        "Features a delightful spinning unicorn doll",
-        "Includes 5 matching jewelry pieces",
-        "Hand-cranked musical design"
-      ],
-      "created_at": "2026-12-19T00:01:56+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1884,
-      "asin": "B0FS6CTSD4",
-      "en_title": "Kistore Womens V Neck Vertical Stripe 3/4 Sleeve Tunic Top",
-      "category": "Fashion",
-      "bullets": [
-        "V-neck design with artsy vertical stripes",
-        "Lightweight 3/4 length sleeve tunic",
-        "Versatile for casual or business wear"
-      ],
-      "created_at": "2026-12-19T00:01:52+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1875,
-      "asin": "B0GT95HWH3",
-      "en_title": "Raimy 7-in-1 Kids Wooden Musical Instrument Set",
-      "category": "Toys & Games",
-      "bullets": [
-        "Includes 7 unique wooden instruments for musical exploration",
-        "Encourages sensory development through Montessori-style play",
-        "Available in two fun colors: blue or pink"
-      ],
-      "created_at": "2026-12-18T21:01:30+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
