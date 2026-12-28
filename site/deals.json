@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-28T13:03-05:00",
+  "updated_et": "2026-12-28T16:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1154,
@@ -14,6 +14,134 @@
   ],
   "deals": [
     {
+      "n": 2378,
+      "asin": "B07T85CNX2",
+      "en_title": "GENIANI Soft Microplush Electric Heating Pad",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Features 3 custom heat settings for soothing comfort",
+        "Equipped with a 2-hour auto shut-off for safety",
+        "Soft microplush material is fully machine washable"
+      ],
+      "created_at": "2026-12-28T21:01:52+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2379,
+      "asin": "B0CB6CYFN8",
+      "en_title": "Colgate Cavity Protection Fluoride Toothpaste 6 oz 3-Pack",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Trusted cavity protection formula",
+        "Comes in a convenient 3-pack",
+        "Each tube contains 6 oz of toothpaste"
+      ],
+      "created_at": "2026-12-28T21:01:52+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2377,
+      "asin": "B0DKXG29LC",
+      "en_title": "WellLeo Cordless Water Flosser 300ML",
+      "category": "Health & Beauty",
+      "bullets": [
+        "300ML water tank capacity",
+        "Features 5 adjustable modes",
+        "Includes 5 jet tips"
+      ],
+      "created_at": "2026-12-28T21:01:51+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2376,
+      "asin": "B0GC1X785H",
+      "en_title": "Hismile iD Stain Whitening Mouthwash 237ml",
+      "category": "Health & Beauty",
+      "bullets": [
+        "237ml bottle of stain whitening mouthwash",
+        "Special formula by Hismile",
+        "Discount available with Subscribe and Save"
+      ],
+      "created_at": "2026-12-28T21:01:50+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2375,
+      "asin": "B0HNNN1B89",
+      "en_title": "Zeagoo Women's Casual Summer V-Neck Tank Mini Dress",
+      "category": "Fashion",
+      "bullets": [
+        "Flattering A-line silhouette for a casual look",
+        "Breathable tank style perfect for summer days",
+        "Versatile design transitions easily from day to night"
+      ],
+      "created_at": "2026-12-28T21:01:49+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2371,
+      "asin": "B0HFS5XGGR",
+      "en_title": "EMMIOL Striped Midi Skirt Asymmetrical Flowy Handkerchief Hem",
+      "category": "Fashion",
+      "bullets": [
+        "Asymmetrical flowy handkerchief hem",
+        "Fold-over wide waistband design",
+        "Made with soft stretch fabric"
+      ],
+      "created_at": "2026-12-28T21:01:37+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2372,
+      "asin": "B0GZ5QXRXT",
+      "en_title": "Star Wars Galactic Racer for Xbox Series X and PS5",
+      "category": "Toys & Games",
+      "bullets": [
+        "Available for Xbox Series X and PS5",
+        "Physical copy edition",
+        "Star Wars themed racing action"
+      ],
+      "created_at": "2026-12-28T21:01:37+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 2373,
+      "asin": "B0HPKHYG43",
+      "en_title": "Wireless Earbuds Bluetooth 6.0 Headphones with 50H Playback",
+      "category": "Tech",
+      "bullets": [
+        "Up to 50 hours of total playtime keeps your music going for days",
+        "IPX7 waterproof rating easily handles sweat and rain",
+        "LED digital display clearly shows battery and connection status"
+      ],
+      "created_at": "2026-12-28T21:01:37+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
+    {
       "n": 2366,
       "asin": "B0DFG9GJNY",
       "en_title": "G-Gradual Men's Fleece Joggers with Zipper Pockets",
@@ -26,7 +154,7 @@
       "created_at": "2026-12-28T18:01:37+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -42,7 +170,7 @@
       "created_at": "2026-12-28T15:01:48+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -58,7 +186,7 @@
       "created_at": "2026-12-28T15:01:45+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -74,7 +202,7 @@
       "created_at": "2026-12-28T15:01:43+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -90,7 +218,7 @@
       "created_at": "2026-12-28T15:01:24+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +234,7 @@
       "created_at": "2026-12-28T12:01:23+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -329,7 +457,7 @@
       ],
       "created_at": "2026-12-27T21:01:44+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3080,134 +3208,6 @@
         "Fun platforming gameplay for Nintendo Switch owners"
       ],
       "created_at": "2026-12-20T06:01:28+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1951,
-      "asin": "B00G5DIXJQ",
-      "en_title": "National Tree Company 4ft North Valley Spruce Mini Tree",
-      "category": "Home",
-      "bullets": [
-        "4-foot artificial green mini Christmas tree",
-        "Features 307 branch tips for a full look",
-        "Includes a sturdy base stand"
-      ],
-      "created_at": "2026-12-20T03:01:49+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1950,
-      "asin": "B00MS7VNXQ",
-      "en_title": "National Tree Company 4.5ft Pre-Lit Spruce Christmas Tree",
-      "category": "Home",
-      "bullets": [
-        "Stunning 4.5-foot artificial North Valley spruce design",
-        "Pre-lit with 200 clear lights for easy holiday decorating",
-        "Includes 398 branch tips and a sturdy base stand"
-      ],
-      "created_at": "2026-12-20T03:01:46+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1947,
-      "asin": "B0HS11GWL4",
-      "en_title": "Fshyos 2 Pack Portable Folding Stools",
-      "category": "Outdoors",
-      "bullets": [
-        "Comes in a convenient 2 pack",
-        "Collapsible design for easy transport",
-        "Compact 14.2-inch seating height"
-      ],
-      "created_at": "2026-12-20T03:01:44+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1946,
-      "asin": "B014VBIEZQ",
-      "en_title": "Amazon Essentials 4-Piece Packing Cubes - Gray",
-      "category": "Home",
-      "bullets": [
-        "Includes small, medium, large, and slim sizes",
-        "Helps organize your luggage efficiently",
-        "Durable gray fabric construction"
-      ],
-      "created_at": "2026-12-20T03:01:43+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1938,
-      "asin": "B0GXVJMRTG",
-      "en_title": "Ekouaer Women's Christmas Pajamas Set",
-      "category": "Fashion",
-      "bullets": [
-        "Festive holiday design for the season",
-        "Comfortable button down short style",
-        "Great option for sleepwear and lounging"
-      ],
-      "created_at": "2026-12-19T21:01:40+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1939,
-      "asin": "B0FZP9NCVD",
-      "en_title": "Arm & Hammer Nubbies Dog Dental Wave Chew Toy Mint",
-      "category": "Pets",
-      "bullets": [
-        "Mint flavored dog dental chew toy",
-        "Features a wave texture design",
-        "Special multi-pack deal and coupon savings available"
-      ],
-      "created_at": "2026-12-19T21:01:40+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1942,
-      "asin": "B0GY5ZCFQB",
-      "en_title": "Gold Bond Smoothing Silk Cream Juicy Peach Scent 14 oz",
-      "category": "Health & Beauty",
-      "bullets": [
-        "14-ounce bottle of hydrating body lotion",
-        "Delicious juicy peach scent",
-        "Save with Subscribe and Save option"
-      ],
-      "created_at": "2026-12-19T21:01:40+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1935,
-      "asin": "B0H2B1PY95",
-      "en_title": "Avidlove Women's High-Waisted Mesh Fishnet Stockings",
-      "category": "Fashion",
-      "bullets": [
-        "Features sparkly rhinestone detailing",
-        "Classic high-waisted mesh fishnet design",
-        "Use promo code L7KNO78M at checkout"
-      ],
-      "created_at": "2026-12-19T21:00:59+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
