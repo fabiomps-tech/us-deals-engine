@@ -1,13 +1,12 @@
 {
-  "updated_et": "2026-12-27T22:02-05:00",
+  "updated_et": "2026-12-28T01:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1130,
     1128,
     1106,
     1078,
-    1077,
-    1076
+    1077
   ],
   "seen": [
     1130,
@@ -15,6 +14,22 @@
     1106
   ],
   "deals": [
+    {
+      "n": 2352,
+      "asin": "B0H4ZXJ735",
+      "en_title": "Hotrego Women's Heated Vest with Battery Pack",
+      "category": "Fashion",
+      "bullets": [
+        "Includes battery pack and 8 heating zones",
+        "Lightweight wind and water-resistant design",
+        "Features a 3-level smart controller and lights-out design"
+      ],
+      "created_at": "2026-12-28T06:02:04+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2351,
       "asin": "B07G7V5NZP",
@@ -108,7 +123,7 @@
       "created_at": "2026-12-28T00:01:45+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -283,7 +298,7 @@
       ],
       "created_at": "2026-12-27T06:01:46+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -299,7 +314,7 @@
       ],
       "created_at": "2026-12-27T06:01:44+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -315,7 +330,7 @@
       ],
       "created_at": "2026-12-27T06:01:42+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -331,7 +346,7 @@
       ],
       "created_at": "2026-12-27T06:01:42+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -347,7 +362,7 @@
       ],
       "created_at": "2026-12-27T06:01:41+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -363,7 +378,7 @@
       ],
       "created_at": "2026-12-27T06:01:40+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3192,22 +3207,6 @@
         "Ideal for summer work and business casual wear",
         "Classic midi shirt dress design",
         "Use promo code at checkout for special savings"
-      ],
-      "created_at": "2026-12-19T15:01:44+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1920,
-      "asin": "B0H339MVSQ",
-      "en_title": "GRACE KARIN Womens Business Casual Lace Blouse",
-      "category": "Fashion",
-      "bullets": [
-        "Features elegant sheer lace long sleeves and a stylish ruffle V-neck",
-        "Great for work office outfits and formal dressy occasions",
-        "Available via Amazon with a special promo code at checkout"
       ],
       "created_at": "2026-12-19T15:01:44+00:00",
       "badge": "Hot deal",
