@@ -1,7 +1,8 @@
 {
-  "updated_et": "2026-12-27T19:02-05:00",
+  "updated_et": "2026-12-27T22:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    1130,
     1128,
     1106,
     1078,
@@ -9,11 +10,91 @@
     1076
   ],
   "seen": [
+    1130,
     1128,
-    1106,
-    1078
+    1106
   ],
   "deals": [
+    {
+      "n": 2351,
+      "asin": "B07G7V5NZP",
+      "en_title": "M2 BASICS 150 Piece Premium First Aid Kit",
+      "category": "Health & Beauty",
+      "bullets": [
+        "150 piece essential first aid supplies",
+        "Compact bag designed for purse and travel",
+        "Extra savings available with Subscribe and Save"
+      ],
+      "created_at": "2026-12-28T03:01:54+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2349,
+      "asin": "B0HFQCL8ZJ",
+      "en_title": "Coca-Cola Zero Sugar Soda, 16.9 fl oz, 15 Pack",
+      "category": "Kitchen",
+      "bullets": [
+        "Great Coca-Cola taste with zero sugar",
+        "Contains zero calories per serving",
+        "Convenient 15 pack of 16.9 fl oz bottles"
+      ],
+      "created_at": "2026-12-28T03:01:50+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2350,
+      "asin": "B07HFKB7D6",
+      "en_title": "Swiss Miss Milk Chocolate Flavor Hot Cocoa Mix 50-Count",
+      "category": "Kitchen",
+      "bullets": [
+        "Includes 50 individual servings",
+        "Delicious milk chocolate flavor",
+        "Convenient 1.38 oz. packets"
+      ],
+      "created_at": "2026-12-28T03:01:50+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2348,
+      "asin": "B0092K7C1O",
+      "en_title": "Gillette Mach3 Razor for Men with 1 Blade Refill",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Includes one razor handle and one blade refill",
+        "Designed for men's grooming needs",
+        "Free shipping with Prime or on orders of $35 or more"
+      ],
+      "created_at": "2026-12-28T03:01:49+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2345,
+      "asin": "B0GJTNCDV8",
+      "en_title": "OLCHEE 2-Piece Racerback Sports Bra & Leggings Workout Set",
+      "category": "Fashion",
+      "bullets": [
+        "Includes a supportive racerback sports bra",
+        "Features high waist leggings for comfort",
+        "Convenient 2-piece matching workout set"
+      ],
+      "created_at": "2026-12-28T03:01:44+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2339,
       "asin": "B0FSSVFCBD",
@@ -43,7 +124,7 @@
       "created_at": "2026-12-28T00:01:45+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -59,7 +140,7 @@
       "created_at": "2026-12-28T00:01:45+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -75,7 +156,7 @@
       "created_at": "2026-12-28T00:01:45+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -91,7 +172,7 @@
       "created_at": "2026-12-28T00:01:39+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -107,7 +188,7 @@
       "created_at": "2026-12-28T00:01:12+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -298,7 +379,7 @@
       ],
       "created_at": "2026-12-27T03:01:48+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3129,86 +3210,6 @@
         "Available via Amazon with a special promo code at checkout"
       ],
       "created_at": "2026-12-19T15:01:44+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1921,
-      "asin": "B0H79F8XSF",
-      "en_title": "GRACE KARIN Women Long Sleeve Boho Ruffle Work Blouse",
-      "category": "Fashion",
-      "bullets": [
-        "Features a stylish long sleeve boho design",
-        "Chiffon fabric offers comfortable wear",
-        "Versatile for both work and casual outfits"
-      ],
-      "created_at": "2026-12-19T15:01:44+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1917,
-      "asin": "B0GRTTKVT8",
-      "en_title": "AMZ Bike Lights Front and Back Set",
-      "category": "Outdoors",
-      "bullets": [
-        "Includes both front and rear bike lights for safe night riding",
-        "Rechargeable design for convenient everyday use",
-        "Promo code available for added savings"
-      ],
-      "created_at": "2026-12-19T15:01:41+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1916,
-      "asin": "B0HGM9C7RQ",
-      "en_title": "40x60 HD Monocular Telescope with Smartphone Adapter",
-      "category": "Outdoors",
-      "bullets": [
-        "Features 40x60 high-definition magnification for clear viewing",
-        "Includes a smartphone adapter for easy photo sharing",
-        "Available with a promo code and clip-on coupon offer"
-      ],
-      "created_at": "2026-12-19T15:01:40+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1911,
-      "asin": "B0CN9T685Q",
-      "en_title": "The North Face Jester Everyday Laptop Backpack",
-      "category": "Outdoors",
-      "bullets": [
-        "28L commuter daypack with water-repellent finish",
-        "Includes a dedicated laptop sleeve for tech",
-        "Leather Brwn/Blk-NPF design in OSFA size"
-      ],
-      "created_at": "2026-12-19T12:01:58+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1909,
-      "asin": "B0HFQBKPWL",
-      "en_title": "Hela: Harmony Edition - Nintendo Switch 2",
-      "category": "Toys & Games",
-      "bullets": [
-        "Latest release for Nintendo Switch 2",
-        "Engaging gameplay experience",
-        "Free shipping available with Prime"
-      ],
-      "created_at": "2026-12-19T09:01:30+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
