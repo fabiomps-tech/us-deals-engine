@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-28T03:53-05:00",
+  "updated_et": "2026-12-28T04:01-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1130,
@@ -14,6 +14,22 @@
     1106
   ],
   "deals": [
+    {
+      "n": 2355,
+      "asin": "B0HC7WCBN3",
+      "en_title": "The Children's Place Baby & Toddler Girls' Rainbow Ombre Sweater Dress",
+      "category": "Fashion",
+      "bullets": [
+        "Cute ombre rainbow design",
+        "Long sleeve sweater dress",
+        "Available across baby and toddler sizes"
+      ],
+      "created_at": "2026-12-28T09:01:37+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2352,
       "asin": "B0H4ZXJ735",
@@ -107,7 +123,7 @@
       "created_at": "2026-12-28T03:01:44+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -266,7 +282,7 @@
       ],
       "created_at": "2026-12-27T09:01:35+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -282,7 +298,7 @@
       ],
       "created_at": "2026-12-27T09:01:08+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3191,22 +3207,6 @@
         "Features a flattering floral corset design",
         "Perfect for summer and warm weather outings",
         "Save with clip coupon and promo code at checkout"
-      ],
-      "created_at": "2026-12-19T15:01:44+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1919,
-      "asin": "B0GJ5KRB59",
-      "en_title": "GRACE KARIN Womens Summer Work Business Casual Midi Shirt Dress",
-      "category": "Fashion",
-      "bullets": [
-        "Ideal for summer work and business casual wear",
-        "Classic midi shirt dress design",
-        "Use promo code at checkout for special savings"
       ],
       "created_at": "2026-12-19T15:01:44+00:00",
       "badge": "Hot deal",
