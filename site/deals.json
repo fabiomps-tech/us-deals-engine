@@ -1,18 +1,115 @@
 {
-  "updated_et": "2026-12-27T16:01-05:00",
+  "updated_et": "2026-12-27T19:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    1128,
     1106,
     1078,
     1077,
     1076
   ],
   "seen": [
+    1128,
     1106,
-    1078,
-    1077
+    1078
   ],
   "deals": [
+    {
+      "n": 2339,
+      "asin": "B0FSSVFCBD",
+      "en_title": "Godiva Belgian Chocolate Truffle Holiday Gift Box, 15 Pieces",
+      "category": "Kitchen",
+      "bullets": [
+        "Contains 15 delicious Belgian chocolate truffles",
+        "Comes in a festive holiday red ribbon gift box",
+        "Perfect for holiday gifting or sharing"
+      ],
+      "created_at": "2026-12-28T00:01:45+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2340,
+      "asin": "B0H9XDJT3X",
+      "en_title": "Flimeal Rich Real Chocolate Protein Shake 14 Servings",
+      "category": "Health & Beauty",
+      "bullets": [
+        "23g of protein per serving",
+        "Low sugar and keto-friendly",
+        "Features delicious crunchy balls"
+      ],
+      "created_at": "2026-12-28T00:01:45+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2341,
+      "asin": "B0FSTHY72N",
+      "en_title": "Godiva Assorted Belgian Chocolate Gold Gift Box, 15 Pieces",
+      "category": "Kitchen",
+      "bullets": [
+        "Contains 15 assorted Belgian chocolates in a holiday gift box",
+        "Delicious fillings include rich ganache and smooth caramel",
+        "Great gift option for chocolate lovers and the holiday season"
+      ],
+      "created_at": "2026-12-28T00:01:45+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2342,
+      "asin": "B0HN7NQ3NQ",
+      "en_title": "TAGRY AI Translation Earbuds 165 Languages",
+      "category": "Tech",
+      "bullets": [
+        "Supports real-time translation for 165 languages",
+        "Provides up to 80 hours of total playtime",
+        "Clip the coupon on the Amazon product page to save"
+      ],
+      "created_at": "2026-12-28T00:01:45+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2336,
+      "asin": "B07BF299N3",
+      "en_title": "AmazonFresh Go For the Bold Dark Roast Coffee 80-Count",
+      "category": "Kitchen",
+      "bullets": [
+        "Dark roast coffee",
+        "Single serve cups",
+        "80 count pack"
+      ],
+      "created_at": "2026-12-28T00:01:39+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2334,
+      "asin": "B0FPR4V2P1",
+      "en_title": "As Fairy Women's Wireless Full Coverage Jelly Bra",
+      "category": "Fashion",
+      "bullets": [
+        "Seamless full-coverage design for everyday wear",
+        "Comfortable jelly support with light push-up styling",
+        "Built-in underarm smoothing for a sleek look"
+      ],
+      "created_at": "2026-12-28T00:01:12+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2333,
       "asin": "B0CGY55BW7",
@@ -26,7 +123,7 @@
       "created_at": "2026-12-27T21:01:44+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -42,7 +139,7 @@
       "created_at": "2026-12-27T15:01:37+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -58,7 +155,7 @@
       "created_at": "2026-12-27T12:01:56+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -74,7 +171,7 @@
       "created_at": "2026-12-27T09:01:35+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -90,7 +187,7 @@
       "created_at": "2026-12-27T09:01:08+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +203,7 @@
       "created_at": "2026-12-27T06:01:46+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -3112,102 +3209,6 @@
         "Free shipping available with Prime"
       ],
       "created_at": "2026-12-19T09:01:30+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1908,
-      "asin": "B01NAXQGLV",
-      "en_title": "CAP Barbell Abdominal Wheel, Black/Gray",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Durable wheel design for core workouts",
-        "Comfortable grip handles for stability",
-        "Compact and lightweight for easy storage"
-      ],
-      "created_at": "2026-12-19T09:01:29+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1906,
-      "asin": "B0BQPZ7DMV",
-      "en_title": "JBL Vibe Buds True Wireless Earbuds",
-      "category": "Tech",
-      "bullets": [
-        "JBL Deep Bass Sound for high-quality audio",
-        "Comfortable fit for all-day wear",
-        "Up to 32 hours of total battery life with speed charging"
-      ],
-      "created_at": "2026-12-19T09:01:28+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1904,
-      "asin": "B0FKCXCHRP",
-      "en_title": "Mario + Rabbids Kingdom Battle & Sparks of Hope Switch",
-      "category": "Toys & Games",
-      "bullets": [
-        "Includes Mario + Rabbids Kingdom Battle and Sparks of Hope",
-        "Available as a Code in a Box for Nintendo Switch",
-        "Free shipping available with Prime or on qualifying orders"
-      ],
-      "created_at": "2026-12-19T09:01:24+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1901,
-      "asin": "B0FDPZ8591",
-      "en_title": "Unicorn Wrist Walkie Talkies 2-Pack",
-      "category": "Toys & Games",
-      "bullets": [
-        "Fun wrist-worn design for kids ages 3 to 12",
-        "Clear two-way communication up to 1500FT range",
-        "Comes in a convenient 2-pack set"
-      ],
-      "created_at": "2026-12-19T09:01:23+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1900,
-      "asin": "B0GK2R5QGQ",
-      "en_title": "Lodge Pre-Seasoned Cast Iron Skillet - Limited Edition USA Icons",
-      "category": "Kitchen",
-      "bullets": [
-        "Pre-seasoned with 100% natural vegetable oil",
-        "Versatile for stovetop, oven, grill, or campfire",
-        "Made in the USA and completely PFAS-free"
-      ],
-      "created_at": "2026-12-19T06:01:32+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1899,
-      "asin": "B0HMJ9KC48",
-      "en_title": "Call of Duty: Modern Warfare 4 - PlayStation 5",
-      "category": "Toys & Games",
-      "bullets": [
-        "Available for PlayStation 5",
-        "Experience the iconic Call of Duty franchise",
-        "Dive into Modern Warfare 4"
-      ],
-      "created_at": "2026-12-19T06:01:29+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
