@@ -1,11 +1,10 @@
 {
-  "updated_et": "2026-12-28T07:02-05:00",
+  "updated_et": "2026-12-28T10:04-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1130,
     1128,
-    1106,
-    1078
+    1106
   ],
   "seen": [
     1130,
@@ -13,6 +12,70 @@
     1106
   ],
   "deals": [
+    {
+      "n": 2365,
+      "asin": "B00I8GN37A",
+      "en_title": "Hellmann's Real Mayonnaise Classic 30 oz",
+      "category": "Kitchen",
+      "bullets": [
+        "Classic 30 oz jar size",
+        "Eligible for Subscribe & Save",
+        "Clip the 40% off coupon on Amazon"
+      ],
+      "created_at": "2026-12-28T15:01:48+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2364,
+      "asin": "B0HP1RJL52",
+      "en_title": "GRACE KARIN Women's Summer Casual Maxi Eyelet Garden Dress",
+      "category": "Fashion",
+      "bullets": [
+        "Sleeveless design with adjustable tie shoulder straps",
+        "Includes practical pockets and a flowy tiered A-line silhouette",
+        "Ideal long boho dress for summer, garden parties, or baby showers"
+      ],
+      "created_at": "2026-12-28T15:01:45+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2363,
+      "asin": "B0GX9BV4DP",
+      "en_title": "Titanium Hammered Pro Paella Skillet 12 Inch with Lid",
+      "category": "Kitchen",
+      "bullets": [
+        "Non-toxic skillet is PFAS, PFOA, and PTFE free",
+        "Dishwasher and oven safe for versatile cooking",
+        "Compatible with induction cooktops"
+      ],
+      "created_at": "2026-12-28T15:01:43+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2359,
+      "asin": "B0CSTBH3MM",
+      "en_title": "Hallmark Nintendo Super Mario Luigi Christmas Ornament",
+      "category": "Toys & Games",
+      "bullets": [
+        "Features Super Mario and Luigi characters",
+        "Official Hallmark Christmas ornament",
+        "Free shipping available with Prime"
+      ],
+      "created_at": "2026-12-28T15:01:24+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2356,
       "asin": "B0H7BYWCNG",
@@ -58,7 +121,7 @@
       "created_at": "2026-12-28T06:02:04+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -74,7 +137,7 @@
       "created_at": "2026-12-28T03:01:54+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -90,7 +153,7 @@
       "created_at": "2026-12-28T03:01:50+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +169,7 @@
       "created_at": "2026-12-28T03:01:50+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -265,7 +328,7 @@
       ],
       "created_at": "2026-12-27T15:01:37+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3150,64 +3213,48 @@
       "gift": true
     },
     {
-      "n": 1931,
-      "asin": "B09ZDRP5DM",
-      "en_title": "National Geographic Microscope for Kids",
+      "n": 1157,
+      "asin": "B0H4V5B3Z1",
+      "en_title": "Totatuit Velour Velvet 2-Piece V-Neck Sweatsuit",
+      "category": "Fashion",
+      "bullets": [
+        "95% polyester and 5% spandex blend",
+        "Soft everyday wear relaxed fit jogger outfit",
+        "Includes a V-neck long sleeve pullover and pants"
+      ],
+      "created_at": "2026-12-08T18:43:11+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1156,
+      "asin": "B0B768Z27Z",
+      "en_title": "HASAGEI Thermal Running Hat Men's Skull Cap",
+      "category": "Fashion",
+      "bullets": [
+        "Ideal thermal running hat for men",
+        "Works great as a cycling cap under a helmet",
+        "Classic black skull cap design"
+      ],
+      "created_at": "2026-12-08T18:43:02+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1154,
+      "asin": "B0H7JY92ZD",
+      "en_title": "Smart Drawing Robot for Kids with 100 Drawing Cards & Markers",
       "category": "Toys & Games",
       "bullets": [
-        "Features up to 400x magnification",
-        "Designed specifically for kids",
-        "Great for science exploration"
+        "Interactive voice guide makes learning to draw fun and engaging",
+        "Includes 100 drawing cards for endless creative possibilities",
+        "Reusable drawing board design saves paper and reduces mess"
       ],
-      "created_at": "2026-12-19T18:01:27+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1928,
-      "asin": "B0HJ8SBZJ2",
-      "en_title": "Baseus Security PrimeSentinel W1 Window 4K Camera",
-      "category": "Tech",
-      "bullets": [
-        "Features sharp 4K resolution for crystal-clear security monitoring",
-        "Designed specifically for window placement in your home",
-        "Available with a major 60% discount using the promo code"
-      ],
-      "created_at": "2026-12-19T17:57:07+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1927,
-      "asin": "B0HF969S9R",
-      "en_title": "grace & stella Lip Balm Butter Trio Set",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Includes 3 lip balms and moisturizers in 1 convenient set",
-        "Features 3 delicious flavors: Vanilla Ice Cream, Toffee Apple, and Caramel Latte",
-        "Hydrating formula helps keep lips moisturized"
-      ],
-      "created_at": "2026-12-19T17:56:58+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1923,
-      "asin": "B0HKHXVTTR",
-      "en_title": "Red Light Therapy LED Face Mask for Wrinkles and Acne",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Targets both wrinkles and acne for clear skin",
-        "Great for home, work, travel, and yoga use",
-        "Features a convenient coupon code for 67% off"
-      ],
-      "created_at": "2026-12-19T15:01:48+00:00",
+      "created_at": "2026-12-08T18:42:58+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
