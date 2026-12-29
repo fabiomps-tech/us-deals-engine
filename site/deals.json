@@ -1,13 +1,12 @@
 {
-  "updated_et": "2026-12-28T22:02-05:00",
+  "updated_et": "2026-12-29T01:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1157,
     1156,
     1154,
     1130,
-    1128,
-    1106
+    1128
   ],
   "seen": [
     1157,
@@ -15,6 +14,38 @@
     1154
   ],
   "deals": [
+    {
+      "n": 2397,
+      "asin": "B004UKJ0Y8",
+      "en_title": "AriZona Arnold Palmer Half and Half, 16 Fl Oz (12 Pack)",
+      "category": "Kitchen",
+      "bullets": [
+        "Perfect blend of iced tea and lemonade",
+        "Convenient 16-ounce cans for on-the-go",
+        "Stock up with this 12-pack bundle"
+      ],
+      "created_at": "2026-12-29T06:01:45+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2395,
+      "asin": "B08ZMRHXDB",
+      "en_title": "Leg Compression Massager with Heat for Circulation & Pain Relief",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Foot and calf massager helps with tired legs and edema",
+        "Features 2 heat settings, 3 modes, and 3 intensities",
+        "Includes 2 adjustable calf extensions and FSA-HSA eligibility"
+      ],
+      "created_at": "2026-12-29T06:01:34+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2392,
       "asin": "B0FLP55BC1",
@@ -92,7 +123,7 @@
       "created_at": "2026-12-29T03:01:15+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -108,7 +139,7 @@
       "created_at": "2026-12-29T00:05:56+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -363,7 +394,7 @@
       ],
       "created_at": "2026-12-28T06:02:04+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3178,38 +3209,6 @@
         "Immersive gameplay experience"
       ],
       "created_at": "2026-12-20T21:01:44+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1973,
-      "asin": "B0HQ76L2P6",
-      "en_title": "Scarlet Darkness Women's Mesh Maxi Dress",
-      "category": "Fashion",
-      "bullets": [
-        "Features a flattering ruched stretch waist and lining",
-        "Charming tie bust detail for a stylish wedding guest look",
-        "Includes a coupon and promo code for an extra discount"
-      ],
-      "created_at": "2026-12-20T15:01:51+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1972,
-      "asin": "B0F8HYQ1GV",
-      "en_title": "Scarlet Darkness Floral Corset Maxi Dress",
-      "category": "Fashion",
-      "bullets": [
-        "Features a smocked back and flowy chiffon fabric",
-        "Includes convenient pockets and a fully lined interior",
-        "Great choice for weddings and summer events"
-      ],
-      "created_at": "2026-12-20T15:01:50+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
