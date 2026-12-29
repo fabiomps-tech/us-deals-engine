@@ -1,11 +1,10 @@
 {
-  "updated_et": "2026-12-29T07:01-05:00",
+  "updated_et": "2026-12-29T10:05-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1157,
     1156,
-    1154,
-    1130
+    1154
   ],
   "seen": [
     1157,
@@ -13,6 +12,150 @@
     1154
   ],
   "deals": [
+    {
+      "n": 2409,
+      "asin": "B0FPQTYDKS",
+      "en_title": "G-GRADUAL Men's Fleece Long Sleeve Athletic Workout Hoodie",
+      "category": "Fashion",
+      "bullets": [
+        "Soft fleece lining for warmth",
+        "Long sleeve athletic design",
+        "Perfect for workouts or casual wear"
+      ],
+      "created_at": "2026-12-29T15:02:08+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2408,
+      "asin": "B0C2V2V981",
+      "en_title": "12X25 Mini Pocket Binoculars for Adults and Kids",
+      "category": "Outdoors",
+      "bullets": [
+        "Compact and lightweight design for easy portability",
+        "Suitable for adults and kids alike",
+        "Great for bird watching and opera concerts"
+      ],
+      "created_at": "2026-12-29T15:02:06+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2407,
+      "asin": "B0769XQLZ8",
+      "en_title": "Avidlove Women's Lace Babydoll Chemise Nightgown",
+      "category": "Fashion",
+      "bullets": [
+        "Features soft lace and a sexy chemise design",
+        "Comfortable sleepwear for a relaxing night",
+        "Includes promo code discount at checkout"
+      ],
+      "created_at": "2026-12-29T15:02:01+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2405,
+      "asin": "B07ZK1573S",
+      "en_title": "Kids Cavity Protection Toothpaste Sparkle Fun 4.6 oz Triple Pack",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Sparkle fun flavor kids love",
+        "Triple pack of 4.6 oz tubes",
+        "Clip the available coupon"
+      ],
+      "created_at": "2026-12-29T15:01:56+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2406,
+      "asin": "B0HQCG83N4",
+      "en_title": "GRACE KARIN Women Short Sleeve Cardigan",
+      "category": "Fashion",
+      "bullets": [
+        "Lightweight summer cardigan design",
+        "Comfortable short sleeve style",
+        "Use promo code for savings at checkout"
+      ],
+      "created_at": "2026-12-29T15:01:56+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2402,
+      "asin": "B0CQK9FP39",
+      "en_title": "KIMCURVY Plus Size One Shoulder Ruched Dress",
+      "category": "Fashion",
+      "bullets": [
+        "One shoulder design with asymmetrical hem",
+        "Ruched wrap style tailored for plus size",
+        "Great for weddings, clubs, and night outs"
+      ],
+      "created_at": "2026-12-29T15:01:54+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2403,
+      "asin": "B0DQSHQ64R",
+      "en_title": "MelodySusie Anti-Dust Pedicure Nail Drill PC760G",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Designed for thick toenail filing",
+        "Features anti-dust protection",
+        "Special discount available with promo code"
+      ],
+      "created_at": "2026-12-29T15:01:54+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 2404,
+      "asin": "B0H7RLZ9GF",
+      "en_title": "COCOMARTS Women's Wireless Push Up Mesh Jelly Bra",
+      "category": "Fashion",
+      "bullets": [
+        "Wireless design with no underwire for comfort",
+        "Push-up fit with breathable mesh fabric",
+        "Save at checkout with promo code UVL88LCI"
+      ],
+      "created_at": "2026-12-29T15:01:54+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 2401,
+      "asin": "B0GYN7G6MS",
+      "en_title": "KSF 14K Gold Plated Interlocking CZ Circle Necklace",
+      "category": "Fashion",
+      "bullets": [
+        "Dainty 14K gold plated finish",
+        "Interlocking CZ circle pendant design",
+        "Promo code savings available"
+      ],
+      "created_at": "2026-12-29T15:01:52+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
     {
       "n": 2400,
       "asin": "B0B7Z54WRH",
@@ -26,7 +169,7 @@
       "created_at": "2026-12-29T12:01:33+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -42,7 +185,7 @@
       "created_at": "2026-12-29T06:01:45+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -58,7 +201,7 @@
       "created_at": "2026-12-29T06:01:34+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -74,7 +217,7 @@
       "created_at": "2026-12-29T03:01:49+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -90,7 +233,7 @@
       "created_at": "2026-12-29T03:01:45+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +249,7 @@
       "created_at": "2026-12-29T03:01:38+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -313,7 +456,7 @@
       ],
       "created_at": "2026-12-28T15:01:48+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -329,7 +472,7 @@
       ],
       "created_at": "2026-12-28T15:01:45+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -345,7 +488,7 @@
       ],
       "created_at": "2026-12-28T15:01:43+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -361,7 +504,7 @@
       ],
       "created_at": "2026-12-28T15:01:24+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3064,150 +3207,6 @@
         "Pocket-sized travel game for solo or group play"
       ],
       "created_at": "2026-12-21T03:01:40+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2002,
-      "asin": "B0HG2LKRL9",
-      "en_title": "Unicorn Academy: Island of Magic (PlayStation 5)",
-      "category": "Toys & Games",
-      "bullets": [
-        "Experience the magical world of Unicorn Academy on PlayStation 5",
-        "Fun gameplay inspired by the popular animated series",
-        "Great addition for fans of the franchise looking for new adventures"
-      ],
-      "created_at": "2026-12-21T03:01:40+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1997,
-      "asin": "B0FMS8YTDX",
-      "en_title": "LEGO Disney Princess Mini Jasmine & Rapunzel Set",
-      "category": "Toys & Games",
-      "bullets": [
-        "Includes 59 pieces for fun pretend play",
-        "Features mini figures of Jasmine and Rapunzel",
-        "Great gift idea for kids ages 5 and up"
-      ],
-      "created_at": "2026-12-21T03:01:31+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1996,
-      "asin": "B0B868VDNQ",
-      "en_title": "Avidlove Women's Spaghetti Strap Nightgown Lingerie",
-      "category": "Fashion",
-      "bullets": [
-        "Features a sexy spaghetti strap design",
-        "Comfortable babydoll nightwear style",
-        "Available in various options via Amazon"
-      ],
-      "created_at": "2026-12-21T03:01:08+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1995,
-      "asin": "B0G78CCFP1",
-      "en_title": "30-Oz STANLEY Quencher H2.0 FlowState Insulated Tumbler",
-      "category": "Kitchen",
-      "bullets": [
-        "30 oz capacity in Spring Green",
-        "Comfortable handle and reusable straw",
-        "3-position lid is cup holder compatible"
-      ],
-      "created_at": "2026-12-21T03:01:04+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1993,
-      "asin": "B00M60RKUK",
-      "en_title": "How to Fly a Horse: The Secret History of Creation by Kevin Ashton",
-      "category": "Tech",
-      "bullets": [
-        "Written by technology pioneer Kevin Ashton",
-        "Explores the secret history of creation and invention",
-        "Available for Kindle readers"
-      ],
-      "created_at": "2026-12-21T00:40:16+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1990,
-      "asin": "B01L21KGHM",
-      "en_title": "Lee Kum Kee Gluten Free Soy Sauce 64 oz",
-      "category": "Kitchen",
-      "bullets": [
-        "Gluten-free and vegan formula",
-        "Rich umami flavor profile",
-        "Great for marinades and stir-frying"
-      ],
-      "created_at": "2026-12-20T21:01:56+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1987,
-      "asin": "B00DH22K56",
-      "en_title": "Paula's Choice Retinol Skin-Smoothing Body Lotion",
-      "category": "Health & Beauty",
-      "bullets": [
-        "4 fl oz anti-aging body moisturizer",
-        "Formulated with shea butter, vitamin C and E",
-        "Suitable for all skin types"
-      ],
-      "created_at": "2026-12-20T21:01:50+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1981,
-      "asin": "B0CGFCC193",
-      "en_title": "Persona 3 Reload: Standard Edition - PlayStation 5",
-      "category": "Toys & Games",
-      "bullets": [
-        "Standard Edition for PlayStation 5",
-        "Experience the critically acclaimed RPG",
-        "Enhanced graphics and modern quality-of-life features"
-      ],
-      "created_at": "2026-12-20T21:01:44+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 1982,
-      "asin": "B0FKNJHYR9",
-      "en_title": "Persona 3 Reload: Launch Edition for Nintendo Switch 2",
-      "category": "Toys & Games",
-      "bullets": [
-        "Launch Edition available for Nintendo Switch 2",
-        "Experience the critically acclaimed RPG",
-        "Get it now and check today's price"
-      ],
-      "created_at": "2026-12-20T21:01:44+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
