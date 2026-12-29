@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-29T13:01-05:00",
+  "updated_et": "2026-12-29T16:00-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1159,
@@ -13,6 +13,70 @@
     1156
   ],
   "deals": [
+    {
+      "n": 2418,
+      "asin": "B0BB8L45X1",
+      "en_title": "Shock Doctor Max AirFlow 3D Jewels Football Lip Guard (Gold)",
+      "category": "Outdoors",
+      "bullets": [
+        "Maximum airflow design for easier breathing",
+        "Stylish 3D jewels gold finish",
+        "Comfortable one-size-fits-all design"
+      ],
+      "created_at": "2026-12-29T20:59:56+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2417,
+      "asin": "B0GXZR5M5M",
+      "en_title": "YOEYOU Red Light Therapy for Eyes",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Designed for eye area care",
+        "Easy to use at home",
+        "Clip coupon and use code at checkout"
+      ],
+      "created_at": "2026-12-29T20:59:52+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2415,
+      "asin": "B0HMVRN1HR",
+      "en_title": "Gihen 48-Pack Garbage Disposal Cleaning Tablets",
+      "category": "Kitchen",
+      "bullets": [
+        "Deep cleans and deodorizes garbage disposals",
+        "Pack includes 48 easy-to-use tablets",
+        "Simple solution for a fresher smelling kitchen"
+      ],
+      "created_at": "2026-12-29T20:59:51+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2412,
+      "asin": "B0H26BPTT2",
+      "en_title": "Belle Poque Women's Square Neck Smocked Midi Dress",
+      "category": "Fashion",
+      "bullets": [
+        "Vintage square neck design",
+        "Smocked bodice with ruffle details",
+        "Midi length tea party dress style"
+      ],
+      "created_at": "2026-12-29T20:59:44+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2409,
       "asin": "B0FPQTYDKS",
@@ -58,7 +122,7 @@
       "created_at": "2026-12-29T15:02:01+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -74,7 +138,7 @@
       "created_at": "2026-12-29T15:01:56+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -90,7 +154,7 @@
       "created_at": "2026-12-29T15:01:56+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +170,7 @@
       "created_at": "2026-12-29T15:01:54+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -3144,70 +3208,6 @@
         "Complete indoor starter kit for easy growing"
       ],
       "created_at": "2026-12-21T06:01:44+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2008,
-      "asin": "B07DW1J5BV",
-      "en_title": "Coffee Gator 6-Cup Aluminum Moka Pot with 2 Cups",
-      "category": "Kitchen",
-      "bullets": [
-        "6-cup 12oz capacity for classic stovetop espresso",
-        "Includes two stainless-steel cups",
-        "Stylish matte grey aluminum finish"
-      ],
-      "created_at": "2026-12-21T06:01:43+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2006,
-      "asin": "B0GLP82GDQ",
-      "en_title": "FAO Schwarz 22-Inch Golden Retriever Adopt-A-Pet Plush",
-      "category": "Toys & Games",
-      "bullets": [
-        "Large 22-inch plush golden retriever",
-        "Part of the popular Adopt-A-Pets collection",
-        "Soft and cuddly design for kids"
-      ],
-      "created_at": "2026-12-21T06:01:40+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2004,
-      "asin": "B0HC2WRGTW",
-      "en_title": "Wegear 3-in-1 10,000mAh 30W Dual USB-C Power Bank",
-      "category": "Tech",
-      "bullets": [
-        "Combines a 10,000mAh power bank, foldable wall plug, and detachable USB-C cable",
-        "Dual USB-C ports with 30W output for fast charging on the go",
-        "All-in-one portable charger design in black"
-      ],
-      "created_at": "2026-12-21T06:01:07+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2001,
-      "asin": "8325346868",
-      "en_title": "LEGO Build IT! Animals Creative Building Game",
-      "category": "Toys & Games",
-      "bullets": [
-        "Includes over 30 cards and 25 LEGO elements",
-        "Three ways to play: Create, Boost, and Add a Twist",
-        "Pocket-sized travel game for solo or group play"
-      ],
-      "created_at": "2026-12-21T03:01:40+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
