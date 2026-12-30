@@ -1,12 +1,11 @@
 {
-  "updated_et": "2026-12-30T04:02-05:00",
+  "updated_et": "2026-12-30T07:03-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1184,
     1183,
     1159,
-    1157,
-    1156
+    1157
   ],
   "seen": [
     1184,
@@ -14,6 +13,22 @@
     1159
   ],
   "deals": [
+    {
+      "n": 2452,
+      "asin": "B0F4K6838H",
+      "en_title": "3-Piece Hand Forged Butcher Knife Set",
+      "category": "Kitchen",
+      "bullets": [
+        "Includes a meat cleaver, Serbian chef knife, and Viking-style knife",
+        "Hand-forged design built for durability",
+        "Ideal for meat cutting, kitchen prep, and outdoor cooking"
+      ],
+      "created_at": "2026-12-30T12:03:13+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2446,
       "asin": "B0HXYTH5KC",
@@ -107,7 +122,7 @@
       "created_at": "2026-12-30T03:01:48+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -506,7 +521,7 @@
       ],
       "created_at": "2026-12-29T12:01:33+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3193,22 +3208,6 @@
         "Upgraded solution for A, B, C, and K fires with wall mount"
       ],
       "created_at": "2026-12-22T00:01:38+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2036,
-      "asin": "B0FHF41S5G",
-      "en_title": "SunnyMelody Women's V Neck Striped Pullover Sweater",
-      "category": "Fashion",
-      "bullets": [
-        "Loose fit design for everyday comfort",
-        "Stylish V neck and long sleeves",
-        "Lightweight and cozy fall sweater"
-      ],
-      "created_at": "2026-12-22T00:01:33+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
