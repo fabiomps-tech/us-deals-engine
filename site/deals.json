@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-30T13:02-05:00",
+  "updated_et": "2026-12-30T16:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1233,
@@ -13,6 +13,54 @@
     1183
   ],
   "deals": [
+    {
+      "n": 2472,
+      "asin": "B08QRKY3NJ",
+      "en_title": "Huggies Simply Clean Baby Wipes, Unscented, 33 Packs",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Unscented wipes designed for gentle cleaning",
+        "Stock up with 33 packs totaling 2112 wipes",
+        "Save with Subscribe & Save and checkout discounts"
+      ],
+      "created_at": "2026-12-30T21:01:59+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2471,
+      "asin": "B08JPC2M46",
+      "en_title": "2-Pack Seago Kids Anti-Fog & UV Swim Goggles",
+      "category": "Outdoors",
+      "bullets": [
+        "Anti-fog and UV protection lenses for clear underwater vision",
+        "180-degree panoramic crystal clear outer eye fit",
+        "Suitable for kids, toddlers, and children ages 3 to 14"
+      ],
+      "created_at": "2026-12-30T21:01:51+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2469,
+      "asin": "B0H822G9SY",
+      "en_title": "Leapstride Women's Wide-Leg Baggy Lounge Sweatpants",
+      "category": "Fashion",
+      "bullets": [
+        "Comfortable wide-leg baggy lounge design",
+        "Convenient built-in pockets for daily essentials",
+        "Adjustable drawstring waist for a custom fit"
+      ],
+      "created_at": "2026-12-30T21:01:36+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2468,
       "asin": "B0G77XFNXQ",
@@ -74,7 +122,7 @@
       "created_at": "2026-12-30T15:01:45+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -90,7 +138,7 @@
       "created_at": "2026-12-30T15:01:43+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +154,7 @@
       "created_at": "2026-12-30T15:01:42+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -505,7 +553,7 @@
       ],
       "created_at": "2026-12-29T20:59:56+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -521,7 +569,7 @@
       ],
       "created_at": "2026-12-29T20:59:52+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -537,7 +585,7 @@
       ],
       "created_at": "2026-12-29T20:59:51+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -553,7 +601,7 @@
       ],
       "created_at": "2026-12-29T20:59:44+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3160,54 +3208,6 @@
         "Special promo code available"
       ],
       "created_at": "2026-12-22T18:01:11+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2073,
-      "asin": "B0HDN1D2PV",
-      "en_title": "Floor Cleaning Sheets Multi-surface Cleaner 30 Count",
-      "category": "Home",
-      "bullets": [
-        "Concentrated cleaning solution for everyday mopping",
-        "Helps tackle everyday dust, footprints, and kitchen grease",
-        "Leaves your floors looking fresh and clean"
-      ],
-      "created_at": "2026-12-22T15:01:53+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2072,
-      "asin": "B0GJ54TC4V",
-      "en_title": "Stouchi Mac Mini Dock Stand with NVMe SATA SSD Enclosure",
-      "category": "Tech",
-      "bullets": [
-        "Includes built-in NVMe SATA SSD enclosure",
-        "Delivers 10Gbps high-speed data transfer",
-        "Features easy power button and USB-A 10Gbps ports"
-      ],
-      "created_at": "2026-12-22T15:01:52+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2062,
-      "asin": "B0CKZ46B2B",
-      "en_title": "NIIMBOT B1 Bluetooth Label Maker with Tape",
-      "category": "Office",
-      "bullets": [
-        "Portable 2-inch thermal label printer",
-        "Convenient Bluetooth connectivity",
-        "Includes tape to start labeling right away"
-      ],
-      "created_at": "2026-12-22T12:01:54+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
