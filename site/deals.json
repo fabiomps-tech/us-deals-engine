@@ -1,7 +1,8 @@
 {
-  "updated_et": "2026-12-29T19:02-05:00",
+  "updated_et": "2026-12-29T22:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    1184,
     1183,
     1159,
     1157,
@@ -9,11 +10,139 @@
     1154
   ],
   "seen": [
+    1184,
     1183,
-    1159,
-    1157
+    1159
   ],
   "deals": [
+    {
+      "n": 2437,
+      "asin": "B0FF9N468G",
+      "en_title": "AVJONE 144 Hydrocolloid Acne Pimple Patches with Tea Tree Oil",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Contains 144 hydrocolloid acne pimple patches",
+        "Formulated with tea tree oil for the face",
+        "Sold by AVJONE Store and shipped from Amazon"
+      ],
+      "created_at": "2026-12-30T03:01:49+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2435,
+      "asin": "B0H68Q5FBQ",
+      "en_title": "LEPULER Long Handle Ergonomic Toenail Clippers",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Features an extra large 10mm wide jaw opening",
+        "Designed with a comfortable anti-slip grip",
+        "Heavy duty steel construction for thick nails"
+      ],
+      "created_at": "2026-12-30T03:01:48+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2436,
+      "asin": "B0GCNLF97G",
+      "en_title": "Oral Sensory Vibration Tool & Motor Stimulation Kit",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Includes 8 textured silicone heads for varied stimulation",
+        "Features 3 adjustable vibration modes",
+        "Designed for speech therapy, autism, and self-feeding support"
+      ],
+      "created_at": "2026-12-30T03:01:48+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2433,
+      "asin": "B0FNLPNZT4",
+      "en_title": "Vilanva Women's Suede Closed-Toe Slip-On Mule Platform Clogs",
+      "category": "Fashion",
+      "bullets": [
+        "Comfortable closed-toe slip-on design",
+        "Stylish platform clogs in soft suede",
+        "Easy to wear for everyday casual style"
+      ],
+      "created_at": "2026-12-30T03:01:44+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2432,
+      "asin": "B0DY1JFBH6",
+      "en_title": "TabletKeyer Magic Magnetic Keyboard for iPad Air 11",
+      "category": "Tech",
+      "bullets": [
+        "Easy-Set Magnetic Floating Cantilever Stand",
+        "Precision Multi-Touch Trackpad for smooth navigation",
+        "Compatible with iPad Air 11-inch and Air 10.9 5th and 4th Gen"
+      ],
+      "created_at": "2026-12-30T03:01:40+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2430,
+      "asin": "B0BKGHSD3R",
+      "en_title": "COSLUS C20 Cordless Electric Nail Drill Kit in Purple",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Portable professional cordless design",
+        "Great for acrylic, gel, and dip powder nails",
+        "Comes as an all-in-one rechargeable kit"
+      ],
+      "created_at": "2026-12-30T03:01:39+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2431,
+      "asin": "B0CTD2XLX5",
+      "en_title": "Kleenex Tissues & Lysol Laundry Sanitizer Bundle",
+      "category": "Home",
+      "bullets": [
+        "Includes 8 flat boxes of Kleenex Trusted Care Facial Tissues with 200 tissues per box",
+        "Comes with one 90oz bottle of Lysol Laundry Sanitizer in Crisp Linen scent",
+        "Bundle and save with clip-on coupons and subscribe and save options"
+      ],
+      "created_at": "2026-12-30T03:01:39+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 2429,
+      "asin": "B07HDBYYZ4",
+      "en_title": "Amazon Basic Care 4mg Nicotine Lozenges, Cherry, 72-Count",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Contains 72 cherry-flavored nicotine lozenges",
+        "4mg strength per lozenge",
+        "Eligible for Subscribe & Save discounts"
+      ],
+      "created_at": "2026-12-30T03:01:38+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
     {
       "n": 2427,
       "asin": "B0H4PYY8VL",
@@ -27,7 +156,7 @@
       "created_at": "2026-12-30T00:01:54+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -43,7 +172,7 @@
       "created_at": "2026-12-30T00:01:51+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -59,7 +188,7 @@
       "created_at": "2026-12-30T00:01:51+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -75,7 +204,7 @@
       "created_at": "2026-12-30T00:01:46+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -91,7 +220,7 @@
       "created_at": "2026-12-30T00:01:43+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -107,7 +236,7 @@
       "created_at": "2026-12-29T20:59:56+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -362,7 +491,7 @@
       ],
       "created_at": "2026-12-29T03:01:49+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -378,7 +507,7 @@
       ],
       "created_at": "2026-12-29T03:01:45+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -394,7 +523,7 @@
       ],
       "created_at": "2026-12-29T03:01:38+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -410,7 +539,7 @@
       ],
       "created_at": "2026-12-29T03:01:19+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -426,7 +555,7 @@
       ],
       "created_at": "2026-12-29T03:01:15+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -442,7 +571,7 @@
       ],
       "created_at": "2026-12-29T00:05:56+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3081,134 +3210,6 @@
         "Customizable tackle protection and organization"
       ],
       "created_at": "2026-12-21T21:02:03+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2026,
-      "asin": "B0HGR4SDYC",
-      "en_title": "AOC 2.4GHz Wireless Gaming Headset for PS5, PS4, PC, and Switch",
-      "category": "Tech",
-      "bullets": [
-        "2.4GHz wireless connection for gaming",
-        "Compatible with PS5, PS4, PC, and Switch",
-        "Long 45-hour battery life"
-      ],
-      "created_at": "2026-12-21T21:02:02+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2024,
-      "asin": "B0HJHNZ2RX",
-      "en_title": "GRACE KARIN Work Business Midi 3/4 Sleeve Dress",
-      "category": "Fashion",
-      "bullets": [
-        "Features professional 3/4 sleeves",
-        "Classic midi length design",
-        "Use promo code at checkout"
-      ],
-      "created_at": "2026-12-21T18:02:03+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2025,
-      "asin": "B0D7Q1H4XW",
-      "en_title": "GRACE KARIN Women's Lightweight Button Down Cardigan",
-      "category": "Fashion",
-      "bullets": [
-        "Lightweight casual open front cardigan design",
-        "Features button down closure and crochet top details",
-        "Use promo code MDBCOJ9X at checkout for savings"
-      ],
-      "created_at": "2026-12-21T18:02:03+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2023,
-      "asin": "B0HPFWL4BV",
-      "en_title": "GRACE KARIN Women's Sleeveless Maxi Bodycon Dress",
-      "category": "Fashion",
-      "bullets": [
-        "Sleeveless maxi bodycon design",
-        "Ideal for wedding guests",
-        "Available via Amazon"
-      ],
-      "created_at": "2026-12-21T18:02:02+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2020,
-      "asin": "B0D8LCG1PH",
-      "en_title": "G-GRADUAL Men's Golf Polo Shirt Dry Fit Short Sleeve",
-      "category": "Fashion",
-      "bullets": [
-        "Dry fit moisture wicking performance fabric",
-        "Short sleeve design for maximum comfort",
-        "Great for golf and everyday wear"
-      ],
-      "created_at": "2026-12-21T18:01:53+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2022,
-      "asin": "B00IO29CI2",
-      "en_title": "Trident White Peppermint Sugar-Free Chewing Gum, 9 Packs of 16",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Includes 9 packs with 16 pieces each for 144 total pieces",
-        "Refreshing peppermint flavor for long-lasting freshness",
-        "Sugar-free formula perfect for on-the-go snacking"
-      ],
-      "created_at": "2026-12-21T18:01:53+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2019,
-      "asin": "B0GH6Q6Z7Z",
-      "en_title": "Ekouaer Womens Athletic Romper Dress with Shorts Underneath",
-      "category": "Fashion",
-      "bullets": [
-        "Athletic romper dress design",
-        "Features shorts underneath",
-        "Perfect for summer wear"
-      ],
-      "created_at": "2026-12-21T18:01:52+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2018,
-      "asin": "B0B13B135P",
-      "en_title": "Bella 2-Slice Toaster with Extra Wide Slots, White",
-      "category": "Kitchen",
-      "bullets": [
-        "Features extra wide slots for various breads",
-        "Comes with a removable crumb tray for easy cleaning",
-        "Clean white design fits nicely on any countertop"
-      ],
-      "created_at": "2026-12-21T15:02:12+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
