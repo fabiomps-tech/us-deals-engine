@@ -1,11 +1,10 @@
 {
-  "updated_et": "2026-12-30T07:03-05:00",
+  "updated_et": "2026-12-30T10:03-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1184,
     1183,
-    1159,
-    1157
+    1159
   ],
   "seen": [
     1184,
@@ -13,6 +12,166 @@
     1159
   ],
   "deals": [
+    {
+      "n": 2465,
+      "asin": "B0HLGFFQD1",
+      "en_title": "Femilkt 44-inch Inflatable Snow Tube with Canvas Cover",
+      "category": "Outdoors",
+      "bullets": [
+        "Durable 44-inch snow tube with a protective canvas cover",
+        "Features a real rubber inner tube for better performance",
+        "Includes two sturdy handles and a convenient tow ring"
+      ],
+      "created_at": "2026-12-30T15:01:48+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2464,
+      "asin": "B0FW4RXGY9",
+      "en_title": "Totatuit Women's 3-Pack Mock Neck Thermal Tops",
+      "category": "Fashion",
+      "bullets": [
+        "Includes 3 mock neck long sleeve thermal tops",
+        "Ideal for layering and staying warm in cold weather",
+        "Save at checkout using promo code IF91NJYF"
+      ],
+      "created_at": "2026-12-30T15:01:45+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2463,
+      "asin": "B0DRVMSV3H",
+      "en_title": "EOENVIVS 6-Pack Small Woven Plastic Storage Baskets",
+      "category": "Home",
+      "bullets": [
+        "Convenient 6-pack for versatile home organization",
+        "Durable woven plastic construction",
+        "Sold by WECAN TECH and shipped by Amazon"
+      ],
+      "created_at": "2026-12-30T15:01:43+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2462,
+      "asin": "B0H3KMPNZF",
+      "en_title": "Savorfuze 2-Slice Touch Screen Stainless-Steel Toaster",
+      "category": "Kitchen",
+      "bullets": [
+        "Features a sleek touch screen with a digital countdown",
+        "Offers 6 browning levels and 6 specialized bread modes",
+        "Includes reheat, defrost, and cancel functions"
+      ],
+      "created_at": "2026-12-30T15:01:42+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2461,
+      "asin": "B0BN1CMGJ9",
+      "en_title": "Fabspace 8-Pack Heavy Duty 93L Collapsible Storage Totes",
+      "category": "Home",
+      "bullets": [
+        "Durable woven polypropylene construction",
+        "Dual zippers and reinforced carry handles",
+        "Space-saving foldable design with tag pockets"
+      ],
+      "created_at": "2026-12-30T15:01:41+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2460,
+      "asin": "B0C158YCVK",
+      "en_title": "Lemme Burn Belly Fat Capsules for Metabolism Support, 30-Day Supply",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Supports healthy metabolism",
+        "AMPK activator formula",
+        "Complete 30-day supply"
+      ],
+      "created_at": "2026-12-30T15:01:39+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2457,
+      "asin": "B0H7GXCWJ9",
+      "en_title": "Lavezee 4.9-inch Polystone You are My Pickle",
+      "category": "Home",
+      "bullets": [
+        "Made of durable polystone material",
+        "Measures 4.9 inches tall",
+        "Cute Valentine's Day gift option"
+      ],
+      "created_at": "2026-12-30T15:01:38+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 2459,
+      "asin": "B0H4TJVYD8",
+      "en_title": "FEETMOR Rechargeable Touchscreen Heated Glove Liners",
+      "category": "Outdoors",
+      "bullets": [
+        "Powered by 7.4V 2200mAh rechargeable batteries",
+        "Designed with 3 adjustable temperature levels",
+        "Touchscreen-compatible tips for easy device use"
+      ],
+      "created_at": "2026-12-30T15:01:38+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 2455,
+      "asin": "B0CHBQYXPY",
+      "en_title": "Tommy Hilfiger Men 10-Pack Lightweight Dress Socks",
+      "category": "Fashion",
+      "bullets": [
+        "Includes ten pairs of dress crew socks",
+        "Lightweight design for everyday wear",
+        "Classic Tommy Hilfiger style"
+      ],
+      "created_at": "2026-12-30T15:01:36+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 2456,
+      "asin": "B07QRLMRMT",
+      "en_title": "Tommy Hilfiger Men's 5-Pack Lightweight Dress Crew Socks",
+      "category": "Fashion",
+      "bullets": [
+        "Pack of 5 lightweight crew socks",
+        "Designed for everyday dress wear",
+        "Made by Tommy Hilfiger"
+      ],
+      "created_at": "2026-12-30T15:01:36+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
     {
       "n": 2452,
       "asin": "B0F4K6838H",
@@ -26,7 +185,7 @@
       "created_at": "2026-12-30T12:03:13+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -42,7 +201,7 @@
       "created_at": "2026-12-30T06:01:44+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -58,7 +217,7 @@
       "created_at": "2026-12-30T06:01:41+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -74,7 +233,7 @@
       "created_at": "2026-12-30T06:01:41+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -90,7 +249,7 @@
       "created_at": "2026-12-30T06:01:11+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +265,7 @@
       "created_at": "2026-12-30T03:01:49+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -377,7 +536,7 @@
       ],
       "created_at": "2026-12-29T15:02:08+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -393,7 +552,7 @@
       ],
       "created_at": "2026-12-29T15:02:06+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -409,7 +568,7 @@
       ],
       "created_at": "2026-12-29T15:02:01+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -425,7 +584,7 @@
       ],
       "created_at": "2026-12-29T15:01:56+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -441,7 +600,7 @@
       ],
       "created_at": "2026-12-29T15:01:56+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -457,7 +616,7 @@
       ],
       "created_at": "2026-12-29T15:01:54+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -473,7 +632,7 @@
       ],
       "created_at": "2026-12-29T15:01:54+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -489,7 +648,7 @@
       ],
       "created_at": "2026-12-29T15:01:54+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -505,7 +664,7 @@
       ],
       "created_at": "2026-12-29T15:01:52+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3054,160 +3213,32 @@
       "gift": true
     },
     {
-      "n": 2050,
-      "asin": "B0C18W7PXJ",
-      "en_title": "Star Wars Shatterpoint Jedi Hunters Squad Pack",
-      "category": "Toys & Games",
-      "bullets": [
-        "Strategy game for kids and adults ages 14 and up",
-        "Engaging 2-player tabletop miniature gaming experience",
-        "Features a 90-minute average playtime per session"
-      ],
-      "created_at": "2026-12-22T06:01:42+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2051,
-      "asin": "B0GH2SV5Z1",
-      "en_title": "Ms. Rachel Sing & Learn Tractor",
-      "category": "Toys & Games",
-      "bullets": [
-        "Includes interactive tractor with sounds",
-        "Comes with Ms. Rachel figure and trailer",
-        "Features a reversible corn tray"
-      ],
-      "created_at": "2026-12-22T06:01:42+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2048,
-      "asin": "B000BGT6LW",
-      "en_title": "GUND Sesame Street Ernie 13.5-Inch Muppet Plush Toy",
-      "category": "Toys & Games",
-      "bullets": [
-        "Classic Sesame Street Ernie plush toy",
-        "Measures 13.5 inches tall",
-        "Soft and huggable Muppet design"
-      ],
-      "created_at": "2026-12-22T06:01:33+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2049,
-      "asin": "B0F7P89VZJ",
-      "en_title": "Every Man Jack Deadpool Body Wash Gift Set 2-Pack",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Deadpool Hawt Sauce scent for men",
-        "Convenient 2-pack bundle",
-        "Eligible for Subscribe & Save discounts"
-      ],
-      "created_at": "2026-12-22T06:01:33+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2045,
-      "asin": "B0FD81MJQC",
-      "en_title": "FoodSaver Vacuum Sealer Bags Multipack 5-Pack (Pack of 2)",
+      "n": 1331,
+      "asin": "B0DM5ZMT2T",
+      "en_title": "Zak Designs Sanrio Hello Kitty 19oz Stainless Steel Kids Water Bottle",
       "category": "Kitchen",
       "bullets": [
-        "Includes two 5-pack multipacks",
-        "Beats the price of the Costco bundle",
-        "Great value compared to single packs"
+        "Durable 19oz stainless steel construction",
+        "Features iconic Hello Kitty design",
+        "Perfect size for kids on the go"
       ],
-      "created_at": "2026-12-22T06:01:31+00:00",
+      "created_at": "2026-12-09T12:01:31+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
       "gift": true
     },
     {
-      "n": 2044,
-      "asin": "B0H6N5L2MW",
-      "en_title": "HYLEORY Heated Electric Throw Blanket 50x60 in 5 Colors",
-      "category": "Home",
-      "bullets": [
-        "Measures 50 by 60 inches",
-        "Features 9 adjustable heat levels",
-        "Available in 5 different colors"
-      ],
-      "created_at": "2026-12-22T06:01:14+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2042,
-      "asin": "B0FK5PDG4Z",
-      "en_title": "Squishmallows Peanuts 8in Snoopy & Woodstock BBQ Americana Plush",
-      "category": "Toys & Games",
-      "bullets": [
-        "Official Jazwares plush",
-        "Features Snoopy and Woodstock",
-        "Fun BBQ Americana design"
-      ],
-      "created_at": "2026-12-22T03:01:35+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2041,
-      "asin": "B0797KS7T8",
-      "en_title": "Fruit of the Loom Boys Cotton Undershirts Tanks 7-Pack",
+      "n": 1233,
+      "asin": "B0FL2YK8SR",
+      "en_title": "Converse Unisex Adult Chuck Relaxed Cap",
       "category": "Fashion",
       "bullets": [
-        "Made with comfortable cotton",
-        "Convenient 7-pack value",
-        "Available in sizes XS to XL"
+        "Classic Converse branding detail",
+        "Relaxed, comfortable fit",
+        "Versatile everyday style"
       ],
-      "created_at": "2026-12-22T03:01:32+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2040,
-      "asin": "B0HDNZBPY7",
-      "en_title": "FYBITBO Toddler Baby Girl Christmas Outfit",
-      "category": "Fashion",
-      "bullets": [
-        "Festive goose shirt and pants set",
-        "Available in green or red options",
-        "Comfortable winter clothing for toddlers"
-      ],
-      "created_at": "2026-12-22T03:01:31+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2038,
-      "asin": "B0DXTRQ1ZJ",
-      "en_title": "WPW 3-Pack 21oz Portable 8-in-1 Fire Extinguisher",
-      "category": "Home",
-      "bullets": [
-        "3-pack of portable 21oz water based fire extinguishers",
-        "Large volume 620ml capacity for each extinguisher",
-        "Upgraded solution for A, B, C, and K fires with wall mount"
-      ],
-      "created_at": "2026-12-22T00:01:38+00:00",
+      "created_at": "2026-12-09T03:01:39+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
@@ -3992,6 +4023,22 @@
         "Designed for kids ages 4 and up"
       ],
       "created_at": "2026-11-29T17:54:49+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1234,
+      "asin": "B0CS8FFC1W",
+      "en_title": "Leviton 50 Amp EV Charging Receptacle Outlet",
+      "category": "Tools",
+      "bullets": [
+        "Heavy duty 50 amp capacity",
+        "Designed for EV charging needs",
+        "Durable black finish"
+      ],
+      "created_at": "2026-12-09T03:01:58+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
