@@ -1,13 +1,12 @@
 {
-  "updated_et": "2026-12-29T22:02-05:00",
+  "updated_et": "2026-12-30T01:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1184,
     1183,
     1159,
     1157,
-    1156,
-    1154
+    1156
   ],
   "seen": [
     1184,
@@ -15,6 +14,70 @@
     1159
   ],
   "deals": [
+    {
+      "n": 2446,
+      "asin": "B0HXYTH5KC",
+      "en_title": "Ergonomic Memory Foam Wedge Body Pillow",
+      "category": "Home",
+      "bullets": [
+        "Features a 27-degree angle for the perfect position",
+        "Ergonomic contoured support for comfort",
+        "Multi-functional design for sleeping, reading, and massage"
+      ],
+      "created_at": "2026-12-30T06:01:44+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2443,
+      "asin": "B0H4NTP6NY",
+      "en_title": "Stanley 16-Oz Cafe-To-Go Travel Mug (Blue Dream Stone)",
+      "category": "Kitchen",
+      "bullets": [
+        "Durable 16-ounce capacity for your favorite beverages",
+        "Stylish Blue Dream Stone color finish",
+        "Secure lid design perfect for commuting"
+      ],
+      "created_at": "2026-12-30T06:01:41+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2444,
+      "asin": "B0BR5B1S3G",
+      "en_title": "Cooler Master Hyper Spectrum V3 CPU Cooler",
+      "category": "Tech",
+      "bullets": [
+        "Equipped with a 120mm fan for reliable cooling performance",
+        "Compact 152mm height fits most PC cases",
+        "Compatible with AMD and Intel CPU sockets"
+      ],
+      "created_at": "2026-12-30T06:01:41+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2439,
+      "asin": "B0H14TH1GV",
+      "en_title": "GRACE KARIN Women's Lightweight Cardigan Sweater",
+      "category": "Fashion",
+      "bullets": [
+        "Versatile lightweight fabric perfect for layering",
+        "Classic design pairs well with any outfit",
+        "Easy to dress up or down for any occasion"
+      ],
+      "created_at": "2026-12-30T06:01:11+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2437,
       "asin": "B0FF9N468G",
@@ -60,7 +123,7 @@
       "created_at": "2026-12-30T03:01:48+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -76,7 +139,7 @@
       "created_at": "2026-12-30T03:01:44+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -92,7 +155,7 @@
       "created_at": "2026-12-30T03:01:40+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -108,7 +171,7 @@
       "created_at": "2026-12-30T03:01:39+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -459,7 +522,7 @@
       ],
       "created_at": "2026-12-29T06:01:45+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -475,7 +538,7 @@
       ],
       "created_at": "2026-12-29T06:01:34+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3146,70 +3209,6 @@
         "Lightweight and cozy fall sweater"
       ],
       "created_at": "2026-12-22T00:01:33+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2035,
-      "asin": "B0HNW7WBJS",
-      "en_title": "COSLUS E50 Professional Electric Nail Drill, Pink",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Reaches up to 35000 RPM for fast and efficient e-file performance",
-        "Features a clear LED display and upgraded steady power",
-        "Suitable for acrylic, gel, and natural nails with easy-to-use controls"
-      ],
-      "created_at": "2026-12-22T00:01:31+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2034,
-      "asin": "B0H3JP7XBD",
-      "en_title": "Giant 18-Inch RGB Wall Clock",
-      "category": "Home",
-      "bullets": [
-        "Features 5 adjustable dimming levels",
-        "Syncs with your phone twice a day for precision timekeeping",
-        "Bold theater-style RGB design"
-      ],
-      "created_at": "2026-12-22T00:01:28+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2029,
-      "asin": "B0FC6P73S2",
-      "en_title": "Steak Knives Set of 8, 4.7 Inch Dishwasher Safe Table Knives",
-      "category": "Kitchen",
-      "bullets": [
-        "Includes a set of 8 steak knives with 4.7 inch blades",
-        "Conveniently dishwasher safe for easy cleanup",
-        "Use code at checkout for special savings"
-      ],
-      "created_at": "2026-12-21T21:02:05+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2027,
-      "asin": "B07YFBDDSL",
-      "en_title": "Plano EDGE 3600 Premium Tackle Utility Box",
-      "category": "Outdoors",
-      "bullets": [
-        "Rust-resistant and waterproof design",
-        "Clear lid for quick content visibility",
-        "Customizable tackle protection and organization"
-      ],
-      "created_at": "2026-12-21T21:02:03+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
