@@ -1,18 +1,99 @@
 {
-  "updated_et": "2026-12-29T16:00-05:00",
+  "updated_et": "2026-12-29T19:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    1183,
     1159,
     1157,
     1156,
     1154
   ],
   "seen": [
+    1183,
     1159,
-    1157,
-    1156
+    1157
   ],
   "deals": [
+    {
+      "n": 2427,
+      "asin": "B0H4PYY8VL",
+      "en_title": "CVLIFE Carbon Fiber Pickleball Paddle",
+      "category": "Outdoors",
+      "bullets": [
+        "16mm honeycomb core for enhanced control",
+        "Durable one-piece construction with a large sweet spot",
+        "Comfortable anti-slip grip for secure handling"
+      ],
+      "created_at": "2026-12-30T00:01:54+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2425,
+      "asin": "B0CLS37GR5",
+      "en_title": "Quataly 3-Piece Queen Lightweight Comforter Set",
+      "category": "Home",
+      "bullets": [
+        "Includes one 90 by 90 inch comforter",
+        "Comes with two 20 by 30 inch pillowcases",
+        "Grey lightweight bedding set"
+      ],
+      "created_at": "2026-12-30T00:01:51+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2426,
+      "asin": "B00WITWKNG",
+      "en_title": "100-Ft Monoprice 16AWG Pure Copper Flat Speaker Wire",
+      "category": "Tech",
+      "bullets": [
+        "100 feet of pure copper wire",
+        "Convenient flat speaker wire design",
+        "CL2 in-wall rated for safe routing"
+      ],
+      "created_at": "2026-12-30T00:01:51+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2424,
+      "asin": "B0C69WDN1J",
+      "en_title": "KIMCURVY Plus Size Ruched Satin Midi Dress",
+      "category": "Fashion",
+      "bullets": [
+        "Plus size satin midi dress",
+        "Ruched cowl neck design",
+        "Adjustable spaghetti straps"
+      ],
+      "created_at": "2026-12-30T00:01:46+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2423,
+      "asin": "B0H33874XW",
+      "en_title": "GRACE KARIN V Neck Sheer Lace Long Sleeve Ruffle Blouse",
+      "category": "Fashion",
+      "bullets": [
+        "Features a stylish V-neck and sheer lace design",
+        "Long sleeves with elegant ruffle details",
+        "Dusty pink color for a chic look"
+      ],
+      "created_at": "2026-12-30T00:01:43+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2418,
       "asin": "B0BB8L45X1",
@@ -42,7 +123,7 @@
       "created_at": "2026-12-29T20:59:52+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -58,7 +139,7 @@
       "created_at": "2026-12-29T20:59:51+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -74,7 +155,7 @@
       "created_at": "2026-12-29T20:59:44+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -90,7 +171,7 @@
       "created_at": "2026-12-29T15:02:08+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +187,7 @@
       "created_at": "2026-12-29T15:02:06+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -377,7 +458,7 @@
       ],
       "created_at": "2026-12-28T21:01:52+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -393,7 +474,7 @@
       ],
       "created_at": "2026-12-28T21:01:52+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -409,7 +490,7 @@
       ],
       "created_at": "2026-12-28T21:01:51+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -425,7 +506,7 @@
       ],
       "created_at": "2026-12-28T21:01:50+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -441,7 +522,7 @@
       ],
       "created_at": "2026-12-28T21:01:49+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -457,7 +538,7 @@
       ],
       "created_at": "2026-12-28T21:01:37+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -473,7 +554,7 @@
       ],
       "created_at": "2026-12-28T21:01:37+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -489,7 +570,7 @@
       ],
       "created_at": "2026-12-28T21:01:37+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3128,86 +3209,6 @@
         "Clean white design fits nicely on any countertop"
       ],
       "created_at": "2026-12-21T15:02:12+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2017,
-      "asin": "B08M5V2KKP",
-      "en_title": "Teacher Created Resources Oh Happy Day Hanging Paper Lanterns 6-Pack",
-      "category": "Office",
-      "bullets": [
-        "Includes a 6-pack of 8-inch hanging paper lanterns",
-        "Part of the Oh Happy Day classroom decor collection",
-        "Great for adding bright color to classrooms or parties"
-      ],
-      "created_at": "2026-12-21T15:02:10+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2016,
-      "asin": "B0FW8BGNFZ",
-      "en_title": "Disney Winnie the Pooh Scented Comfeez Weighted Plush",
-      "category": "Toys & Games",
-      "bullets": [
-        "Features a gentle ginger scent for added comfort",
-        "Made with ultra-soft plush materials for cuddling",
-        "Weighted design makes it a cozy companion"
-      ],
-      "created_at": "2026-12-21T15:02:09+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2015,
-      "asin": "B0FWDZTTZK",
-      "en_title": "LEGO Botanicals Purple Flower Arrangement Puzzle",
-      "category": "Toys & Games",
-      "bullets": [
-        "Features 1001 pieces for a fun building experience",
-        "Completed puzzle measures 30.38 by 22.39 inches",
-        "Includes a poster and makes a great gift"
-      ],
-      "created_at": "2026-12-21T12:02:29+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2012,
-      "asin": "B0DP6F28DX",
-      "en_title": "ARES WING 2-Tier Clamp-On Desk Shelf",
-      "category": "Office",
-      "bullets": [
-        "Features a convenient 2-tier storage design with 16.1",
-        "8.7",
-        "Includes a built-in headphone holder for easy organization"
-      ],
-      "created_at": "2026-12-21T09:01:35+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2009,
-      "asin": "B07XL4VHJC",
-      "en_title": "HOME GROWN 5 Herb Indoor Garden Starter Kit",
-      "category": "Home",
-      "bullets": [
-        "Includes 5 popular herb varieties to grow at home",
-        "Great gardening gift for the holidays",
-        "Complete indoor starter kit for easy growing"
-      ],
-      "created_at": "2026-12-21T06:01:44+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
