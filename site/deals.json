@@ -1,17 +1,50 @@
 {
-  "updated_et": "2026-12-30T10:03-05:00",
+  "updated_et": "2026-12-30T13:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    1233,
     1184,
     1183,
     1159
   ],
   "seen": [
+    1233,
     1184,
-    1183,
-    1159
+    1183
   ],
   "deals": [
+    {
+      "n": 2468,
+      "asin": "B0G77XFNXQ",
+      "en_title": "Yukashop Large Body Pillow for Couples",
+      "category": "Home",
+      "bullets": [
+        "Large body pillow designed for couples",
+        "Promo code YUKASHOP1 applies at checkout",
+        "Deal available until March 1, 2027"
+      ],
+      "created_at": "2026-12-30T18:02:08+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2466,
+      "asin": "B0GQSXZ7NT",
+      "en_title": "LeamStyle 3-Way Cat Tunnel Toy with Peek Hole and Hanging Ball",
+      "category": "Pets",
+      "bullets": [
+        "Three-way tunnel design for multi-pet play",
+        "Includes a hanging ball for added engagement",
+        "Suitable for cats, kittens, rabbits, and small dogs"
+      ],
+      "created_at": "2026-12-30T18:01:46+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2465,
       "asin": "B0HLGFFQD1",
@@ -89,7 +122,7 @@
       "created_at": "2026-12-30T15:01:41+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -105,7 +138,7 @@
       "created_at": "2026-12-30T15:01:39+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -3175,38 +3208,6 @@
         "Includes tape to start labeling right away"
       ],
       "created_at": "2026-12-22T12:01:54+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2064,
-      "asin": "B079YXXB37",
-      "en_title": "Ito En Matcha Green Tea Japanese Matcha Powder 12 Oz",
-      "category": "Kitchen",
-      "bullets": [
-        "Authentic Japanese matcha powder",
-        "Large 12-ounce value size",
-        "Eligible for Subscribe & Save discounts"
-      ],
-      "created_at": "2026-12-22T12:01:54+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2052,
-      "asin": "B0BTDRQLD3",
-      "en_title": "Quilted Northern Ultra Plush Toilet Paper, 18 Mega Rolls",
-      "category": "Home",
-      "bullets": [
-        "18 mega rolls equal 72 regular rolls",
-        "Ultra plush design for comfortable everyday use",
-        "Stock up and save with subscribe and save"
-      ],
-      "created_at": "2026-12-22T06:01:44+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
