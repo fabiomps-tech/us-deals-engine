@@ -1,18 +1,131 @@
 {
-  "updated_et": "2026-12-30T16:02-05:00",
+  "updated_et": "2026-12-30T19:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    1234,
     1233,
     1184,
     1183,
     1159
   ],
   "seen": [
+    1234,
     1233,
-    1184,
-    1183
+    1184
   ],
   "deals": [
+    {
+      "n": 2483,
+      "asin": "B0DQ26M3SF",
+      "en_title": "Pepsi Cola Wild Cherry & Cream, 12 fl oz Cans (12 Pack)",
+      "category": "Kitchen",
+      "bullets": [
+        "12 pack of 12 fl oz cans",
+        "Wild Cherry & Cream flavor",
+        "Subscribe & Save discount available"
+      ],
+      "created_at": "2026-12-31T00:01:43+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2481,
+      "asin": "B0GKDL8674",
+      "en_title": "Snclriao 4-Pack Solar Flower LED Lights",
+      "category": "Outdoors",
+      "bullets": [
+        "4-pack of solar flower pathway stake lights",
+        "Features 80 soft warm LEDs for a cozy glow",
+        "IP65 waterproof design with 8-10 hours of light"
+      ],
+      "created_at": "2026-12-31T00:01:39+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2480,
+      "asin": "B09R46SXHQ",
+      "en_title": "SWISSWELL Men's Lightweight Performance Golf Mesh Polo Shirt",
+      "category": "Fashion",
+      "bullets": [
+        "Short sleeve lightweight design",
+        "Performance mesh fabric for comfort",
+        "Convenient built-in pocket"
+      ],
+      "created_at": "2026-12-31T00:01:37+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2479,
+      "asin": "B0H9Q8TX3X",
+      "en_title": "HOMBERKING 10-Pack Borosilicate Glass Meal Prep Containers",
+      "category": "Kitchen",
+      "bullets": [
+        "Includes a 10-pack of leakproof glass containers",
+        "Made with durable borosilicate glass and airtight lids",
+        "BPA-free and safe for oven use"
+      ],
+      "created_at": "2026-12-31T00:01:31+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2478,
+      "asin": "B0H155P7FT",
+      "en_title": "B BEWORTHS Mullein Drops with Chlorophyll 2 oz",
+      "category": "Health & Beauty",
+      "bullets": [
+        "1-pack of 2 oz mullein drops",
+        "Formulated for lung detox",
+        "Includes chlorophyll"
+      ],
+      "created_at": "2026-12-31T00:01:27+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2476,
+      "asin": "B0GFC9KRXJ",
+      "en_title": "MAELREG Mens Short Sleeve Golf Polo Shirt",
+      "category": "Fashion",
+      "bullets": [
+        "Short sleeve dry fit performance design",
+        "Moisture wicking fabric keeps you dry",
+        "Collared golf polo style for men"
+      ],
+      "created_at": "2026-12-31T00:01:26+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2477,
+      "asin": "B0HJCBSWM1",
+      "en_title": "Bucasa 2-Pack LED Rechargeable Flashlights",
+      "category": "Outdoors",
+      "bullets": [
+        "Features a convenient LCD digital display",
+        "Includes zoomable design and USB-C charging",
+        "Offers 4 modes and up to 17-hour runtime"
+      ],
+      "created_at": "2026-12-31T00:01:26+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": false,
+      "gift": true
+    },
     {
       "n": 2472,
       "asin": "B08QRKY3NJ",
@@ -26,7 +139,7 @@
       "created_at": "2026-12-30T21:01:59+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -42,7 +155,7 @@
       "created_at": "2026-12-30T21:01:51+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -58,7 +171,7 @@
       "created_at": "2026-12-30T21:01:36+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -74,7 +187,7 @@
       "created_at": "2026-12-30T18:02:08+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -90,7 +203,7 @@
       "created_at": "2026-12-30T18:01:46+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +219,7 @@
       "created_at": "2026-12-30T15:01:48+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -473,7 +586,7 @@
       ],
       "created_at": "2026-12-30T00:01:54+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -489,7 +602,7 @@
       ],
       "created_at": "2026-12-30T00:01:51+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -505,7 +618,7 @@
       ],
       "created_at": "2026-12-30T00:01:51+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -521,7 +634,7 @@
       ],
       "created_at": "2026-12-30T00:01:46+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -537,7 +650,7 @@
       ],
       "created_at": "2026-12-30T00:01:43+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3096,118 +3209,6 @@
         "Soft and gentle on baby sensitive skin"
       ],
       "created_at": "2026-12-22T21:01:32+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2084,
-      "asin": "B0HJZKM5S2",
-      "en_title": "Acer Mac mini Dock Hub with NVMe SSD Enclosure",
-      "category": "Tech",
-      "bullets": [
-        "Features built-in NVMe SSD enclosure for extra storage",
-        "Supports stunning 4K144Hz video output",
-        "Fast 10Gbps data transfer speeds"
-      ],
-      "created_at": "2026-12-22T21:01:30+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2083,
-      "asin": "B089B7KYCY",
-      "en_title": "Natural Farm Dog Bully Sticks - Select Sizes & Counts",
-      "category": "Pets",
-      "bullets": [
-        "All-natural chew treats for dogs",
-        "Available in various lengths and pack sizes",
-        "Eligible for Subscribe & Save discounts"
-      ],
-      "created_at": "2026-12-22T21:01:28+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2082,
-      "asin": "B0H2DZT4H5",
-      "en_title": "12-in-1 Christmas Projector Lights Outdoor",
-      "category": "Outdoors",
-      "bullets": [
-        "Features 12 HD holiday patterns including Santa and snowflakes",
-        "Waterproof design for versatile outdoor and indoor use",
-        "Creates 3D dynamic holiday decorations for yards and windows"
-      ],
-      "created_at": "2026-12-22T18:01:54+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2081,
-      "asin": "B0H68YCT1G",
-      "en_title": "Soothfeel Men's Long Sleeve Workout Shirt",
-      "category": "Fashion",
-      "bullets": [
-        "Lightweight and breathable design",
-        "Moisture wicking fabric keeps you dry",
-        "Comfortable raglan sleeves for active movement"
-      ],
-      "created_at": "2026-12-22T18:01:49+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2079,
-      "asin": "B0G24Z6W1K",
-      "en_title": "BlenderBottle Sport Flip Stainless Steel Shaker Bottle 24 oz",
-      "category": "Kitchen",
-      "bullets": [
-        "24 oz capacity in grey and white",
-        "Insulated stainless steel design",
-        "Features a convenient sport flip lid"
-      ],
-      "created_at": "2026-12-22T18:01:34+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2078,
-      "asin": "B0HST9XCCV",
-      "en_title": "CXK Bone Conduction Bluetooth Headphones with Mic",
-      "category": "Tech",
-      "bullets": [
-        "Open-ear design keeps you aware of surroundings during workouts",
-        "IPX7 waterproof rating ideal for running, cycling, and walking",
-        "Enjoy up to 10 hours of continuous playtime on a single charge"
-      ],
-      "created_at": "2026-12-22T18:01:21+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2076,
-      "asin": "B0HCTGWNVM",
-      "en_title": "Avidlove Women's Christmas Santa Bodysuit Lingerie",
-      "category": "Fashion",
-      "bullets": [
-        "Festive sexy Santa design",
-        "Comfortable women's bodysuit style",
-        "Special promo code available"
-      ],
-      "created_at": "2026-12-22T18:01:11+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
