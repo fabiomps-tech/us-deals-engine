@@ -1,5 +1,5 @@
 {
-  "updated_et": "2026-12-31T15:44-05:00",
+  "updated_et": "2026-12-31T16:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1332,
@@ -13,6 +13,38 @@
     1234
   ],
   "deals": [
+    {
+      "n": 2499,
+      "asin": "B0H5N5LX95",
+      "en_title": "Souina 4-in-1 USB-C to USB-C Multi Charging Cable",
+      "category": "Tech",
+      "bullets": [
+        "4-in-1 multi charging cable design",
+        "Convenient 5-foot cable length",
+        "Works for multiple devices including iPhone 18/17/16 series"
+      ],
+      "created_at": "2026-12-31T21:01:32+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2497,
+      "asin": "B0HBWMM5MF",
+      "en_title": "SOLOEVER 2-Pack Patellar Tendon Support Strap Knee Brace",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Includes two patellar tendon support straps with extra straps",
+        "Designed for running, basketball, hiking, volleyball, and squats",
+        "Helps provide knee support and relief from knee pain"
+      ],
+      "created_at": "2026-12-31T21:01:09+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2496,
       "asin": "B0HNPQ3PS9",
@@ -90,7 +122,7 @@
       "created_at": "2026-12-31T12:01:42+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +138,7 @@
       "created_at": "2026-12-31T06:01:53+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -249,7 +281,7 @@
       ],
       "created_at": "2026-12-30T21:01:59+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -265,7 +297,7 @@
       ],
       "created_at": "2026-12-30T21:01:51+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -281,7 +313,7 @@
       ],
       "created_at": "2026-12-30T21:01:36+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3176,38 +3208,6 @@
         "Available on Amazon with promo code 7VKQRDN5"
       ],
       "created_at": "2026-12-23T02:58:14+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2099,
-      "asin": "B08Z1PCHQ5",
-      "en_title": "VICE Golf Crew Cap Blue Unisex",
-      "category": "Fashion",
-      "bullets": [
-        "Unisex design fits most",
-        "Stylish blue golf cap",
-        "Free shipping available"
-      ],
-      "created_at": "2026-12-23T02:58:05+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2097,
-      "asin": "B0HMS1RG92",
-      "en_title": "100' POOFZY RGB+IC Smart Permanent Outdoor Eave Lights",
-      "category": "Outdoors",
-      "bullets": [
-        "100 foot length for extended coverage",
-        "RGB+IC smart permanent outdoor eave lights",
-        "Includes eCoupon savings at checkout"
-      ],
-      "created_at": "2026-12-23T02:57:45+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
