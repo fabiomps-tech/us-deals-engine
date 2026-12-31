@@ -1,7 +1,8 @@
 {
-  "updated_et": "2026-12-30T19:02-05:00",
+  "updated_et": "2026-12-30T22:01-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    1331,
     1234,
     1233,
     1184,
@@ -9,9 +10,9 @@
     1159
   ],
   "seen": [
+    1331,
     1234,
-    1233,
-    1184
+    1233
   ],
   "deals": [
     {
@@ -458,7 +459,7 @@
       ],
       "created_at": "2026-12-30T03:01:49+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -474,7 +475,7 @@
       ],
       "created_at": "2026-12-30T03:01:48+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -490,7 +491,7 @@
       ],
       "created_at": "2026-12-30T03:01:48+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -506,7 +507,7 @@
       ],
       "created_at": "2026-12-30T03:01:44+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -522,7 +523,7 @@
       ],
       "created_at": "2026-12-30T03:01:40+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -538,7 +539,7 @@
       ],
       "created_at": "2026-12-30T03:01:39+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -554,7 +555,7 @@
       ],
       "created_at": "2026-12-30T03:01:39+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -570,7 +571,7 @@
       ],
       "created_at": "2026-12-30T03:01:38+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3209,6 +3210,54 @@
         "Soft and gentle on baby sensitive skin"
       ],
       "created_at": "2026-12-22T21:01:32+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1334,
+      "asin": "B0HF8G8ZZV",
+      "en_title": "Men's Fleece Lined Crewneck Pullover Sweatshirt",
+      "category": "Fashion",
+      "bullets": [
+        "Soft fleece lining for ultimate warmth",
+        "Classic crewneck design for a timeless look",
+        "Comfortable regular fit perfect for layering"
+      ],
+      "created_at": "2026-12-09T15:02:03+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1333,
+      "asin": "B0FPZPB2LT",
+      "en_title": "12-Day Assorted Hot Cocoa Advent Calendar Gift Box",
+      "category": "Kitchen",
+      "bullets": [
+        "Features 12 days of delicious assorted hot cocoa flavors",
+        "Beautifully packaged in a premium Christmas gift box",
+        "Perfect way to count down the holidays with a cozy treat"
+      ],
+      "created_at": "2026-12-09T15:01:49+00:00",
+      "badge": "Hot deal",
+      "is_new": false,
+      "featured": false,
+      "gift": true
+    },
+    {
+      "n": 1332,
+      "asin": "B0G2STSGW3",
+      "en_title": "LEGO Star Wars Gingerbread AT-AT Walker Building Set",
+      "category": "Toys & Games",
+      "bullets": [
+        "Festive holiday-themed Star Wars building set",
+        "Features a fun gingerbread-style AT-AT design",
+        "Includes 697 pieces for an engaging build experience"
+      ],
+      "created_at": "2026-12-09T15:01:08+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
