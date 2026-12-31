@@ -1,11 +1,10 @@
 {
-  "updated_et": "2026-12-31T07:01-05:00",
+  "updated_et": "2026-12-31T10:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1331,
     1234,
-    1233,
-    1184
+    1233
   ],
   "seen": [
     1331,
@@ -13,6 +12,38 @@
     1233
   ],
   "deals": [
+    {
+      "n": 2493,
+      "asin": "B0HMW1R6BT",
+      "en_title": "Unicorn Magnetic Tiles Princess Castle Building Toys",
+      "category": "Toys & Games",
+      "bullets": [
+        "Includes 4 unicorn toys for endless creative play",
+        "Great STEM educational toys for girls ages 3 to 12",
+        "Promocode Y2DJQAER available at checkout for savings"
+      ],
+      "created_at": "2026-12-31T15:01:45+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2491,
+      "asin": "B0G18RZGNL",
+      "en_title": "HOBIBEAR Womens Mens Barefoot Shoes",
+      "category": "Fashion",
+      "bullets": [
+        "Designed with a wide toe box for natural foot splay",
+        "Lightweight construction ideal for comfortable walking",
+        "Same great price available across multiple colors"
+      ],
+      "created_at": "2026-12-31T15:01:38+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2490,
       "asin": "B0HL92DFT3",
@@ -90,7 +121,7 @@
       "created_at": "2026-12-31T00:01:43+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +137,7 @@
       "created_at": "2026-12-31T00:01:39+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -281,7 +312,7 @@
       ],
       "created_at": "2026-12-30T15:01:48+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -297,7 +328,7 @@
       ],
       "created_at": "2026-12-30T15:01:45+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -313,7 +344,7 @@
       ],
       "created_at": "2026-12-30T15:01:43+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -329,7 +360,7 @@
       ],
       "created_at": "2026-12-30T15:01:42+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -345,7 +376,7 @@
       ],
       "created_at": "2026-12-30T15:01:41+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -361,7 +392,7 @@
       ],
       "created_at": "2026-12-30T15:01:39+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -377,7 +408,7 @@
       ],
       "created_at": "2026-12-30T15:01:38+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -393,7 +424,7 @@
       ],
       "created_at": "2026-12-30T15:01:38+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -409,7 +440,7 @@
       ],
       "created_at": "2026-12-30T15:01:36+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -425,7 +456,7 @@
       ],
       "created_at": "2026-12-30T15:01:36+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -441,7 +472,7 @@
       ],
       "created_at": "2026-12-30T12:03:13+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3176,38 +3207,6 @@
         "Qualifies for free shipping on Amazon"
       ],
       "created_at": "2026-12-23T00:01:56+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2093,
-      "asin": "B0H8SJ1PHT",
-      "en_title": "Bridika Waterproof Rechargeable Heated Gloves",
-      "category": "Outdoors",
-      "bullets": [
-        "Equipped with a 3000mAh rechargeable battery for lasting warmth",
-        "Features 3 adjustable heat levels to suit your comfort",
-        "Waterproof design with an anti-slip palm for a secure grip"
-      ],
-      "created_at": "2026-12-23T00:01:55+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2092,
-      "asin": "B0H361Y943",
-      "en_title": "Young Master 110 CFM Bathroom Exhaust Fan with Light",
-      "category": "Home",
-      "bullets": [
-        "Powerful 110 CFM airflow for moisture and odor control",
-        "Features a bright 1300LM light with 5CCT options",
-        "Ultra-quiet operation at only 1.0 Sones"
-      ],
-      "created_at": "2026-12-23T00:01:46+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
