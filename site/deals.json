@@ -1,13 +1,12 @@
 {
-  "updated_et": "2026-12-30T22:01-05:00",
+  "updated_et": "2026-12-31T01:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1331,
     1234,
     1233,
     1184,
-    1183,
-    1159
+    1183
   ],
   "seen": [
     1331,
@@ -15,6 +14,38 @@
     1233
   ],
   "deals": [
+    {
+      "n": 2487,
+      "asin": "B0F4QFY98T",
+      "en_title": "3DHoJor 1KG Black ABS 3D Printer Filament",
+      "category": "Tech",
+      "bullets": [
+        "High-quality 1KG spool of durable black ABS filament",
+        "Heat resistant up to 80℃ for reliable outdoor applications",
+        "Precision-engineered with tight manufacturing tolerances"
+      ],
+      "created_at": "2026-12-31T06:01:53+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2485,
+      "asin": "B0DYH27NCC",
+      "en_title": "TCBWFY 4 Pack Garden Auger Spiral Drill Bits",
+      "category": "Outdoors",
+      "bullets": [
+        "Heavy duty steel construction",
+        "Corrosion resistant design",
+        "Perfect for planting bulbs and trees"
+      ],
+      "created_at": "2026-12-31T06:01:51+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2483,
       "asin": "B0DQ26M3SF",
@@ -92,7 +123,7 @@
       "created_at": "2026-12-31T00:01:27+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -108,7 +139,7 @@
       "created_at": "2026-12-31T00:01:26+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -395,7 +426,7 @@
       ],
       "created_at": "2026-12-30T06:01:44+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -411,7 +442,7 @@
       ],
       "created_at": "2026-12-30T06:01:41+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -427,7 +458,7 @@
       ],
       "created_at": "2026-12-30T06:01:41+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -443,7 +474,7 @@
       ],
       "created_at": "2026-12-30T06:01:11+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3178,38 +3209,6 @@
         "Includes a convenient remote control"
       ],
       "created_at": "2026-12-23T00:01:41+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2088,
-      "asin": "B0FFTCJR4W",
-      "en_title": "Hot Wheels City Shark Chomp Beach Playset",
-      "category": "Toys & Games",
-      "bullets": [
-        "Exciting shark attack theme",
-        "Fun beach playset design",
-        "Great for imaginative play"
-      ],
-      "created_at": "2026-12-22T21:01:34+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2085,
-      "asin": "B0FDHZZF6C",
-      "en_title": "Hudson Baby Unisex Cotton Flannel Burp Cloths 7-Pack",
-      "category": "Home",
-      "bullets": [
-        "Made with 100 percent cotton flannel",
-        "Comes in a convenient 7-pack value set",
-        "Soft and gentle on baby sensitive skin"
-      ],
-      "created_at": "2026-12-22T21:01:32+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
