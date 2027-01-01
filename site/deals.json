@@ -1,7 +1,8 @@
 {
-  "updated_et": "2026-12-31T19:01-05:00",
+  "updated_et": "2026-12-31T22:01-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    1334,
     1333,
     1332,
     1331,
@@ -9,11 +10,91 @@
     1233
   ],
   "seen": [
+    1334,
     1333,
-    1332,
-    1331
+    1332
   ],
   "deals": [
+    {
+      "n": 2512,
+      "asin": "B0DP2FYQG3",
+      "en_title": "2 Pack FOWSEEK Solar Street Lights Outdoor Motion Sensor",
+      "category": "Outdoors",
+      "bullets": [
+        "Comes in a convenient 2 pack for double the outdoor coverage",
+        "Bright 6500K lighting with built-in motion sensor technology",
+        "Solar powered design for easy outdoor placement"
+      ],
+      "created_at": "2027-01-01T03:01:32+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2509,
+      "asin": "B0GWPBT471",
+      "en_title": "WENTTUO 3-Pack Men's UPF 50+ Long Sleeve Sun Protection Shirts",
+      "category": "Fashion",
+      "bullets": [
+        "3-pack of long sleeve sun protection shirts for men",
+        "Features fast dry fabric with UPF 50+ rating",
+        "Sold by Mataitai and ships from Amazon with a special code"
+      ],
+      "created_at": "2027-01-01T03:01:19+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2510,
+      "asin": "B0G358DD3N",
+      "en_title": "Hanna Nikole Tropical Textured Ribbed Tankini with Boy Shorts",
+      "category": "Fashion",
+      "bullets": [
+        "Features a supportive built-in bra",
+        "Designed with tummy coverage for confidence",
+        "Includes comfortable cinched hem and boy shorts"
+      ],
+      "created_at": "2027-01-01T03:01:19+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2508,
+      "asin": "B0H7SN5TF4",
+      "en_title": "Totatuit Women's Ribbed Knit Turtleneck Long Sleeve Pullover Sweater",
+      "category": "Fashion",
+      "bullets": [
+        "Cozy turtleneck design for added warmth",
+        "Soft, high-elasticity fabric for a flexible fit",
+        "Classic ribbed knit texture for effortless styling"
+      ],
+      "created_at": "2027-01-01T03:01:18+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2507,
+      "asin": "B0FJ8GMK6P",
+      "en_title": "G Gradual Women's Fleece Lined Joggers Hiking Pants",
+      "category": "Fashion",
+      "bullets": [
+        "Fleece-lined interior for extra warmth",
+        "Four functional pockets for storage",
+        "Designed for hiking and outdoor activities"
+      ],
+      "created_at": "2027-01-01T03:00:59+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2505,
       "asin": "B0GX19663R",
@@ -43,7 +124,7 @@
       "created_at": "2027-01-01T00:01:23+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -59,7 +140,7 @@
       "created_at": "2027-01-01T00:01:23+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -75,7 +156,7 @@
       "created_at": "2027-01-01T00:01:21+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -91,7 +172,7 @@
       "created_at": "2026-12-31T21:01:32+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -107,7 +188,7 @@
       "created_at": "2026-12-31T21:01:09+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -3129,86 +3210,6 @@
         "Includes adjustable straps for a custom fit"
       ],
       "created_at": "2026-12-23T15:01:57+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2145,
-      "asin": "B0C7D49YWV",
-      "en_title": "Hello Kitty Passport Cover (Official Sanrio License)",
-      "category": "Fashion",
-      "bullets": [
-        "Officially licensed Sanrio Hello Kitty design",
-        "Stylish way to protect your travel documents",
-        "Perfect accessory for any Sanrio fan"
-      ],
-      "created_at": "2026-12-23T15:01:57+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2132,
-      "asin": "B015Z9JKTW",
-      "en_title": "Bedtime Originals Sasha Plush Bunny",
-      "category": "Toys & Games",
-      "bullets": [
-        "Measures approximately 13 inches tall",
-        "Made from 100 percent polyester",
-        "Machine washable for easy cleaning"
-      ],
-      "created_at": "2026-12-23T11:53:17+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2129,
-      "asin": "B09FY2P6MY",
-      "en_title": "96FT Outdoor RGB Color Changing String Lights",
-      "category": "Outdoors",
-      "bullets": [
-        "96 feet of outdoor string lights with vibrant RGB colors",
-        "IP65 waterproof rating designed for outdoor use",
-        "Includes voice control and a remote for easy lighting adjustments"
-      ],
-      "created_at": "2026-12-23T11:53:12+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2130,
-      "asin": "B0GX1VWYGV",
-      "en_title": "GKBK Women's 3/4 Sleeve Ribbed Knit Scoop Neck Top",
-      "category": "Fashion",
-      "bullets": [
-        "Features a classic scoop neckline",
-        "Soft ribbed knit fabric with slim fit",
-        "Easy to pair with jeans or workwear"
-      ],
-      "created_at": "2026-12-23T11:53:12+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2128,
-      "asin": "B0DJ19M6KK",
-      "en_title": "LEGO Star Wars Brick-Built Star Wars Logo 75407",
-      "category": "Toys & Games",
-      "bullets": [
-        "Features the iconic brick-built Star Wars logo design",
-        "Available to shop at major retailers like Best Buy and Walmart",
-        "Fun collectible building set for fans of the franchise"
-      ],
-      "created_at": "2026-12-23T11:53:10+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
