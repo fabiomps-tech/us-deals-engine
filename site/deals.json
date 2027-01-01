@@ -1,13 +1,12 @@
 {
-  "updated_et": "2026-12-31T22:01-05:00",
+  "updated_et": "2027-01-01T01:01-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1334,
     1333,
     1332,
     1331,
-    1234,
-    1233
+    1234
   ],
   "seen": [
     1334,
@@ -15,6 +14,70 @@
     1332
   ],
   "deals": [
+    {
+      "n": 2519,
+      "asin": "B0D14WYVLJ",
+      "en_title": "Cheerios Heart Healthy Gluten Free Breakfast Cereal 18 oz Pack of 4",
+      "category": "Kitchen",
+      "bullets": [
+        "Heart healthy gluten free breakfast cereal",
+        "Convenient family size 18 oz boxes",
+        "Pack of 4 for easy pantry stocking"
+      ],
+      "created_at": "2027-01-01T06:01:32+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2518,
+      "asin": "B0HFWBNJRK",
+      "en_title": "slopehill 160k RPM Brushless Ionic Blow Dryer with Diffuser",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Powerful 160k RPM brushless motor with 30 m/s airflow",
+        "500M negative ions for frizz-free hair",
+        "Features intelligent heat control and includes a diffuser"
+      ],
+      "created_at": "2027-01-01T06:01:26+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2517,
+      "asin": "B0FJYJ63YN",
+      "en_title": "Skylaxy 2-Pack Red Light Therapy with Stand",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Features 660nm and 850nm LED wavelengths",
+        "Comes with a convenient stand for body and face",
+        "Includes a 2-pack for versatile treatment options"
+      ],
+      "created_at": "2027-01-01T06:01:25+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2516,
+      "asin": "B0GHR77MLR",
+      "en_title": "G Gradual Dry Fit Short Sleeve Long T-Shirt",
+      "category": "Fashion",
+      "bullets": [
+        "Lightweight and dry fit design",
+        "Comfortable hip-length long t-shirt style",
+        "Short sleeves for everyday wear"
+      ],
+      "created_at": "2027-01-01T06:01:24+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2512,
       "asin": "B0DP2FYQG3",
@@ -60,7 +123,7 @@
       "created_at": "2027-01-01T03:01:19+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -76,7 +139,7 @@
       "created_at": "2027-01-01T03:01:18+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -92,7 +155,7 @@
       "created_at": "2027-01-01T03:00:59+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -108,7 +171,7 @@
       "created_at": "2027-01-01T00:01:25+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -3146,70 +3209,6 @@
         "Non-habit forming support for deep sleep"
       ],
       "created_at": "2026-12-23T18:01:53+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2146,
-      "asin": "B0G8J5WJT6",
-      "en_title": "Cottagecore Floral Chiffon Midi Dress",
-      "category": "Fashion",
-      "bullets": [
-        "Chiffon fabric with a square neck and smocked bodice",
-        "Features convenient side pockets",
-        "Ideal for daily wear, Easter, or a tea party"
-      ],
-      "created_at": "2026-12-23T15:02:03+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2147,
-      "asin": "B0HPX7HQ1R",
-      "en_title": "Scarlet Darkness Women's Halter Corset Mini Dress",
-      "category": "Fashion",
-      "bullets": [
-        "Features a flattering V-neck with a stylish layered ruffle hem.",
-        "Convenient side pockets for your essentials.",
-        "Adjustable lacing and smocked back for a perfect fit."
-      ],
-      "created_at": "2026-12-23T15:02:03+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2148,
-      "asin": "B0F8Q65NRD",
-      "en_title": "4-in-1 Multi Charging Cable 2-Pack",
-      "category": "Tech",
-      "bullets": [
-        "Versatile 4-in-1 design with USB-C, Lightning, and Micro USB",
-        "Generous 5FT length for comfortable use anywhere",
-        "Perfect for charging multiple devices at home, office, or on the go"
-      ],
-      "created_at": "2026-12-23T15:02:03+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2144,
-      "asin": "B0G52MJ3C2",
-      "en_title": "Scarlet Darkness Smocked Floral Sundress",
-      "category": "Fashion",
-      "bullets": [
-        "Smocked bodice with sweetheart neckline",
-        "Features convenient pockets and dual ruffle hem",
-        "Includes adjustable straps for a custom fit"
-      ],
-      "created_at": "2026-12-23T15:01:57+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
