@@ -1,18 +1,83 @@
 {
-  "updated_et": "2026-12-31T16:02-05:00",
+  "updated_et": "2026-12-31T19:01-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    1333,
     1332,
     1331,
     1234,
     1233
   ],
   "seen": [
+    1333,
     1332,
-    1331,
-    1234
+    1331
   ],
   "deals": [
+    {
+      "n": 2505,
+      "asin": "B0GX19663R",
+      "en_title": "sportsnew Water-Resistant Yoga Mat Tote Gym Bag",
+      "category": "Outdoors",
+      "bullets": [
+        "Water-resistant design keeps your gear protected",
+        "Convenient hook-and-loop yoga mat holder",
+        "Includes a 40oz handled bottle pocket"
+      ],
+      "created_at": "2027-01-01T00:01:25+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2503,
+      "asin": "B0FNMDWW3X",
+      "en_title": "COCOMARTS Scalloped Wireless Seamless Convertible Jelly Bras",
+      "category": "Fashion",
+      "bullets": [
+        "Scalloped wireless seamless design",
+        "Convertible jelly bra straps",
+        "Free shipping with Prime"
+      ],
+      "created_at": "2027-01-01T00:01:23+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2504,
+      "asin": "B0HSC34TPR",
+      "en_title": "CXK 23g Bluetooth Open Ear Air Conduction Headphones",
+      "category": "Tech",
+      "bullets": [
+        "Weighs only 23g for a lightweight, comfortable fit",
+        "Equipped with a noise reducing mic for clear calls",
+        "Provides up to 12 hours of playtime on a single charge"
+      ],
+      "created_at": "2027-01-01T00:01:23+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2501,
+      "asin": "B0H7PPBJTD",
+      "en_title": "Quenteen Oversized Mock Neck Pullover Sweatshirt",
+      "category": "Fashion",
+      "bullets": [
+        "Drop shoulder oversized design for a relaxed fit",
+        "Features a stylish mock neck and button details",
+        "Long sleeve pullover style for cooler days"
+      ],
+      "created_at": "2027-01-01T00:01:21+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2499,
       "asin": "B0H5N5LX95",
@@ -58,7 +123,7 @@
       "created_at": "2026-12-31T20:43:58+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -74,7 +139,7 @@
       "created_at": "2026-12-31T15:01:45+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -90,7 +155,7 @@
       "created_at": "2026-12-31T15:01:38+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +171,7 @@
       "created_at": "2026-12-31T12:01:45+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -169,7 +234,7 @@
       ],
       "created_at": "2026-12-31T00:01:43+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -185,7 +250,7 @@
       ],
       "created_at": "2026-12-31T00:01:39+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -201,7 +266,7 @@
       ],
       "created_at": "2026-12-31T00:01:37+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -217,7 +282,7 @@
       ],
       "created_at": "2026-12-31T00:01:31+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -233,7 +298,7 @@
       ],
       "created_at": "2026-12-31T00:01:27+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -249,7 +314,7 @@
       ],
       "created_at": "2026-12-31T00:01:26+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -265,7 +330,7 @@
       ],
       "created_at": "2026-12-31T00:01:26+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3144,70 +3209,6 @@
         "Fun collectible building set for fans of the franchise"
       ],
       "created_at": "2026-12-23T11:53:10+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2124,
-      "asin": "B0B784W8TK",
-      "en_title": "Nintendo Animal Crossing Kids Insulated Lunch Box",
-      "category": "Toys & Games",
-      "bullets": [
-        "Features fun Nintendo Animal Crossing design",
-        "Insulated interior helps keep food fresh",
-        "Great lunch box for kids on the go"
-      ],
-      "created_at": "2026-12-23T11:52:42+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2118,
-      "asin": "B0CBPNWCVS",
-      "en_title": "Logitech MK540 Advanced Wireless Keyboard and Mouse Combo",
-      "category": "Tech",
-      "bullets": [
-        "Full-size keyboard with quiet keys and number pad",
-        "Includes a comfortable integrated palm rest",
-        "Comes with a full-size ambidextrous mouse"
-      ],
-      "created_at": "2026-12-23T06:01:51+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2105,
-      "asin": "B0F8Q5DSJ9",
-      "en_title": "RADIXIUM Motion Sensor LED Night Light for Door Lock",
-      "category": "Home",
-      "bullets": [
-        "Automatic on and off infrared motion sensor",
-        "Wireless and battery operated for easy placement",
-        "Includes magnetic, adhesive, and screw 3-way mount options"
-      ],
-      "created_at": "2026-12-23T02:58:16+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2104,
-      "asin": "B0DH29CT95",
-      "en_title": "Outlet Spacer & Flush Fit Device Leveling Plates",
-      "category": "Home",
-      "bullets": [
-        "Designed to help fix loose electrical outlets",
-        "Helps level outlets and switches easily",
-        "Available on Amazon with promo code 7VKQRDN5"
-      ],
-      "created_at": "2026-12-23T02:58:14+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
