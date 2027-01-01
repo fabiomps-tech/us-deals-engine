@@ -1,12 +1,11 @@
 {
-  "updated_et": "2027-01-01T04:01-05:00",
+  "updated_et": "2027-01-01T07:01-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1334,
     1333,
     1332,
-    1331,
-    1234
+    1331
   ],
   "seen": [
     1334,
@@ -14,6 +13,70 @@
     1332
   ],
   "deals": [
+    {
+      "n": 2524,
+      "asin": "B0DZGR3F9X",
+      "en_title": "Knee Pillow for Side Sleepers and Leg Alignment Support",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Designed to fit comfortably between the legs while sleeping",
+        "Provides cushioning around the knees, hips, and legs",
+        "Features a contoured design for targeted support"
+      ],
+      "created_at": "2027-01-01T12:01:21+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2525,
+      "asin": "B0DRY8SBK6",
+      "en_title": "Amazon Basics 16-Inch Vertical Charcoal Smoker Grill",
+      "category": "Outdoors",
+      "bullets": [
+        "Convenient 2-layer design for your outdoor cooking needs",
+        "Built-in thermometer helps monitor cooking temperature",
+        "Features adjustable air supply control for better grilling"
+      ],
+      "created_at": "2027-01-01T12:01:21+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2526,
+      "asin": "B0GTTTSWDK",
+      "en_title": "FLYING STAR 2-Pack LED Remote Control Boats",
+      "category": "Toys & Games",
+      "bullets": [
+        "Fun spider design with bright LED lights for day or night play",
+        "Choose between 2 speed modes to match skill levels",
+        "Includes a 2.4GHz remote control and rechargeable batteries"
+      ],
+      "created_at": "2027-01-01T12:01:21+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2523,
+      "asin": "B07RD8B8ZB",
+      "en_title": "Amazon Basics Adjustable Tablet Holder for Music Stands",
+      "category": "Tech",
+      "bullets": [
+        "Fits 7 to 11 inch screen sizes securely",
+        "Features a 360 degree swivel for easy viewing",
+        "Portable design ideal for music stands"
+      ],
+      "created_at": "2027-01-01T12:01:16+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2520,
       "asin": "B0D7GV2MQ8",
@@ -59,7 +122,7 @@
       "created_at": "2027-01-01T06:01:26+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -75,7 +138,7 @@
       "created_at": "2027-01-01T06:01:25+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -91,7 +154,7 @@
       "created_at": "2027-01-01T06:01:24+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -107,7 +170,7 @@
       "created_at": "2027-01-01T03:01:32+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -330,7 +393,7 @@
       ],
       "created_at": "2026-12-31T12:01:45+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -346,7 +409,7 @@
       ],
       "created_at": "2026-12-31T12:01:42+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3145,70 +3208,6 @@
         "Designed for neck and head alignment"
       ],
       "created_at": "2026-12-23T21:01:29+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2160,
-      "asin": "B0F6CBPWVY",
-      "en_title": "ColorfulLaVie Wooden Bird House w/ Copper Guard",
-      "category": "Outdoors",
-      "bullets": [
-        "Fully assembled wooden bird house",
-        "Features a protective copper guard",
-        "Includes a convenient front door opening"
-      ],
-      "created_at": "2026-12-23T21:01:29+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2158,
-      "asin": "B0HJ4BZQ92",
-      "en_title": "Lomesion 3-in-1 Jar, Bottle, and Can Tab Opener",
-      "category": "Kitchen",
-      "bullets": [
-        "Opens jars, bottles, and pop-top cans with ease",
-        "Ergonomic design helps those with weak hands",
-        "Multi-purpose tool saves space in your kitchen drawer"
-      ],
-      "created_at": "2026-12-23T21:01:26+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2157,
-      "asin": "B0HR4MK67F",
-      "en_title": "Ekouaer Women's Short Sleeve Business Casual Tunic",
-      "category": "Fashion",
-      "bullets": [
-        "Versatile business casual design",
-        "Comfortable short sleeve fit",
-        "Perfect for lounging or work"
-      ],
-      "created_at": "2026-12-23T21:01:16+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2155,
-      "asin": "B0H2586W49",
-      "en_title": "GRACE KARIN Women's Floral V-Neck Long Sleeve Maxi Dress",
-      "category": "Fashion",
-      "bullets": [
-        "Floral V-neck long sleeve design",
-        "Great option for fall or as a wedding guest dress",
-        "Free shipping available"
-      ],
-      "created_at": "2026-12-23T21:01:08+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
