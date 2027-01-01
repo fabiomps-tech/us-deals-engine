@@ -1,17 +1,114 @@
 {
-  "updated_et": "2027-01-01T10:01-05:00",
+  "updated_et": "2027-01-01T13:01-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    1335,
     1334,
     1333,
     1332
   ],
   "seen": [
+    1335,
     1334,
-    1333,
-    1332
+    1333
   ],
   "deals": [
+    {
+      "n": 2541,
+      "asin": "B0HKSVBRG2",
+      "en_title": "AKETEI Army Green Lightweight Ladies Fleece Jacket",
+      "category": "Fashion",
+      "bullets": [
+        "Lightweight fleece material for comfortable everyday wear",
+        "Convenient full zip-up design with a stylish stand collar",
+        "Elastic cuffs help keep the warmth in and the chill out"
+      ],
+      "created_at": "2027-01-01T18:01:36+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2542,
+      "asin": "B0HKW68JJ9",
+      "en_title": "Plus Size Teal Botanical V-Neck Button Blouse XL",
+      "category": "Fashion",
+      "bullets": [
+        "Plus size fit in size XL",
+        "Stylish teal botanical print",
+        "V-neck with convenient buttons"
+      ],
+      "created_at": "2027-01-01T18:01:36+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2543,
+      "asin": "B0D3JFXBFW",
+      "en_title": "Protocols: An Operating Manual for the Human Body",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Available for the Kindle edition",
+        "Also offered on Barnes and Noble for Nook users",
+        "Practical guide for the human body"
+      ],
+      "created_at": "2027-01-01T18:01:36+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2544,
+      "asin": "B0HLF1DLMH",
+      "en_title": "Kistore V Neck Ruffle Loose Fit 3/4 Sleeve Button Down Blouse XXL",
+      "category": "Fashion",
+      "bullets": [
+        "Features a stylish V-neck design",
+        "Comfortable loose fit style",
+        "Convenient 3/4 sleeves"
+      ],
+      "created_at": "2027-01-01T18:01:36+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2540,
+      "asin": "B0HDY29XDT",
+      "en_title": "Rapbin Plus Size Linen V-Neck Blouse",
+      "category": "Fashion",
+      "bullets": [
+        "Three-fourths sleeve design",
+        "Flattering V-neck cut",
+        "Plus size fit available"
+      ],
+      "created_at": "2027-01-01T18:01:33+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2537,
+      "asin": "B0G2T43599",
+      "en_title": "LEGO Speed Champions Ferrari 499P Toy Car Set",
+      "category": "Toys & Games",
+      "bullets": [
+        "Features 329 pieces for an engaging build",
+        "Designed for ages 9 and up",
+        "Authentic Ferrari 499P race car replica"
+      ],
+      "created_at": "2027-01-01T18:01:04+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2536,
       "asin": "B0H3467W7K",
@@ -25,7 +122,7 @@
       "created_at": "2027-01-01T15:01:37+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -41,7 +138,7 @@
       "created_at": "2027-01-01T15:01:32+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -57,7 +154,7 @@
       "created_at": "2027-01-01T15:01:23+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -73,7 +170,7 @@
       "created_at": "2027-01-01T15:01:22+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -89,7 +186,7 @@
       "created_at": "2027-01-01T15:00:54+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -105,7 +202,7 @@
       "created_at": "2027-01-01T12:01:21+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -3111,102 +3208,6 @@
         "Festive holiday outfit design"
       ],
       "created_at": "2026-12-24T03:01:10+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2173,
-      "asin": "B0FLDC7CYF",
-      "en_title": "Homemate 36x27 Orthopedic Pet Bed with Toy",
-      "category": "Pets",
-      "bullets": [
-        "Generous 36-inch by 27-inch orthopedic pet bed size",
-        "Comes with a bonus toy for your pet",
-        "Features a removable washable cover and non-slip bottom"
-      ],
-      "created_at": "2026-12-23T23:53:36+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2172,
-      "asin": "B0HGRB77NQ",
-      "en_title": "KEXIN 128GB Micro SD Card A2 V30 U3 with SD Adapter",
-      "category": "Tech",
-      "bullets": [
-        "Delivers read speeds up to 160MB/s for fast file transfers",
-        "Supports 4K UHD and Full HD video recording and playback",
-        "Includes an SD adapter and works with Android phones and tablets"
-      ],
-      "created_at": "2026-12-23T23:53:35+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2171,
-      "asin": "B0DDTJZ85D",
-      "en_title": "Personalized 3-Pack 18-Inch Christmas Stockings",
-      "category": "Home",
-      "bullets": [
-        "Includes a convenient 3-pack of large classic stockings",
-        "Features built-in hanging loops for easy display",
-        "Spacious design measuring over 16 inches long for treats and candy"
-      ],
-      "created_at": "2026-12-23T23:53:34+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2169,
-      "asin": "B074H7L85Y",
-      "en_title": "365 Organic Original Soymilk 32 oz",
-      "category": "Kitchen",
-      "bullets": [
-        "Made with organic soybeans",
-        "Convenient 32 fluid ounce size",
-        "Save more with Subscribe and Save or bulk offers"
-      ],
-      "created_at": "2026-12-23T23:53:33+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2166,
-      "asin": "B01FBW3UNA",
-      "en_title": "Progresso Classic Chicken Broth 32-Oz",
-      "category": "Kitchen",
-      "bullets": [
-        "32-ounce carton of classic chicken broth",
-        "Great for soups and favorite recipes",
-        "Convenient pantry staple for cooking"
-      ],
-      "created_at": "2026-12-23T23:53:13+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2167,
-      "asin": "B0DHLHBGSF",
-      "en_title": "LEGO Art LOVE Building Set (31214)",
-      "category": "Toys & Games",
-      "bullets": [
-        "791-piece creative building set",
-        "Stylish home décor piece",
-        "Perfect gift idea for couples"
-      ],
-      "created_at": "2026-12-23T23:53:13+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
