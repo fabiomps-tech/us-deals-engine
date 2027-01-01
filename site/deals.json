@@ -1,5 +1,5 @@
 {
-  "updated_et": "2027-01-01T01:01-05:00",
+  "updated_et": "2027-01-01T04:01-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1334,
@@ -14,6 +14,22 @@
     1332
   ],
   "deals": [
+    {
+      "n": 2520,
+      "asin": "B0D7GV2MQ8",
+      "en_title": "Suitisbest Genuine Leather Apple Watch Band",
+      "category": "Tech",
+      "bullets": [
+        "Compatible with Apple Watch Ultra and series 38mm to 49mm",
+        "Crafted from genuine leather for a classic look",
+        "Reliable replacement strap for daily wear"
+      ],
+      "created_at": "2027-01-01T09:01:05+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2519,
       "asin": "B0D14WYVLJ",
@@ -107,7 +123,7 @@
       "created_at": "2027-01-01T03:01:19+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -346,7 +362,7 @@
       ],
       "created_at": "2026-12-31T06:01:53+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -362,7 +378,7 @@
       ],
       "created_at": "2026-12-31T06:01:51+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3193,22 +3209,6 @@
         "Free shipping available"
       ],
       "created_at": "2026-12-23T21:01:08+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2152,
-      "asin": "B0FD8MGTZR",
-      "en_title": "DOBEL Relax & Sleep Supplement - 60 Tablets",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Melatonin free formula with magnesium glycinate and ashwagandha",
-        "Contains GABA and 5-HTP for evening calm",
-        "Non-habit forming support for deep sleep"
-      ],
-      "created_at": "2026-12-23T18:01:53+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
