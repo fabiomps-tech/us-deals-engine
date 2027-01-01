@@ -1,11 +1,10 @@
 {
-  "updated_et": "2027-01-01T07:01-05:00",
+  "updated_et": "2027-01-01T10:01-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1334,
     1333,
-    1332,
-    1331
+    1332
   ],
   "seen": [
     1334,
@@ -13,6 +12,86 @@
     1332
   ],
   "deals": [
+    {
+      "n": 2536,
+      "asin": "B0H3467W7K",
+      "en_title": "Gihen 24ct Washing Machine Cleaner Tablets",
+      "category": "Home",
+      "bullets": [
+        "Powerful clean descaler and odor remover",
+        "Works on all front and top load HE washers",
+        "Safe for septic systems with 12 month supply"
+      ],
+      "created_at": "2027-01-01T15:01:37+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2535,
+      "asin": "B07KXJ8TXW",
+      "en_title": "CVLIFE Tactical 60L Molle Rucksack Backpack",
+      "category": "Outdoors",
+      "bullets": [
+        "Large 60L capacity with a detachable pouch",
+        "Military Molle webbing for extra gear attachment",
+        "Comfortable waist belt for hiking and outdoor use"
+      ],
+      "created_at": "2027-01-01T15:01:32+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2534,
+      "asin": "B0FSJXVTQT",
+      "en_title": "COCOMARTS Women's No Underwire Jelly Push Up Bra",
+      "category": "Fashion",
+      "bullets": [
+        "Comfortable wireless support design",
+        "Jelly material for a soft feel",
+        "Enhanced push up silhouette"
+      ],
+      "created_at": "2027-01-01T15:01:23+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2533,
+      "asin": "B0FR1SX4ZS",
+      "en_title": "COCOMARTS Seamless Mesh Push Up Bra",
+      "category": "Fashion",
+      "bullets": [
+        "Features a comfortable no underwire design",
+        "Seamless mesh construction for a smooth look",
+        "Provides a push up fit"
+      ],
+      "created_at": "2027-01-01T15:01:22+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2530,
+      "asin": "B0FMS95QCV",
+      "en_title": "LEGO Speed Champions Lightning McQueen Building Set",
+      "category": "Toys & Games",
+      "bullets": [
+        "Features 270 pieces for building",
+        "Disney Pixar Cars theme",
+        "Recommended for ages 9 and up"
+      ],
+      "created_at": "2027-01-01T15:00:54+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2524,
       "asin": "B0DZGR3F9X",
@@ -42,7 +121,7 @@
       "created_at": "2027-01-01T12:01:21+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -58,7 +137,7 @@
       "created_at": "2027-01-01T12:01:21+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -74,7 +153,7 @@
       "created_at": "2027-01-01T12:01:16+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -90,7 +169,7 @@
       "created_at": "2027-01-01T09:01:05+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +185,7 @@
       "created_at": "2027-01-01T06:01:32+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -361,7 +440,7 @@
       ],
       "created_at": "2026-12-31T15:01:45+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -377,7 +456,7 @@
       ],
       "created_at": "2026-12-31T15:01:38+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3134,80 +3213,48 @@
       "gift": true
     },
     {
-      "n": 2164,
-      "asin": "B0CMFH83QM",
-      "en_title": "Hello Kitty Pave Crystal Pendant Necklace",
+      "n": 1336,
+      "asin": "B0HF778V44",
+      "en_title": "Men's Lightweight Fleece-Lined Softshell Hooded Hiking Jacket",
       "category": "Fashion",
       "bullets": [
-        "Official Sanrio licensed product",
-        "Features sparkling pave crystals",
-        "Classic Hello Kitty pendant design"
+        "Fleece-lined interior for extra warmth",
+        "Lightweight, breathable softshell material",
+        "Features a protective hood for hiking"
       ],
-      "created_at": "2026-12-23T21:01:39+00:00",
+      "created_at": "2026-12-09T15:02:20+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
       "gift": true
     },
     {
-      "n": 2165,
-      "asin": "B0FMK9RZH1",
-      "en_title": "Arboleaf Digital Smart Scale with 14 Metrics",
+      "n": 1337,
+      "asin": "B0FM1RXRMJ",
+      "en_title": "NAPRE S40 Cordless Percussion Massage Gun, 3 Angles, 6 Heads",
       "category": "Health & Beauty",
       "bullets": [
-        "Measures body weight, fat, and muscle mass",
-        "Tracks 14 essential health metrics in app",
-        "High-precision digital bathroom scale with BIA"
+        "Features three adjustable angles for targeted muscle relief.",
+        "Includes six interchangeable massage heads for customized therapy.",
+        "Cordless design provides convenient, portable recovery anywhere."
       ],
-      "created_at": "2026-12-23T21:01:39+00:00",
+      "created_at": "2026-12-09T15:02:20+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
       "gift": true
     },
     {
-      "n": 2163,
-      "asin": "B0FNMR1R97",
-      "en_title": "YOUNG MASTER 48-inch Large Inflatable Snow Tube",
-      "category": "Outdoors",
+      "n": 1335,
+      "asin": "B0HB9HC2MW",
+      "en_title": "Soothfeel Men's Fleece Lined Water-Resistant Winter Golf Pants",
+      "category": "Fashion",
       "bullets": [
-        "Large 48-inch size perfect for both kids and adults",
-        "Built with durable, wear-resistant material",
-        "Includes reinforced handles and a detachable tow strap"
+        "Cozy fleece-lined thermal fabric for extra warmth",
+        "Water-resistant design keeps you dry in light rain",
+        "Perfect for golf or outdoor activities in cold weather"
       ],
-      "created_at": "2026-12-23T21:01:38+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2161,
-      "asin": "B0GH5BPMMZ",
-      "en_title": "Thick Soft Baby Play Mat",
-      "category": "Toys & Games",
-      "bullets": [
-        "Generous 71 by 59 inch size for plenty of play space",
-        "Thick foam padding for a soft and comfortable floor",
-        "Great for tummy time and compatible with playpens"
-      ],
-      "created_at": "2026-12-23T21:01:33+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2159,
-      "asin": "B0DX793MV8",
-      "en_title": "Nuzzle Pillow Standard Adjustable Neck Pillow",
-      "category": "Home",
-      "bullets": [
-        "Adjustable design for personalized support",
-        "Soft, luxury hotel-quality comfort",
-        "Designed for neck and head alignment"
-      ],
-      "created_at": "2026-12-23T21:01:29+00:00",
+      "created_at": "2026-12-09T15:02:14+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
