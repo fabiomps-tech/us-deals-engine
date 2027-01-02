@@ -1,13 +1,12 @@
 {
-  "updated_et": "2027-01-01T22:01-05:00",
+  "updated_et": "2027-01-02T01:01-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1337,
     1336,
     1335,
     1334,
-    1333,
-    1332
+    1333
   ],
   "seen": [
     1337,
@@ -15,6 +14,70 @@
     1335
   ],
   "deals": [
+    {
+      "n": 2569,
+      "asin": "B0G4XJCJPN",
+      "en_title": "Hallmark Baby Girl's First Christmas Ornament 2026",
+      "category": "Home",
+      "bullets": [
+        "Pink rocking horse design with green saddle and reins",
+        "Made of durable resin with an attached hanger",
+        "Measures approximately 3.5 x 2.25 x 0.75 inches"
+      ],
+      "created_at": "2027-01-02T06:01:30+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2568,
+      "asin": "B0HR8ZDTHC",
+      "en_title": "7-Color LED Red Light Face Mask",
+      "category": "Health & Beauty",
+      "bullets": [
+        "7-color LED therapy for facial care",
+        "Portable and cordless rechargeable design",
+        "Convenient for at-home use"
+      ],
+      "created_at": "2027-01-02T06:01:29+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2567,
+      "asin": "B0HJZNKGDW",
+      "en_title": "Dnil 3 Pack Sonic Electric Toothbrush Kit",
+      "category": "Health & Beauty",
+      "bullets": [
+        "42,000 VPM high-frequency vibrations",
+        "6 brushing modes with smart timer",
+        "Includes 12 replacement brush heads"
+      ],
+      "created_at": "2027-01-02T06:01:28+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2566,
+      "asin": "B0HLZCGQWQ",
+      "en_title": "Dnil Over-Ear Bluetooth Headphones with HiFi Stereo Sound",
+      "category": "Tech",
+      "bullets": [
+        "Delivers clear HiFi stereo sound for music, studying, and gaming",
+        "Convenient foldable over-ear design for easy storage and travel",
+        "Features a built-in hidden microphone for seamless hands-free use"
+      ],
+      "created_at": "2027-01-02T06:01:26+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2555,
       "asin": "B0CBP8CL71",
@@ -60,7 +123,7 @@
       "created_at": "2027-01-02T02:57:22+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -76,7 +139,7 @@
       "created_at": "2027-01-02T02:57:22+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -92,7 +155,7 @@
       "created_at": "2027-01-01T18:01:36+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -108,7 +171,7 @@
       "created_at": "2027-01-01T18:01:36+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -347,7 +410,7 @@
       ],
       "created_at": "2027-01-01T06:01:32+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -363,7 +426,7 @@
       ],
       "created_at": "2027-01-01T06:01:26+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -379,7 +442,7 @@
       ],
       "created_at": "2027-01-01T06:01:25+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -395,7 +458,7 @@
       ],
       "created_at": "2027-01-01T06:01:24+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3146,70 +3209,6 @@
         "Makes a thoughtful and unique gift for nature enthusiasts"
       ],
       "created_at": "2026-12-24T09:01:47+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2191,
-      "asin": "B0GGGLZYSS",
-      "en_title": "UGREEN 45W 6-in-1 Universal Travel Adapter",
-      "category": "Tech",
-      "bullets": [
-        "Features 2 USB-C ports, 2 USB-A ports, and 2 AC outlets",
-        "Compact 45W GaN design for fast charging on the go",
-        "Universal travel adapter for international use"
-      ],
-      "created_at": "2026-12-24T09:01:34+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2190,
-      "asin": "B0GYJZWB81",
-      "en_title": "Cordless LED Red Light Therapy Mask for Face and Neck",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Features 850nm infrared and 630nm red light",
-        "Convenient cordless design for home or travel",
-        "Ideal for facial skin care routines"
-      ],
-      "created_at": "2026-12-24T06:01:32+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2189,
-      "asin": "B0H87RHPYR",
-      "en_title": "LED Light Therapy Mask for Face",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Helps target facial wrinkles and acne",
-        "Supports relaxation of muscle tissue",
-        "Temporarily increases local blood circulation"
-      ],
-      "created_at": "2026-12-24T06:01:29+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2188,
-      "asin": "B0D4991JDH",
-      "en_title": "JcBlaon Outlet Extender Surge Protector with USB Ports",
-      "category": "Tech",
-      "bullets": [
-        "Features 6 AC outlet splitters for multiple devices",
-        "Includes 4 USB ports including 2 USB-C options",
-        "3-sided multi-plug wall adapter design"
-      ],
-      "created_at": "2026-12-24T03:01:48+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
