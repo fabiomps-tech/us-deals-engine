@@ -1,7 +1,8 @@
 {
-  "updated_et": "2027-01-01T19:01-05:00",
+  "updated_et": "2027-01-01T21:57-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
+    1337,
     1336,
     1335,
     1334,
@@ -9,11 +10,75 @@
     1332
   ],
   "seen": [
+    1337,
     1336,
-    1335,
-    1334
+    1335
   ],
   "deals": [
+    {
+      "n": 2555,
+      "asin": "B0CBP8CL71",
+      "en_title": "Olanly Extra Soft Absorbent Microfiber Bath Rug (30x20, Grey)",
+      "category": "Home",
+      "bullets": [
+        "Extra soft microfiber texture",
+        "Highly absorbent design",
+        "Measures 30 by 20 inches"
+      ],
+      "created_at": "2027-01-02T02:57:25+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2554,
+      "asin": "B0F38691C5",
+      "en_title": "HOSHANHO 6.7 Inch Boning and Fillet Knife",
+      "category": "Kitchen",
+      "bullets": [
+        "6.7-inch blade designed for meat cutting",
+        "Sharp fillet knife for precision tasks",
+        "Available on Amazon"
+      ],
+      "created_at": "2027-01-02T02:57:23+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2550,
+      "asin": "B07VRSB5ZN",
+      "en_title": "Amazon Basics Ibuprofen Tablets 200 mg, 500 Count",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Contains 500 tablets of 200 mg ibuprofen",
+        "Acts as a pain reliever and fever reducer",
+        "Eligible for Subscribe & Save and multi-buy promotions"
+      ],
+      "created_at": "2027-01-02T02:57:22+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2552,
+      "asin": "B00ASEO13A",
+      "en_title": "Amazon Basics Nighttime Cold & Flu Syrup, Berry, 12 fl oz",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Max strength multi-symptom relief",
+        "Formulated for adults and children 12 and older",
+        "Convenient 12 fl oz berry flavored syrup"
+      ],
+      "created_at": "2027-01-02T02:57:22+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2541,
       "asin": "B0HKSVBRG2",
@@ -59,7 +124,7 @@
       "created_at": "2027-01-01T18:01:36+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -75,7 +140,7 @@
       "created_at": "2027-01-01T18:01:36+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -91,7 +156,7 @@
       "created_at": "2027-01-01T18:01:33+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -107,7 +172,7 @@
       "created_at": "2027-01-01T18:01:04+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -3145,70 +3210,6 @@
         "3-sided multi-plug wall adapter design"
       ],
       "created_at": "2026-12-24T03:01:48+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2186,
-      "asin": "B0FHGVC578",
-      "en_title": "Men's Fleece-Lined Winter Sweatpants (Tall Sizes)",
-      "category": "Fashion",
-      "bullets": [
-        "Cozy fleece-lined interior for winter warmth",
-        "Available in multiple tall inseam options",
-        "Comfortable jogger style for everyday wear"
-      ],
-      "created_at": "2026-12-24T03:01:46+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2185,
-      "asin": "B0DGWVZR41",
-      "en_title": "Jogrytece 3-in-1 Multi Charging Cable 100W, 4FT",
-      "category": "Tech",
-      "bullets": [
-        "100W fast charging capacity",
-        "Convenient 3-in-1 multi cable design",
-        "Standard 4-foot length for easy reach"
-      ],
-      "created_at": "2026-12-24T03:01:34+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2184,
-      "asin": "B0GX5PF6R8",
-      "en_title": "Kate Kasin Women's Floral Smocked Maxi Dress",
-      "category": "Fashion",
-      "bullets": [
-        "Features a flowy sundress style with convenient pockets",
-        "Designed with an elastic smocked bodice and spaghetti straps",
-        "Casual sleeveless and backless look for warm summer days"
-      ],
-      "created_at": "2026-12-24T03:01:12+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2183,
-      "asin": "B0HCC3DYHR",
-      "en_title": "Avidlove Christmas Velvet Crop Top & Mini Skirt Set",
-      "category": "Fashion",
-      "bullets": [
-        "Includes velvet crop top and mini skirt",
-        "Available in 3 colors",
-        "Festive holiday outfit design"
-      ],
-      "created_at": "2026-12-24T03:01:10+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
