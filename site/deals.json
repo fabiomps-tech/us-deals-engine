@@ -1,5 +1,5 @@
 {
-  "updated_et": "2027-01-02T13:01-05:00",
+  "updated_et": "2027-01-02T16:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1338,
@@ -13,6 +13,70 @@
     1336
   ],
   "deals": [
+    {
+      "n": 2590,
+      "asin": "B0FFRR3FTC",
+      "en_title": "1500W Portable Ceramic Space Heater",
+      "category": "Home",
+      "bullets": [
+        "Features four convenient modes to suit your heating needs",
+        "Equipped with built-in tip-over and overheat protection",
+        "Adjustable thermostat allows for custom temperature control"
+      ],
+      "created_at": "2027-01-02T21:01:25+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2588,
+      "asin": "B0H32MM5RV",
+      "en_title": "4-in-2 USB-C Splitter Multi Charging Cable 5FT Gold",
+      "category": "Tech",
+      "bullets": [
+        "Features 4 USB-C connectors for multiple devices",
+        "Convenient 5-foot cable length for everyday use",
+        "Available in a stylish gold color finish"
+      ],
+      "created_at": "2027-01-02T21:01:19+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2589,
+      "asin": "B0GXWXK5WV",
+      "en_title": "Wooden Magnetic Maze for Kids Ages 3-5",
+      "category": "Toys & Games",
+      "bullets": [
+        "Designed for kids ages 3 to 5",
+        "Fun wooden magnetic maze activity",
+        "Clip the on-page coupon to save"
+      ],
+      "created_at": "2027-01-02T21:01:19+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2587,
+      "asin": "B09BNMJM2C",
+      "en_title": "FIFINE K658 USB Dynamic Microphone for PC Streaming",
+      "category": "Tech",
+      "bullets": [
+        "Dynamic capsule design for clear, studio-quality sound",
+        "Convenient touch-sensitive quick mute button",
+        "Plug-and-play USB connection for easy setup"
+      ],
+      "created_at": "2027-01-02T21:01:18+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2580,
       "asin": "B098QFXVK5",
@@ -58,7 +122,7 @@
       "created_at": "2027-01-02T15:02:00+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -74,7 +138,7 @@
       "created_at": "2027-01-02T06:01:30+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -90,7 +154,7 @@
       "created_at": "2027-01-02T06:01:29+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +170,7 @@
       "created_at": "2027-01-02T06:01:28+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -201,7 +265,7 @@
       ],
       "created_at": "2027-01-01T18:01:36+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -217,7 +281,7 @@
       ],
       "created_at": "2027-01-01T18:01:36+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -233,7 +297,7 @@
       ],
       "created_at": "2027-01-01T18:01:36+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -249,7 +313,7 @@
       ],
       "created_at": "2027-01-01T18:01:36+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -265,7 +329,7 @@
       ],
       "created_at": "2027-01-01T18:01:33+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3144,70 +3208,6 @@
         "Easy to use for everyday laundry loads"
       ],
       "created_at": "2026-12-24T15:01:59+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2202,
-      "asin": "B0H1L71ZJ8",
-      "en_title": "Men's Heated Vest with 16000mAh Battery and 15 Heating Zones",
-      "category": "Fashion",
-      "bullets": [
-        "15 heating zones with 3 adjustable levels",
-        "Includes a 16000mAh battery for up to 12h runtime",
-        "Convenient machine washable design for outdoor use"
-      ],
-      "created_at": "2026-12-24T15:01:53+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2201,
-      "asin": "B0F1N75Q79",
-      "en_title": "Scarlet Darkness Ruched Bust Corset Mini Dress with Pockets",
-      "category": "Fashion",
-      "bullets": [
-        "Features a flattering ruched bust and tie square neck",
-        "Includes convenient pockets and an adjustable strap design",
-        "Comfortable smocked back with a layered A-line hem"
-      ],
-      "created_at": "2026-12-24T15:01:34+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2195,
-      "asin": "B0FS1WQ9WW",
-      "en_title": "Espera Slim RFID Blocking Front Pocket Wallet for Men",
-      "category": "Fashion",
-      "bullets": [
-        "Slim, minimalist front-pocket design for easy carry",
-        "Built-in RFID blocking technology for security",
-        "Perfect compact storage for your essential cards and ID"
-      ],
-      "created_at": "2026-12-24T12:01:51+00:00",
-      "badge": "Hot deal",
-      "is_new": false,
-      "featured": false,
-      "gift": true
-    },
-    {
-      "n": 2196,
-      "asin": "B0GF43FS9H",
-      "en_title": "KIND Breakfast Protein Bars 36-Pack Peanut Butter Banana",
-      "category": "Health & Beauty",
-      "bullets": [
-        "Includes 36 packs of peanut butter banana dark chocolate protein bars",
-        "Each 1.76 oz pack contains 2 bars for a satisfying breakfast",
-        "Eligible for extra savings with Subscribe & Save and coupons"
-      ],
-      "created_at": "2026-12-24T12:01:51+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
