@@ -1,11 +1,10 @@
 {
-  "updated_et": "2027-01-02T07:01-05:00",
+  "updated_et": "2027-01-02T10:02-05:00",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. This site contains affiliate links (#ad): if you buy through them, we may earn a commission at no extra cost to you. Prices and availability are accurate as of the time indicated and are subject to change; check the current price on Amazon before purchasing.",
   "today": [
     1337,
     1336,
-    1335,
-    1334
+    1335
   ],
   "seen": [
     1337,
@@ -13,6 +12,54 @@
     1335
   ],
   "deals": [
+    {
+      "n": 2580,
+      "asin": "B098QFXVK5",
+      "en_title": "Dr Teal's Eucalyptus & Spearmint Body Wash, 24 oz (Pack of 4)",
+      "category": "Health & Beauty",
+      "bullets": [
+        "Formulated with Pure Epsom Salt",
+        "Relax and relief eucalyptus and spearmint scent",
+        "Convenient pack of four 24 fl oz bottles"
+      ],
+      "created_at": "2027-01-02T15:02:05+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2578,
+      "asin": "B0H78C37LG",
+      "en_title": "Clive Barker's Hellraiser: Revival for PS5 and Xbox Series X",
+      "category": "Toys & Games",
+      "bullets": [
+        "Compatible with PlayStation 5 and Xbox Series X consoles",
+        "Experience the latest installment in the iconic horror franchise",
+        "Available now at major retailers including Amazon and Target"
+      ],
+      "created_at": "2027-01-02T15:02:00+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
+    {
+      "n": 2579,
+      "asin": "B0F6MVW1YY",
+      "en_title": "GKBK Womens Lightweight Crew Neck Knit Sweater",
+      "category": "Fashion",
+      "bullets": [
+        "Soft and cozy knitted fabric",
+        "Comfortable long sleeve design",
+        "Great for casual everyday wear"
+      ],
+      "created_at": "2027-01-02T15:02:00+00:00",
+      "badge": "Hot deal",
+      "is_new": true,
+      "featured": true,
+      "gift": true
+    },
     {
       "n": 2569,
       "asin": "B0G4XJCJPN",
@@ -74,7 +121,7 @@
       "created_at": "2027-01-02T06:01:26+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -90,7 +137,7 @@
       "created_at": "2027-01-02T02:57:25+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -106,7 +153,7 @@
       "created_at": "2027-01-02T02:57:23+00:00",
       "badge": "Hot deal",
       "is_new": true,
-      "featured": true,
+      "featured": false,
       "gift": true
     },
     {
@@ -249,7 +296,7 @@
       ],
       "created_at": "2027-01-01T15:01:37+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -265,7 +312,7 @@
       ],
       "created_at": "2027-01-01T15:01:32+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -281,7 +328,7 @@
       ],
       "created_at": "2027-01-01T15:01:23+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -297,7 +344,7 @@
       ],
       "created_at": "2027-01-01T15:01:22+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -313,7 +360,7 @@
       ],
       "created_at": "2027-01-01T15:00:54+00:00",
       "badge": "Hot deal",
-      "is_new": true,
+      "is_new": false,
       "featured": false,
       "gift": true
     },
@@ -3166,48 +3213,48 @@
       "gift": true
     },
     {
-      "n": 2197,
-      "asin": "B0H1QLLL6L",
-      "en_title": "GKBK Women's Cotton Long Sleeve Button V-Neck Top",
+      "n": 1344,
+      "asin": "B09Y5HNTW3",
+      "en_title": "KIRUNDO Women's Summer Casual Short Sleeve Jumpsuit",
       "category": "Fashion",
       "bullets": [
-        "Button V-neck design",
-        "Lightweight stretch cotton fabric",
-        "Loose fit for easy layering"
+        "Lightweight and breathable summer fabric",
+        "Casual short sleeve design for everyday wear",
+        "Versatile style perfect for warm weather"
       ],
-      "created_at": "2026-12-24T12:01:51+00:00",
+      "created_at": "2026-12-09T18:02:00+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
       "gift": true
     },
     {
-      "n": 2198,
-      "asin": "B0HFJY5CR5",
-      "en_title": "Wise Block 16-in-1 Christmas Building Blocks Set (711 Pieces)",
-      "category": "Toys & Games",
+      "n": 1342,
+      "asin": "B0FFGYD967",
+      "en_title": "PrinStory Womens Ribbed Pajama Set",
+      "category": "Fashion",
       "bullets": [
-        "Includes 711 pieces to build 16 unique mini models.",
-        "Versatile design allows all pieces to rebuild into one Christmas stocking.",
-        "Perfect holiday activity for kids ages 8 and up."
+        "Includes long sleeve top and pants",
+        "Features convenient pockets",
+        "Soft ribbed fabric blend"
       ],
-      "created_at": "2026-12-24T12:01:51+00:00",
+      "created_at": "2026-12-09T18:01:57+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
       "gift": true
     },
     {
-      "n": 2192,
-      "asin": "B06XH2ZDTM",
-      "en_title": "Bonsai Tree Kit for Beginners - 4 Species Starter Kit",
-      "category": "Home",
+      "n": 1338,
+      "asin": "B0FF4MR97N",
+      "en_title": "Rammus Women's Straight Leg Jeans",
+      "category": "Fashion",
       "bullets": [
-        "Complete 4 species starter kit for beginners and plant lovers",
-        "Everything you need to grow your own bonsai at home",
-        "Makes a thoughtful and unique gift for nature enthusiasts"
+        "Stretchy and buttery-soft denim material",
+        "Comfortable pull-on design with high waist",
+        "Available in 28 and 30 inch lengths"
       ],
-      "created_at": "2026-12-24T09:01:47+00:00",
+      "created_at": "2026-12-09T15:02:22+00:00",
       "badge": "Hot deal",
       "is_new": false,
       "featured": false,
